@@ -55,6 +55,27 @@ export function repeats(line: string, phrase: string): boolean {
   return wanted.length > 0 && wanted.every((w) => have.has(w));
 }
 
+/**
+ * Image d'aperçu au partage (LinkedIn, WhatsApp, e-mail) : le magazine est
+ * statique sur GitHub Pages, l'image est donc produite par la route `/og` du
+ * site, avec le titre du premier sujet de couverture et ses chiffres.
+ */
+export function magazineOgImage(locale: MagazineLocale, title: string, subtitle: string, stats: { value: string; label: string }[]): string {
+  const q = new URLSearchParams({ title, subtitle });
+  // Les cases de la route `/og` ne passent pas à la ligne : au-delà d'environ
+  // 130 caractères de libellés cumulés, la dernière sort de l'image (vu sur s48).
+  const kept: { value: string; label: string }[] = [];
+  let chars = 0;
+  for (const st of stats.slice(0, 3)) {
+    const n = Math.max(st.label.length, st.value.length);
+    if (kept.length > 0 && chars + n > 130) break;
+    kept.push(st);
+    chars += n;
+  }
+  if (kept.length > 0) q.set('stats', JSON.stringify(kept));
+  return `${AUTHOR.siteBase}/${locale}/og?${q.toString()}`;
+}
+
 /** Options de rendu : langue de l'édition et éditions parues cette semaine (pour les liens entre elles). */
 export interface RenderOptions {
   locale?: MagazineLocale;
@@ -147,6 +168,15 @@ ${covers
     )
     .join('\n');
 
+  const first = covers[0]?.item ?? magazine.items[0];
+  const ogTitle = first?.headline ?? title;
+  const ogImage = magazineOgImage(
+    locale,
+    ogTitle,
+    title,
+    (covers.length ? covers.map(({ item }) => item) : magazine.items.slice(0, 1)).map((item) => ({ value: item.stat, label: item.stat_label })),
+  );
+
   const stories = magazine.items.map((item, i) => renderStory(item, i + 1, total, weekNumber, s)).join('\n');
 
   return `<!DOCTYPE html>
@@ -163,6 +193,12 @@ ${alternates}<meta property="og:type" content="article" />
 <meta property="og:description" content="${escapeHtml(magazine.tagline)}" />
 <meta property="og:url" content="${canonical}" />
 <meta property="og:locale" content="${s.ogLocale}" />
+<meta property="og:image" content="${escapeHtml(ogImage)}" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="${escapeHtml(ogTitle)}" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="${escapeHtml(ogImage)}" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="${GOOGLE_FONTS_HREF}" rel="stylesheet" />

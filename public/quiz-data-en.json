@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T13:33:58.603Z",
+  "generatedAt": "2026-11-29T14:32:25.190Z",
   "locale": "en",
   "poolSize": 70,
   "questionsPerSession": 10,
@@ -100,6 +100,29 @@
       "id": "domain-climate-0",
       "source": "domain",
       "domain": "Climate",
+      "question": "How many probes is the Be.Share heating and cooling network due to have, for which drilling began on 27 November 2026 in Maximilien park in Brussels?",
+      "options": [
+        "330 probes, at around 50 metres",
+        "104 probes, at around 200 metres",
+        "740 probes, at around 20 metres",
+        "12 probes, at around 1,500 metres"
+      ],
+      "correct": 1,
+      "explanation": "The Be.Share project plans 104 probes at a depth of around 200 metres to heat and cool buildings in the North Quarter, according to Brussels Environment. The Climate card lists the buildings to be connected.",
+      "sourceSlug": "/en/domains/climate",
+      "sourceTitle": "Climate: LEZ maintained, Renolution replaced, targets pending",
+      "provenance": {
+        "sourceLastModified": "2026-11-28",
+        "sourceContentHash": "sha256:a19629038fbdcbad17f727b41ea975ae",
+        "generatedAt": "2026-11-29T14:32:25.190Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-climate-1",
+      "source": "domain",
+      "domain": "Climate",
       "question": "According to a Belga dispatch of 25 November 2026, to what amount does the draft 2027 budget raise Brussels Environment's green spaces budget?",
       "options": [
         "24.3 million euros",
@@ -112,32 +135,9 @@
       "sourceSlug": "/en/domains/climate",
       "sourceTitle": "Climate: LEZ maintained, Renolution replaced, targets pending",
       "provenance": {
-        "sourceLastModified": "2026-11-26",
-        "sourceContentHash": "sha256:5190e1dbfb88efeb0400c628630949a6",
-        "generatedAt": "2026-11-27T13:33:58.603Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-climate-1",
-      "source": "domain",
-      "domain": "Climate",
-      "question": "Which environmental text did the Brussels government approve at final reading on 19 November 2026?",
-      "options": [
-        "A preliminary draft ordinance making ecocide an offence",
-        "A preliminary draft ordinance banning gas boilers",
-        "A preliminary draft ordinance widening the low-emission zone",
-        "A preliminary draft ordinance taxing short-haul flights"
-      ],
-      "correct": 0,
-      "explanation": "The text amends the 1999 Brussels Code on environmental inspection and still has to be voted by the Brussels Parliament.",
-      "sourceSlug": "/en/domains/climate",
-      "sourceTitle": "Climate: LEZ maintained, Renolution replaced, targets pending",
-      "provenance": {
-        "sourceLastModified": "2026-11-26",
-        "sourceContentHash": "sha256:5190e1dbfb88efeb0400c628630949a6",
-        "generatedAt": "2026-11-27T13:33:58.603Z",
+        "sourceLastModified": "2026-11-28",
+        "sourceContentHash": "sha256:a19629038fbdcbad17f727b41ea975ae",
+        "generatedAt": "2026-11-29T14:32:25.190Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -192,6 +192,29 @@
       "id": "domain-economy-0",
       "source": "domain",
       "domain": "Economy",
+      "question": "At the end of the consultation required by the Renault Act, how many redundancies did D'Ieteren confirm on 23 November 2026?",
+      "options": [
+        "344 redundancies, instead of 312",
+        "132 redundancies, instead of 219",
+        "312 redundancies, instead of 344",
+        "93 redundancies, instead of 132"
+      ],
+      "correct": 2,
+      "explanation": "The number of jobs cut fell from 344 to 312: 93 blue-collar and 219 white-collar workers. A social agreement concluded on 26 November 2026 provides 132 internal redeployment opportunities, according to BX1.",
+      "sourceSlug": "/en/domains/economy",
+      "sourceTitle": "Economy: Urban Free Zone (Port + Audi Forest), AI capital",
+      "provenance": {
+        "sourceLastModified": "2026-11-29",
+        "sourceContentHash": "sha256:fa9313c8770f61b19128786f64f9a479",
+        "generatedAt": "2026-11-29T14:32:25.190Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-economy-1",
+      "source": "domain",
+      "domain": "Economy",
       "question": "According to the record of the Brussels Parliament's Finance committee of 9 November 2026, how many hub.brussels offices abroad are to close from 2026?",
       "options": [
         "Twelve offices",
@@ -204,32 +227,9 @@
       "sourceSlug": "/en/domains/economy",
       "sourceTitle": "Economy: Urban Free Zone (Port + Audi Forest), AI capital",
       "provenance": {
-        "sourceLastModified": "2026-11-20",
-        "sourceContentHash": "sha256:adcb9e168d1ed2619c15e3cb9a24a9ff",
-        "generatedAt": "2026-11-27T13:33:58.603Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-economy-1",
-      "source": "domain",
-      "domain": "Economy",
-      "question": "What does the ordinance on regulatory sandboxes, which the Brussels government began preparing in November 2026, provide for?",
-      "options": [
-        "A single contact point for testing an innovation",
-        "A regional grant for every innovative company",
-        "A tax exemption for newly founded companies",
-        "A public investment fund managed by Innoviris"
-      ],
-      "correct": 0,
-      "explanation": "The contact point receives the request, identifies the rules standing in the way and brings together the administrations concerned; the text is due in Parliament by autumn 2027 at the latest.",
-      "sourceSlug": "/en/domains/economy",
-      "sourceTitle": "Economy: Urban Free Zone (Port + Audi Forest), AI capital",
-      "provenance": {
-        "sourceLastModified": "2026-11-20",
-        "sourceContentHash": "sha256:adcb9e168d1ed2619c15e3cb9a24a9ff",
-        "generatedAt": "2026-11-27T13:33:58.603Z",
+        "sourceLastModified": "2026-11-29",
+        "sourceContentHash": "sha256:fa9313c8770f61b19128786f64f9a479",
+        "generatedAt": "2026-11-29T14:32:25.190Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -284,6 +284,29 @@
       "id": "domain-employment-0",
       "source": "domain",
       "domain": "Employment",
+      "question": "According to ONEM, how many fully unemployed jobseekers receiving benefits did the Brussels-Capital Region have in October 2026?",
+      "options": [
+        "30,307, or 49.9% fewer in a year",
+        "67,310, or 44.5% fewer in a year",
+        "80,203, or 21.3% fewer in a year",
+        "177,820, or 37.3% fewer in a year"
+      ],
+      "correct": 0,
+      "explanation": "Brussels had 30,307 fully unemployed jobseekers receiving benefits in October 2026, the sharpest fall of the three Regions. It results from the federal limit on unemployment benefits to two years at most.",
+      "sourceSlug": "/en/domains/employment",
+      "sourceTitle": "Employment: 70% target, enhanced activation and bilingualism",
+      "provenance": {
+        "sourceLastModified": "2026-11-28",
+        "sourceContentHash": "sha256:7986df4978581f28ba002296bade1b61",
+        "generatedAt": "2026-11-29T14:32:25.190Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-employment-1",
+      "source": "domain",
+      "domain": "Employment",
       "question": "In its report approved on 17 November 2026, by how much does the Court of Audit consider the appropriations of Actiris's initial 2027 budget to be underestimated?",
       "options": [
         "42.8 million euros",
@@ -296,32 +319,9 @@
       "sourceSlug": "/en/domains/employment",
       "sourceTitle": "Employment: 70% target, enhanced activation and bilingualism",
       "provenance": {
-        "sourceLastModified": "2026-11-25",
-        "sourceContentHash": "sha256:0f19cf34fae7cd9bd54760ffd46899f4",
-        "generatedAt": "2026-11-27T13:33:58.603Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-employment-1",
-      "source": "domain",
-      "domain": "Employment",
-      "question": "According to the Brussels Employment minister, in committee on 18 November 2026, how many jobseekers received the integration income in Brussels in October 2026?",
-      "options": [
-        "37,564, against 17,030 in January 2025",
-        "17,030, against 37,564 in January 2025",
-        "10,000, against 17,030 in January 2025",
-        "25,000, against 20,000 in January 2025"
-      ],
-      "correct": 0,
-      "explanation": "The minister attributes the rise to the federal time limit on unemployment benefits; Actiris receives no additional budget.",
-      "sourceSlug": "/en/domains/employment",
-      "sourceTitle": "Employment: 70% target, enhanced activation and bilingualism",
-      "provenance": {
-        "sourceLastModified": "2026-11-25",
-        "sourceContentHash": "sha256:0f19cf34fae7cd9bd54760ffd46899f4",
-        "generatedAt": "2026-11-27T13:33:58.603Z",
+        "sourceLastModified": "2026-11-28",
+        "sourceContentHash": "sha256:7986df4978581f28ba002296bade1b61",
+        "generatedAt": "2026-11-29T14:32:25.190Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -330,21 +330,21 @@
       "id": "domain-housing-0",
       "source": "domain",
       "domain": "Housing",
-      "question": "According to BRUZZ of 16 November 2026, towards which system does the Brussels Housing cabinet want to move the socialised rents of homes owned by municipalities and CPAS?",
+      "question": "In the undivided co-ownership model announced by citydev.brussels on 24 November 2026 for 52 homes in Anderlecht, what share of the home does the buyer acquire?",
       "options": [
-        "That of the social rental agencies (AIS)",
-        "That of SLRB social housing",
-        "That of the indicative rent grid for the private market",
-        "That of citydev.brussels middle-income housing"
+        "30%, with citydev.brussels keeping 70%",
+        "50%, with citydev.brussels keeping 50%",
+        "90%, with citydev.brussels keeping 10%",
+        "70%, with citydev.brussels keeping 30%"
       ],
-      "correct": 0,
-      "explanation": "In the AIS system, the rent depends in particular on the size and condition of the home: it stays below the market price but above the social rent.",
+      "correct": 3,
+      "explanation": "The buyer acquires 70% of the home at cost price and occupies all of it, with no charge for citydev.brussels' share. After ten years the buyer may buy out that share.",
       "sourceSlug": "/en/domains/housing",
       "sourceTitle": "Housing: 62,234 households waiting, the SLRB awaits its 131 million",
       "provenance": {
-        "sourceLastModified": "2026-11-17",
-        "sourceContentHash": "sha256:c4442d20e44549a98bbaa76f8ea5440e",
-        "generatedAt": "2026-11-17T09:37:16.742Z",
+        "sourceLastModified": "2026-11-29",
+        "sourceContentHash": "sha256:20ec64d8aa941364139f7c244398ac1d",
+        "generatedAt": "2026-11-29T14:32:25.190Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -365,9 +365,9 @@
       "sourceSlug": "/en/domains/housing",
       "sourceTitle": "Housing: 62,234 households waiting, the SLRB awaits its 131 million",
       "provenance": {
-        "sourceLastModified": "2026-11-17",
-        "sourceContentHash": "sha256:c4442d20e44549a98bbaa76f8ea5440e",
-        "generatedAt": "2026-11-17T09:37:16.742Z",
+        "sourceLastModified": "2026-11-29",
+        "sourceContentHash": "sha256:20ec64d8aa941364139f7c244398ac1d",
+        "generatedAt": "2026-11-29T14:32:25.190Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -422,21 +422,21 @@
       "id": "domain-mobility-0",
       "source": "domain",
       "domain": "Mobility",
-      "question": "According to the general explanatory memorandum to the Brussels Region's 2027 budget, tabled on 30 October 2026, where do the traffic fines passed on by the FPS Mobility go?",
+      "question": "On 27 November 2026, between which stops did STIB tram 7 resume its route along Boulevard Lambermont in Schaerbeek?",
       "options": [
-        "To the Road Safety Fund",
-        "To STIB's investment plan",
-        "To the Region's general budget",
-        "To the nineteen Brussels municipalities"
+        "Between Heysel and Vanderkindere",
+        "Between Docks Bruxsel and Meiser",
+        "Between Meiser and Montgomery",
+        "Between Docks Bruxsel and Rogier"
       ],
-      "correct": 0,
-      "explanation": "These fines reach 52.3 million euros in the 2027 budget; road safety appropriations rise by 6.8 million euros.",
+      "correct": 1,
+      "explanation": "Tram 7 resumed its route between Docks Bruxsel and Meiser at noon on 27 November 2026, after successful tests. A speed limit remained in force and the Chazal stop was not served towards Heysel.",
       "sourceSlug": "/en/domains/mobility",
       "sourceTitle": "Mobility: new regional plan, Metro 3 frozen, LEZ maintained",
       "provenance": {
-        "sourceLastModified": "2026-11-27",
-        "sourceContentHash": "sha256:1bf9fbb93fd87fc15982ef3af7f62b5e",
-        "generatedAt": "2026-11-27T13:33:58.603Z",
+        "sourceLastModified": "2026-11-28",
+        "sourceContentHash": "sha256:1d15614a089ce6de1c010ced9703dd30",
+        "generatedAt": "2026-11-29T14:32:25.190Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -457,9 +457,9 @@
       "sourceSlug": "/en/domains/mobility",
       "sourceTitle": "Mobility: new regional plan, Metro 3 frozen, LEZ maintained",
       "provenance": {
-        "sourceLastModified": "2026-11-27",
-        "sourceContentHash": "sha256:1bf9fbb93fd87fc15982ef3af7f62b5e",
-        "generatedAt": "2026-11-27T13:33:58.603Z",
+        "sourceLastModified": "2026-11-28",
+        "sourceContentHash": "sha256:1d15614a089ce6de1c010ced9703dd30",
+        "generatedAt": "2026-11-29T14:32:25.190Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -514,6 +514,29 @@
       "id": "domain-social-0",
       "source": "domain",
       "domain": "Social",
+      "question": "According to a March 2025 publication by Vivalis, cited in the Cocom committee on 12 November 2026, what share of Brussels residents live in a zone where access to a general practitioner is more difficult?",
+      "options": [
+        "About 15%",
+        "About 61%",
+        "About 32%",
+        "About 83%"
+      ],
+      "correct": 2,
+      "explanation": "About 32% of Brussels residents live in a zone where access to a general practitioner is more difficult, according to Vivalis, the Cocom's administration for health. The same publication says 15% of GPs no longer accept new patients.",
+      "sourceSlug": "/en/domains/social",
+      "sourceTitle": "Social affairs: reception scheme cut back, Samusocial saturated, CPAS under strain",
+      "provenance": {
+        "sourceLastModified": "2026-11-29",
+        "sourceContentHash": "sha256:316e82f581140de8e0ed1ec3c0b6922c",
+        "generatedAt": "2026-11-29T14:32:25.190Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-social-1",
+      "source": "domain",
+      "domain": "Social",
       "question": "On 26 November 2026, how many extra reception places for homeless people did the members of the Cocom United College in charge of Social Action announce for winter 2026-2027?",
       "options": [
         "200 places, including 130 at WTC IV",
@@ -526,32 +549,9 @@
       "sourceSlug": "/en/domains/social",
       "sourceTitle": "Social affairs: reception scheme cut back, Samusocial saturated, CPAS under strain",
       "provenance": {
-        "sourceLastModified": "2026-11-27",
-        "sourceContentHash": "sha256:91c5ec69058335f3cacb4bcfdb6f0e69",
-        "generatedAt": "2026-11-27T13:33:58.603Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-social-1",
-      "source": "domain",
-      "domain": "Social",
-      "question": "According to La DH of 26 November 2026, who is to steer the drafting of the Brussels regional plan against drugs?",
-      "options": [
-        "The regional drugs commissioner",
-        "The director general of safe.brussels",
-        "The public prosecutor of Brussels",
-        "The ombudswoman of Ombuds Brussels"
-      ],
-      "correct": 0,
-      "explanation": "The regional drugs commissioner was appointed by the Brussels government on 22 October 2026; the plan is part of the 2026-2029 interfederal strategy.",
-      "sourceSlug": "/en/domains/social",
-      "sourceTitle": "Social affairs: reception scheme cut back, Samusocial saturated, CPAS under strain",
-      "provenance": {
-        "sourceLastModified": "2026-11-27",
-        "sourceContentHash": "sha256:91c5ec69058335f3cacb4bcfdb6f0e69",
-        "generatedAt": "2026-11-27T13:33:58.603Z",
+        "sourceLastModified": "2026-11-29",
+        "sourceContentHash": "sha256:316e82f581140de8e0ed1ec3c0b6922c",
+        "generatedAt": "2026-11-29T14:32:25.190Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -825,9 +825,9 @@
       "sourceSlug": "/en/dossiers/cpas-bruxellois",
       "sourceTitle": "Brussels CPASs",
       "provenance": {
-        "sourceLastModified": "2026-11-25",
-        "sourceContentHash": "sha256:c9c0221f498cfe9a05877275c78d51a8",
-        "generatedAt": "2026-11-27T13:33:58.603Z",
+        "sourceLastModified": "2026-11-28",
+        "sourceContentHash": "sha256:d1cb181dc11ba76a7419e1b00fc63ad1",
+        "generatedAt": "2026-11-29T14:32:25.190Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -882,6 +882,29 @@
       "id": "dossier-enseignement-0",
       "source": "dossier",
       "domain": "Education",
+      "question": "According to a Belga dispatch of 27 November 2026, which institution opened the Pleinlaan campus in Ixelles with the developer Befimmo, a campus housing two Dutch-language secondary schools?",
+      "options": [
+        "The Wallonia-Brussels Federation",
+        "The Brussels-Capital Region",
+        "The municipality of Ixelles",
+        "The Flemish Community Commission (VGC)"
+      ],
+      "correct": 3,
+      "explanation": "The campus was opened by the Flemish Community Commission (VGC): Dutch-language education in Brussels falls under the Flemish Community. It houses one school from the GO! network and one from the Catholic network.",
+      "sourceSlug": "/en/dossiers/enseignement",
+      "sourceTitle": "Education",
+      "provenance": {
+        "sourceLastModified": "2026-11-28",
+        "sourceContentHash": "sha256:bdacbcc25e29de7c960db4333c03d19b",
+        "generatedAt": "2026-11-29T14:32:25.190Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "dossier-enseignement-1",
+      "source": "dossier",
+      "domain": "Education",
       "question": "According to the Lokaal Overlegplatform (LOP) quoted by BRUZZ on 19 November 2026, how many permanent exclusions did Dutch-language secondary schools in Brussels issue in 2025-2026?",
       "options": [
         "161, against 179 in 2024-2025",
@@ -894,32 +917,9 @@
       "sourceSlug": "/en/dossiers/enseignement",
       "sourceTitle": "Education",
       "provenance": {
-        "sourceLastModified": "2026-11-19",
-        "sourceContentHash": "sha256:7ccf48e59e3b7da39f3cd4a571122f8e",
-        "generatedAt": "2026-11-27T13:33:58.603Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "dossier-enseignement-1",
-      "source": "dossier",
-      "domain": "Education",
-      "question": "According to the report of the Flemish Court of Audit (Rekenhof) of 29 October 2026, how large was the teacher shortage in Dutch-language secondary schools in the Brussels Region in March 2025?",
-      "options": [
-        "About 6 %",
-        "About 1 %",
-        "About 15 %",
-        "About 30 %"
-      ],
-      "correct": 0,
-      "explanation": "The shortage is 3.6 % for Flemish secondary education as a whole; it is higher in Brussels and in city centres.",
-      "sourceSlug": "/en/dossiers/enseignement",
-      "sourceTitle": "Education",
-      "provenance": {
-        "sourceLastModified": "2026-11-19",
-        "sourceContentHash": "sha256:7ccf48e59e3b7da39f3cd4a571122f8e",
-        "generatedAt": "2026-11-27T13:33:58.603Z",
+        "sourceLastModified": "2026-11-28",
+        "sourceContentHash": "sha256:bdacbcc25e29de7c960db4333c03d19b",
+        "generatedAt": "2026-11-29T14:32:25.190Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1066,6 +1066,29 @@
       "id": "dossier-lez-0",
       "source": "dossier",
       "domain": "Mobility",
+      "question": "According to parking.brussels, quoted by BX1 on 27 November 2026, how many of the 260,318 parking charges notified to vehicles registered abroad between November 2025 and August 2026 were paid?",
+      "options": [
+        "56,675",
+        "168,510",
+        "38,937",
+        "9,285"
+      ],
+      "correct": 0,
+      "explanation": "56,675 charges were paid out of 260,318 notified in the thirteen municipalities where the Regional agency enforces parking. According to its spokesman, recovery can take up to three years.",
+      "sourceSlug": "/en/dossiers/lez",
+      "sourceTitle": "LEZ",
+      "provenance": {
+        "sourceLastModified": "2026-11-28",
+        "sourceContentHash": "sha256:fb053197f342db83f495249b4c6b0be4",
+        "generatedAt": "2026-11-29T14:32:25.190Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "dossier-lez-1",
+      "source": "dossier",
+      "domain": "Mobility",
       "question": "According to Brussels Fiscality figures reported by BRUZZ on 18 November 2026, how many low-emission zone fines targeted foreign-registered vehicles in 2025 and 2026?",
       "options": [
         "0 fines",
@@ -1078,32 +1101,9 @@
       "sourceSlug": "/en/dossiers/lez",
       "sourceTitle": "LEZ",
       "provenance": {
-        "sourceLastModified": "2026-11-19",
-        "sourceContentHash": "sha256:be5b83a5f3c8fd6e27798ddda67b5011",
-        "generatedAt": "2026-11-19T08:38:41.676Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "dossier-lez-1",
-      "source": "dossier",
-      "domain": "Mobility",
-      "question": "According to Moniteur Automobile (18 November 2026), from what date were 350-euro fines sent to Euro 5 diesels and Euro 2 petrol cars, banned from the low-emission zone since 1 January 2026?",
-      "options": [
-        "From 1 July 2026",
-        "From 1 January 2026",
-        "From 1 April 2026",
-        "From 14 October 2026"
-      ],
-      "correct": 0,
-      "explanation": "A first offence leads to a warning letter. From 1 July to 14 October 2026, 2,907 fines were sent, after 30,975 warning letters since January.",
-      "sourceSlug": "/en/dossiers/lez",
-      "sourceTitle": "LEZ",
-      "provenance": {
-        "sourceLastModified": "2026-11-19",
-        "sourceContentHash": "sha256:be5b83a5f3c8fd6e27798ddda67b5011",
-        "generatedAt": "2026-11-19T08:38:41.676Z",
+        "sourceLastModified": "2026-11-28",
+        "sourceContentHash": "sha256:fb053197f342db83f495249b4c6b0be4",
+        "generatedAt": "2026-11-29T14:32:25.190Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1434,21 +1434,21 @@
       "id": "dossier-slrb-0",
       "source": "dossier",
       "domain": "Housing",
-      "question": "Which SLRB sites are targeted by the summary proceedings brought by four associations and heard on 13 November 2026 before the Brussels court of first instance?",
+      "question": "According to the Brussels state secretary for housing, in committee on 12 November 2026, what was the consolidated balance of the current accounts of the sixteen public housing companies (SISPs) with the SLRB at the end of 2025?",
       "options": [
-        "Josaphat and Delta",
-        "Machtens and Potiers",
-        "Tivoli and Biestebroeck",
-        "Ariane and Palais"
+        "+EUR 2.8 million",
+        "-EUR 59.7 million",
+        "+EUR 31.3 million",
+        "-EUR 31 million"
       ],
-      "correct": 3,
-      "explanation": "The proceedings concern the sale of the Ariane site, in Woluwe-Saint-Lambert, and the Palais site, in Schaerbeek. According to BRUZZ, the court rules in December 2026 on the interim measure requested.",
+      "correct": 1,
+      "explanation": "The balance went from +EUR 2.8 million at the end of 2022 to -EUR 59.7 million at the end of 2025, a deterioration of EUR 62.5 million. The state secretary cites, among other factors, cash-flow difficulties at some SISPs in paying the property tax.",
       "sourceSlug": "/en/dossiers/slrb",
       "sourceTitle": "SLRB",
       "provenance": {
-        "sourceLastModified": "2026-11-14",
-        "sourceContentHash": "sha256:5ec02b6ad45c97a28e00648e72a8b103",
-        "generatedAt": "2026-11-15T11:20:20.678Z",
+        "sourceLastModified": "2026-11-28",
+        "sourceContentHash": "sha256:bd3aa94c190ecaa6b055a8de1b78eb21",
+        "generatedAt": "2026-11-29T14:32:25.190Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1469,9 +1469,9 @@
       "sourceSlug": "/en/dossiers/slrb",
       "sourceTitle": "SLRB",
       "provenance": {
-        "sourceLastModified": "2026-11-14",
-        "sourceContentHash": "sha256:5ec02b6ad45c97a28e00648e72a8b103",
-        "generatedAt": "2026-11-15T11:20:20.678Z",
+        "sourceLastModified": "2026-11-28",
+        "sourceContentHash": "sha256:bd3aa94c190ecaa6b055a8de1b78eb21",
+        "generatedAt": "2026-11-29T14:32:25.190Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1549,21 +1549,21 @@
       "id": "dossier-vice-gouverneur-0",
       "source": "dossier",
       "domain": "Institutional",
-      "question": "Brussels has a vice-governor but no governor. What became of the post of governor?",
+      "question": "According to the 2025 annual report of the vice-governor of Brussels-Capital, how many of the 1,976 recruitment decisions suspended in 2025 for breaching the language laws were subsequently annulled?",
       "options": [
-        "It was abolished by the sixth state reform, in 2014",
-        "It was merged with that of minister-president in 1995",
-        "It has stayed vacant since the province of Brabant was split",
-        "It passed to the mayor of the City of Brussels in 2001"
+        "483 decisions",
+        "991 decisions",
+        "1,809 decisions",
+        "No decision at all"
       ],
-      "correct": 0,
-      "explanation": "Its duties for security, emergency planning and crisis management have since been carried out by a senior official. The vice-governor watches over compliance with the language laws in the 19 municipalities and 19 CPAS of the district.",
+      "correct": 3,
+      "explanation": "The vice-governor can suspend a decision, not annul it: annulment lies with the regional government for the municipalities and with the United College of the Cocom for the CPAS. No decision suspended in 2025 was subsequently annulled.",
       "sourceSlug": "/en/dossiers/vice-gouverneur",
       "sourceTitle": "Vice-governor",
       "provenance": {
-        "sourceLastModified": "2026-08-09",
-        "sourceContentHash": "sha256:48a7dc981b99e5025d895f05c799beb5",
-        "generatedAt": "2026-08-25T09:27:53.811Z",
+        "sourceLastModified": "2026-11-29",
+        "sourceContentHash": "sha256:ed0084687e683e0e04e4346162e49283",
+        "generatedAt": "2026-11-29T14:32:25.190Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1615,5 +1615,5 @@
       }
     }
   ],
-  "reviewedCount": 37
+  "reviewedCount": 32
 }

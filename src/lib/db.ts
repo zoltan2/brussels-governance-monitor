@@ -316,6 +316,19 @@ export function migrerCoulisses(db: DatabaseSync): void {
 }
 
 /**
+ * Envoi programmé des coulisses (30 novembre 2026) : `programme_empreinte` est
+ * l'empreinte du contenu au moment où Zoltán a programmé l'envoi, `programme_le`
+ * l'heure de ce geste. Le jour du rendez-vous, la tâche du serveur n'envoie que
+ * si cette empreinte est encore celle du contenu ET celle de l'essai. Simple
+ * ADD COLUMN, décidé sur l'état réel de la table.
+ */
+export function migrerCoulissesProgramme(db: DatabaseSync): void {
+  const cols = colonnes(db, 'coulisses_numeros');
+  if (!cols.includes('programme_empreinte')) db.exec('ALTER TABLE coulisses_numeros ADD COLUMN programme_empreinte TEXT');
+  if (!cols.includes('programme_le')) db.exec('ALTER TABLE coulisses_numeros ADD COLUMN programme_le INTEGER');
+}
+
+/**
  * `resend_evenements.rebond` (4 novembre 2026) : le type de rebond annoncé par
  * Resend (Permanent, Transient, Undetermined). Le webhook n'alerte plus à
  * chaque rebond temporaire : il compte ceux d'une même empreinte sur 30 jours,
@@ -345,6 +358,7 @@ export function createDb(path: string): DatabaseSync {
   db.exec(MIGRATIONS);
   migrerSondageEntretiens(db);
   migrerCoulisses(db);
+  migrerCoulissesProgramme(db);
   migrerResendEvenements(db);
   return db;
 }

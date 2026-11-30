@@ -62,6 +62,9 @@ export interface Numero {
   etat: EtatNumero;
   verrouLe: number | null;
   rapport: unknown;
+  /** Empreinte du contenu au moment de la programmation ; null si non programmé. */
+  programmeEmpreinte: string | null;
+  programmeLe: number | null;
 }
 
 /** À changer quand le gabarit du mail change : un ancien essai ne vaut plus. */
@@ -119,6 +122,8 @@ export function lireNumero(db: DatabaseSync, numero: number): Numero | null {
     etat: r.etat as EtatNumero,
     verrouLe: r.verrou_le == null ? null : Number(r.verrou_le),
     rapport: r.rapport ? JSON.parse(String(r.rapport)) : null,
+    programmeEmpreinte: (r.programme_empreinte as string | null) ?? null,
+    programmeLe: r.programme_le == null ? null : Number(r.programme_le),
   };
 }
 
@@ -169,7 +174,7 @@ export function enregistrerBienvenue(db: DatabaseSync, textes: TextesBienvenue, 
   return version;
 }
 
-/** Enregistre les textes. Refusé une fois l'envoi commencé. L'essai est périmé. */
+/** Enregistre les textes. Refusé une fois l'envoi commencé. L'essai et la programmation sont périmés. */
 export function enregistrerTextes(
   db: DatabaseSync,
   numero: number,
@@ -181,7 +186,7 @@ export function enregistrerTextes(
   db.prepare(
     `INSERT INTO coulisses_numeros (numero, textes, modifie_le, etat) VALUES (?, ?, ?, 'brouillon')
      ON CONFLICT(numero) DO UPDATE SET textes = excluded.textes, modifie_le = excluded.modifie_le,
-       essai_empreinte = NULL, essai_le = NULL`,
+       essai_empreinte = NULL, essai_le = NULL, programme_empreinte = NULL, programme_le = NULL`,
   ).run(numero, JSON.stringify(textes), maintenant);
   return 'ok';
 }
@@ -192,6 +197,32 @@ export function noterEssai(db: DatabaseSync, numero: number, empreinte: string, 
     maintenant,
     numero,
   );
+}
+
+/**
+ * Programme l'envoi du rendez-vous : la tâche du serveur l'enverra le jour
+ * venu, si le contenu n'a pas changé d'ici là. Vrai seulement si le numéro
+ * est en brouillon ET si l'essai porte sur le contenu actuel.
+ */
+export function programmer(db: DatabaseSync, numero: number, empreinteActuelle: string, maintenant = Date.now()): boolean {
+  const r = db
+    .prepare(
+      `UPDATE coulisses_numeros SET programme_empreinte = ?, programme_le = ?
+       WHERE numero = ? AND etat = 'brouillon' AND essai_empreinte = ?`,
+    )
+    .run(empreinteActuelle, maintenant, numero, empreinteActuelle);
+  return r.changes === 1;
+}
+
+/** Annule la programmation ; sans effet une fois l'envoi commencé. */
+export function deprogrammer(db: DatabaseSync, numero: number): boolean {
+  const r = db
+    .prepare(
+      `UPDATE coulisses_numeros SET programme_empreinte = NULL, programme_le = NULL
+       WHERE numero = ? AND etat = 'brouillon' AND programme_empreinte IS NOT NULL`,
+    )
+    .run(numero);
+  return r.changes === 1;
 }
 
 /**

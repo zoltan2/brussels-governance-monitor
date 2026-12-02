@@ -62,6 +62,25 @@ describe('renderMagazineV2', () => {
     expect(html).toContain('<meta name="description"');
   });
 
+  it("porte une image d'aperçu produite par la route /og du site, à la langue de l'édition", () => {
+    const m = html.match(/<meta property="og:image" content="([^"]+)" \/>/);
+    expect(m).not.toBeNull();
+    const url = new URL(m![1].replaceAll('&amp;', '&'));
+    expect(`${url.origin}${url.pathname}`).toBe('https://governance.brussels/fr/og');
+    expect(url.searchParams.get('title')).toBeTruthy();
+    expect(JSON.parse(url.searchParams.get('stats') ?? '[]').length).toBeGreaterThan(0);
+    expect(html).toContain('<meta name="twitter:card" content="summary_large_image" />');
+  });
+
+  it("garde dans l'image seulement les chiffres dont les libellés tiennent dans la largeur", () => {
+    const long = 'x'.repeat(60);
+    const d = draft();
+    d.magazine!.items = d.magazine!.items.map((it) => ({ ...it, cover: true, stat_label: long }));
+    const out = renderMagazineV2(d);
+    const u = new URL(out.match(/<meta property="og:image" content="([^"]+)" \/>/)![1].replaceAll('&amp;', '&'));
+    expect(JSON.parse(u.searchParams.get('stats')!)).toHaveLength(2);
+  });
+
   it('ouvre sur la couverture, la période et le sommaire des six sujets', () => {
     expect(html).toContain('21 au 27 septembre 2026');
     expect(html).toContain('Six sujets');

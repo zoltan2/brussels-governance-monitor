@@ -1,5 +1,941 @@
 [
     {
+        "date": "2026-12-02",
+        "type": "updated",
+        "section": "communes",
+        "targetSlug": "schaerbeek",
+        "descriptions": {
+            "fr": "Incendie de la chaussée de Haecht : tous les occupants ont une solution de relogement, selon La DH. Le bourgmestre faisant fonction le dit au journal ; une famille nombreuse reste à l'hôtel aux frais du CPAS, et un juge d'instruction enquête pour homicide involontaire et marchand de sommeil.",
+            "nl": "Brand aan de Haachtsesteenweg: alle bewoners hebben een oplossing voor herhuisvesting, volgens La DH. De waarnemend burgemeester zegt het aan de krant; een groot gezin verblijft nog in een hotel op kosten van het OCMW, en een onderzoeksrechter onderzoekt onopzettelijke doding en huisjesmelkerij.",
+            "en": "Chaussée de Haecht fire: all occupants have a rehousing solution, according to La DH. The acting mayor told the paper; a large family is still in a hotel paid for by the CPAS, and an investigating judge is looking into involuntary manslaughter and slum landlording.",
+            "de": "Brand an der Chaussée de Haecht: Alle Bewohner haben eine neue Unterkunft, laut La DH. Der amtierende Bürgermeister sagt das der Zeitung; eine kinderreiche Familie lebt noch im Hotel auf Kosten des ÖSHZ, und ein Untersuchungsrichter ermittelt wegen fahrlässiger Tötung und Mietwucher."
+        }
+    },
+    {
+        "date": "2026-12-02",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "budget",
+        "descriptions": {
+            "fr": "Fiscalité régionale : un projet d'ordonnance majore de 15 % la taxe en cas de taxation d'office. Selon le texte déposé le 20 novembre 2026, plus de la moitié des enrôlements de taxes régionales établies sur déclaration passent par cette procédure ; selon La Libre, le budget 2027 de la Cocof prévoit un déficit de 15 millions d'euros et vise l'équilibre en 2029.",
+            "nl": "Gewestelijke fiscaliteit: een ontwerp van ordonnantie verhoogt de belasting met 15 % bij ambtshalve heffing. Volgens de op 20 november 2026 ingediende tekst verloopt meer dan de helft van de inkohieringen van gewestbelastingen op aangifte via die procedure; volgens La Libre voorziet de begroting 2027 van de Cocof een tekort van 15 miljoen euro, met evenwicht in 2029 als doel.",
+            "en": "Regional taxation: a draft ordinance adds a 15% surcharge to the tax when it is assessed ex officio. According to the text tabled on 20 November 2026, more than half of the assessments of regional taxes based on returns go through this procedure; according to La Libre, the Cocof's 2027 budget plans a deficit of 15 million euros and targets balance in 2029.",
+            "de": "Regionale Steuern: Ein Ordonnanzentwurf erhöht die Steuer bei Veranlagung von Amts wegen um 15 %. Laut dem am 20.11.2026 eingereichten Text läuft mehr als die Hälfte der Veranlagungen regionaler Steuern auf Erklärung über dieses Verfahren; laut La Libre sieht der Haushalt 2027 der Cocof ein Defizit von 15 Millionen Euro vor und strebt 2029 das Gleichgewicht an."
+        }
+    },
+    {
+        "date": "2026-12-02",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "education",
+        "descriptions": {
+            "fr": "Exclusions scolaires : 161 dans le secondaire néerlandophone bruxellois en 2025-2026, contre 179 un an plus tôt. Selon BRUZZ, qui cite le LOP, 65 % des élèves exclus ne trouvent pas de nouvelle école ; cet enseignement relève de la Communauté flamande.",
+            "nl": "Uitsluitingen: 161 in het Brusselse Nederlandstalige secundair in 2025-2026, tegenover 179 een jaar eerder. Volgens BRUZZ, dat het LOP citeert, vindt 65 % van de uitgesloten leerlingen geen nieuwe school; dit onderwijs is een bevoegdheid van de Vlaamse Gemeenschap.",
+            "en": "School exclusions: 161 in Dutch-language secondary schools in Brussels in 2025-2026, against 179 a year earlier. According to BRUZZ, citing the LOP, 65% of excluded pupils do not find a new school; this education is a competence of the Flemish Community.",
+            "de": "Schulverweise: 161 im niederländischsprachigen Sekundarunterricht in Brüssel 2025-2026, gegenüber 179 ein Jahr zuvor. Laut BRUZZ, das das LOP zitiert, finden 65 % der verwiesenen Schüler keine neue Schule; dieser Unterricht ist Sache der Flämischen Gemeinschaft."
+        }
+    },
+    {
+        "date": "2026-12-02",
+        "type": "updated",
+        "section": "sectors",
+        "targetSlug": "nonprofit",
+        "descriptions": {
+            "fr": "Associatif : environ 200 personnes au Mont des Arts le 19 novembre 2026, selon La DH. Le collectif Associations en lutte y dénonce les coupes, la non-indexation des subsides et la généralisation des appels à projets, et réclame des financements structurels.",
+            "nl": "Verenigingsleven: ongeveer 200 mensen op de Kunstberg op 19 november 2026, volgens La DH. Het collectief Associations en lutte klaagt er besparingen, de niet-indexering van subsidies en de veralgemening van projectoproepen aan, en vraagt structurele financiering.",
+            "en": "Non-profit sector: about 200 people at the Mont des Arts on 19 November 2026, according to La DH. The Associations en lutte collective denounced cuts, the non-indexation of subsidies and the spread of calls for projects, and demanded structural funding.",
+            "de": "Vereinswesen: Rund 200 Menschen am Mont des Arts am 19.11.2026, laut La DH. Das Kollektiv Associations en lutte kritisierte dort Kürzungen, die fehlende Indexierung von Zuschüssen und die Ausweitung von Projektausschreibungen und forderte eine strukturelle Finanzierung."
+        }
+    },
+    {
+        "date": "2026-12-02",
+        "type": "updated",
+        "section": "communes",
+        "targetSlug": "uccle",
+        "descriptions": {
+            "fr": "Uccle : des collectifs veulent loger au Home Brugmann les logements sociaux prévus au bois de Calevoet, selon La DH. La commune veut aussi automatiser dès 2027 sa prime fixe de 80 euros liée au précompte immobilier ; le stationnement est gratuit deux heures le samedi jusqu'à la fin de 2026.",
+            "nl": "Ukkel: collectieven willen de sociale woningen van het bos van Calevoet naar het Home Brugmann, volgens La DH. De gemeente wil ook vanaf 2027 haar vaste premie van 80 euro bij de onroerende voorheffing automatiseren; parkeren is op zaterdag twee uur gratis tot eind 2026.",
+            "en": "Uccle: collectives want the social homes planned in the Calevoet wood moved to the Home Brugmann, according to La DH. The municipality also wants to automate its fixed 80-euro property tax allowance from 2027; parking is free for two hours on Saturdays until the end of 2026.",
+            "de": "Uccle: Kollektive wollen die im Wald von Calevoet geplanten Sozialwohnungen ins Home Brugmann verlegen, laut La DH. Die Gemeinde will außerdem ab 2027 ihre feste Grundsteuerprämie von 80 Euro automatisieren; samstags ist das Parken bis Ende 2026 zwei Stunden kostenlos."
+        }
+    },
+    {
+        "date": "2026-12-02",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "urban-planning",
+        "descriptions": {
+            "fr": "Amnistie urbanistique (DLUU) : le Conseil d'État juge irrecevables deux demandes d'avis en urgence sur les amendements. Les amendements de la majorité, publiés le 30 novembre 2026, ouvriraient la régularisation pendant trois ans et excluent les parties de biens classés ; selon La DH, le bois de Calevoet, à Uccle, figure parmi les sites gelés pendant dix-huit mois.",
+            "nl": "Stedenbouwkundige amnestie (DLUU): Raad van State verklaart twee spoedaanvragen tot advies onontvankelijk. De amendementen van de meerderheid, gepubliceerd op 30 november 2026, zouden de regularisatie drie jaar openstellen en sluiten beschermde delen van gebouwen uit; volgens La DH hoort het bos van Calevoet in Ukkel bij de sites die achttien maanden bevroren zijn.",
+            "en": "Planning amnesty (DLUU): the Council of State rules two urgent opinion requests on the amendments inadmissible. The majority's amendments, published on 30 November 2026, would open regularisation for three years and exclude listed parts of buildings; according to La DH, the Calevoet wood in Uccle is among the sites frozen for eighteen months.",
+            "de": "Städtebauliche Amnestie (DLUU): Der Staatsrat erklärt am 25.11.2026 zwei Eilanträge auf Gutachten für unzulässig. Die am 30.11.2026 veröffentlichten Änderungsanträge der Mehrheit würden die Regularisierung drei Jahre lang öffnen und denkmalgeschützte Gebäudeteile ausschließen; laut La DH gehört der Wald von Calevoet in Uccle zu den für achtzehn Monate eingefrorenen Standorten."
+        }
+    },
+    {
+        "date": "2026-12-02",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "mobility",
+        "descriptions": {
+            "fr": "Tram 81 : retour jusqu'à la Barrière de Saint-Gilles le 19 décembre 2026, annonce la STIB. Permis de conduire : selon BRUZZ, l'attente pour l'examen pratique atteint septembre 2027 dans une auto-école de Saint-Gilles, faute d'examinateurs.",
+            "nl": "Tram 81: terug tot aan de Bareel van Sint-Gillis op 19 december 2026, kondigt de MIVB aan. Rijbewijs: volgens BRUZZ loopt de wachttijd voor het praktijkexamen op tot september 2027 in een rijschool in Sint-Gillis, door een tekort aan examinatoren.",
+            "en": "Tram 81: back to the Barrière de Saint-Gilles on 19 December 2026, STIB announces. Driving licence: according to BRUZZ, the wait for the practical test reaches September 2027 at a Saint-Gilles driving school, for lack of examiners.",
+            "de": "Tram 81: ab dem 19.12.2026 wieder bis zur Barrière de Saint-Gilles, kündigt die STIB an. Führerschein: Laut BRUZZ beträgt die Wartezeit auf die praktische Prüfung in einer Fahrschule in Saint-Gilles bis September 2027, wegen fehlender Prüfer."
+        }
+    },
+    {
+        "date": "2026-12-02",
+        "type": "updated",
+        "section": "communes",
+        "targetSlug": "saint-gilles",
+        "descriptions": {
+            "fr": "Saint-Gilles : le tram 81 circulera de nouveau jusqu'à la Barrière le 19 décembre 2026, annonce la STIB. Les travaux de voies de la Barrière, commencés le 31 août 2026, sont annoncés jusqu'au 18 décembre 2026 par la Région.",
+            "nl": "Sint-Gillis: tram 81 rijdt op 19 december 2026 opnieuw tot aan de Bareel, kondigt de MIVB aan. De sporenwerken aan de Bareel, gestart op 31 augustus 2026, lopen volgens het Gewest tot 18 december 2026.",
+            "en": "Saint-Gilles: tram 81 will run again to the Barrière on 19 December 2026, STIB announces. The Region gives 18 December 2026 as the end of the track works at the Barrière, which began on 31 August 2026.",
+            "de": "Saint-Gilles: Die Tram 81 fährt ab dem 19.12.2026 wieder bis zur Barrière, kündigt die STIB an. Die Gleisarbeiten an der Barrière, begonnen am 31.8.2026, dauern laut Region bis zum 18.12.2026."
+        }
+    },
+    {
+        "date": "2026-12-02",
+        "type": "updated",
+        "section": "dossiers",
+        "targetSlug": "cpas-bruxellois",
+        "descriptions": {
+            "fr": "Ville de Bruxelles : le conseil communal rejette une motion sur le coût de la réforme du chômage, selon Belga. Le 30 novembre 2026, 26 voix contre, 13 pour et 2 abstentions ; selon BRUZZ, la tutelle régionale attend l'analyse de son administration avant de se prononcer sur les budgets communaux 2027.",
+            "nl": "Stad Brussel: de gemeenteraad verwerpt een motie over de kosten van de werkloosheidshervorming, volgens Belga. Op 30 november 2026: 26 stemmen tegen, 13 voor en 2 onthoudingen; volgens BRUZZ wacht het gewestelijk toezicht op de analyse van zijn administratie voor het zich uitspreekt over de gemeentebegrotingen 2027.",
+            "en": "City of Brussels: the municipal council rejects a motion on the cost of the unemployment reform, according to Belga. On 30 November 2026: 26 votes against, 13 for and 2 abstentions; according to BRUZZ, regional supervision awaits its administration's analysis before ruling on 2027 municipal budgets.",
+            "de": "Stadt Brüssel: Der Gemeinderat lehnt einen Antrag zu den Kosten der Arbeitslosenreform ab, laut Belga. Am 30.11.2026: 26 Stimmen dagegen, 13 dafür und 2 Enthaltungen; laut BRUZZ wartet die regionale Aufsicht die Analyse ihrer Verwaltung ab, bevor sie über die Gemeindehaushalte 2027 entscheidet."
+        }
+    },
+    {
+        "date": "2026-12-02",
+        "type": "updated",
+        "section": "communes",
+        "targetSlug": "forest",
+        "descriptions": {
+            "fr": "Forest : après la fermeture du refuge de la Croix Bleue, un collectif réclame une structure régionale pour chiens. Selon L'Avenir, sa pétition compte plus de 140 signatures ; selon la RTBF, le refuge fermait faute de prêt bancaire.",
+            "nl": "Vorst: na de sluiting van het Blauwe Kruis-asiel vraagt een collectief gewestelijke opvang voor honden. Volgens L'Avenir telt de petitie meer dan 140 handtekeningen; volgens de RTBF sloot het asiel bij gebrek aan een bankkrediet.",
+            "en": "Forest: after the closure of the Croix Bleue shelter, a collective asks for a regional facility for dogs. According to L'Avenir, its petition has more than 140 signatures; according to the RTBF, the shelter closed for lack of a bank loan.",
+            "de": "Forest: Nach der Schließung des Tierheims der Croix Bleue fordert ein Kollektiv eine regionale Einrichtung für Hunde. Laut L'Avenir hat die Petition mehr als 140 Unterschriften; laut RTBF schloss das Tierheim mangels Bankkredit."
+        }
+    },
+    {
+        "date": "2026-12-02",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "institutional",
+        "descriptions": {
+            "fr": "Commission communautaire flamande (VGC) : 100,69 millions d'euros d'investissements prévus de 2027 à 2030. La commission Finances de son conseil a approuvé le plan le 1er décembre 2026, selon BRUZZ ; le conseil le vote en séance plénière le 11 décembre 2026.",
+            "nl": "Vlaamse Gemeenschapscommissie (VGC): 100,69 miljoen euro aan investeringen gepland van 2027 tot 2030. De commissie Financiën van haar raad keurde het plan op 1 december 2026 goed, volgens BRUZZ; de raad stemt erover in de plenaire vergadering op 11 december 2026.",
+            "en": "Flemish Community Commission (VGC): EUR 100.69 million of investment planned from 2027 to 2030. The finance committee of its council approved the plan on 1 December 2026, according to BRUZZ; the council votes on it in plenary on 11 December 2026.",
+            "de": "Flämische Gemeinschaftskommission (VGC): 100,69 Millionen Euro Investitionen von 2027 bis 2030 geplant. Der Finanzausschuss ihres Rates billigte den Plan am 1.12.2026, laut BRUZZ; der Rat stimmt am 11.12.2026 im Plenum darüber ab."
+        }
+    },
+    {
+        "date": "2026-12-02",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "economy",
+        "descriptions": {
+            "fr": "Heysel : le budget 2027 prévoit 150 millions d'euros de participation régionale au centre de congrès Confex. EnergyVision (Brusol) cesse ses nouvelles installations de panneaux solaires et de bornes de recharge à Bruxelles à la fin de 2026, selon Belga.",
+            "nl": "Heizel: de begroting 2027 voorziet 150 miljoen euro gewestelijke deelname in het congrescentrum Confex. EnergyVision (Brusol) stopt eind 2026 met nieuwe installaties van zonnepanelen en laadpalen in Brussel, volgens Belga.",
+            "en": "Heysel: the 2027 budget provides EUR 150 million of regional participation in the Confex convention centre. EnergyVision (Brusol) stops new solar panel and charging point installations in Brussels at the end of 2026, according to Belga.",
+            "de": "Heysel: Der Haushalt 2027 sieht 150 Millionen Euro regionale Beteiligung am Kongresszentrum Confex vor. EnergyVision (Brusol) stellt Ende 2026 neue Installationen von Solaranlagen und Ladestationen in Brüssel ein, laut Belga."
+        }
+    },
+    {
+        "date": "2026-12-02",
+        "type": "updated",
+        "section": "dossiers",
+        "targetSlug": "reforme-administration",
+        "descriptions": {
+            "fr": "Bruxelles Fiscalité rejoint atlas.brussels le 1er janvier 2027 sous le nom de Département des Services fiscaux. La commission des Finances a adopté l'ordonnance qui adapte les dénominations dans les textes fiscaux ; elle ne transfère aucune compétence nouvelle.",
+            "nl": "Brussel Fiscaliteit gaat op 1 januari 2027 op in atlas.brussels, als departement voor de fiscale diensten. De commissie voor de Financiën keurde de ordonnantie goed die de benamingen in de fiscale teksten aanpast; ze draagt geen nieuwe bevoegdheid over.",
+            "en": "Brussels Taxation joins atlas.brussels on 1 January 2027 as its tax services department. The Finance committee adopted the ordinance that updates the names in the tax texts; it transfers no new power.",
+            "de": "Bruxelles Fiscalité wird am 01.01.2027 als Abteilung für Steuerdienste Teil von atlas.brussels. Der Finanzausschuss nahm die Ordonnanz an, die die Bezeichnungen in den Steuertexten anpasst; sie überträgt keine neue Zuständigkeit."
+        }
+    },
+    {
+        "date": "2026-12-02",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "cleanliness",
+        "descriptions": {
+            "fr": "Recyclage : 34,13 % des déchets municipaux bruxellois recyclés en 2024, loin de l'objectif européen de 55 % pour 2025. Dans un audit publié le 1er décembre 2026, la Cour des comptes relève l'absence de trajectoire chiffrée et formule quatorze recommandations.",
+            "nl": "Recyclage: Brussel recycleerde in 2024 maar 34,13 % van zijn gemeentelijk afval, ver onder het EU-doel van 55 %. In een audit van 1 december 2026 wijst het Rekenhof op het ontbreken van een concreet traject en doet het veertien aanbevelingen.",
+            "en": "Recycling: 34.13% of Brussels municipal waste was recycled in 2024, far from the EU target of 55% for 2025. In an audit published on 1 December 2026, the Court of Audit notes the lack of an operational trajectory and makes fourteen recommendations.",
+            "de": "Recycling: 34,13 % der Brüsseler Siedlungsabfälle wurden 2024 recycelt, weit entfernt vom EU-Ziel von 55 % für 2025. In einem am 01.12.2026 veröffentlichten Audit bemängelt der Rechnungshof einen fehlenden konkreten Pfad und gibt vierzehn Empfehlungen."
+        }
+    },
+    {
+        "date": "2026-12-02",
+        "type": "updated",
+        "section": "sectors",
+        "targetSlug": "environment",
+        "descriptions": {
+            "fr": "Déchets municipaux : la Région n'a recyclé que 34,13 % de ses 672 000 tonnes en 2024, selon la Cour des comptes. Le rapport du 1er décembre 2026 vise Bruxelles Environnement et Bruxelles-Propreté, et relève que la collecte gratuite prive la Région d'un levier pour encourager le tri.",
+            "nl": "Gemeentelijk afval: het Gewest recycleerde in 2024 maar 34,13 % van zijn 672.000 ton, volgens het Rekenhof. Het verslag van 1 december 2026 gaat over Leefmilieu Brussel en Net Brussel en stelt dat de gratis ophaling het Gewest een hefboom ontneemt om sorteren aan te moedigen.",
+            "en": "Municipal waste: the Region recycled only 34.13% of its 672,000 tonnes in 2024, according to the Court of Audit. The report of 1 December 2026 covers Brussels Environment and Bruxelles-Propreté, and finds that free collection deprives the Region of a lever to encourage sorting.",
+            "de": "Siedlungsabfälle: Die Region recycelte 2024 laut Rechnungshof nur 34,13 % ihrer 672.000 Tonnen. Der Bericht vom 01.12.2026 betrifft Bruxelles Environnement und Bruxelles-Propreté und stellt fest, dass die kostenlose Abholung der Region einen Hebel zur Förderung der Mülltrennung nimmt."
+        }
+    },
+    {
+        "date": "2026-12-02",
+        "type": "updated",
+        "section": "dossiers",
+        "targetSlug": "titres-services-economie-sociale",
+        "descriptions": {
+            "fr": "Économie sociale d'insertion : des centaines de travailleurs manifestent contre les économies, selon Belga. Réunies devant le cabinet du ministre de l'Emploi, les fédérations parlent de plus de 150 emplois d'encadrement menacés au 1er janvier 2027 ; le gouvernement bruxellois examine le dossier le 3 décembre 2026.",
+            "nl": "Sociale invoegeconomie: honderden werknemers betogen tegen de besparingen, volgens Belga. Voor het kabinet van de minister van Werk spraken de federaties van meer dan 150 bedreigde banen in de begeleiding op 1 januari 2027; de Brusselse regering bespreekt het dossier op 3 december 2026.",
+            "en": "Social insertion economy: hundreds of workers demonstrate against the cuts, according to Belga. Outside the Employment minister's office, the federations spoke of more than 150 support jobs at risk on 1 January 2027; the Brussels government examines the file on 3 December 2026.",
+            "de": "Soziale Eingliederungswirtschaft: Hunderte Beschäftigte demonstrieren laut Belga gegen Einsparungen. Vor dem Kabinett des Beschäftigungsministers sprachen die Verbände von mehr als 150 bedrohten Betreuungsstellen zum 01.01.2027; die Brüsseler Regierung berät die Akte am 03.12.2026."
+        }
+    },
+    {
+        "date": "2026-12-02",
+        "type": "updated",
+        "section": "communes",
+        "targetSlug": "saint-josse-ten-noode",
+        "descriptions": {
+            "fr": "CPAS de Saint-Josse : la cellule transparence du Parlement relève des dysfonctionnements, selon L'Avenir. Ils portent sur les jetons de présence versés en 2025 ; la Commission bruxelloise de déontologie est saisie et le ministre des Pouvoirs locaux a demandé à son administration d'instruire le dossier.",
+            "nl": "OCMW van Sint-Joost: de transparantiecel van het Parlement stelt tekortkomingen vast, volgens L'Avenir. Ze betreffen de presentiegelden van 2025; de Brusselse Deontologische Commissie is gevat en de minister van Plaatselijke Besturen vroeg zijn administratie het dossier te onderzoeken.",
+            "en": "Saint-Josse CPAS: Parliament's transparency unit finds shortcomings, according to L'Avenir. They concern the 2025 attendance fees; the Brussels Ethics Commission has been seized and the Local Authorities minister has asked his administration to investigate.",
+            "de": "ÖSHZ Saint-Josse: Die Transparenzzelle des Parlaments stellt laut L'Avenir Mängel fest. Sie betreffen die Sitzungsgelder 2025; die Brüsseler Deontologiekommission ist befasst, und der Minister für lokale Behörden hat seine Verwaltung mit der Prüfung beauftragt."
+        }
+    },
+    {
+        "date": "2026-12-02",
+        "type": "updated",
+        "section": "communes",
+        "targetSlug": "bruxelles-ville",
+        "descriptions": {
+            "fr": "Piétonnier : l'échevin se dit ouvert à des adaptations du plan des terrasses, selon BRUZZ. Au conseil communal du 30 novembre 2026, il a affirmé qu'aucune décision définitive n'était prise, sans donner de calendrier.",
+            "nl": "Voetgangerszone: de schepen staat open voor aanpassingen aan het terrassenplan, volgens BRUZZ. In de gemeenteraad van 30 november 2026 zei hij dat er nog geen definitieve beslissing is genomen, zonder een timing te geven.",
+            "en": "Pedestrian zone: the alderman says he is open to adjustments to the terrace plan, according to BRUZZ. At the municipal council of 30 November 2026, he said no final decision had been taken, without giving a timetable.",
+            "de": "Fußgängerzone: Der Schöffe zeigt sich laut BRUZZ offen für Anpassungen des Terrassenplans. Im Gemeinderat vom 30.11.2026 sagte er, es sei noch keine endgültige Entscheidung gefallen, ohne einen Zeitplan zu nennen."
+        }
+    },
+    {
+        "date": "2026-12-01",
+        "type": "updated",
+        "section": "dossiers",
+        "targetSlug": "titres-services-economie-sociale",
+        "descriptions": {
+            "fr": "Économie sociale d'insertion : 700 emplois menacés, dossier au gouvernement bruxellois le 3 décembre 2026, selon Belga. Le ministre de l'Emploi chiffre l'enveloppe d'encadrement à 19 millions d'euros en 2027, désormais fermée, et annonce des ajustements ; les organisations dénoncent des coupes de 30 % dans l'encadrement et de 12 % dans les aides à l'emploi.",
+            "nl": "Sociale invoegeconomie: 700 banen bedreigd, dossier bij de Brusselse regering op 3 december 2026, volgens Belga. De minister van Werk stelt de begeleidingsenveloppe op 19 miljoen euro in 2027, voortaan gesloten, en kondigt aanpassingen aan; de organisaties klagen besparingen aan van 30 % op de begeleiding en 12 % op de werkgelegenheidssteun.",
+            "en": "Social insertion economy: 700 jobs at risk, file before the Brussels government on 3 December 2026, Belga reports. The Employment minister puts the supervision envelope at 19 million euros in 2027, now closed, and announces adjustments; the organisations denounce cuts of 30 % in supervision and 12 % in employment aid.",
+            "de": "Soziale Eingliederungswirtschaft: 700 Stellen bedroht, Akte bei der Brüsseler Regierung am 03.12.2026, laut Belga. Der Beschäftigungsminister beziffert den Begleitungsrahmen für 2027 auf 19 Millionen Euro, künftig abgeschlossen, und kündigt Anpassungen an; die Organisationen kritisieren Kürzungen von 30 % bei der Begleitung und 12 % bei den Beschäftigungsbeihilfen."
+        }
+    },
+    {
+        "date": "2026-12-01",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "employment",
+        "descriptions": {
+            "fr": "Emploi : un effort de 4,3 millions d'euros sur 64 en 2027 pour les aides à l'emploi, selon le ministre cité par Belga. L'enveloppe d'encadrement de l'économie sociale d'insertion reste de 19 millions d'euros, désormais fermée ; près de 700 emplois sont menacés selon le secteur.",
+            "nl": "Werk: een inspanning van 4,3 van de 64 miljoen euro op werkgelegenheidssteun in 2027, volgens de minister (Belga). De begeleidingsenveloppe van de sociale invoegeconomie blijft 19 miljoen euro, voortaan gesloten; bijna 700 banen zijn bedreigd volgens de sector.",
+            "en": "Employment: an effort of 4.3 of 64 million euros on employment aid in 2027, per the minister (Belga). The supervision envelope for the social insertion economy stays at 19 million euros, now closed; nearly 700 jobs are at risk according to the sector.",
+            "de": "Beschäftigung: 4,3 von 64 Millionen Euro Haushaltsanstrengung bei den Beihilfen 2027, laut Minister (Belga). Der Begleitungsrahmen der sozialen Eingliederungswirtschaft bleibt bei 19 Millionen Euro, künftig abgeschlossen; fast 700 Stellen sind laut dem Sektor bedroht."
+        }
+    },
+    {
+        "date": "2026-12-01",
+        "type": "updated",
+        "section": "communes",
+        "targetSlug": "bruxelles-ville",
+        "descriptions": {
+            "fr": "Casino de Bruxelles : la Ville engage un second cabinet d'avocats pour 135 000 euros, selon Le Soir. Le Conseil d'État tiendra deux audiences sur les recours les 9 et 16 décembre 2026. Un premier commerce a aussi été fermé après une enquête d'intégrité, selon la RTBF et BRUZZ.",
+            "nl": "Casino van Brussel: de Stad schakelt een tweede advocatenkantoor in voor 135.000 euro, volgens Le Soir. De Raad van State houdt op 9 en 16 december 2026 twee zittingen over de beroepen. Een eerste handelszaak werd ook gesloten na een integriteitsonderzoek, volgens RTBF en BRUZZ.",
+            "en": "Brussels casino: the City hires a second law firm for 135,000 euros, Le Soir reports. The Council of State will hold two hearings on the appeals on 9 and 16 December 2026. A first business was also closed after an integrity investigation, according to RTBF and BRUZZ.",
+            "de": "Casino von Brüssel: Die Stadt beauftragt eine zweite Anwaltskanzlei für 135.000 Euro, laut Le Soir. Der Staatsrat hält am 9. und 16. Dezember 2026 zwei Anhörungen zu den Beschwerden ab. Ein erster Betrieb wurde zudem nach einer Integritätsprüfung geschlossen, laut RTBF und BRUZZ."
+        }
+    },
+    {
+        "date": "2026-12-01",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "climate",
+        "descriptions": {
+            "fr": "Chauffage au bois : deux collectifs demandent aux dix-neuf communes d'agir contre les particules fines, selon Belga. L'ordonnance sur les compteurs intelligents, adoptée en séance plénière le 20 novembre 2026, entre en vigueur le 1er juin 2027.",
+            "nl": "Verwarming op hout: twee collectieven vragen de negentien gemeenten op te treden tegen fijnstof, volgens Belga. De ordonnantie over slimme meters, op 20 november 2026 in de plenaire vergadering aangenomen, treedt op 1 juni 2027 in werking.",
+            "en": "Wood heating: two collectives ask the nineteen municipalities to act against fine particles, Belga reports. The ordinance on smart meters, adopted in plenary session on 20 November 2026, enters into force on 1 June 2027.",
+            "de": "Heizen mit Holz: Zwei Kollektive fordern die neunzehn Gemeinden auf, gegen Feinstaub vorzugehen, laut Belga. Die Ordonnanz über intelligente Zähler, am 20.11.2026 im Plenum angenommen, tritt am 01.06.2027 in Kraft."
+        }
+    },
+    {
+        "date": "2026-12-01",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "urban-planning",
+        "descriptions": {
+            "fr": "Tour & Taxis : enquête publique jusqu'au 24 décembre 2026 pour une nouvelle voirie et une place près du château d'eau. La commission de concertation de la Ville de Bruxelles est fixée au mardi 5 janvier 2027.",
+            "nl": "Thurn & Taxis: openbaar onderzoek tot 24 december 2026 voor een nieuwe weg en een plein bij de watertoren. De overlegcommissie van de Stad Brussel is vastgelegd op dinsdag 5 januari 2027.",
+            "en": "Tour & Taxis: public inquiry until 24 December 2026 for a new road and a square near the water tower. The City of Brussels concertation commission is set for Tuesday 5 January 2027.",
+            "de": "Tour & Taxis: öffentliche Untersuchung bis zum 24.12.2026 für eine neue Straße und einen Platz am Wasserturm. Der Konzertierungsausschuss der Stadt Brüssel ist für Dienstag, 05.01.2027, angesetzt."
+        }
+    },
+    {
+        "date": "2026-12-01",
+        "type": "updated",
+        "section": "dossiers",
+        "targetSlug": "mobilite-partagee",
+        "descriptions": {
+            "fr": "Vélos partagés : le texte adopté le 20 novembre 2026 prévoit deux ou trois autorisations de 4 000 à 8 000 vélos. Chaque autorisation vaut cinq ans ; les cyclomoteurs partagés auront une ou deux autorisations de 250 à 2 000 engins, selon le document publié par le Parlement bruxellois.",
+            "nl": "Deelfietsen: de op 20 november 2026 aangenomen tekst voorziet twee of drie vergunningen van 4.000 tot 8.000 fietsen. Elke vergunning geldt vijf jaar; voor deelbromfietsen komen er een of twee vergunningen van 250 tot 2.000 voertuigen, volgens het document van het Brussels Parlement.",
+            "en": "Shared bikes: the text adopted on 20 November 2026 provides for two or three authorisations of 4,000 to 8,000 bikes. Each authorisation runs for five years; shared mopeds get one or two authorisations of 250 to 2,000 vehicles, according to the document published by the Brussels Parliament.",
+            "de": "Leihfahrräder: Der am 20.11.2026 angenommene Text sieht zwei oder drei Genehmigungen für 4.000 bis 8.000 Fahrräder vor. Jede Genehmigung gilt fünf Jahre; für geteilte Mopeds gibt es eine oder zwei Genehmigungen für 250 bis 2.000 Fahrzeuge, laut dem vom Brüsseler Parlament veröffentlichten Dokument."
+        }
+    },
+    {
+        "date": "2026-12-01",
+        "type": "updated",
+        "section": "dossiers",
+        "targetSlug": "taxis-bruxellois",
+        "descriptions": {
+            "fr": "Taxis : l'ordonnance du 20 novembre 2026 garde l'échéance zéro émission en 2027, sauf pour les taxis PMR. Selon le texte adopté par le Parlement bruxellois, les véhicules peuvent rouler neuf ans au lieu de sept, et un véhicule de remplacement peut servir six mois, renouvelables une fois.",
+            "nl": "Taxi's: de ordonnantie van 20 november 2026 behoudt de nul-emissiedeadline in 2027, behalve voor taxi's voor PBM. Volgens de door het Brussels Parlement aangenomen tekst mogen voertuigen negen jaar rijden in plaats van zeven, en mag een vervangvoertuig zes maanden dienen, eenmaal verlengbaar.",
+            "en": "Taxis: the ordinance of 20 November 2026 keeps the 2027 zero-emission deadline, except for wheelchair taxis. According to the text adopted by the Brussels Parliament, vehicles may be used for nine years instead of seven, and a replacement vehicle for six months, renewable once.",
+            "de": "Taxis: Die Ordonnanz vom 20.11.2026 hält an der Null-Emissions-Frist 2027 fest, außer für Rollstuhltaxis. Laut dem vom Brüsseler Parlament angenommenen Text dürfen Fahrzeuge neun statt sieben Jahre fahren, ein Ersatzfahrzeug sechs Monate, einmal verlängerbar."
+        }
+    },
+    {
+        "date": "2026-12-01",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "mobility",
+        "descriptions": {
+            "fr": "Box vélos : une cinquantaine attendent une réparation, faute de personnel selon parking.brussels, rapporte BRUZZ. L'agence régionale gère environ 9 500 places vélo sécurisées et cite le moratoire sur les embauches ; environ 15 000 cyclistes attendent une place.",
+            "nl": "Fietsboxen: een vijftigtal wacht op herstelling, door personeelstekort volgens parking.brussels, meldt BRUZZ. Het gewestelijke agentschap beheert ongeveer 9.500 beveiligde fietsparkeerplaatsen en wijst op de aanwervingsstop; zo'n 15.000 fietsers wachten op een plaats.",
+            "en": "Bike boxes: around fifty are awaiting repair because of staff shortages, parking.brussels tells BRUZZ. The regional agency manages about 9,500 secure bike spaces and cites the hiring freeze; some 15,000 cyclists are waiting for a space.",
+            "de": "Fahrradboxen: Rund fünfzig warten auf eine Reparatur, wegen Personalmangels laut parking.brussels, berichtet BRUZZ. Die regionale Agentur verwaltet etwa 9.500 gesicherte Fahrradstellplätze und verweist auf den Einstellungsstopp; rund 15.000 Radfahrer warten auf einen Platz."
+        }
+    },
+    {
+        "date": "2026-12-01",
+        "type": "updated",
+        "section": "dossiers",
+        "targetSlug": "reforme-administration",
+        "descriptions": {
+            "fr": "Statistique : l'ordonnance du 20 novembre 2026 transfère le personnel de l'IBSA à un service du gouvernement. Les agents du Bureau bruxellois de la planification affectés à l'Institut bruxellois de statistique et d'analyse changent d'employeur ; le gouvernement fixera la liste des personnes et la date.",
+            "nl": "Statistiek: de ordonnantie van 20 november 2026 draagt het personeel van het BISA over aan een overheidsdienst. De personeelsleden van het Brussels Planningsbureau die voor het Brussels Instituut voor Statistiek en Analyse werken, veranderen van werkgever; de regering legt de lijst en de datum vast.",
+            "en": "Statistics: the ordinance of 20 November 2026 transfers IBSA staff to a government service. Staff of the Brussels Planning Bureau assigned to the Brussels Institute for Statistics and Analysis change employer; the government will set the list of people and the date.",
+            "de": "Statistik: Die Ordonnanz vom 20.11.2026 überträgt das Personal des IBSA auf einen Regierungsdienst. Die Bediensteten des Brüsseler Planungsbüros, die für das Brüsseler Institut für Statistik und Analyse arbeiten, wechseln den Arbeitgeber; die Regierung legt die Liste und das Datum fest."
+        }
+    },
+    {
+        "date": "2026-12-01",
+        "type": "updated",
+        "section": "dossiers",
+        "targetSlug": "vivaqua",
+        "descriptions": {
+            "fr": "Eau : une proposition d'ordonnance transfère à Vivaqua, au 1er janvier 2027, des missions d'Hydria. Selon le rapport de la commission de l'Environnement du 18 novembre 2026, Hydria garde l'épuration et apporte le reste de ses activités, avec infrastructures et personnel, contre des actions de Vivaqua.",
+            "nl": "Water: een voorstel van ordonnantie draagt op 1 januari 2027 taken van Hydria over aan Vivaqua. Volgens het verslag van de commissie Leefmilieu van 18 november 2026 houdt Hydria de zuivering en brengt het de rest van zijn activiteiten, met infrastructuur en personeel, in ruil voor aandelen van Vivaqua in.",
+            "en": "Water: a proposed ordinance transfers some of Hydria's tasks to Vivaqua on 1 January 2027. According to the Environment Committee report of 18 November 2026, Hydria keeps wastewater treatment and contributes its other activities, with infrastructure and staff, in exchange for Vivaqua shares.",
+            "de": "Wasser: Ein Ordonnanzvorschlag überträgt zum 01.01.2027 Aufgaben von Hydria an Vivaqua. Laut dem Bericht des Umweltausschusses vom 18.11.2026 behält Hydria die Klärung und bringt seine übrigen Tätigkeiten mit Infrastruktur und Personal gegen Aktien von Vivaqua ein."
+        }
+    },
+    {
+        "date": "2026-12-01",
+        "type": "updated",
+        "section": "communes",
+        "targetSlug": "schaerbeek",
+        "descriptions": {
+            "fr": "Schaerbeek : la VGC va vendre la maison de maître Kattepoel, avenue Rogier, selon BRUZZ. Cédée en emphytéose à la commune en 2015, elle est vide et dégradée selon la VGC ; la commune dit ne pas avoir eu les moyens d'y développer un projet et rend le bâtiment.",
+            "nl": "Schaarbeek: de VGC verkoopt het herenhuis Kattepoel aan de Rogierlaan, meldt BRUZZ. Het pand, in 2015 in erfpacht gegeven aan de gemeente, staat volgens de VGC leeg en verloedert; de gemeente zegt dat ze de middelen niet had voor een project en geeft het gebouw terug.",
+            "en": "Schaerbeek: the VGC will sell the Kattepoel townhouse on avenue Rogier, according to BRUZZ. Leased to the municipality in 2015, it is empty and run-down according to the VGC; the municipality says it lacked the means to develop a project and is handing the building back.",
+            "de": "Schaerbeek: Die VGC verkauft das Herrenhaus Kattepoel an der Avenue Rogier, laut BRUZZ. Das 2015 der Gemeinde in Erbpacht überlassene Gebäude steht laut VGC leer und verfällt; die Gemeinde sagt, ihr hätten die Mittel für ein Projekt gefehlt, und gibt das Gebäude zurück."
+        }
+    },
+    {
+        "date": "2026-12-01",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "budget",
+        "descriptions": {
+            "fr": "Cocom : l'ajustement du budget 2026 garde le déficit de financement à 35 millions d'euros. L'exposé général déposé à l'Assemblée réunie réduit les dotations à Iriscare de 10,032 millions d'euros et relève la subvention au New Samusocial pour l'hébergement d'urgence des familles sans abri.",
+            "nl": "GGC: de aangepaste begroting 2026 houdt het financieringstekort op 35 miljoen euro. De algemene toelichting, ingediend bij de Verenigde Vergadering, verlaagt de dotaties aan Iriscare met 10,032 miljoen euro en verhoogt de subsidie aan New Samusocial voor de noodopvang van dakloze gezinnen.",
+            "en": "Cocom: the 2026 budget adjustment keeps the financing deficit at 35 million euros. The general statement filed with the United Assembly cuts the grants to Iriscare by 10.032 million euros and raises the subsidy to New Samusocial for emergency shelter of homeless families.",
+            "de": "Cocom: Der angepasste Haushalt 2026 hält das Finanzierungsdefizit bei 35 Millionen Euro. Die bei der Vereinigten Versammlung eingereichte allgemeine Erläuterung senkt die Dotationen an Iriscare um 10,032 Millionen Euro und erhöht den Zuschuss an New Samusocial für die Notunterbringung obdachloser Familien."
+        }
+    },
+    {
+        "date": "2026-11-30",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "employment",
+        "descriptions": {
+            "fr": "Réforme du chômage : en douze mois, 15,3 % des chômeurs de longue durée ont accédé à l'emploi, selon Actiris. 30,6 % sont devenus usagers d'un CPAS et 11,2 % sont sortis du chômage pour cause de maladie ; l'emploi retenu dure au moins un mois.",
+            "nl": "Werkloosheidshervorming: na twaalf maanden vond 15,3 % van de langdurig werklozen werk, volgens Actiris. 30,6 % werd OCMW-gebruiker en 11,2 % verliet de werkloosheid wegens ziekte; de aanvaarde baan duurt minstens een maand.",
+            "en": "Unemployment reform: within twelve months, 15.3% of long-term unemployed people found work, according to Actiris. 30.6% became CPAS users and 11.2% left unemployment because of illness; the job counted lasts at least one month.",
+            "de": "Arbeitslosenreform: Binnen zwölf Monaten fanden 15,3 % der Langzeitarbeitslosen eine Stelle, laut Actiris. 30,6 % wurden ÖSHZ-Nutzer und 11,2 % schieden wegen Krankheit aus der Arbeitslosigkeit aus; die gezählte Stelle dauert mindestens einen Monat."
+        }
+    },
+    {
+        "date": "2026-11-30",
+        "type": "updated",
+        "section": "dossiers",
+        "targetSlug": "cpas-bruxellois",
+        "descriptions": {
+            "fr": "Réforme du chômage : 30,6 % des chômeurs de longue durée touchés sont devenus usagers d'un CPAS, selon Actiris. Dans le même suivi de douze mois, 15,3 % ont accédé à un emploi d'au moins un mois et 11,2 % sont sortis du chômage pour cause de maladie.",
+            "nl": "Werkloosheidshervorming: 30,6 % van de getroffen langdurig werklozen werd OCMW-gebruiker, volgens Actiris. In dezelfde follow-up van twaalf maanden vond 15,3 % werk van minstens een maand en verliet 11,2 % de werkloosheid wegens ziekte.",
+            "en": "Unemployment reform: 30.6% of the long-term unemployed affected became CPAS users, according to Actiris. In the same twelve-month follow-up, 15.3% found a job lasting at least a month and 11.2% left unemployment because of illness.",
+            "de": "Arbeitslosenreform: 30,6 % der betroffenen Langzeitarbeitslosen wurden ÖSHZ-Nutzer, laut Actiris. In derselben zwölfmonatigen Beobachtung fanden 15,3 % eine Stelle von mindestens einem Monat und 11,2 % schieden wegen Krankheit aus der Arbeitslosigkeit aus."
+        }
+    },
+    {
+        "date": "2026-11-30",
+        "type": "updated",
+        "section": "communes",
+        "targetSlug": "bruxelles-ville",
+        "descriptions": {
+            "fr": "Heysel : des associations proposent un plan B sans centre commercial ni centre de congrès, selon BRUZZ. Le centre de congrès coûterait 300 millions d'euros, dont au moins 190 millions d'argent public, selon BRUZZ ; la décision du gouvernement du 3 avril 2026 mentionne 150 millions de contribution régionale.",
+            "nl": "Heizel: stadsverenigingen stellen een plan B voor zonder winkelcentrum en congrescentrum, volgens BRUZZ. Het congrescentrum zou volgens BRUZZ 300 miljoen euro kosten, waarvan minstens 190 miljoen overheidsgeld; de beslissing van de regering van 3 april 2026 vermeldt 150 miljoen gewestelijke bijdrage.",
+            "en": "Heysel: urban associations propose a plan B with no shopping centre or congress centre, BRUZZ reports. The congress centre would cost EUR 300 million, at least EUR 190 million of it public money, according to BRUZZ; the government decision of 3 April 2026 mentions a EUR 150 million regional contribution.",
+            "de": "Heysel: Stadtvereine schlagen einen Plan B ohne Einkaufszentrum und Kongresszentrum vor, berichtet BRUZZ. Das Kongresszentrum würde laut BRUZZ 300 Millionen Euro kosten, davon mindestens 190 Millionen öffentliche Gelder; der Regierungsbeschluss vom 03.04.2026 nennt 150 Millionen Euro regionalen Beitrag."
+        }
+    },
+    {
+        "date": "2026-11-30",
+        "type": "updated",
+        "section": "dossiers",
+        "targetSlug": "activa",
+        "descriptions": {
+            "fr": "Activa : l'UNIZO demande au moins 20 millions d'euros pour le dispositif qui remplacera l'aide à l'embauche en 2027. Selon l'organisation, 9,7 millions d'euros seraient prévus, contre 27 millions pour Activa l'an dernier.",
+            "nl": "Activa: UNIZO vraagt minstens 20 miljoen euro voor de maatregel die de aanwervingssteun in 2027 vervangt. Volgens de organisatie is 9,7 miljoen euro gebudgetteerd, tegenover 27 miljoen voor Activa vorig jaar.",
+            "en": "Activa: UNIZO calls for at least EUR 20 million for the scheme replacing the hiring subsidy in 2027. According to the organisation, EUR 9.7 million is budgeted, against EUR 27 million for Activa last year.",
+            "de": "Activa: UNIZO fordert mindestens 20 Millionen Euro für das Instrument, das die Einstellungshilfe 2027 ersetzt. Laut der Organisation sind 9,7 Millionen Euro veranschlagt, gegenüber 27 Millionen für Activa im vergangenen Jahr."
+        }
+    },
+    {
+        "date": "2026-11-30",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "housing",
+        "descriptions": {
+            "fr": "Loyer de référence : 5 annonces Immoweb sur 1 235 le renseignent, selon une étude d'immetrics. Selon la même étude, 39 % des appartements non meublés sont annoncés plus de 20 % au-dessus de leur loyer de référence.",
+            "nl": "Referentiehuurprijs: 5 van de 1.235 Immoweb-zoekertjes vermelden hem, volgens een studie van immetrics. Volgens dezelfde studie vraagt 39 % van de ongemeubelde appartementen meer dan 20 % boven de referentiehuurprijs.",
+            "en": "Reference rent: 5 out of 1,235 Immoweb ads state it, according to an immetrics study. According to the same study, 39% of unfurnished flats are advertised more than 20% above their reference rent.",
+            "de": "Referenzmiete: 5 von 1.235 Immoweb-Anzeigen nennen sie, laut einer Studie von immetrics. Laut derselben Studie werden 39 % der unmöblierten Wohnungen mehr als 20 % über ihrer Referenzmiete angeboten."
+        }
+    },
+    {
+        "date": "2026-11-30",
+        "type": "updated",
+        "section": "sectors",
+        "targetSlug": "culture",
+        "descriptions": {
+            "fr": "Kanal : près de 100 000 visiteurs pendant la semaine d'ouverture, dont 75 000 le week-end, selon la Fondation Kanal. Fermé le lundi et le mardi, le musée ouvre à ses horaires normaux le mercredi 2 décembre 2026 ; 30 000 visiteurs avaient réservé un billet pour les expositions du week-end.",
+            "nl": "Kanal: bijna 100.000 bezoekers tijdens de openingsweek, waarvan 75.000 in het weekend, volgens de Stichting Kanal. Het museum is op maandag en dinsdag gesloten en opent op woensdag 2 december 2026 volgens de normale openingsuren; 30.000 bezoekers hadden een ticket gereserveerd voor de tentoonstellingen van het weekend.",
+            "en": "Kanal: almost 100,000 visitors in its opening week, 75,000 of them over the weekend, according to the Kanal Foundation. Closed on Mondays and Tuesdays, the museum opens with its normal hours on Wednesday 2 December 2026; 30,000 visitors had booked tickets for the weekend's exhibitions.",
+            "de": "Kanal: fast 100.000 Besucher in der Eröffnungswoche, davon 75.000 am Wochenende, laut der Stiftung Kanal. Das montags und dienstags geschlossene Museum öffnet am Mittwoch, dem 02.12.2026, zu den normalen Öffnungszeiten; 30.000 Besucher hatten Tickets für die Ausstellungen des Wochenendes reserviert."
+        }
+    },
+    {
+        "date": "2026-11-30",
+        "type": "updated",
+        "section": "communes",
+        "targetSlug": "schaerbeek",
+        "descriptions": {
+            "fr": "Avenue Louis Bertrand : le permis annulé pour des plans modifiés déposés hors délai, selon La DH. Le journal précise que la demande datait de mai 2020, les plans modifiés d'avril 2022, et que le Collège d'urbanisme avait rendu un avis négatif ; la commune analyse l'arrêt.",
+            "nl": "Louis Bertrandlaan: de vergunning vernietigd omdat de gewijzigde plannen te laat werden ingediend, volgens La DH. De krant preciseert dat de aanvraag dateerde van mei 2020, de gewijzigde plannen van april 2022, en dat het Stedenbouwkundig College een ongunstig advies had gegeven; de gemeente bestudeert het arrest.",
+            "en": "Louis Bertrand avenue: the permit was annulled because amended plans were filed late, La DH reports. The paper adds that the application dated from May 2020, the amended plans from April 2022, and that the Urban Planning Board (Collège d'urbanisme) had issued a negative opinion; the municipality is studying the ruling.",
+            "de": "Avenue Louis Bertrand: Genehmigung laut La DH aufgehoben, da geänderte Pläne zu spät kamen (30.11.2026). Die Zeitung präzisiert, dass der Antrag von Mai 2020 und die geänderten Pläne von April 2022 stammten und dass das Städtebaukollegium (Collège d'urbanisme) ein negatives Gutachten abgegeben hatte; die Gemeinde prüft das Urteil."
+        }
+    },
+    {
+        "date": "2026-11-30",
+        "type": "updated",
+        "section": "communes",
+        "targetSlug": "anderlecht",
+        "descriptions": {
+            "fr": "Anderlecht : l'école De Beverboom rouvre le 30 novembre 2026 avec des chauffages électriques, selon BRUZZ. Le chauffage par le sol reste en réparation ; le conseil des parents a remis une lettre de protestation à la commune le vendredi 27 novembre.",
+            "nl": "Anderlecht: school De Beverboom gaat op 30 november 2026 weer open met elektrische kachels, volgens BRUZZ. De vloerverwarming wordt nog hersteld; de ouderraad overhandigde de gemeente op vrijdag 27 november een protestbrief.",
+            "en": "Anderlecht: De Beverboom school reopens on 30 November 2026 with electric heaters, BRUZZ reports. The underfloor heating is still being repaired; the parents' council handed the municipality a letter of protest on Friday 27 November.",
+            "de": "Anderlecht: Die Schule De Beverboom öffnet laut BRUZZ am 30.11.2026 wieder, mit elektrischen Heizgeräten. Die Fußbodenheizung wird noch repariert; der Elternrat übergab der Gemeinde am Freitag, dem 27.11.2026, einen Protestbrief."
+        }
+    },
+    {
+        "date": "2026-11-30",
+        "type": "updated",
+        "section": "communes",
+        "targetSlug": "auderghem",
+        "descriptions": {
+            "fr": "Auderghem : la garderie scolaire passe de 1,30 à 1,50 euro par jour au 1er janvier 2027, selon BruxellesToday. Le conseil communal l'a décidé le 26 novembre 2026, pour les écoles communales et les écoles libres subventionnées par la commune.",
+            "nl": "Oudergem: de schoolopvang gaat op 1 januari 2027 van 1,30 naar 1,50 euro per dag, volgens BruxellesToday. De gemeenteraad besliste dat op 26 november 2026, voor de gemeentescholen en de door de gemeente gesubsidieerde vrije scholen.",
+            "en": "Auderghem: school childcare rises from EUR 1.30 to EUR 1.50 a day on 1 January 2027, BruxellesToday reports. The municipal council decided it on 26 November 2026, for municipal schools and the independent schools subsidised by the municipality.",
+            "de": "Auderghem: Die Schulbetreuung steigt laut BruxellesToday zum 01.01.2027 von 1,30 auf 1,50 Euro pro Tag. Der Gemeinderat hat dies am 26.11.2026 beschlossen, für die Gemeindeschulen und die von der Gemeinde bezuschussten freien Schulen."
+        }
+    },
+    {
+        "date": "2026-11-30",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "social",
+        "descriptions": {
+            "fr": "Samusocial : 112 hommes seuls refusés sur 164 demandes en un week-end, selon La DH du 29 novembre 2026. L'opérateur dispose de 240 places pour les hommes seuls ; les 130 places d'hiver annoncées au WTC IV doivent ouvrir le 1er décembre 2026.",
+            "nl": "Samusocial: 112 alleenstaande mannen geweigerd op 164 aanvragen in één weekend, volgens La DH van 29 november 2026. De organisatie heeft 240 plaatsen voor alleenstaande mannen; de 130 winterplaatsen die in WTC IV zijn aangekondigd, moeten op 1 december 2026 opengaan.",
+            "en": "Samusocial: 112 single men turned away out of 164 requests in one weekend, according to La DH of 29 November 2026. The operator has 240 places for single men; the 130 winter places announced at WTC IV are due to open on 1 December 2026.",
+            "de": "Samusocial: 112 alleinstehende Männer an einem Wochenende abgewiesen, bei 164 Anfragen, laut La DH vom 29.11.2026. Der Betreiber verfügt über 240 Plätze für alleinstehende Männer; die 130 im WTC IV angekündigten Winterplätze sollen am 01.12.2026 öffnen."
+        }
+    },
+    {
+        "date": "2026-11-29",
+        "type": "updated",
+        "section": "sectors",
+        "targetSlug": "culture",
+        "descriptions": {
+            "fr": "Kanal, ouvert depuis le 28 novembre 2026 : 20 000 m² d'espace public, fermé le lundi et le mardi, selon son site. Le musée a ouvert au public le samedi 28 novembre 2026 ; selon la RTBF, 30 000 visiteurs avaient réservé leur billet pour les expositions du premier week-end.",
+            "nl": "Kanal, open sinds 28 november 2026: 20.000 m² openbare ruimte, op maandag en dinsdag gesloten, volgens de website. Het museum is op zaterdag 28 november 2026 opengegaan voor het publiek; volgens de RTBF hadden 30.000 bezoekers een ticket gereserveerd voor de tentoonstellingen van het eerste weekend.",
+            "en": "Kanal, open since 28 November 2026: 20,000 m² of public space, closed Mondays and Tuesdays, its website says. The museum opened to the public on Saturday 28 November 2026; according to RTBF, 30,000 visitors had booked tickets for the exhibitions of the first weekend.",
+            "de": "Kanal, seit dem 28.11.2026 geöffnet: 20.000 m² öffentlicher Raum, montags und dienstags geschlossen, laut der Website. Das Museum hat am Samstag, 28.11.2026, für das Publikum geöffnet; laut RTBF hatten 30.000 Besucher Tickets für die Ausstellungen des ersten Wochenendes reserviert."
+        }
+    },
+    {
+        "date": "2026-11-29",
+        "type": "updated",
+        "section": "communes",
+        "targetSlug": "watermael-boitsfort",
+        "descriptions": {
+            "fr": "Watermael-Boitsfort : 36 bacs de sel en libre accès pour saler les petites rues en cas de gel, selon La DH. La commune teste le dispositif : chaque bac contient 300 kg de sel et 14 tonnes ont été commandées, selon le bourgmestre cité par La DH du 29 novembre 2026.",
+            "nl": "Watermaal-Bosvoorde: 36 strooizoutbakken vrij toegankelijk om kleine straten bij vorst te bestrooien, volgens La DH. De gemeente test het systeem: elke bak bevat 300 kg zout en er werd 14 ton besteld, volgens de burgemeester die La DH citeert (29 november 2026).",
+            "en": "Watermael-Boitsfort: 36 free-access salt bins to grit small streets in frost, according to La DH. The municipality is trialling the scheme: each bin holds 300 kg of salt and 14 tonnes were ordered, according to the mayor quoted by La DH on 29 November 2026.",
+            "de": "Watermael-Boitsfort: 36 frei zugängliche Salzbehälter zum Streuen kleiner Straßen bei Frost, laut La DH. Die Gemeinde testet das System: Jeder Behälter fasst 300 kg Salz, 14 Tonnen wurden bestellt, laut dem von La DH am 29.11.2026 zitierten Bürgermeister."
+        }
+    },
+    {
+        "date": "2026-11-29",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "economy",
+        "descriptions": {
+            "fr": "Le musée Kanal, soutenu par un prêt régional de 60 millions d'euros, a ouvert au public le 28 novembre 2026. Ce prêt, accordé par le gouvernement bruxellois le 7 mai 2026, devait couvrir les derniers travaux de rénovation de l'ancien garage Citroën.",
+            "nl": "Museum Kanal, gesteund met een gewestelijke lening van 60 miljoen euro, is op 28 november 2026 opengegaan. Die lening, op 7 mei 2026 toegekend door de Brusselse regering, moest de laatste renovatiewerken aan de voormalige Citroëngarage dekken.",
+            "en": "The Kanal museum, backed by a EUR 60 million regional loan, opened to the public on 28 November 2026. The loan, granted by the Brussels government on 7 May 2026, was meant to cover the final renovation works on the former Citroën garage.",
+            "de": "Das Museum Kanal, mit einem regionalen Darlehen von 60 Millionen Euro unterstützt, hat am 28.11.2026 geöffnet. Das Darlehen, am 07.05.2026 von der Brüsseler Regierung gewährt, sollte die letzten Renovierungsarbeiten an der ehemaligen Citroën-Garage decken."
+        }
+    },
+    {
+        "date": "2026-11-29",
+        "type": "updated",
+        "section": "communes",
+        "targetSlug": "ganshoren",
+        "descriptions": {
+            "fr": "Ganshoren : une vingtaine de personnes occupent l'ancien hôtel Frederiksborg depuis le 20 novembre 2026, selon BRUZZ. Selon le bourgmestre, le propriétaire a porté plainte ; selon La DH, aucune expulsion n'est décidée et le bourgmestre demandera une visite urgente des pompiers, le bâtiment n'ayant apparemment ni électricité ni chauffage.",
+            "nl": "Ganshoren: een twintigtal krakers verblijft sinds 20 november 2026 in het voormalige hotel Frederiksborg. Volgens de burgemeester, geciteerd door BRUZZ, diende de eigenaar klacht in; volgens La DH is er geen beslissing tot uitzetting en vraagt de burgemeester een dringend bezoek van de brandweer, omdat het gebouw blijkbaar zonder elektriciteit en verwarming zit.",
+            "en": "Ganshoren: about twenty people have been occupying the former Frederiksborg hotel since 20 November 2026. According to the mayor, quoted by BRUZZ, the owner has filed a complaint; according to La DH, no eviction has been decided and the mayor will request an urgent visit by the fire service, as the building apparently has no electricity or heating.",
+            "de": "Ganshoren: Rund zwanzig Menschen besetzen seit dem 20.11.2026 das ehemalige Hotel Frederiksborg, laut BRUZZ. Laut dem Bürgermeister hat der Eigentümer Anzeige erstattet; laut La DH ist keine Räumung beschlossen, und der Bürgermeister will einen dringenden Besuch der Feuerwehr beantragen, da das Gebäude offenbar weder Strom noch Heizung hat."
+        }
+    },
+    {
+        "date": "2026-11-29",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "social",
+        "descriptions": {
+            "fr": "Drogues : un plan régional intégré est en préparation, confirme le compte rendu de la Cocom du 12 novembre 2026. Vivalis, l'administration de la santé de la Commission communautaire commune, prépare les propositions d'actions qui lui serviront de base ; rien n'est décidé pour le centre d'accueil de l'avenue du Port.",
+            "nl": "Drugs: een geïntegreerd gewestelijk drugsplan is in voorbereiding, bevestigt het GGC-verslag van 12 november 2026. Vivalis, de gezondheidsadministratie van de Gemeenschappelijke Gemeenschapscommissie, werkt de voorstellen van acties uit die als basis dienen; over het opvangcentrum aan de Havenlaan is nog niets beslist.",
+            "en": "Drugs: an integrated regional drugs plan is being prepared, the Cocom record of 12 November 2026 confirms. Vivalis, the health administration of the Common Community Commission, is drawing up the proposed actions on which it will be based; nothing has been decided on the reception centre on avenue du Port.",
+            "de": "Drogen: Ein integrierter regionaler Drogenplan wird vorbereitet, bestätigt das Cocom-Protokoll vom 12.11.2026. Vivalis, die Gesundheitsverwaltung der Gemeinsamen Gemeinschaftskommission, erarbeitet die Maßnahmenvorschläge, auf denen er beruhen soll; über das Aufnahmezentrum an der Avenue du Port ist nichts entschieden."
+        }
+    },
+    {
+        "date": "2026-11-29",
+        "type": "updated",
+        "section": "dossiers",
+        "targetSlug": "vice-gouverneur",
+        "descriptions": {
+            "fr": "Vice-gouverneur : 1 976 décisions de recrutement suspendues en 2025 pour non-respect des lois linguistiques. Aucune n'a été annulée ensuite, selon son rapport annuel ; interrogé en commission de la Cocom le 12 novembre 2026, un membre du Collège réuni cite 90 000 euros pour renforcer les compétences à l'École régionale d'administration publique.",
+            "nl": "Vicegouverneur: 1.976 aanwervingsbeslissingen in 2025 geschorst wegens schending van de taalwetten. Volgens zijn jaarverslag werd er daarna geen enkele vernietigd; in de commissie van de GGC verwees een lid van het Verenigd College op 12 november 2026 naar 90.000 euro om de competenties bij de Gewestelijke School voor Openbaar Bestuur te versterken.",
+            "en": "Vice-governor: 1,976 recruitment decisions suspended in 2025 for breaching the language laws. None was annulled afterwards, according to his annual report; in a Cocom committee on 12 November 2026, a member of the United College cited 90,000 euros to strengthen skills at the Regional School of Public Administration.",
+            "de": "Vizegouverneur: 1.976 Einstellungsentscheidungen im Jahr 2025 wegen Verstoßes gegen die Sprachengesetze ausgesetzt. Laut seinem Jahresbericht wurde danach keine annulliert; im Cocom-Ausschuss nannte ein Mitglied des Vereinigten Kollegiums am 12.11.2026 90.000 Euro zur Stärkung der Kompetenzen an der Regionalen Schule für öffentliche Verwaltung."
+        }
+    },
+    {
+        "date": "2026-11-29",
+        "type": "updated",
+        "section": "communes",
+        "targetSlug": "anderlecht",
+        "descriptions": {
+            "fr": "Anderlecht : citydev.brussels achète des parts de 52 logements du projet Deleers, qui seront vendus en indivision. L'acheteur acquiert 70 % du logement au prix de revient et l'occupe entièrement ; la vente doit commencer au premier trimestre 2027, pour une livraison fin 2028.",
+            "nl": "Anderlecht: citydev.brussels koopt aandelen van 52 woningen in het project Deleers, te koop in onverdeeldheid. De koper verwerft 70 % van de woning tegen kostprijs en bewoont ze volledig; de verkoop moet in het eerste kwartaal van 2027 starten, de oplevering is gepland eind 2028.",
+            "en": "Anderlecht: citydev.brussels is buying shares in 52 homes in the Deleers project, to be sold in undivided co-ownership. Buyers acquire 70% of the home at cost price and occupy all of it; sales are due to start in the first quarter of 2027, with delivery planned for late 2028.",
+            "de": "Anderlecht: citydev.brussels kauft Anteile an 52 Wohnungen im Projekt Deleers, zum Verkauf im Miteigentum. Der Käufer erwirbt 70 % der Wohnung zum Selbstkostenpreis und bewohnt sie ganz; der Verkauf soll im ersten Quartal 2027 beginnen, die Übergabe ist für Ende 2028 geplant."
+        }
+    },
+    {
+        "date": "2026-11-29",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "housing",
+        "descriptions": {
+            "fr": "Achat d'un logement : citydev.brussels vendra en indivision 52 logements du projet Deleers, à Anderlecht. L'acheteur acquiert 70 % du logement au prix de revient et l'occupe entièrement ; la commercialisation doit débuter au premier trimestre 2027, pour une livraison fin 2028.",
+            "nl": "Een woning kopen: citydev.brussels gaat 52 woningen van het project Deleers in Anderlecht in onverdeeldheid verkopen. De koper verwerft 70 % van de woning tegen kostprijs en bewoont ze volledig; de verkoop moet in het eerste kwartaal van 2027 starten, de oplevering is gepland eind 2028.",
+            "en": "Buying a home: citydev.brussels will sell 52 homes in the Deleers project in Anderlecht in undivided co-ownership. Buyers acquire 70% of the home at cost price and occupy all of it; sales are due to start in the first quarter of 2027, with delivery planned for late 2028.",
+            "de": "Wohneigentum: citydev.brussels wird 52 Wohnungen des Projekts Deleers in Anderlecht im Miteigentum verkaufen. Der Käufer erwirbt 70 % der Wohnung zum Selbstkostenpreis und bewohnt sie ganz; der Verkauf soll im ersten Quartal 2027 beginnen, die Übergabe ist für Ende 2028 geplant."
+        }
+    },
+    {
+        "date": "2026-11-28",
+        "type": "updated",
+        "section": "communes",
+        "targetSlug": "schaerbeek",
+        "descriptions": {
+            "fr": "Schaerbeek : le Conseil d'État annule le permis de réaménagement de l'avenue Louis Bertrand, selon BRUZZ et La DH. Selon l'échevine des Espaces verts, l'arrêt relève un problème de délais et non le fond du projet ; la commune l'analyse et poursuit la consultation sur les 108 platanes.",
+            "nl": "Schaarbeek: de Raad van State vernietigt de vergunning voor de heraanleg van de Louis Bertrandlaan. Volgens BRUZZ en La DH, die de schepen van Groene Ruimten citeert, gaat het om een probleem met termijnen en niet om de inhoud van het project; de gemeente bestudeert het arrest en zet de raadpleging over de 108 platanen voort.",
+            "en": "Schaerbeek: the Council of State annuls the permit to redevelop Louis Bertrand avenue, BRUZZ and La DH report. According to the alderwoman for green spaces, the ruling concerns a problem with time limits, not the substance of the project; the municipality is studying it and continues the consultation on the 108 plane trees.",
+            "de": "Schaerbeek: Der Staatsrat hebt laut BRUZZ und La DH die Genehmigung für die Umgestaltung der Avenue Louis Bertrand auf. Laut der Schöffin für Grünflächen betrifft das Urteil ein Fristproblem und nicht den Inhalt des Projekts; die Gemeinde prüft es und setzt die Konsultation über die 108 Platanen fort."
+        }
+    },
+    {
+        "date": "2026-11-28",
+        "type": "updated",
+        "section": "communes",
+        "targetSlug": "ganshoren",
+        "descriptions": {
+            "fr": "Ganshoren : rassemblements de trois personnes ou plus interdits de 16 h à 6 h aux Neuf Provinces. Le conseil communal a adopté cette ordonnance de police à l'unanimité le 26 novembre 2026, après des incendies et des dégradations ; elle s'applique jusqu'au 3 janvier 2027, selon BX1, BRUZZ et La DH.",
+            "nl": "Ganshoren: samenscholingen van drie of meer personen verboden van 16 tot 6 uur rond de Negen Provincienlaan. De gemeenteraad keurde die politieverordening op 26 november 2026 unaniem goed na brandstichtingen en vernielingen; ze geldt tot 3 januari 2027, volgens BX1, BRUZZ en La DH.",
+            "en": "Ganshoren: gatherings of three or more people banned from 16:00 to 06:00 in the Neuf Provinces area. The municipal council unanimously adopted the police ordinance on 26 November 2026 after arson and vandalism; it applies until 3 January 2027, BX1, BRUZZ and La DH report.",
+            "de": "Ganshoren: Versammlungen ab drei Personen im Viertel Neuf Provinces von 16 bis 6 Uhr verboten. Der Gemeinderat beschloss die Polizeiverordnung am 26.11.2026 einstimmig nach Brandstiftungen und Beschädigungen; sie gilt bis zum 03.01.2027, laut BX1, BRUZZ und La DH."
+        }
+    },
+    {
+        "date": "2026-11-28",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "mobility",
+        "descriptions": {
+            "fr": "Tram 7 : la STIB rétablit la liaison entre Docks Bruxsel et Meiser le 27 novembre 2026, sur le boulevard Lambermont. La vitesse reste limitée et l'arrêt Chazal n'est pas desservi en direction du Heysel ; selon La DH, la réouverture totale du boulevard reste prévue entre le 18 et le 24 décembre 2026.",
+            "nl": "Tram 7: de MIVB herstelt de verbinding tussen Docks Bruxsel en Meiser op 27 november 2026, over de Lambermontlaan. Er geldt nog een snelheidsbeperking en halte Chazal wordt niet bediend richting Heizel; volgens La DH blijft de volledige heropening van de laan gepland tussen 18 en 24 december 2026.",
+            "en": "Tram 7: STIB restores the link between Docks Bruxsel and Meiser on 27 November 2026, along Boulevard Lambermont. A speed limit remains and the Chazal stop is not served towards Heysel; according to La DH, the boulevard's full reopening is still planned between 18 and 24 December 2026.",
+            "de": "Tram 7: Seit dem 27.11.2026 fährt die Tram wieder zwischen Docks Bruxsel und Meiser über den Boulevard Lambermont. Es gilt weiter eine Geschwindigkeitsbegrenzung, die Haltestelle Chazal wird Richtung Heysel nicht bedient; laut La DH bleibt die vollständige Wiedereröffnung des Boulevards zwischen dem 18. und dem 24.12.2026 geplant."
+        }
+    },
+    {
+        "date": "2026-11-28",
+        "type": "updated",
+        "section": "dossiers",
+        "targetSlug": "vivaqua",
+        "descriptions": {
+            "fr": "Boulevard Lambermont : le tram 7 circule de nouveau depuis le 27 novembre 2026, la réparation de la chaussée continue. Selon la STIB, la vitesse reste limitée et l'arrêt Chazal n'est pas desservi vers le Heysel ; La DH rappelle la réouverture du carrefour Chazal prévue entre le 4 et le 7 décembre, celle du boulevard entre le 18 et le 24 décembre.",
+            "nl": "Lambermontlaan: tram 7 rijdt weer sinds 27 november 2026, het herstel van het wegdek gaat verder. Volgens de MIVB geldt nog een snelheidsbeperking en wordt halte Chazal niet bediend richting Heizel; La DH herinnert aan de geplande heropening van het kruispunt Chazal tussen 4 en 7 december, en van de laan tussen 18 en 24 december.",
+            "en": "Boulevard Lambermont: tram 7 has been running again since 27 November 2026, while road repairs continue. According to STIB, a speed limit remains and the Chazal stop is not served towards Heysel; La DH recalls that the Chazal junction is due to reopen between 4 and 7 December, and the boulevard between 18 and 24 December.",
+            "de": "Boulevard Lambermont: Die Tram 7 fährt seit dem 27.11.2026 wieder, die Reparatur der Fahrbahn geht weiter. Laut STIB gilt weiter eine Geschwindigkeitsbegrenzung, die Haltestelle Chazal wird Richtung Heysel nicht bedient; La DH erinnert an die geplante Wiedereröffnung der Kreuzung Chazal zwischen dem 04.12. und dem 07.12., des Boulevards zwischen dem 18.12. und dem 24.12."
+        }
+    },
+    {
+        "date": "2026-11-28",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "employment",
+        "descriptions": {
+            "fr": "Chômage indemnisé : 30 307 allocataires à Bruxelles en octobre 2026, 49,9 % de moins en un an, selon l'ONEM. La baisse atteint 37,3 % en Belgique ; selon la dépêche Belga publiée par BRUZZ, elle résulte de la limitation des allocations de chômage dans le temps, décidée par l'État fédéral.",
+            "nl": "Vergoede werkloosheid: 30.307 uitkeringsgerechtigden in Brussel in oktober 2026, 49,9 % minder op een jaar. Volgens de RVA bedraagt de daling 37,3 % in België; volgens het Belga-bericht in BRUZZ is ze het gevolg van de beperking van de werkloosheidsuitkeringen in de tijd, beslist door de federale overheid.",
+            "en": "Unemployment benefits: 30,307 recipients in Brussels in October 2026, down 49.9% in a year. According to ONEM, the fall is 37.3% in Belgium; according to the Belga dispatch published by BRUZZ, it results from the time limit on unemployment benefits decided by the federal state.",
+            "de": "Arbeitslosengeld: 30.307 Bezieher in Brüssel im Oktober 2026, 49,9 % weniger als ein Jahr zuvor, laut LfA (ONEM). In Belgien beträgt der Rückgang 37,3 %; laut der von BRUZZ veröffentlichten Belga-Meldung folgt er aus der vom Föderalstaat beschlossenen zeitlichen Begrenzung des Arbeitslosengeldes."
+        }
+    },
+    {
+        "date": "2026-11-28",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "economy",
+        "descriptions": {
+            "fr": "D'Ieteren Automotive : 312 postes supprimés au lieu de 344, et 132 reclassements internes possibles. Selon BX1, l'accord social conclu le 26 novembre 2026 avec les syndicats ouvre ces postes aux candidatures jusqu'à la mi-décembre et prévoit des indemnités extralégales pour les travailleurs licenciés.",
+            "nl": "D'Ieteren Automotive: 312 banen verdwijnen in plaats van 344, en 132 interne herplaatsingen zijn mogelijk. Volgens BX1 stelt het sociaal akkoord dat op 26 november 2026 met de vakbonden werd gesloten die functies open voor kandidaturen tot half december en voorziet het extralegale vergoedingen voor de ontslagen werknemers.",
+            "en": "D'Ieteren Automotive: 312 jobs cut instead of 344, and 132 internal redeployments possible. According to BX1, the social agreement concluded with the unions on 26 November 2026 opens these posts to applications until mid-December and provides extra-legal compensation for dismissed workers.",
+            "de": "D'Ieteren Automotive: 312 statt 344 Stellen fallen weg, 132 interne Versetzungen sind möglich. Laut BX1 öffnet die am 26.11.2026 mit den Gewerkschaften geschlossene Sozialvereinbarung diese Stellen bis Mitte Dezember für Bewerbungen und sieht außergesetzliche Abfindungen für die entlassenen Beschäftigten vor."
+        }
+    },
+    {
+        "date": "2026-11-28",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "climate",
+        "descriptions": {
+            "fr": "Quartier Nord : le chantier du réseau de chaleur Be.Share a commencé le 27 novembre 2026 au parc Maximilien. Selon BRUZZ et La DH, 104 sondes puiseront l'énergie du sous-sol pour chauffer et rafraîchir des logements, en grande partie sociaux, et des bureaux ; La DH attend les premiers raccordements en 2028.",
+            "nl": "Noordwijk: de werken voor het warmtenet Be.Share zijn op 27 november 2026 begonnen in het Maximiliaanpark. Volgens BRUZZ en La DH zullen 104 boorputten energie uit de ondergrond halen om woningen, grotendeels sociale, en kantoren te verwarmen en te koelen; La DH verwacht de eerste aansluitingen in 2028.",
+            "en": "North Quarter: work on the Be.Share heating network began on 27 November 2026 in Maximilien park. According to BRUZZ and La DH, 104 probes will draw energy from the ground to heat and cool homes, largely social housing, and offices; La DH expects the first connections in 2028.",
+            "de": "Nordviertel: Am 27.11.2026 haben im Maximilien-Park die Arbeiten am Wärmenetz Be.Share begonnen. Laut BRUZZ und La DH sollen 104 Sonden Energie aus dem Untergrund gewinnen, um Wohnungen, großteils Sozialwohnungen, und Büros zu heizen und zu kühlen; La DH erwartet die ersten Anschlüsse 2028."
+        }
+    },
+    {
+        "date": "2026-11-28",
+        "type": "updated",
+        "section": "sectors",
+        "targetSlug": "culture",
+        "descriptions": {
+            "fr": "Kanal : la décision sur l'arrivée du CIVA dans le musée est reportée au 1er avril 2027, selon BRUZZ. Le centre d'architecture doit chercher une partie des 1,75 million d'euros qui lui manquent auprès de partenaires privés ; des associations urbaines ont ouvert une contre-exposition le 27 novembre 2026.",
+            "nl": "Kanal: de beslissing over de komst van CIVA naar het museum wordt uitgesteld tot 1 april 2027, volgens BRUZZ. Het architectuurcentrum moet een deel van de ontbrekende 1,75 miljoen euro bij privépartners zoeken; stadsverenigingen openden op 27 november 2026 een tegententoonstelling.",
+            "en": "Kanal: the decision on CIVA moving into the museum is postponed to 1 April 2027, BRUZZ reports. The architecture centre must seek part of the 1.75 million euros it lacks from private partners; urban associations opened a counter-exhibition on 27 November 2026.",
+            "de": "Kanal: Die Entscheidung über den Einzug des CIVA ins Museum wird laut BRUZZ auf den 01.04.2027 verschoben. Das Architekturzentrum soll einen Teil der fehlenden 1,75 Millionen Euro bei privaten Partnern suchen; städtische Vereinigungen eröffneten am 27.11.2026 eine Gegenausstellung."
+        }
+    },
+    {
+        "date": "2026-11-28",
+        "type": "updated",
+        "section": "communes",
+        "targetSlug": "bruxelles-ville",
+        "descriptions": {
+            "fr": "Ville de Bruxelles : le collège s'accorde sur un budget 2027 à l'équilibre, selon Belga. La majorité mise davantage sur les économies que sur de nouvelles recettes, selon une source proche du collège citée par la dépêche publiée par BX1 ; le projet sera présenté au conseil communal le 14 décembre 2026.",
+            "nl": "Stad Brussel: het college bereikt een akkoord over een begroting 2027 in evenwicht, volgens Belga. De meerderheid rekent meer op besparingen dan op nieuwe inkomsten, volgens een bron dicht bij het college die het Belga-bericht op BX1 citeert; het ontwerp wordt op 14 december 2026 aan de gemeenteraad voorgesteld.",
+            "en": "City of Brussels: the board of aldermen agrees on a balanced 2027 budget, Belga reports. The majority relies more on savings than on new revenue, according to a source close to the board quoted in the dispatch published by BX1; the draft will be presented to the municipal council on 14 December 2026.",
+            "de": "Stadt Brüssel: Das Kollegium einigt sich laut Belga auf einen ausgeglichenen Haushalt 2027. Die Mehrheit setzt laut einer kollegiumsnahen Quelle, die in der von BX1 veröffentlichten Meldung zitiert wird, eher auf Einsparungen als auf neue Einnahmen; der Entwurf wird dem Gemeinderat am 14.12.2026 vorgelegt."
+        }
+    },
+    {
+        "date": "2026-11-28",
+        "type": "updated",
+        "section": "communes",
+        "targetSlug": "anderlecht",
+        "descriptions": {
+            "fr": "Anderlecht : l'école De Beverboom doit rouvrir le 30 novembre 2026, son chauffage étant réparé, selon La DH. Fermée le 27 novembre faute de chauffage, l'école communale disposera de chauffages d'appoint en cas de nouvelle panne, selon l'échevine de l'Enseignement néerlandophone.",
+            "nl": "Anderlecht: school De Beverboom moet op 30 november 2026 weer opengaan, de verwarming is hersteld, volgens La DH. De gemeenteschool, op 27 november dicht door een gebrek aan verwarming, krijgt bijverwarming bij een nieuwe panne, volgens de schepen van Nederlandstalig Onderwijs.",
+            "en": "Anderlecht: De Beverboom school is due to reopen on 30 November 2026 now that its heating is repaired, La DH reports. The municipal school, closed on 27 November for lack of heating, will have back-up heaters if it breaks down again, according to the alderwoman for Dutch-language education.",
+            "de": "Anderlecht: Die Schule De Beverboom soll am 30.11.2026 wieder öffnen, die Heizung ist laut La DH repariert. Die am 27. November mangels Heizung geschlossene Gemeindeschule erhält laut der Schöffin für niederländischsprachigen Unterricht Zusatzheizungen für den Fall eines neuen Ausfalls."
+        }
+    },
+    {
+        "date": "2026-11-28",
+        "type": "updated",
+        "section": "communes",
+        "targetSlug": "ixelles",
+        "descriptions": {
+            "fr": "Ixelles : la Commission communautaire flamande inaugure un campus pour deux écoles secondaires boulevard de la Plaine. Selon BRUZZ, 438 élèves y suivent les cours depuis septembre 2026 et le site pourra en accueillir 1 150 ; il abrite aussi le centre communautaire De Maalbeek.",
+            "nl": "Elsene: de Vlaamse Gemeenschapscommissie huldigt aan de Pleinlaan een campus voor twee secundaire scholen in. Volgens BRUZZ krijgen er sinds september 2026 438 leerlingen les en biedt de site op termijn plaats aan 1.150 leerlingen; ook gemeenschapscentrum De Maalbeek is er gevestigd.",
+            "en": "Ixelles: the Flemish Community Commission inaugurates a campus for two secondary schools on boulevard de la Plaine. According to BRUZZ, 438 pupils have been taught there since September 2026 and the site will be able to take 1,150; it also houses the De Maalbeek community centre.",
+            "de": "Ixelles: Ein neuer Campus für zwei niederländischsprachige Sekundarschulen am Boulevard de la Plaine eingeweiht. Laut BRUZZ hat die Flämische Gemeinschaftskommission ihn am 27.11.2026 eröffnet; seit September 2026 lernen dort 438 Schüler, künftig ist Platz für 1.150, und der Campus beherbergt auch das Gemeinschaftszentrum De Maalbeek."
+        }
+    },
+    {
+        "date": "2026-11-28",
+        "type": "updated",
+        "section": "communes",
+        "targetSlug": "woluwe-saint-lambert",
+        "descriptions": {
+            "fr": "Woluwe-Saint-Lambert : par grand froid, la commune ouvre un hébergement d'urgence de dix places, selon BX1. Son plan froid, de la mi-novembre à la mi-mars, prévoit aussi des maraudes d'éducateurs de rue auprès des personnes sans abri.",
+            "nl": "Sint-Lambrechts-Woluwe: bij strenge vorst opent de gemeente een noodopvang met tien plaatsen, volgens BX1. Haar winterplan, van half november tot half maart, voorziet ook in rondes van straathoekwerkers bij daklozen.",
+            "en": "Woluwe-Saint-Lambert: in freezing weather, the municipality opens an emergency shelter with ten places, BX1 reports. Its cold-weather plan, from mid-November to mid-March, also includes street educators' outreach rounds to homeless people.",
+            "de": "Woluwe-Saint-Lambert: Bei strengem Frost öffnet die Gemeinde laut BX1 eine Notunterkunft mit zehn Plätzen. Ihr Kälteplan von Mitte November bis Mitte März sieht auch Rundgänge von Straßensozialarbeitern bei Obdachlosen vor."
+        }
+    },
+    {
+        "date": "2026-11-28",
+        "type": "updated",
+        "section": "dossiers",
+        "targetSlug": "lez",
+        "descriptions": {
+            "fr": "Plaques étrangères : parking.brussels a fait payer 56 675 redevances sur 260 318 notifiées en dix mois, selon BX1. Pour la LEZ, le cabinet des Finances cite une capacité de 10 000 amendes par an à Bruxelles Fiscalité, réservée en priorité aux véhicules non conformes qui entrent souvent dans la Région.",
+            "nl": "Buitenlandse nummerplaten: parking.brussels inde 56.675 van de 260.318 betekende retributies, volgens BX1. Het gaat om november 2025 tot augustus 2026; voor de LEZ wijst het kabinet van Financiën op een capaciteit van 10.000 boetes per jaar bij Brussel Fiscaliteit, met voorrang voor niet-conforme voertuigen die vaak het Gewest binnenrijden.",
+            "en": "Foreign plates: parking.brussels collected 56,675 of 260,318 parking charges notified in ten months, BX1 reports. For the LEZ, the Finance office cites a capacity of 10,000 fines a year at Brussels Taxation, given first to non-compliant vehicles that often enter the Region.",
+            "de": "Ausländische Kennzeichen: parking.brussels kassierte 56.675 von 260.318 zugestellten Parkgebühren, laut BX1. Der Zeitraum reicht von November 2025 bis August 2026; für die LEZ nennt das Finanzkabinett eine Kapazität von 10.000 Bußgeldern pro Jahr bei Brüssel Fiskalität, vorrangig für nicht konforme Fahrzeuge, die häufig in die Region fahren."
+        }
+    },
+    {
+        "date": "2026-11-28",
+        "type": "updated",
+        "section": "dossiers",
+        "targetSlug": "slrb",
+        "descriptions": {
+            "fr": "SLRB : le solde des comptes courants des seize sociétés de logement social est de -59,7 millions d'euros fin 2025. La secrétaire d'État au Logement l'a indiqué en commission le 12 novembre 2026, après +2,8 millions fin 2022, et annonce une réforme du mécanisme dans le contrat de gestion 2027-2031 de la SLRB.",
+            "nl": "BGHM: rekeningen-courant van zestien sociale huisvestingsmaatschappijen: saldo van -59,7 miljoen euro eind 2025. De staatssecretaris voor Huisvesting zei dit op 12 november 2026 in de commissie, na +2,8 miljoen eind 2022, en kondigt een hervorming van het mechanisme aan in het beheerscontract 2027-2031 van de BGHM.",
+            "en": "SLRB: social housing companies' current accounts show a consolidated balance of -EUR 59.7 million at end-2025. The state secretary for housing said so in committee on 12 November 2026, after +EUR 2.8 million at end-2022, and announces a reform of the mechanism in the SLRB's 2027-2031 management contract.",
+            "de": "SLRB: Kontokorrente der Sozialwohnungsgesellschaften mit konsolidiertem Saldo von -59,7 Millionen Euro Ende 2025. Die Staatssekretärin für Wohnungswesen sagte dies am 12.11.2026 im Ausschuss, nach +2,8 Millionen Ende 2022, und kündigt eine Reform des Mechanismus im Verwaltungsvertrag 2027-2031 der SLRB an."
+        }
+    },
+    {
+        "date": "2026-11-28",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "social",
+        "descriptions": {
+            "fr": "Généralistes : à Ganshoren, 83 % des habitants ont accès à moins de quatre consultations par an, selon la Cocom. Un membre du Collège réuni cite une étude de 2025 de l'Observatoire de la Santé et du Social : 61 % à Anderlecht et à Uccle, 81 % à Evere, dans un rayon de 600 m. Le compte rendu de la séance du 12 novembre 2026 confirme aussi les chiffres donnés sur le Brussels Deal.",
+            "nl": "Huisartsen: in Ganshoren heeft 83 % van de inwoners toegang tot minder dan vier consultaties per jaar, volgens de GGC. Een lid van het Verenigd College citeert een studie van het Observatorium voor Gezondheid en Welzijn uit 2025: 61 % in Anderlecht en Ukkel, 81 % in Evere, binnen een straal van 600 m. Het verslag van de zitting van 12 november 2026 bevestigt ook de cijfers over de Brussels Deal.",
+            "en": "GPs: in Ganshoren, 83% of residents have access to fewer than four consultations a year, according to the Cocom. A member of the United College cites a 2025 study by the Observatory for Health and Social Affairs: 61% in Anderlecht and Uccle, 81% in Evere, within a 600 m radius. The report of the 12 November 2026 sitting also confirms the figures given on the Brussels Deal.",
+            "de": "Hausärzte: In Ganshoren haben 83 % der Einwohner Zugang zu weniger als vier Konsultationen pro Jahr, laut Cocom. Ein Mitglied des Vereinigten Kollegiums nennt eine Studie des Observatoriums für Gesundheit und Soziales von 2025: 61 % in Anderlecht und Uccle, 81 % in Evere, im Umkreis von 600 m. Das Protokoll der Sitzung vom 12.11.2026 bestätigt auch die Zahlen zum Brussels Deal."
+        }
+    },
+    {
+        "date": "2026-11-28",
+        "type": "updated",
+        "section": "dossiers",
+        "targetSlug": "cpas-bruxellois",
+        "descriptions": {
+            "fr": "Chômage : 30 307 Bruxellois indemnisés en octobre 2026, 49,9 % de moins qu'un an plus tôt, selon l'ONEM. En Belgique, 140 691 personnes ont atteint la fin de leur droit aux allocations depuis le début de l'année.",
+            "nl": "Werkloosheid: 30.307 Brusselaars met een uitkering in oktober 2026, 49,9 % minder dan een jaar eerder, volgens de RVA. In België bereikten 140.691 mensen sinds het begin van het jaar het einde van hun recht op een uitkering.",
+            "en": "Unemployment: 30,307 Brussels residents on benefits in October 2026, 49.9% fewer than a year earlier, ONEM says. In Belgium, 140,691 people have reached the end of their entitlement since the start of the year.",
+            "de": "Arbeitslosigkeit: 30.307 Brüsseler mit Leistungsbezug im Oktober 2026, 49,9 % weniger als vor einem Jahr (ONEM). In Belgien haben seit Jahresbeginn 140.691 Menschen das Ende ihres Leistungsanspruchs erreicht."
+        }
+    },
+    {
+        "date": "2026-11-28",
+        "type": "updated",
+        "section": "dossiers",
+        "targetSlug": "enseignement",
+        "descriptions": {
+            "fr": "Ixelles : la VGC inaugure un campus pour deux écoles secondaires néerlandophones, selon BRUZZ. Il accueille 438 élèves depuis septembre 2026 et pourra en recevoir 1 150 à terme.",
+            "nl": "Elsene: de VGC huldigt een campus in voor twee Nederlandstalige secundaire scholen, volgens BRUZZ. Er volgen sinds september 2026 438 leerlingen les; op termijn is er plaats voor 1.150.",
+            "en": "Ixelles: the VGC opens a campus for two Dutch-language secondary schools, BRUZZ reports. It has had 438 pupils since September 2026 and will eventually take 1,150.",
+            "de": "Ixelles: Die VGC weiht laut BRUZZ einen Campus für zwei niederländischsprachige Sekundarschulen ein. Seit September 2026 lernen dort 438 Schüler; langfristig ist Platz für 1.150."
+        }
+    },
+    {
+        "date": "2026-11-27",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "mobility",
+        "descriptions": {
+            "fr": "STIB : le jury ne retient qu'un candidat à la direction générale, selon BRUZZ et La Libre. Le gouvernement doit entériner la désignation le 3 décembre 2026 ; boulevard Lambermont : tram 7 attendu entre le 27 et le 30 novembre, réouverture totale annoncée entre le 18 et le 24 décembre. Le budget 2027 maintient l'offre de la STIB et les abonnements à 12 euros.",
+            "nl": "MIVB: de jury vindt maar één kandidaat geschikt als CEO, volgens BRUZZ en La Libre. De regering moet de benoeming op 3 december 2026 bekrachtigen; Lambermontlaan: tram 7 verwacht tussen 27 en 30 november, volledige heropening aangekondigd tussen 18 en 24 december. De begroting 2027 behoudt het MIVB-aanbod en de abonnementen van 12 euro.",
+            "en": "STIB: the selection panel finds only one candidate fit to be CEO, BRUZZ and La Libre report. The government is to confirm the appointment on 3 December 2026; Boulevard Lambermont: tram 7 expected back between 27 and 30 November, full reopening announced between 18 and 24 December. The 2027 budget keeps STIB's service and the 12-euro season tickets.",
+            "de": "STIB: Die Jury hält laut BRUZZ und La Libre nur einen Kandidaten für die Leitung geeignet. Die Regierung soll die Ernennung am 03.12.2026 bestätigen; Boulevard Lambermont: Tram 7 zwischen dem 27.11.2026 und dem 30.11.2026 erwartet, vollständige Wiedereröffnung zwischen dem 18.12.2026 und dem 24.12.2026 angekündigt. Der Haushalt 2027 erhält das STIB-Angebot und die 12-Euro-Abonnements."
+        }
+    },
+    {
+        "date": "2026-11-27",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "social",
+        "descriptions": {
+            "fr": "Sans-abri : 200 places d'accueil de plus pour l'hiver, dont 130 au WTC IV dès le 1er décembre 2026, selon Belga. Les deux membres du gouvernement de la Cocom chargés de l'Action sociale chiffrent à près de 23 millions d'euros en 2027 la perte liée aux décisions fédérales ; selon eux, les demandes d'hébergement des familles ont augmenté de 61 % en un an.",
+            "nl": "Daklozen: 200 extra opvangplaatsen voor de winter, waarvan 130 in WTC IV vanaf 1 december 2026, volgens Belga. De twee leden van het Verenigd College van de GGC bevoegd voor Sociale Actie ramen het verlies door federale beslissingen op bijna 23 miljoen euro in 2027; volgens hen stegen de opvangaanvragen van gezinnen met 61 % op een jaar.",
+            "en": "Homelessness: 200 extra shelter places for the winter, including 130 at WTC IV from 1 December 2026, Belga reports. The two members of the Cocom government in charge of Social Action put the loss from federal decisions at almost 23 million euros in 2027; according to them, shelter requests from families rose by 61 % in a year.",
+            "de": "Obdachlose: 200 zusätzliche Aufnahmeplätze für den Winter, davon 130 im WTC IV ab dem 01.12.2026, laut Belga. Die beiden für Sozialhilfe zuständigen Mitglieder der Cocom-Regierung beziffern den Verlust durch föderale Entscheidungen 2027 auf fast 23 Millionen Euro; laut ihnen stiegen die Aufnahmeanfragen von Familien binnen eines Jahres um 61 %."
+        }
+    },
+    {
+        "date": "2026-11-27",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "digital",
+        "descriptions": {
+            "fr": "Statbel : 66,3 % des Bruxellois de 16 à 74 ans ont au moins des compétences numériques de base en 2026. C'est le taux le plus élevé des trois Régions, devant la Wallonie (60,6 %) et la Flandre (60,4 %) ; en Belgique, la part tombe à 37 % chez les 65-74 ans et à 33 % chez les personnes peu diplômées.",
+            "nl": "Statbel: 66,3 % van de Brusselaars tussen 16 en 74 jaar heeft in 2026 minstens digitale basisvaardigheden. Dat is het hoogste aandeel van de drie gewesten, voor Wallonië (60,6 %) en Vlaanderen (60,4 %); in België zakt het aandeel tot 37 % bij de 65- tot 74-jarigen en 33 % bij laaggeschoolden.",
+            "en": "Statbel: 66.3 % of Brussels residents aged 16 to 74 have at least basic digital skills in 2026. It is the highest share of the three Regions, ahead of Wallonia (60.6 %) and Flanders (60.4 %); in Belgium, the share falls to 37 % among 65 to 74-year-olds and 33 % among people with a low level of education.",
+            "de": "Statbel: 66,3 % der Brüsseler zwischen 16 und 74 Jahren haben 2026 zumindest digitale Grundkompetenzen. Das ist der höchste Anteil der drei Regionen, vor der Wallonie (60,6 %) und Flandern (60,4 %); in Belgien sinkt der Anteil auf 37 % bei den 65- bis 74-Jährigen und 33 % bei Geringqualifizierten."
+        }
+    },
+    {
+        "date": "2026-11-27",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "security",
+        "descriptions": {
+            "fr": "Fonds de sécurité de 55 millions : un député fédéral porte le dossier devant le procureur du Roi, selon La DH. L'ancien ministre-président régional conteste : selon lui, les décisions de justice citées datent d'avant 2012 et 770 millions d'euros ont été versés depuis.",
+            "nl": "Veiligheidsfonds van 55 miljoen: een federaal Kamerlid brengt het dossier bij de procureur des Konings, volgens La DH. De voormalige Brusselse minister-president betwist dat: volgens hem dateren de aangehaalde rechterlijke beslissingen van vóór 2012 en is er sindsdien 770 miljoen euro gestort.",
+            "en": "Security fund of 55 million: a federal MP takes the file to the King's Prosecutor, La DH reports. The former Brussels Minister-President contests this: according to him, the court rulings cited predate 2012 and 770 million euros have been paid since.",
+            "de": "Sicherheitsfonds von 55 Millionen: Ein Bundesabgeordneter bringt die Akte laut La DH vor den Prokurator des Königs. Der frühere Brüsseler Ministerpräsident widerspricht: Laut ihm stammen die zitierten Gerichtsentscheidungen aus der Zeit vor 2012, seither seien 770 Millionen Euro gezahlt worden."
+        }
+    },
+    {
+        "date": "2026-11-27",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "institutional",
+        "descriptions": {
+            "fr": "Ombuds Brussels : budget 2027 de 2,2 millions d'euros pour le service des médiateurs régionaux, selon La DH. Le Parlement l'a voté le 20 novembre 2026, et le service a suspendu des missions faute de moyens. Bilinguisme : selon BRUZZ, le cabinet du ministre-président annonce un plan linguistique obligatoire pour les hôpitaux agréés par la Cocom.",
+            "nl": "Ombuds Brussels: budget van 2,2 miljoen euro voor 2027 voor de gewestelijke ombudsdienst, volgens La DH. Het Parlement keurde het op 20 november 2026 goed en de dienst schortte opdrachten op bij gebrek aan middelen. Tweetaligheid: volgens BRUZZ kondigt het kabinet van de minister-president een verplicht taalbeleidsplan aan voor de door de GGC erkende ziekenhuizen.",
+            "en": "Ombuds Brussels: 2.2 million euro budget for 2027 for the regional ombudsman service, La DH reports. Parliament voted it on 20 November 2026, and the service has suspended some tasks for lack of resources. Bilingualism: according to BRUZZ, the Minister-President's office announces a mandatory language policy plan for hospitals licensed by the Cocom.",
+            "de": "Ombuds Brussels: Haushalt 2027 von 2,2 Millionen Euro für den regionalen Ombudsdienst, laut La DH. Das Parlament stimmte am 20.11.2026 zu, und der Dienst hat mangels Mitteln Aufgaben ausgesetzt. Zweisprachigkeit: Laut BRUZZ kündigt das Kabinett des Ministerpräsidenten einen verpflichtenden Sprachpolitikplan für die von der GGC anerkannten Krankenhäuser an."
+        }
+    },
+    {
+        "date": "2026-11-27",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "urban-planning",
+        "descriptions": {
+            "fr": "Cinquantenaire : la piste d'athlétisme passera de 356 à 330 mètres et des coureurs lancent deux pétitions, selon BRUZZ. Les plans de Beliris prolongent l'allée d'arbres de l'axe Horta et n'éclairent plus toute la nuit que les allées centrales ; une course de protestation a réuni environ 300 personnes le 24 novembre 2026, selon les organisateurs.",
+            "nl": "Jubelpark: de atletiekpiste gaat van 356 naar 330 meter en lopers starten twee petities, volgens BRUZZ. De plannen van Beliris trekken de bomenlaan van de Horta-as door en verlichten enkel de centrale lanen de hele nacht; een protestloop bracht op 24 november 2026 volgens de organisatoren zo'n 300 mensen samen.",
+            "en": "Cinquantenaire: the athletics track will go from 356 to 330 metres, and runners start two petitions, BRUZZ reports. Beliris's plans extend the tree-lined Horta axis and keep only the central avenues lit all night; a protest run drew about 300 people on 24 November 2026, according to the organisers.",
+            "de": "Jubelpark: Die Leichtathletikbahn schrumpft laut BRUZZ von 356 auf 330 Meter, Läufer starten zwei Petitionen. Die Pläne von Beliris verlängern die Baumallee der Horta-Achse und beleuchten nur noch die zentralen Alleen die ganze Nacht; ein Protestlauf brachte am 24.11.2026 laut den Veranstaltern rund 300 Menschen zusammen."
+        }
+    },
+    {
+        "date": "2026-11-27",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "education",
+        "descriptions": {
+            "fr": "Enseignement : une école communale d'Anderlecht a fermé le 27 novembre 2026 faute de chauffage, selon BRUZZ. Il faisait à peine 12 degrés dans certaines classes le 26 novembre ; les parents s'adressent à la commune.",
+            "nl": "Onderwijs: een gemeenteschool in Anderlecht sloot op 27 november 2026 wegens gebrek aan verwarming, volgens BRUZZ. Op 26 november was het in sommige klassen amper 12 graden; de ouders wenden zich tot de gemeente.",
+            "en": "Education: a municipal school in Anderlecht closed on 27 November 2026 for lack of heating, BRUZZ reports. It was barely 12 degrees in some classrooms on 26 November; parents are turning to the municipality.",
+            "de": "Unterricht: Eine kommunale Schule in Anderlecht blieb am 27.11.2026 wegen fehlender Heizung geschlossen, laut BRUZZ. Am 26.11.2026 waren es in einigen Klassen kaum 12 Grad; die Eltern wenden sich an die Gemeinde."
+        }
+    },
+    {
+        "date": "2026-11-27",
+        "type": "updated",
+        "section": "dossiers",
+        "targetSlug": "vivaqua",
+        "descriptions": {
+            "fr": "Boulevard Lambermont : réouverture totale annoncée entre le 18 et le 24 décembre 2026, selon La Libre et BRUZZ. Le tram 7 devrait reprendre entre le 27 et le 30 novembre si l'infrastructure le permet ; une déviation par la voie latérale doit rester en place jusqu'à la réouverture du carrefour Chazal, estimée entre le 4 et le 7 décembre.",
+            "nl": "Lambermontlaan: volledige heropening aangekondigd tussen 18 en 24 december 2026, volgens La Libre en BRUZZ. Tram 7 zou tussen 27 en 30 november weer kunnen rijden als de infrastructuur het toelaat; een omleiding via de ventweg blijft van kracht tot het kruispunt Chazal heropent, geschat tussen 4 en 7 december.",
+            "en": "Boulevard Lambermont: full reopening announced between 18 and 24 December 2026, according to La Libre and BRUZZ. Tram 7 should resume between 27 and 30 November if the infrastructure allows; a diversion along the side lane is to stay in place until the Chazal junction reopens, estimated between 4 and 7 December.",
+            "de": "Boulevard Lambermont: Wiedereröffnung laut La Libre und BRUZZ zwischen 18.12.2026 und 24.12.2026. Die Tram 7 soll zwischen dem 27. und 30. November wieder fahren, wenn die Infrastruktur es zulässt; eine Umleitung über die Seitenfahrbahn bleibt bis zur Wiedereröffnung der Kreuzung Chazal bestehen, geschätzt zwischen dem 4. und 7. Dezember."
+        }
+    },
+    {
+        "date": "2026-11-27",
+        "type": "updated",
+        "section": "dossiers",
+        "targetSlug": "foyer-anderlechtois",
+        "descriptions": {
+            "fr": "Foyer anderlechtois : la mission du commissaire spécial serait prolongée de trois mois, selon Belga. La secrétaire d'État au Logement l'a annoncé le 26 novembre 2026 en commission ; deux circulaires de la SLRB et un avant-projet d'ordonnance sont prévus d'ici janvier 2027 pour appliquer les recommandations de la commission d'enquête.",
+            "nl": "Anderlechtse Haard: de opdracht van de bijzondere commissaris zou met drie maanden worden verlengd, volgens Belga. De staatssecretaris voor Huisvesting maakte dat op 26 november 2026 bekend in de commissie; twee omzendbrieven van de BGHM en een voorontwerp van ordonnantie zijn tegen januari 2027 gepland om de aanbevelingen van de onderzoekscommissie uit te voeren.",
+            "en": "Foyer anderlechtois: the special commissioner's mission would be extended by three months, Belga reports. The Housing Secretary of State announced it in committee on 26 November 2026; two SLRB circulars and a draft ordinance are planned by January 2027 to implement the inquiry committee's recommendations.",
+            "de": "Foyer anderlechtois: Der Auftrag des Sonderkommissars würde laut Belga um drei Monate verlängert. Die Staatssekretärin für Wohnungswesen kündigte dies am 26.11.2026 im Ausschuss an; zwei Rundschreiben der SLRB und ein Vorentwurf einer Ordonnanz sind bis Januar 2027 geplant, um die Empfehlungen des Untersuchungsausschusses umzusetzen."
+        }
+    },
+    {
+        "date": "2026-11-27",
+        "type": "updated",
+        "section": "dossiers",
+        "targetSlug": "titres-services-economie-sociale",
+        "descriptions": {
+            "fr": "Économie sociale d'insertion : près de 700 emplois menacés à Bruxelles au 1er janvier 2027, selon le secteur. Fédérations d'employeurs et syndicats dénoncent des coupes de 30 % dans l'encadrement et de 12 % dans les aides à l'emploi, et appellent à un rassemblement le mardi 1er décembre 2026 devant le cabinet du ministre de l'Emploi.",
+            "nl": "Sociale invoegeconomie: bijna 700 banen in Brussel bedreigd op 1 januari 2027, volgens de sector. Werkgeversfederaties en vakbonden klagen besparingen aan van 30 % op de begeleiding en 12 % op de werkgelegenheidssteun, en roepen op tot een samenkomst op dinsdag 1 december 2026 aan het kabinet van de minister van Werk.",
+            "en": "Social insertion economy: nearly 700 jobs at risk in Brussels on 1 January 2027, according to the sector. Employer federations and unions denounce cuts of 30 % in supervision and 12 % in employment aid, and call for a rally on Tuesday 1 December 2026 outside the Employment minister's office.",
+            "de": "Soziale Eingliederungswirtschaft: Laut dem Sektor sind in Brüssel zum 01.01.2027 fast 700 Stellen bedroht. Arbeitgeberverbände und Gewerkschaften kritisieren Kürzungen von 30 % bei der Begleitung und 12 % bei den Beschäftigungsbeihilfen und rufen für Dienstag, den 01.12.2026, zu einer Kundgebung vor dem Kabinett des Beschäftigungsministers auf."
+        }
+    },
+    {
+        "date": "2026-11-27",
+        "type": "updated",
+        "section": "communes",
+        "targetSlug": "bruxelles-ville",
+        "descriptions": {
+            "fr": "Ville de Bruxelles : deux fusions d'écoles des Marolles à l'ordre du jour du conseil communal du 30 novembre 2026. Selon La DH, l'échevine de l'Instruction publique maintient le vote et assure qu'aucun emploi ne serait supprimé ; pour les terrasses du piétonnier, l'échevin chargé du plan évoque une perte de 15 à 20 % au maximum.",
+            "nl": "Stad Brussel: twee schoolfusies in de Marollen op de agenda van de gemeenteraad van 30 november 2026. Volgens La DH houdt de schepen van Openbaar Onderwijs de stemming aan en verzekert ze dat er geen banen verdwijnen; voor de terrassen in de voetgangerszone spreekt de schepen bevoegd voor het plan van hoogstens 15 tot 20 % minder terras.",
+            "en": "City of Brussels: two school mergers in the Marolles on the municipal council agenda of 30 November 2026. According to La DH, the alderwoman for public education keeps the vote and says no jobs would be cut; on the pedestrian zone terraces, the alderman in charge of the plan speaks of a loss of 15 to 20 % at most.",
+            "de": "Stadt Brüssel: Zwei Schulfusionen in den Marolles auf der Tagesordnung des Gemeinderats vom 30.11.2026. Laut La DH hält die Schöffin für öffentliches Unterrichtswesen an der Abstimmung fest und versichert, es würden keine Stellen gestrichen; zu den Terrassen der Fußgängerzone spricht der für den Plan zuständige Schöffe von höchstens 15 bis 20 % Verlust."
+        }
+    },
+    {
+        "date": "2026-11-27",
+        "type": "updated",
+        "section": "communes",
+        "targetSlug": "uccle",
+        "descriptions": {
+            "fr": "Uccle : la place Saint-Job perdrait 21 places de stationnement et gagnerait plus de 40 arbres, selon La DH. La demande de permis d'urbanisme est attendue début 2027, pour des travaux possibles en 2028 ; 59 places restent sur la place et le parking nord passe de 41 à 76 places.",
+            "nl": "Ukkel: het Sint-Jobsplein zou 21 parkeerplaatsen verliezen en meer dan 40 bomen krijgen, volgens La DH. De aanvraag voor een stedenbouwkundige vergunning wordt begin 2027 verwacht, met werken mogelijk in 2028; 59 plaatsen blijven op het plein en de parking aan de noordkant gaat van 41 naar 76 plaatsen.",
+            "en": "Uccle: place Saint-Job would lose 21 parking spaces and gain more than 40 trees, La DH reports. The planning permit application is expected in early 2027, with works possible in 2028; 59 spaces remain on the square and the north car park grows from 41 to 76 spaces.",
+            "de": "Uccle: Die Place Saint-Job würde laut La DH 21 Parkplätze verlieren und mehr als 40 Bäume gewinnen. Der Bauantrag wird Anfang 2027 erwartet, Arbeiten sind 2028 möglich; 59 Plätze bleiben auf dem Platz, der Parkplatz im Norden wächst von 41 auf 76 Plätze."
+        }
+    },
+    {
+        "date": "2026-11-27",
+        "type": "updated",
+        "section": "communes",
+        "targetSlug": "anderlecht",
+        "descriptions": {
+            "fr": "Anderlecht : l'école communale De Beverboom a fermé le 27 novembre 2026 pour un chauffage en panne, selon BRUZZ. Les parents annonçaient une lettre de protestation à la commune ; l'échevine de l'Enseignement néerlandophone juge la situation particulièrement pénible pour les parents.",
+            "nl": "Anderlecht: gemeenteschool De Beverboom bleef op 27 november 2026 dicht door defecte verwarming, volgens BRUZZ. De ouders kondigden een protestbrief aan de gemeente aan; de schepen van Nederlandstalig Onderwijs noemt de situatie bijzonder vervelend voor de ouders.",
+            "en": "Anderlecht: the municipal school De Beverboom closed on 27 November 2026 over broken heating, BRUZZ reports. Parents announced a protest letter to the municipality; the alderwoman for Dutch-language education calls the situation particularly difficult for parents.",
+            "de": "Anderlecht: Die kommunale Schule De Beverboom blieb am 27.11.2026 wegen defekter Heizung geschlossen, laut BRUZZ. Die Eltern kündigten einen Protestbrief an die Gemeinde an; die Schöffin für niederländischsprachigen Unterricht nennt die Lage für die Eltern besonders lästig."
+        }
+    },
+    {
         "date": "2026-11-26",
         "type": "updated",
         "section": "domains",

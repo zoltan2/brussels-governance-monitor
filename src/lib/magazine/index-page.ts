@@ -186,6 +186,8 @@ ${archive
 <meta property="og:title" content="${escapeHtml(t.pageTitle)}" />
 <meta property="og:description" content="${escapeHtml(t.heroTagline)}" />
 <meta property="og:type" content="website" />
+<meta property="og:image" content="https://governance.brussels/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
 <meta property="og:url" content="https://magazine.governance.brussels/${locale === 'fr' ? '' : `${locale}/`}" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

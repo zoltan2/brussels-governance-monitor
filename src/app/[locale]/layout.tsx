@@ -32,6 +32,13 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
+  // Une adresse hors i18n (/api/radar, /feed/radar…) arrive ici avec une
+  // « langue » inconnue : sans ce contrôle, getMessages() lirait la langue dans
+  // les en-têtes de la requête et la page, statique, planterait en 500.
+  if (!hasLocale(routing.locales, locale)) {
+    notFound();
+  }
+  setRequestLocale(locale);
   const messages = await getMessages();
   const metadata = messages.metadata as { title: string; description: string };
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:31:01.980Z",
+  "generatedAt": "2026-12-02T11:30:37.027Z",
   "locale": "fr",
   "poolSize": 70,
   "questionsPerSession": 10,
@@ -8,21 +8,21 @@
       "id": "domain-budget-0",
       "source": "domain",
       "domain": "Budget",
-      "question": "Selon l'exposé général du budget 2027 de la Commission communautaire commune (Cocom), déposé le 30 octobre 2026, quel solde de financement la trajectoire fixe-t-elle pour 2027 ?",
+      "question": "Que prévoit le projet d'ordonnance bruxellois du 20 novembre 2026 (document A-358/1) en cas de taxation d'office d'une taxe régionale ?",
       "options": [
-        "Un déficit de 23 millions d'euros",
-        "Un déficit de 35 millions d'euros",
-        "Un déficit de 11 millions d'euros",
-        "Un déficit de 89 millions d'euros"
+        "Une majoration de 15 % du montant de la taxe",
+        "Une amende forfaitaire de 50 à 1 250 euros",
+        "Le triplement automatique de la taxe éludée",
+        "Une majoration de 30 % du montant de la taxe"
       ],
       "correct": 0,
-      "explanation": "La trajectoire de la Cocom prévoit −35 millions en 2026, −23 millions en 2027, −11 millions en 2028, puis l'équilibre de 2029 à 2032.",
+      "explanation": "Le texte remplace une amende forfaitaire de 50 à 1 250 euros, jugée sans rapport avec le montant éludé, par une majoration de 15 %. Le Conseil d'État avait mis en doute la proportionnalité d'une sanction automatique.",
       "sourceSlug": "/fr/domaines/budget",
       "sourceTitle": "Budget régional : cap sur l'équilibre en 2029",
       "provenance": {
-        "sourceLastModified": "2026-11-25",
-        "sourceContentHash": "sha256:c23598c4f8bc9234c51a64c1546ffbcc",
-        "generatedAt": "2026-11-27T13:30:02.332Z",
+        "sourceLastModified": "2026-12-02",
+        "sourceContentHash": "sha256:3b5b15659acb0ae757972d4664a3c201",
+        "generatedAt": "2026-12-02T11:30:37.027Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -31,21 +31,21 @@
       "id": "domain-budget-1",
       "source": "domain",
       "domain": "Budget",
-      "question": "Dans le projet de budget 2027 de la Commission communautaire commune (Cocom), à quoi sert la nouvelle provision de 25,9 millions d'euros ?",
+      "question": "Selon l'ajustement du budget 2026 de la Commission communautaire commune (Cocom), présenté le 30 octobre 2026, quel est son solde de financement ?",
       "options": [
-        "À reprendre une partie des dépenses du Brussels Deal",
-        "À financer l'indexation des allocations familiales",
-        "À compenser le moratoire sur les recrutements",
-        "À rembourser un emprunt contracté par Iriscare"
+        "Un déficit de 35 millions d'euros",
+        "Un déficit de 102,8 millions d'euros",
+        "Un excédent de 67,9 millions d'euros",
+        "Un déficit de 99,7 millions d'euros"
       ],
       "correct": 0,
-      "explanation": "La Cocom reprend une partie des dépenses du Brussels Deal à partir de 2027 ; le solde reste à charge de la Région.",
+      "explanation": "Le solde budgétaire est déficitaire de 102,8 millions d'euros, mais après la sous-utilisation présumée des crédits et les corrections SEC, le solde de financement reste à 35 millions, le plafond de la trajectoire pour 2026.",
       "sourceSlug": "/fr/domaines/budget",
       "sourceTitle": "Budget régional : cap sur l'équilibre en 2029",
       "provenance": {
-        "sourceLastModified": "2026-11-25",
-        "sourceContentHash": "sha256:c23598c4f8bc9234c51a64c1546ffbcc",
-        "generatedAt": "2026-11-27T13:30:02.332Z",
+        "sourceLastModified": "2026-12-02",
+        "sourceContentHash": "sha256:3b5b15659acb0ae757972d4664a3c201",
+        "generatedAt": "2026-12-02T11:30:37.027Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -54,21 +54,21 @@
       "id": "domain-cleanliness-0",
       "source": "domain",
       "domain": "Propreté",
-      "question": "Selon les chiffres de Fost Plus publiés en novembre 2026, quelle part du contenu des sacs bleus (PMC) bruxellois ne respecte pas les consignes de tri ?",
+      "question": "Selon le rapport de la Cour des comptes publié le 1er décembre 2026, quelle part des déchets municipaux bruxellois a été recyclée ou préparée au réemploi en 2024 ?",
       "options": [
-        "17 %, contre 13,5 % en moyenne en Belgique",
-        "9 %, contre 13,5 % en moyenne en Belgique",
-        "25 %, contre 20 % en moyenne en Belgique",
-        "13,5 %, comme la moyenne en Belgique"
+        "34,13 %",
+        "55 %",
+        "60 %",
+        "47,8 %"
       ],
       "correct": 0,
-      "explanation": "En 2025, près de 4 000 tonnes de déchets ont abouti à tort dans les sacs bleus bruxellois, pour un coût de près de 4 millions d'euros par an.",
+      "explanation": "La Région reste loin des objectifs européens de 55 % pour 2025 et de 60 % pour 2030. La Cour formule quatorze recommandations, sur les rôles, la stratégie et les contrôles.",
       "sourceSlug": "/fr/domaines/cleanliness",
       "sourceTitle": "Propreté : brigades régionales et perception immédiate des amendes",
       "provenance": {
-        "sourceLastModified": "2026-11-23",
-        "sourceContentHash": "sha256:6dd8a706279314271ad74ff7414c4036",
-        "generatedAt": "2026-11-27T13:30:02.332Z",
+        "sourceLastModified": "2026-12-02",
+        "sourceContentHash": "sha256:8464aa2441166606e6c41f705a669d8d",
+        "generatedAt": "2026-12-02T11:30:37.027Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -77,21 +77,21 @@
       "id": "domain-cleanliness-1",
       "source": "domain",
       "domain": "Propreté",
-      "question": "Quel organisme mène avec Bruxelles-Propreté, du 9 novembre au 28 décembre 2026, une campagne contre les erreurs de tri dans les sacs bleus (PMC) ?",
+      "question": "Dans son rapport de décembre 2026 sur les déchets municipaux bruxellois, que reproche la Cour des comptes à la gratuité de la collecte des déchets ménagers ?",
       "options": [
-        "Fost Plus, chargé de la collecte sélective des emballages",
-        "Bruxelles Environnement, l'administration régionale",
-        "Recupel, chargé des appareils électriques usagés",
-        "Bebat, chargé de la collecte des piles usagées"
+        "Elle s'écarte du principe du pollueur-payeur et prive la Région d'un levier pour encourager le tri",
+        "Elle coûte plus cher à la Région que la collecte des déchets des professionnels",
+        "Elle contrevient à une directive européenne qui impose une taxe sur chaque sac",
+        "Elle oblige les communes à financer seules les parcs à conteneurs régionaux"
       ],
       "correct": 0,
-      "explanation": "Fost Plus coordonne et finance la collecte sélective et le recyclage des emballages ménagers en Belgique.",
+      "explanation": "Sans tarif lié au volume de déchets, la Région ne peut pas inciter financièrement au tri. La Cour relève aussi un manque d'infrastructures et des contrôles dispersés entre trois acteurs.",
       "sourceSlug": "/fr/domaines/cleanliness",
       "sourceTitle": "Propreté : brigades régionales et perception immédiate des amendes",
       "provenance": {
-        "sourceLastModified": "2026-11-23",
-        "sourceContentHash": "sha256:6dd8a706279314271ad74ff7414c4036",
-        "generatedAt": "2026-11-27T13:30:02.332Z",
+        "sourceLastModified": "2026-12-02",
+        "sourceContentHash": "sha256:8464aa2441166606e6c41f705a669d8d",
+        "generatedAt": "2026-12-02T11:30:37.027Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -100,21 +100,21 @@
       "id": "domain-climate-0",
       "source": "domain",
       "domain": "Climat",
-      "question": "Combien de sondes le réseau de chaleur et de froid Be.Share, dont les forages ont commencé le 27 novembre 2026 dans le parc Maximilien, à Bruxelles, doit-il compter ?",
+      "question": "Selon l'ordonnance bruxelloise sur les compteurs intelligents adoptée le 20 novembre 2026, qui ne peut pas demander la désactivation de la fonction communicante de son compteur ?",
       "options": [
-        "330 sondes, à environ 50 mètres",
-        "104 sondes, à environ 200 mètres",
-        "740 sondes, à environ 20 mètres",
-        "12 sondes, à environ 1 500 mètres"
+        "Un utilisateur qui produit aussi de l'électricité (prosumer)",
+        "Un utilisateur qui loue son logement à un tiers",
+        "Un utilisateur qui consomme moins de 1 000 kWh par an",
+        "Un utilisateur qui a choisi un contrat à prix fixe"
       ],
-      "correct": 1,
-      "explanation": "Le projet Be.Share prévoit 104 sondes à environ 200 mètres de profondeur pour chauffer et rafraîchir des bâtiments du Quartier Nord, selon Bruxelles Environnement. La fiche Climat détaille les bâtiments à raccorder.",
+      "correct": 0,
+      "explanation": "Les prosumers et les utilisateurs qui disposent d'un point de recharge sont exclus de cette possibilité. Les autres peuvent l'obtenir, avec une relève manuelle des index à la clé. L'ordonnance entre en vigueur le 1er juin 2027.",
       "sourceSlug": "/fr/domaines/climate",
       "sourceTitle": "Climat : LEZ maintenue, Renolution remplacé, objectifs en suspens",
       "provenance": {
-        "sourceLastModified": "2026-11-28",
-        "sourceContentHash": "sha256:f83ebfb23608682ec0150dd15fb03200",
-        "generatedAt": "2026-11-29T14:31:01.980Z",
+        "sourceLastModified": "2026-12-01",
+        "sourceContentHash": "sha256:09590c7ece01ff3fd3b664d48823c79f",
+        "generatedAt": "2026-12-02T11:30:37.027Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -123,21 +123,21 @@
       "id": "domain-climate-1",
       "source": "domain",
       "domain": "Climat",
-      "question": "Selon une dépêche Belga du 25 novembre 2026, à quel montant le projet de budget 2027 porte-t-il le budget des espaces verts de Bruxelles Environnement ?",
+      "question": "Quelle règle Bruxelles Environnement applique-t-il au chauffage au bois depuis le 1er janvier 2025 ?",
       "options": [
-        "24,3 millions d'euros",
-        "15 millions d'euros",
-        "9,9 millions d'euros",
-        "13,8 millions d'euros"
+        "Son usage est interdit lors d'un pic de pollution, sauf s'il est le seul chauffage du domicile",
+        "Tout nouveau poêle à bois est interdit dans les logements de la Région",
+        "Son usage est interdit chaque hiver du 1er décembre au 28 février",
+        "Il est autorisé uniquement dans les maisons équipées d'un capteur de particules fines"
       ],
       "correct": 0,
-      "explanation": "Le budget des espaces verts tourne habituellement autour de 15 millions d'euros ; le gouvernement a accordé 9,9 millions supplémentaires à Bruxelles Environnement, notamment pour deux projets de parc.",
+      "explanation": "L'interdiction vaut pendant les pics de pollution. Fin novembre 2026, deux collectifs ont écrit aux conseils communaux des dix-neuf communes pour réclamer une meilleure application de cette réglementation.",
       "sourceSlug": "/fr/domaines/climate",
       "sourceTitle": "Climat : LEZ maintenue, Renolution remplacé, objectifs en suspens",
       "provenance": {
-        "sourceLastModified": "2026-11-28",
-        "sourceContentHash": "sha256:f83ebfb23608682ec0150dd15fb03200",
-        "generatedAt": "2026-11-29T14:31:01.980Z",
+        "sourceLastModified": "2026-12-01",
+        "sourceContentHash": "sha256:09590c7ece01ff3fd3b664d48823c79f",
+        "generatedAt": "2026-12-02T11:30:37.027Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -192,21 +192,21 @@
       "id": "domain-economy-0",
       "source": "domain",
       "domain": "Économie",
-      "question": "Au terme de la consultation prévue par la loi Renault, combien de licenciements D'Ieteren a-t-il confirmés le 23 novembre 2026 ?",
+      "question": "Selon l'exposé général du budget 2027 de la Région bruxelloise (octobre 2026), sous quelle réserve la participation de 150 millions d'euros dans le centre de congrès CONFEX reste-t-elle hors du périmètre de consolidation ?",
       "options": [
-        "344 licenciements, au lieu de 312",
-        "132 licenciements, au lieu de 219",
-        "312 licenciements, au lieu de 344",
-        "93 licenciements, au lieu de 132"
+        "La classification par l'Institut des comptes nationaux (ICN)",
+        "Un avis conforme de la Cour des comptes sur le plan d'affaires",
+        "L'accord préalable de la Ville de Bruxelles sur les terrains",
+        "Le vote d'une ordonnance spéciale par le Parlement bruxellois"
       ],
-      "correct": 2,
-      "explanation": "Le nombre de postes supprimés est passé de 344 à 312 : 93 ouvriers et 219 employés. Un accord social conclu le 26 novembre 2026 prévoit 132 possibilités de reclassement interne, selon BX1.",
+      "correct": 0,
+      "explanation": "La Région veut comptabiliser ces 150 millions comme un investissement financier, sans effet sur le déficit. C'est l'ICN qui tranche ; sur un coût total de 400 millions, le reste doit venir d'emprunts ou d'investisseurs privés.",
       "sourceSlug": "/fr/domaines/economy",
       "sourceTitle": "Économie : Zone Franche Urbaine (Port + Audi Forest), capitale de l'IA",
       "provenance": {
-        "sourceLastModified": "2026-11-29",
-        "sourceContentHash": "sha256:b0eb7b63046b57d872116429eba6dd68",
-        "generatedAt": "2026-11-29T14:31:01.980Z",
+        "sourceLastModified": "2026-12-02",
+        "sourceContentHash": "sha256:6017f49243bb5c1108ead7918818abf7",
+        "generatedAt": "2026-12-02T11:30:37.027Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -215,21 +215,21 @@
       "id": "domain-economy-1",
       "source": "domain",
       "domain": "Économie",
-      "question": "Selon le compte rendu de la commission des Finances du Parlement bruxellois du 9 novembre 2026, combien de bureaux à l'étranger de hub.brussels doivent fermer à partir de 2026 ?",
+      "question": "Selon une dépêche Belga du 2 décembre 2026, quelle activité EnergyVision, connue à Bruxelles sous la marque Brusol, arrête-t-elle dans la Région à la fin de 2026 ?",
       "options": [
-        "Douze bureaux",
-        "Quatre bureaux",
-        "Vingt bureaux",
-        "Trente bureaux"
+        "Les nouvelles installations de panneaux solaires et de bornes de recharge",
+        "La fourniture d'électricité à tous ses clients bruxellois",
+        "L'entretien des panneaux solaires déjà installés chez ses clients",
+        "La gestion des bornes de recharge publiques des communes"
       ],
       "correct": 0,
-      "explanation": "Les bureaux de Lille et de La Haye sont transférés à Bruxelles et celui de Singapour à Kuala Lumpur ; l'accord budgétaire prévoit 3 millions d'euros d'économies en 2026 pour hub.brussels.",
+      "explanation": "Les clients existants restent fournis et les installations existantes restent exploitées. Le directeur général invoque un marché trop complexe et déficitaire, des propos que d'autres sources n'ont pas confirmés.",
       "sourceSlug": "/fr/domaines/economy",
       "sourceTitle": "Économie : Zone Franche Urbaine (Port + Audi Forest), capitale de l'IA",
       "provenance": {
-        "sourceLastModified": "2026-11-29",
-        "sourceContentHash": "sha256:b0eb7b63046b57d872116429eba6dd68",
-        "generatedAt": "2026-11-29T14:31:01.980Z",
+        "sourceLastModified": "2026-12-02",
+        "sourceContentHash": "sha256:6017f49243bb5c1108ead7918818abf7",
+        "generatedAt": "2026-12-02T11:30:37.027Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -284,21 +284,21 @@
       "id": "domain-employment-0",
       "source": "domain",
       "domain": "Emploi",
-      "question": "Selon l'ONEM, combien de chômeurs complets indemnisés demandeurs d'emploi la Région de Bruxelles-Capitale comptait-elle en octobre 2026 ?",
+      "question": "Selon l'étude d'impact publiée par Actiris le 30 novembre 2026, quelle part des 33 352 chômeurs de longue durée de la cohorte 2025 est devenue usagère d'un CPAS en douze mois ?",
       "options": [
-        "30 307, soit 49,9 % de moins en un an",
-        "67 310, soit 44,5 % de moins en un an",
-        "80 203, soit 21,3 % de moins en un an",
-        "177 820, soit 37,3 % de moins en un an"
+        "30,6 %",
+        "15,3 %",
+        "11,2 %",
+        "47,6 %"
       ],
       "correct": 0,
-      "explanation": "Bruxelles comptait 30 307 chômeurs complets indemnisés demandeurs d'emploi en octobre 2026, la plus forte baisse des trois Régions. Elle résulte de la limitation fédérale des allocations à deux ans au plus.",
+      "explanation": "C'est 25,4 points de plus que dans les cohortes de référence, et la principale trajectoire après la fin des allocations. Dans le même temps, 15,3 % ont accédé à un emploi d'au moins un mois.",
       "sourceSlug": "/fr/domaines/employment",
       "sourceTitle": "Emploi : objectif 70 %, activation renforcée et bilinguisme",
       "provenance": {
-        "sourceLastModified": "2026-11-28",
-        "sourceContentHash": "sha256:4599f27647a45ed473510bd58e9ba8f9",
-        "generatedAt": "2026-11-29T14:31:01.980Z",
+        "sourceLastModified": "2026-12-01",
+        "sourceContentHash": "sha256:f36fdb8ebfb60397106e8f101978af45",
+        "generatedAt": "2026-12-02T11:30:37.027Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -307,21 +307,21 @@
       "id": "domain-employment-1",
       "source": "domain",
       "domain": "Emploi",
-      "question": "Dans son rapport approuvé le 17 novembre 2026, de combien la Cour des comptes estime-t-elle sous-estimés les crédits du budget initial 2027 d'Actiris ?",
+      "question": "Selon le ministre bruxellois de l'Emploi cité par Belga le 1er décembre 2026, quel budget reste fixé à 19 millions d'euros en 2027, comme en 2026, dans l'économie sociale d'insertion ?",
       "options": [
-        "42,8 millions d'euros",
-        "5,3 millions d'euros",
-        "11,6 millions d'euros",
-        "107,2 millions d'euros"
+        "L'encadrement des travailleurs en insertion",
+        "L'ensemble des aides à l'emploi du secteur",
+        "Les titres-services utilisés à Bruxelles",
+        "La formation des demandeurs d'emploi par Bruxelles Formation"
       ],
       "correct": 0,
-      "explanation": "Selon la Cour, la sous-estimation vient surtout de la non-prise en compte de l'indexation et de l'ancienneté dans les subventions d'aides à l'emploi.",
+      "explanation": "Ce budget d'encadrement reste stable, mais l'enveloppe devient fermée. L'effort de 4,3 millions d'euros porte sur les aides à l'emploi, sur un budget annuel de 64 millions.",
       "sourceSlug": "/fr/domaines/employment",
       "sourceTitle": "Emploi : objectif 70 %, activation renforcée et bilinguisme",
       "provenance": {
-        "sourceLastModified": "2026-11-28",
-        "sourceContentHash": "sha256:4599f27647a45ed473510bd58e9ba8f9",
-        "generatedAt": "2026-11-29T14:31:01.980Z",
+        "sourceLastModified": "2026-12-01",
+        "sourceContentHash": "sha256:f36fdb8ebfb60397106e8f101978af45",
+        "generatedAt": "2026-12-02T11:30:37.027Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -330,21 +330,21 @@
       "id": "domain-housing-0",
       "source": "domain",
       "domain": "Logement",
-      "question": "Dans le modèle d'indivision annoncé par citydev.brussels le 24 novembre 2026 pour 52 logements à Anderlecht, quelle part du logement l'acheteur acquiert-il ?",
+      "question": "À partir de quel écart avec le loyer de référence un loyer bruxellois est-il présumé abusif ?",
       "options": [
-        "30 %, citydev.brussels gardant 70 %",
-        "50 %, citydev.brussels gardant 50 %",
-        "90 %, citydev.brussels gardant 10 %",
-        "70 %, citydev.brussels gardant 30 %"
+        "Plus de 20 % au-dessus du loyer de référence",
+        "Plus de 10 % au-dessus du loyer de référence",
+        "Plus de 30 % au-dessus du loyer de référence",
+        "Plus de 50 % au-dessus du loyer de référence"
       ],
-      "correct": 3,
-      "explanation": "L'acheteur acquiert 70 % du logement au prix de revient et l'occupe entièrement, sans indemnité pour la part de citydev.brussels. Il peut racheter cette part après dix ans.",
+      "correct": 0,
+      "explanation": "Le bailleur peut renverser cette présomption en invoquant des éléments de confort du logement. Une étude privée de novembre 2026 estime que 39 % des annonces Immoweb dépassent ce seuil.",
       "sourceSlug": "/fr/domaines/housing",
       "sourceTitle": "Logement : 62 234 ménages en attente, la SLRB attend ses 131 millions",
       "provenance": {
-        "sourceLastModified": "2026-11-29",
-        "sourceContentHash": "sha256:22aa090e53b0d3d740b073e2136fc1c7",
-        "generatedAt": "2026-11-29T14:31:01.980Z",
+        "sourceLastModified": "2026-11-30",
+        "sourceContentHash": "sha256:410266e76228f90e9b8439a56ad15c0d",
+        "generatedAt": "2026-12-02T11:30:37.027Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -353,21 +353,21 @@
       "id": "domain-housing-1",
       "source": "domain",
       "domain": "Logement",
-      "question": "Selon la réponse à une question écrite publiée le 10 novembre 2026, combien des 1 115 rappels envoyés par l'inspection régionale du logement aux bailleurs de logements interdits à la location sont restés sans réponse ?",
+      "question": "Dans le modèle d'indivision annoncé par citydev.brussels le 24 novembre 2026 pour 52 logements à Anderlecht, au bout de combien d'années l'acheteur peut-il racheter la part restée à citydev.brussels ?",
       "options": [
-        "598",
-        "170",
-        "517",
-        "49"
+        "Après dix ans",
+        "Après cinq ans",
+        "Après vingt-cinq ans",
+        "Après cinquante ans"
       ],
       "correct": 0,
-      "explanation": "598 rappels sont restés sans réponse ; la réponse précise qu'« il ne peut être exclu que les logements concernés aient encore été loués ».",
+      "explanation": "L'acheteur acquiert 70 % du logement au prix de revient et l'occupe entièrement. L'indivision dure 50 ans et peut être prolongée jusqu'à 99 ans.",
       "sourceSlug": "/fr/domaines/housing",
       "sourceTitle": "Logement : 62 234 ménages en attente, la SLRB attend ses 131 millions",
       "provenance": {
-        "sourceLastModified": "2026-11-29",
-        "sourceContentHash": "sha256:22aa090e53b0d3d740b073e2136fc1c7",
-        "generatedAt": "2026-11-29T14:31:01.980Z",
+        "sourceLastModified": "2026-11-30",
+        "sourceContentHash": "sha256:410266e76228f90e9b8439a56ad15c0d",
+        "generatedAt": "2026-12-02T11:30:37.027Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -422,21 +422,21 @@
       "id": "domain-mobility-0",
       "source": "domain",
       "domain": "Mobilité",
-      "question": "Le 27 novembre 2026, entre quels arrêts le tram 7 de la STIB a-t-il repris son trajet sur le boulevard Lambermont, à Schaerbeek ?",
+      "question": "Selon le cabinet de la ministre bruxelloise de la Mobilité cité par BRUZZ le 1er décembre 2026, comment la Région compte-t-elle résoudre le manque d'examinateurs du permis de conduire ?",
       "options": [
-        "Entre Heysel et Vanderkindere",
-        "Entre Docks Bruxsel et Meiser",
-        "Entre Meiser et Montgomery",
-        "Entre Docks Bruxsel et Rogier"
+        "En formant elle-même ses examinateurs dans ses deux centres d'examen",
+        "En envoyant les candidats bruxellois passer l'examen en Wallonie",
+        "En confiant l'examen pratique aux auto-écoles agréées",
+        "En faisant former ses examinateurs par la Flandre"
       ],
-      "correct": 1,
-      "explanation": "Le tram 7 a repris son trajet entre Docks Bruxsel et Meiser le 27 novembre 2026 à midi, après des essais concluants. Une limitation de vitesse restait en vigueur et l'arrêt Chazal n'était pas desservi vers le Heysel.",
+      "correct": 0,
+      "explanation": "Les discussions avec la Wallonie et la Flandre ont buté sur des obstacles pratiques. Les centres de Schaerbeek et d'Anderlecht recevront cette compétence, sous la direction de Bruxelles Mobilité, une fois un arrêté adopté.",
       "sourceSlug": "/fr/domaines/mobility",
       "sourceTitle": "Mobilité : nouveau plan régional, Métro 3 gelé, LEZ maintenue",
       "provenance": {
-        "sourceLastModified": "2026-11-28",
-        "sourceContentHash": "sha256:f0e031ac1248f091e85fcf6d9d7ce6cd",
-        "generatedAt": "2026-11-29T14:31:01.980Z",
+        "sourceLastModified": "2026-12-02",
+        "sourceContentHash": "sha256:9d6ac94f5c7d604adad11bf0d270d453",
+        "generatedAt": "2026-12-02T11:30:37.027Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -445,21 +445,21 @@
       "id": "domain-mobility-1",
       "source": "domain",
       "domain": "Mobilité",
-      "question": "Selon une dépêche Belga du 26 novembre 2026, quel prix la ministre bruxelloise de la Mobilité a-t-elle dit maintenu en 2027 pour l'abonnement annuel STIB des jeunes et des seniors ?",
+      "question": "Selon parking.brussels, citée par BRUZZ le 30 novembre 2026, pourquoi l'agence ne peut-elle pas engager pour réparer la cinquantaine de box vélos en panne ?",
       "options": [
-        "12 euros",
-        "24 euros",
-        "60 euros",
-        "120 euros"
+        "Le moratoire sur les embauches dans les services publics bruxellois",
+        "Un recours en justice contre son dernier recrutement",
+        "La fin du contrat de son sous-traitant de maintenance",
+        "Un transfert de la gestion des box vers les communes"
       ],
       "correct": 0,
-      "explanation": "La ministre a aussi indiqué en commission que l'offre de la STIB est préservée dans le budget 2027.",
+      "explanation": "Beaucoup d'agents expérimentés sont partis et l'équipe contrôle huit box par jour au lieu de vingt. Environ 15 000 cyclistes attendent une place sécurisée.",
       "sourceSlug": "/fr/domaines/mobility",
       "sourceTitle": "Mobilité : nouveau plan régional, Métro 3 gelé, LEZ maintenue",
       "provenance": {
-        "sourceLastModified": "2026-11-28",
-        "sourceContentHash": "sha256:f0e031ac1248f091e85fcf6d9d7ce6cd",
-        "generatedAt": "2026-11-29T14:31:01.980Z",
+        "sourceLastModified": "2026-12-02",
+        "sourceContentHash": "sha256:9d6ac94f5c7d604adad11bf0d270d453",
+        "generatedAt": "2026-12-02T11:30:37.027Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -514,21 +514,21 @@
       "id": "domain-social-0",
       "source": "domain",
       "domain": "Social",
-      "question": "Selon une publication de mars 2025 de Vivalis, citée en commission de la Cocom le 12 novembre 2026, quelle part des Bruxellois vit dans une zone où l'accès à un médecin généraliste est plus difficile ?",
+      "question": "Selon un membre du Collège réuni de la Cocom, en commission le 12 novembre 2026, à quelle condition les jeunes médecins généralistes reçoivent-ils une aide à l'installation ?",
       "options": [
-        "Environ 15 %",
-        "Environ 61 %",
-        "Environ 32 %",
-        "Environ 83 %"
+        "S'ils s'installent dans un quartier en pénurie de généralistes",
+        "S'ils s'engagent à exercer au moins dix ans à Bruxelles",
+        "S'ils ouvrent une maison médicale au forfait",
+        "S'ils acceptent les gardes de nuit de leur commune"
       ],
-      "correct": 2,
-      "explanation": "Environ 32 % des Bruxellois vivent dans une zone où l'accès à un généraliste est plus difficile, selon Vivalis, l'administration de la Cocom pour la santé. La même publication indique que 15 % des généralistes n'acceptent plus de nouveaux patients.",
+      "correct": 0,
+      "explanation": "Les cabinets qui s'installent dans ces quartiers peuvent aussi obtenir un subside plus élevé (mesures Impulseo). Il n'existe pas encore de programmation formelle des soins de première ligne à la Cocom.",
       "sourceSlug": "/fr/domaines/social",
       "sourceTitle": "Social : dispositif d'accueil réduit, Samusocial saturé, CPAS sous pression",
       "provenance": {
-        "sourceLastModified": "2026-11-29",
-        "sourceContentHash": "sha256:3978fc6c755fa81233a999b78a81663a",
-        "generatedAt": "2026-11-29T14:31:01.980Z",
+        "sourceLastModified": "2026-11-30",
+        "sourceContentHash": "sha256:cb2dd725200084fc2dfc7ad03ff1621c",
+        "generatedAt": "2026-12-02T11:30:37.027Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -537,21 +537,21 @@
       "id": "domain-social-1",
       "source": "domain",
       "domain": "Social",
-      "question": "Le 26 novembre 2026, combien de places d'accueil supplémentaires pour les personnes sans abri les membres du Collège réuni de la Cocom chargés de l'Action sociale ont-ils annoncées pour l'hiver 2026-2027 ?",
+      "question": "Quelle institution est compétente pour l'hébergement d'urgence des personnes sans abri à Bruxelles ?",
       "options": [
-        "200 places, dont 130 au WTC IV",
-        "110 places, dont 70 au WTC IV",
-        "1 000 places, dont 240 au WTC IV",
-        "285 places, dont 193 au WTC IV"
+        "La Commission communautaire commune (Cocom)",
+        "La Commission communautaire française (Cocof)",
+        "Le SPF Intégration sociale",
+        "La Région de Bruxelles-Capitale seule"
       ],
       "correct": 0,
-      "explanation": "Les 130 places du WTC IV, pour hommes seuls, sont ouvertes du 1er décembre 2026 au 31 mars 2027 ; 70 autres viennent de dispositifs existants.",
+      "explanation": "La Cocom finance notamment le Samusocial. Fin novembre 2026, selon La DH, l'opérateur a dû refuser 112 hommes seuls sur 164 demandes en un week-end.",
       "sourceSlug": "/fr/domaines/social",
       "sourceTitle": "Social : dispositif d'accueil réduit, Samusocial saturé, CPAS sous pression",
       "provenance": {
-        "sourceLastModified": "2026-11-29",
-        "sourceContentHash": "sha256:3978fc6c755fa81233a999b78a81663a",
-        "generatedAt": "2026-11-29T14:31:01.980Z",
+        "sourceLastModified": "2026-11-30",
+        "sourceContentHash": "sha256:cb2dd725200084fc2dfc7ad03ff1621c",
+        "generatedAt": "2026-12-02T11:30:37.027Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -560,21 +560,21 @@
       "id": "domain-urban-planning-0",
       "source": "domain",
       "domain": "Urbanisme",
-      "question": "Selon BRUZZ du 26 novembre 2026, à quelle longueur les plans de Beliris ramènent-ils la piste d'athlétisme du parc du Cinquantenaire, longue de 356 mètres ?",
+      "question": "Selon les amendements de la majorité publiés le 30 novembre 2026, pendant combien de temps la déclaration libératoire unique urbanistique (DLUU) permettrait-elle de régulariser des travaux réalisés sans permis ?",
       "options": [
-        "330 mètres",
-        "400 mètres",
-        "300 mètres",
-        "250 mètres"
+        "Trois ans à compter d'une date fixée par le gouvernement",
+        "Un an à compter de la publication de l'ordonnance",
+        "Cinq ans à compter du 1er janvier 2027",
+        "Sans limite de durée, pour tous les travaux antérieurs à 2026"
       ],
       "correct": 0,
-      "explanation": "Le raccourcissement doit permettre de prolonger l'allée d'arbres de l'axe Horta ; deux groupes de course à pied ont lancé des pétitions.",
+      "explanation": "Le dispositif est temporaire et exclut notamment les travaux soumis à une évaluation des incidences et les biens classés. Le dossier doit contenir l'avis préalable du SIAMU, sauf dispense.",
       "sourceSlug": "/fr/domaines/urban-planning",
       "sourceTitle": "Urbanisme : accélération des permis et amnistie urbanistique",
       "provenance": {
-        "sourceLastModified": "2026-11-27",
-        "sourceContentHash": "sha256:e77bb0683e9b966cb2fbfb5b9e836afe",
-        "generatedAt": "2026-11-27T13:30:02.332Z",
+        "sourceLastModified": "2026-12-02",
+        "sourceContentHash": "sha256:fdac9bfe2f6602884e5a1f13c5efdfd2",
+        "generatedAt": "2026-12-02T11:30:37.027Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -583,21 +583,21 @@
       "id": "domain-urban-planning-1",
       "source": "domain",
       "domain": "Urbanisme",
-      "question": "Que fait l'avenant 16 à l'accord de coopération Beliris, conclu le 23 novembre 2026 ?",
+      "question": "Comment le Conseil d'État a-t-il traité, le 25 novembre 2026, les deux demandes d'avis en urgence du Parlement bruxellois sur les amendements relatifs à l'amnistie urbanistique (DLUU) ?",
       "options": [
-        "Il affecte les dotations fédérales 2025 et 2026, soit 286 millions",
-        "Il transfère Beliris à la Région avec un budget de 157 millions",
-        "Il supprime la dotation fédérale de 2026, soit 143 millions",
-        "Il crée un fonds régional pour le canal doté de 55 millions"
+        "Il les a jugées irrecevables, le délai de cinq jours étant réservé à des cas exceptionnels",
+        "Il a rendu un avis favorable sur les deux séries d'amendements",
+        "Il a renvoyé les deux demandes à la Cour constitutionnelle",
+        "Il a rendu un avis défavorable sur la seule série de l'opposition"
       ],
       "correct": 0,
-      "explanation": "Sur ces 286 millions d'euros, 157 millions vont aux tunnels, ponts et viaducs ; le reste poursuit des projets comme Reyers, Josaphat et Biestebroeck.",
+      "explanation": "La volonté d'adopter vite un texte ne suffit pas à justifier l'urgence. La lettre de demande invoquait pourtant des recettes déjà inscrites dans les tableaux budgétaires.",
       "sourceSlug": "/fr/domaines/urban-planning",
       "sourceTitle": "Urbanisme : accélération des permis et amnistie urbanistique",
       "provenance": {
-        "sourceLastModified": "2026-11-27",
-        "sourceContentHash": "sha256:e77bb0683e9b966cb2fbfb5b9e836afe",
-        "generatedAt": "2026-11-27T13:30:02.332Z",
+        "sourceLastModified": "2026-12-02",
+        "sourceContentHash": "sha256:fdac9bfe2f6602884e5a1f13c5efdfd2",
+        "generatedAt": "2026-12-02T11:30:37.027Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -813,21 +813,21 @@
       "id": "dossier-cpas-bruxellois-0",
       "source": "dossier",
       "domain": "Social",
-      "question": "Selon la RTBF du 24 novembre 2026, à quoi correspond le déficit de 3,7 millions d'euros du projet de budget 2027 de la commune de Schaerbeek ?",
+      "question": "Quel niveau de pouvoir approuve les budgets des communes bruxelloises, dont celles qui contestent en décembre 2026 le coût de la réforme du chômage pour leur CPAS ?",
       "options": [
-        "Au revenu d'intégration versé aux exclus du chômage",
-        "Au coût de la fermeture du boulevard Lambermont",
-        "À la baisse des recettes du précompte immobilier",
-        "À l'indexation des salaires du personnel communal"
+        "La Région, qui exerce la tutelle sur les communes",
+        "L'État fédéral, qui a décidé la réforme du chômage",
+        "La Cocom, qui finance les CPAS bruxellois",
+        "La fédération des CPAS bruxellois"
       ],
       "correct": 0,
-      "explanation": "La commune refuse de compenser par des économies ou des taxes la charge que la limitation fédérale des allocations de chômage reporte sur son CPAS.",
+      "explanation": "Une commune doit présenter un budget en équilibre et le soumettre à la tutelle régionale. La compensation du coût de la réforme, elle, relève du niveau fédéral.",
       "sourceSlug": "/fr/dossiers/cpas-bruxellois",
       "sourceTitle": "CPAS bruxellois",
       "provenance": {
-        "sourceLastModified": "2026-11-28",
-        "sourceContentHash": "sha256:34fec6a878b60e2f17368e89c6fefecb",
-        "generatedAt": "2026-11-29T14:31:01.980Z",
+        "sourceLastModified": "2026-12-02",
+        "sourceContentHash": "sha256:0f0add3d28be81e03fc2899e3d3547ca",
+        "generatedAt": "2026-12-02T11:30:37.027Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1158,21 +1158,21 @@
       "id": "dossier-mobilite-partagee-0",
       "source": "dossier",
       "domain": "Mobilité",
-      "question": "Que prévoit, pour les trottinettes partagées, l'ordonnance sur la mobilité partagée adoptée par le Parlement bruxellois le 20 novembre 2026 ?",
+      "question": "Selon l'ordonnance bruxelloise sur le cyclopartage adoptée le 20 novembre 2026, combien de vélos peut compter chaque autorisation du régime définitif ?",
       "options": [
-        "Elles disparaissent à partir du 1er janvier 2027",
-        "Elles sont limitées à 2 500 par opérateur dès 2027",
-        "Elles restent autorisées jusqu'au 1er mai 2028",
-        "Elles sont confiées à un opérateur public en 2028"
+        "Entre 4 000 et 8 000 vélos",
+        "Entre 250 et 2 000 vélos",
+        "Au plus 2 500 vélos",
+        "Entre 8 000 et 24 000 vélos"
       ],
       "correct": 0,
-      "explanation": "Les scooters partagés sont maintenus ; les trottinettes privées, qui relèvent du fédéral, restent autorisées.",
+      "explanation": "Le gouvernement attribue deux ou trois autorisations, valables cinq ans. Les 2 500 vélos par opérateur sont le plafond du régime transitoire, jusqu'au 1er mai 2028.",
       "sourceSlug": "/fr/dossiers/mobilite-partagee",
       "sourceTitle": "Mobilité partagée",
       "provenance": {
-        "sourceLastModified": "2026-11-21",
-        "sourceContentHash": "sha256:030c1774ee51dcaac8a2c2581ad784b5",
-        "generatedAt": "2026-11-27T13:30:02.332Z",
+        "sourceLastModified": "2026-12-01",
+        "sourceContentHash": "sha256:7977d459a0f404ebcbb588225435d4d1",
+        "generatedAt": "2026-12-02T11:30:37.027Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1181,21 +1181,21 @@
       "id": "dossier-mobilite-partagee-1",
       "source": "dossier",
       "domain": "Mobilité",
-      "question": "Dans le régime transitoire de l'ordonnance bruxelloise sur la mobilité partagée, valable jusqu'au 1er mai 2028, combien de vélos partagés un opérateur peut-il proposer au plus ?",
+      "question": "Que prévoit l'ordonnance bruxelloise sur la mobilité partagée, adoptée le 20 novembre 2026, pour les trottinettes partagées ?",
       "options": [
-        "2 500 vélos",
-        "4 000 vélos",
-        "8 000 vélos",
-        "24 000 vélos"
+        "Elles disparaissent à partir du 1er janvier 2027",
+        "Elles sont limitées à 2 500 par opérateur jusqu'en 2028",
+        "Elles passent sous une autorisation unique de cinq ans",
+        "Elles restent autorisées hors du Pentagone"
       ],
       "correct": 0,
-      "explanation": "Selon BRUZZ, le régime définitif prévoit ensuite deux ou trois licences de 4 000 à 8 000 vélos chacune.",
+      "explanation": "Les scooters partagés, eux, sont maintenus, avec une ou deux autorisations. Les trottinettes privées, qui relèvent du fédéral, restent autorisées.",
       "sourceSlug": "/fr/dossiers/mobilite-partagee",
       "sourceTitle": "Mobilité partagée",
       "provenance": {
-        "sourceLastModified": "2026-11-21",
-        "sourceContentHash": "sha256:030c1774ee51dcaac8a2c2581ad784b5",
-        "generatedAt": "2026-11-27T13:30:02.332Z",
+        "sourceLastModified": "2026-12-01",
+        "sourceContentHash": "sha256:7977d459a0f404ebcbb588225435d4d1",
+        "generatedAt": "2026-12-02T11:30:37.027Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1365,21 +1365,21 @@
       "id": "dossier-reforme-administration-0",
       "source": "dossier",
       "domain": "Institutionnel",
-      "question": "Selon le ministre bruxellois de la Fonction publique, le 23 novembre 2026, de combien d'équivalents temps plein le moratoire sur les embauches a-t-il réduit la fonction publique régionale entre janvier et fin octobre 2026 ?",
+      "question": "Selon le projet d'ordonnance adopté en commission le 30 novembre 2026, que devient Bruxelles Fiscalité au 1er janvier 2027 ?",
       "options": [
-        "746, soit 3,5 %",
-        "130, soit 0,6 %",
-        "1 400, soit 7 %",
-        "3 500, soit 15 %"
+        "Le Département des Services fiscaux d'atlas.brussels",
+        "Une agence autonome de perception des taxes régionales",
+        "Une direction du Service public fédéral Finances",
+        "Une cellule du Bureau bruxellois de la planification"
       ],
       "correct": 0,
-      "explanation": "Selon le ministre, cette diminution représente une économie annuelle de 60 millions d'euros ; elle vient du non-remplacement des départs.",
+      "explanation": "L'intégration à atlas.brussels ne transfère aucune nouvelle compétence et ne change pas ses missions. Seul son nom change dans les textes fiscaux.",
       "sourceSlug": "/fr/dossiers/reforme-administration",
       "sourceTitle": "Réforme administration",
       "provenance": {
-        "sourceLastModified": "2026-11-24",
-        "sourceContentHash": "sha256:9825e118b51ef141a7694eb9a875278e",
-        "generatedAt": "2026-11-27T13:30:02.332Z",
+        "sourceLastModified": "2026-12-02",
+        "sourceContentHash": "sha256:1ebc36d3317023ab5e9765df35680546",
+        "generatedAt": "2026-12-02T11:30:37.027Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1503,21 +1503,21 @@
       "id": "dossier-taxis-bruxellois-0",
       "source": "dossier",
       "domain": "Mobilité",
-      "question": "En décembre 2024, la Cour constitutionnelle a annulé une disposition de l'ordonnance bruxelloise du 9 juin 2022 sur les taxis, faute d'accord de coopération entre les Régions. Jusqu'à quelle date au plus tard a-t-elle maintenu les effets de cette disposition ?",
+      "question": "Quels taxis l'ordonnance bruxelloise adoptée le 20 novembre 2026 exempte-t-elle de l'obligation d'être zéro émission au 1er janvier 2027 ?",
       "options": [
-        "Le 30 juin 2027",
-        "Le 31 décembre 2025",
-        "Le 1er janvier 2027",
-        "Le 30 juin 2026"
+        "Ceux qui sont adaptés au transport des personnes à mobilité réduite",
+        "Ceux qui ont moins de sept ans d'ancienneté",
+        "Ceux qui desservent l'aéroport de Bruxelles-National",
+        "Ceux qui sont exploités par un indépendant sans salarié"
       ],
       "correct": 0,
-      "explanation": "L'arrêt n° 154/2024 du 19 décembre 2024 maintient les effets jusqu'à l'entrée en vigueur de l'accord de coopération, imposé par la loi spéciale depuis 1993, et au plus tard jusqu'au 30 juin 2027. Le 9 juin 2026, les négociations entre Régions n'avaient pas commencé.",
+      "explanation": "L'échéance zéro émission est maintenue pour les autres véhicules. Le texte porte aussi l'ancienneté maximale de sept à neuf ans.",
       "sourceSlug": "/fr/dossiers/taxis-bruxellois",
       "sourceTitle": "Taxis bruxellois",
       "provenance": {
-        "sourceLastModified": "2026-09-22",
-        "sourceContentHash": "sha256:2c90a31e99dde47bdd5efe9936896964",
-        "generatedAt": "2026-09-22T21:25:09.773Z",
+        "sourceLastModified": "2026-12-01",
+        "sourceContentHash": "sha256:c5867a719c83fc174e3452103b300454",
+        "generatedAt": "2026-12-02T11:30:37.027Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1615,5 +1615,5 @@
       }
     }
   ],
-  "reviewedCount": 70
+  "reviewedCount": 47
 }

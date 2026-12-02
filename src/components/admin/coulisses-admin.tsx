@@ -28,6 +28,9 @@ interface Etat {
   bloque: boolean;
   essaiLe: number | null;
   essaiAJour: boolean;
+  programmeLe: number | null;
+  programmeAJour: boolean;
+  heureEnvoi: number;
   incomplet: string | null;
   rapport: unknown;
   journal: Record<string, number>;
@@ -195,6 +198,20 @@ export function CoulissesAdmin() {
     await charger(etat.mois);
   }
 
+  async function programmer(oui: boolean) {
+    if (!etat?.numero) return;
+    const { ok, data } = await appel('/api/admin/coulisses/programmer', 'POST', { numero: etat.numero, confirmation, programmer: oui });
+    setMessage(
+      ok
+        ? oui
+          ? `Programmé : le serveur enverra le ${jourEnClair(etat.jour)} à ${etat.heureEnvoi} h, et un compte rendu arrivera par mail. Toute modification annule la programmation.`
+          : 'Programmation annulée.'
+        : `Programmation refusée : ${String(data.error ?? 'réponse inattendue')}`,
+    );
+    setConfirmation('');
+    await charger(etat.mois);
+  }
+
   async function debloquer() {
     if (!etat?.numero) return;
     const { ok, data } = await appel('/api/admin/coulisses/debloquer', 'POST', { numero: etat.numero });
@@ -337,6 +354,39 @@ export function CoulissesAdmin() {
             Envoyer à tous les abonnés
           </button>
           {etat && !etat.jourDEnvoi && <span className="text-xs text-neutral-600">Pas aujourd&apos;hui.</span>}
+        </div>
+        <div className="mt-4 border-t border-neutral-200 pt-3">
+          <h3 className="text-xs font-semibold text-neutral-900">Ou programmer l&apos;envoi</h3>
+          <p className="mt-1 text-xs text-neutral-600">
+            Le serveur envoie lui-même le {etat ? jourEnClair(etat.jour) : 'premier jeudi du mois'} à {etat?.heureEnvoi} h, puis envoie
+            un compte rendu à l&apos;adresse des alertes. Après l&apos;essai, retaper le mois ci-dessus et programmer. Modifier un texte (ou la clôture du sondage)
+            annule la programmation : rien ne part, une alerte arrive.
+          </p>
+          <div className="mt-2 flex flex-wrap items-center gap-3">
+            {etat?.programmeAJour ? (
+              <>
+                <span className="text-xs text-neutral-800">
+                  <strong>Programmé</strong>
+                  {etat.programmeLe ? ` le ${new Date(etat.programmeLe).toLocaleString('fr-BE')}` : ''} : envoi le {jourEnClair(etat.jour)} à {etat?.heureEnvoi} h.
+                </span>
+                <button type="button" onClick={() => void programmer(false)} disabled={occupe || fige}
+                  className="rounded border border-neutral-500 px-3 py-1 text-xs">
+                  Annuler la programmation
+                </button>
+              </>
+            ) : (
+              <>
+                <button type="button" onClick={() => void programmer(true)}
+                  disabled={occupe || modifie || !etat?.essaiAJour || fige || confirmation.trim() !== etat.mois}
+                  className="rounded border border-brand-900 px-4 py-2 text-sm font-medium text-brand-900 disabled:opacity-50">
+                  Programmer l&apos;envoi
+                </button>
+                {etat?.programmeLe && (
+                  <span className="text-xs text-status-delayed">Ancienne programmation annulée : le contenu a changé depuis.</span>
+                )}
+              </>
+            )}
+          </div>
         </div>
       </div>
 

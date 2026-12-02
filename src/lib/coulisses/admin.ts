@@ -13,6 +13,7 @@ import { BLOCAGE_MINUTES } from './journal';
 import { routing } from '@/i18n/routing';
 import { estJourDEnvoi, moisValide, premierJeudi, prochainRendezVous } from './calendrier';
 import { jourABruxelles } from '@/lib/jours-ecoules';
+import { HEURE_ENVOI } from './programme';
 
 /**
  * Chemins du sondage dans toutes les langues (« /sondage », « /enquete » en nl),
@@ -96,6 +97,10 @@ export function etatAdmin(db: DatabaseSync, moisDemande: unknown, maintenant = D
     bloque: Boolean(n && n.etat === 'envoi' && n.verrouLe && maintenant - n.verrouLe > BLOCAGE_MINUTES * 60_000),
     essaiLe: n?.essaiLe ?? null,
     essaiAJour: Boolean(c && n?.essaiEmpreinte && n.essaiEmpreinte === c.empreinte),
+    // Envoi programmé (programme.ts) : valable seulement pour le contenu actuel.
+    programmeLe: n?.programmeLe ?? null,
+    heureEnvoi: HEURE_ENVOI,
+    programmeAJour: Boolean(c && n?.programmeEmpreinte && n.programmeEmpreinte === c.empreinte),
     incomplet: c ? contenuIncomplet(c) : bienvenue && J.textesComplets(bienvenue.textes) ? null : 'Bienvenue incomplète.',
     rapport: n?.rapport ?? null,
     journal: numero !== null ? J.compterJournal(db, numero) : {},
@@ -116,6 +121,7 @@ export function manques(e: ReturnType<typeof etatAdmin>): string[] {
   if (e.repereManquant.length) m.push(`Repère [sondage] absent de la bienvenue (${e.repereManquant.join(', ')}).`);
   if (e.sondageEnDur.length) m.push(`Lien vers le sondage écrit dans le texte de la bienvenue (${e.sondageEnDur.join(', ')}) : le mettre dans le bloc sondage.`);
   if (!e.essaiAJour) m.push('Pas d’essai sur le contenu actuel.');
+  if (e.programmeLe && !e.programmeAJour) m.push('Programmation annulée : le contenu a changé depuis. Refaire l’essai, puis programmer.');
   return m;
 }
 

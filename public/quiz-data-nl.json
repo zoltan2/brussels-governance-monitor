@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:32:24.510Z",
+  "generatedAt": "2026-12-02T11:33:46.278Z",
   "locale": "nl",
   "poolSize": 70,
   "questionsPerSession": 10,
@@ -8,21 +8,21 @@
       "id": "domain-budget-0",
       "source": "domain",
       "domain": "Budget",
-      "question": "Welk vorderingensaldo legt het traject vast voor 2027, volgens de algemene toelichting bij de begroting 2027 van de Gemeenschappelijke Gemeenschapscommissie (GGC), ingediend op 30 oktober 2026?",
+      "question": "Wat voorziet het Brusselse ontwerp van ordonnantie van 20 november 2026 (document A-358/1) bij een ambtshalve aanslag van een gewestbelasting?",
       "options": [
-        "Een tekort van 23 miljoen euro",
-        "Een tekort van 35 miljoen euro",
-        "Een tekort van 11 miljoen euro",
-        "Een tekort van 89 miljoen euro"
+        "Een verhoging van de belasting met 15 %",
+        "Een forfaitaire boete van 50 tot 1 250 euro",
+        "Een automatische verdrievoudiging van de ontweken belasting",
+        "Een verhoging van de belasting met 30 %"
       ],
       "correct": 0,
-      "explanation": "Het traject van de GGC voorziet −35 miljoen in 2026, −23 miljoen in 2027, −11 miljoen in 2028 en daarna een evenwicht van 2029 tot 2032.",
+      "explanation": "De tekst vervangt een forfaitaire boete van 50 tot 1 250 euro, die los stond van het ontweken bedrag, door een verhoging met 15 %. De Raad van State twijfelde aan de evenredigheid van een automatische sanctie.",
       "sourceSlug": "/nl/domeinen/budget",
       "sourceTitle": "Gewestelijk budget: koers op evenwicht in 2029",
       "provenance": {
-        "sourceLastModified": "2026-11-25",
-        "sourceContentHash": "sha256:17735570a267a6419689e9dc3248d2f0",
-        "generatedAt": "2026-11-27T13:33:57.921Z",
+        "sourceLastModified": "2026-12-02",
+        "sourceContentHash": "sha256:7682569995cba18fcd7d00e57cad8078",
+        "generatedAt": "2026-12-02T11:33:46.278Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -31,21 +31,21 @@
       "id": "domain-budget-1",
       "source": "domain",
       "domain": "Budget",
-      "question": "Waarvoor dient de nieuwe provisie van 25,9 miljoen euro in de ontwerpbegroting 2027 van de Gemeenschappelijke Gemeenschapscommissie (GGC)?",
+      "question": "Welk vorderingensaldo geeft de aanpassing van de begroting 2026 van de Gemeenschappelijke Gemeenschapscommissie (GGC), voorgesteld op 30 oktober 2026?",
       "options": [
-        "Om een deel van de uitgaven van de Brussels Deal over te nemen",
-        "Om de indexering van de kinderbijslag te financieren",
-        "Om de aanwervingsstop bij de administraties te compenseren",
-        "Om een lening van Iriscare vervroegd terug te betalen"
+        "Een tekort van 35 miljoen euro",
+        "Een tekort van 102,8 miljoen euro",
+        "Een overschot van 67,9 miljoen euro",
+        "Een tekort van 99,7 miljoen euro"
       ],
       "correct": 0,
-      "explanation": "De GGC neemt vanaf 2027 een deel van de uitgaven van de Brussels Deal over; de rest blijft ten laste van het gewest.",
+      "explanation": "Het begrotingssaldo vertoont een tekort van 102,8 miljoen euro, maar na de vermoedelijke onderbenutting van de kredieten en de ESR-correcties blijft het vorderingensaldo op 35 miljoen, het plafond van het traject voor 2026.",
       "sourceSlug": "/nl/domeinen/budget",
       "sourceTitle": "Gewestelijk budget: koers op evenwicht in 2029",
       "provenance": {
-        "sourceLastModified": "2026-11-25",
-        "sourceContentHash": "sha256:17735570a267a6419689e9dc3248d2f0",
-        "generatedAt": "2026-11-27T13:33:57.921Z",
+        "sourceLastModified": "2026-12-02",
+        "sourceContentHash": "sha256:7682569995cba18fcd7d00e57cad8078",
+        "generatedAt": "2026-12-02T11:33:46.278Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -54,21 +54,21 @@
       "id": "domain-cleanliness-0",
       "source": "domain",
       "domain": "Netheid",
-      "question": "Welk deel van de inhoud van de Brusselse blauwe zakken (PMD) voldoet niet aan de sorteerregels, volgens de cijfers van Fost Plus die in november 2026 werden gepubliceerd?",
+      "question": "Welk deel van het Brusselse huishoudelijk en vergelijkbaar afval werd in 2024 gerecycleerd of voorbereid voor hergebruik, volgens het verslag van het Rekenhof van 1 december 2026?",
       "options": [
-        "17 %, tegenover gemiddeld 13,5 % in België",
-        "9 %, tegenover gemiddeld 13,5 % in België",
-        "25 %, tegenover gemiddeld 20 % in België",
-        "13,5 %, net als het gemiddelde in België"
+        "34,13 %",
+        "55 %",
+        "60 %",
+        "47,8 %"
       ],
       "correct": 0,
-      "explanation": "In 2025 belandde bijna 4.000 ton afval ten onrechte in de Brusselse blauwe zakken, wat bijna 4 miljoen euro per jaar kost.",
+      "explanation": "Het Gewest blijft ver onder de Europese doelstellingen van 55 % voor 2025 en 60 % voor 2030. Het Rekenhof doet veertien aanbevelingen over de rolverdeling, de strategie en de controles.",
       "sourceSlug": "/nl/domeinen/cleanliness",
       "sourceTitle": "Netheid: regionale brigades en onmiddellijke boete-inning",
       "provenance": {
-        "sourceLastModified": "2026-11-23",
-        "sourceContentHash": "sha256:2067eb3a9e9862f8fd94d92a3ab75de2",
-        "generatedAt": "2026-11-27T13:33:57.921Z",
+        "sourceLastModified": "2026-12-02",
+        "sourceContentHash": "sha256:472b2a9bfa9b3ff91470554441a936ce",
+        "generatedAt": "2026-12-02T11:33:46.278Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -77,21 +77,21 @@
       "id": "domain-cleanliness-1",
       "source": "domain",
       "domain": "Netheid",
-      "question": "Welke organisatie voert samen met Net Brussel van 9 november tot 28 december 2026 een campagne tegen sorteerfouten in de blauwe zakken (PMD)?",
+      "question": "Wat verwijt het Rekenhof in zijn verslag van december 2026 over het Brusselse huishoudelijk afval aan de gratis ophaling van huishoudelijk afval?",
       "options": [
-        "Fost Plus, bevoegd voor de selectieve ophaling van verpakkingen",
-        "Leefmilieu Brussel, de gewestelijke milieuadministratie",
-        "Recupel, bevoegd voor afgedankte elektrische toestellen",
-        "Bebat, bevoegd voor de inzameling van gebruikte batterijen"
+        "Ze wijkt af van het beginsel 'de vervuiler betaalt' en ontneemt het Gewest een hefboom om sorteren aan te moedigen",
+        "Ze kost het Gewest meer dan de ophaling van het afval van bedrijven",
+        "Ze is in strijd met een Europese richtlijn die een belasting op elke zak oplegt",
+        "Ze verplicht de gemeenten om de gewestelijke containerparken alleen te financieren"
       ],
       "correct": 0,
-      "explanation": "Fost Plus coördineert en financiert de selectieve ophaling en de recyclage van huishoudelijke verpakkingen in België.",
+      "explanation": "Zonder tarief dat afhangt van de hoeveelheid afval kan het Gewest sorteren niet financieel aanmoedigen. Het Rekenhof wijst ook op een gebrek aan infrastructuur en op versnipperde controles tussen drie actoren.",
       "sourceSlug": "/nl/domeinen/cleanliness",
       "sourceTitle": "Netheid: regionale brigades en onmiddellijke boete-inning",
       "provenance": {
-        "sourceLastModified": "2026-11-23",
-        "sourceContentHash": "sha256:2067eb3a9e9862f8fd94d92a3ab75de2",
-        "generatedAt": "2026-11-27T13:33:57.921Z",
+        "sourceLastModified": "2026-12-02",
+        "sourceContentHash": "sha256:472b2a9bfa9b3ff91470554441a936ce",
+        "generatedAt": "2026-12-02T11:33:46.278Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -100,21 +100,21 @@
       "id": "domain-climate-0",
       "source": "domain",
       "domain": "Klimaat",
-      "question": "Hoeveel boorputten moet het warmte- en koudenet Be.Share tellen, waarvoor de boorwerken op 27 november 2026 in het Maximiliaanpark in Brussel zijn begonnen?",
+      "question": "Wie kan volgens de Brusselse ordonnantie over de slimme meters, aangenomen op 20 november 2026, de uitschakeling van de communicatiefunctie van zijn meter niet vragen?",
       "options": [
-        "330 boorputten, ongeveer 50 meter diep",
-        "104 boorputten, ongeveer 200 meter diep",
-        "740 boorputten, ongeveer 20 meter diep",
-        "12 boorputten, ongeveer 1.500 meter diep"
+        "Een gebruiker die zelf ook elektriciteit produceert (prosument)",
+        "Een gebruiker die zijn woning aan een derde verhuurt",
+        "Een gebruiker die minder dan 1 000 kWh per jaar verbruikt",
+        "Een gebruiker die een contract met vaste prijs heeft gekozen"
       ],
-      "correct": 1,
-      "explanation": "Het project Be.Share voorziet 104 boorputten van ongeveer 200 meter diep om gebouwen in de Noordwijk te verwarmen en te koelen, volgens Leefmilieu Brussel. De fiche Klimaat beschrijft welke gebouwen worden aangesloten.",
+      "correct": 0,
+      "explanation": "Prosumenten en gebruikers met een laadpunt zijn uitgesloten. De anderen kunnen de uitschakeling krijgen, met een manuele meteropname als gevolg. De ordonnantie treedt in werking op 1 juni 2027.",
       "sourceSlug": "/nl/domeinen/climate",
       "sourceTitle": "Klimaat: LEZ behouden, Renolution vervangen, doelstellingen onopgelost",
       "provenance": {
-        "sourceLastModified": "2026-11-28",
-        "sourceContentHash": "sha256:11da8d0a88be12d918f1f34a8a3ee030",
-        "generatedAt": "2026-11-29T14:32:24.510Z",
+        "sourceLastModified": "2026-12-01",
+        "sourceContentHash": "sha256:d706e42bf93c6972eaf1eca535c52474",
+        "generatedAt": "2026-12-02T11:33:46.278Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -123,21 +123,21 @@
       "id": "domain-climate-1",
       "source": "domain",
       "domain": "Klimaat",
-      "question": "Op welk bedrag brengt de ontwerpbegroting 2027 het budget voor groene ruimten van Leefmilieu Brussel, volgens een Belga-bericht van 25 november 2026?",
+      "question": "Welke regel past Leefmilieu Brussel sinds 1 januari 2025 toe op houtverwarming?",
       "options": [
-        "24,3 miljoen euro",
-        "15 miljoen euro",
-        "9,9 miljoen euro",
-        "13,8 miljoen euro"
+        "Het gebruik is verboden tijdens een vervuilingspiek, behalve als het de enige verwarming van de woning is",
+        "Elke nieuwe houtkachel is verboden in de woningen van het Gewest",
+        "Het gebruik is elke winter verboden van 1 december tot 28 februari",
+        "Ze is alleen toegestaan in huizen met een fijnstofsensor"
       ],
       "correct": 0,
-      "explanation": "Het budget voor groene ruimten bedraagt gewoonlijk ongeveer 15 miljoen euro; de regering kende Leefmilieu Brussel 9,9 miljoen euro extra toe, onder meer voor twee parkprojecten.",
+      "explanation": "Het verbod geldt tijdens vervuilingspieken. Eind november 2026 schreven twee collectieven de gemeenteraden van de negentien gemeenten aan om een betere toepassing van die regelgeving te vragen.",
       "sourceSlug": "/nl/domeinen/climate",
       "sourceTitle": "Klimaat: LEZ behouden, Renolution vervangen, doelstellingen onopgelost",
       "provenance": {
-        "sourceLastModified": "2026-11-28",
-        "sourceContentHash": "sha256:11da8d0a88be12d918f1f34a8a3ee030",
-        "generatedAt": "2026-11-29T14:32:24.510Z",
+        "sourceLastModified": "2026-12-01",
+        "sourceContentHash": "sha256:d706e42bf93c6972eaf1eca535c52474",
+        "generatedAt": "2026-12-02T11:33:46.278Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -192,21 +192,21 @@
       "id": "domain-economy-0",
       "source": "domain",
       "domain": "Economie",
-      "question": "Hoeveel ontslagen heeft D'Ieteren op 23 november 2026 bevestigd, na afloop van de raadpleging van de wet-Renault?",
+      "question": "Onder welk voorbehoud blijft de deelname van 150 miljoen euro in het congrescentrum CONFEX volgens de algemene toelichting bij de Brusselse begroting 2027 (oktober 2026) buiten de consolidatieperimeter?",
       "options": [
-        "344 ontslagen, in plaats van 312",
-        "132 ontslagen, in plaats van 219",
-        "312 ontslagen, in plaats van 344",
-        "93 ontslagen, in plaats van 132"
+        "De classificatie door het Instituut voor de Nationale Rekeningen (INR)",
+        "Een eensluidend advies van het Rekenhof over het ondernemingsplan",
+        "Het voorafgaand akkoord van de Stad Brussel over de gronden",
+        "De goedkeuring van een bijzondere ordonnantie door het Brussels Parlement"
       ],
-      "correct": 2,
-      "explanation": "Het aantal geschrapte banen daalde van 344 naar 312: 93 arbeiders en 219 bedienden. Een sociaal akkoord van 26 november 2026 voorziet 132 mogelijkheden tot interne herplaatsing, volgens BX1.",
+      "correct": 0,
+      "explanation": "Het Gewest wil die 150 miljoen boeken als een financiële investering, zonder impact op het tekort. Het INR beslist; van de totale kostprijs van 400 miljoen moet de rest komen uit leningen of private investeerders.",
       "sourceSlug": "/nl/domeinen/economy",
       "sourceTitle": "Economie: Stedelijke Vrijhandelszone (Haven + Audi Forest), hoofdstad van AI",
       "provenance": {
-        "sourceLastModified": "2026-11-29",
-        "sourceContentHash": "sha256:c1015a9c7bb039eefc7b8a1b1f152316",
-        "generatedAt": "2026-11-29T14:32:24.510Z",
+        "sourceLastModified": "2026-12-02",
+        "sourceContentHash": "sha256:4dc766881ac4923f263f42bf44b3f652",
+        "generatedAt": "2026-12-02T11:33:46.278Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -215,21 +215,21 @@
       "id": "domain-economy-1",
       "source": "domain",
       "domain": "Economie",
-      "question": "Hoeveel buitenlandse kantoren van hub.brussels moeten vanaf 2026 sluiten, volgens het verslag van de commissie Financiën van het Brussels Parlement van 9 november 2026?",
+      "question": "Met welke activiteit stopt EnergyVision, in Brussel bekend als Brusol, volgens een Belga-bericht van 2 december 2026 eind 2026 in het Gewest?",
       "options": [
-        "Twaalf kantoren",
-        "Vier kantoren",
-        "Twintig kantoren",
-        "Dertig kantoren"
+        "Nieuwe installaties van zonnepanelen en laadpalen",
+        "De levering van elektriciteit aan al zijn Brusselse klanten",
+        "Het onderhoud van de reeds geplaatste zonnepanelen",
+        "Het beheer van de openbare laadpalen van de gemeenten"
       ],
       "correct": 0,
-      "explanation": "De kantoren van Rijsel en Den Haag verhuizen naar Brussel en dat van Singapore naar Kuala Lumpur; het begrotingsakkoord voorziet voor hub.brussels 3 miljoen euro besparingen in 2026.",
+      "explanation": "Bestaande klanten blijven beleverd en bestaande installaties blijven in gebruik. De algemeen directeur wijst op een te complexe en verlieslatende markt, beweringen die andere bronnen niet bevestigden.",
       "sourceSlug": "/nl/domeinen/economy",
       "sourceTitle": "Economie: Stedelijke Vrijhandelszone (Haven + Audi Forest), hoofdstad van AI",
       "provenance": {
-        "sourceLastModified": "2026-11-29",
-        "sourceContentHash": "sha256:c1015a9c7bb039eefc7b8a1b1f152316",
-        "generatedAt": "2026-11-29T14:32:24.510Z",
+        "sourceLastModified": "2026-12-02",
+        "sourceContentHash": "sha256:4dc766881ac4923f263f42bf44b3f652",
+        "generatedAt": "2026-12-02T11:33:46.278Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -284,21 +284,21 @@
       "id": "domain-employment-0",
       "source": "domain",
       "domain": "Werkgelegenheid",
-      "question": "Hoeveel uitkeringsgerechtigde volledig werklozen die werkzoekend zijn telde het Brussels Hoofdstedelijk Gewest in oktober 2026, volgens de RVA?",
+      "question": "Welk deel van de 33 352 langdurig werklozen van het cohort 2025 werd volgens de impactstudie van Actiris van 30 november 2026 binnen twaalf maanden gebruiker van een OCMW?",
       "options": [
-        "30.307, of 49,9 % minder op een jaar",
-        "67.310, of 44,5 % minder op een jaar",
-        "80.203, of 21,3 % minder op een jaar",
-        "177.820, of 37,3 % minder op een jaar"
+        "30,6 %",
+        "15,3 %",
+        "11,2 %",
+        "47,6 %"
       ],
       "correct": 0,
-      "explanation": "Brussel telde in oktober 2026 30.307 uitkeringsgerechtigde volledig werklozen die werkzoekend zijn, de sterkste daling van de drie gewesten. Ze is het gevolg van de federale beperking van de werkloosheidsuitkeringen tot hoogstens twee jaar.",
+      "explanation": "Dat is 25,4 procentpunten meer dan in de referentiecohorten en het belangrijkste traject na het einde van de uitkering. Tegelijk vond 15,3 % een baan van minstens een maand.",
       "sourceSlug": "/nl/domeinen/employment",
       "sourceTitle": "Werkgelegenheid: doelstelling 70 %, versterkte activering en tweetaligheid",
       "provenance": {
-        "sourceLastModified": "2026-11-28",
-        "sourceContentHash": "sha256:349e8824cab1ec9218de87c2a84bb761",
-        "generatedAt": "2026-11-29T14:32:24.510Z",
+        "sourceLastModified": "2026-12-01",
+        "sourceContentHash": "sha256:13221f3e65cac02e7b3ff054aefe58b1",
+        "generatedAt": "2026-12-02T11:33:46.278Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -307,21 +307,21 @@
       "id": "domain-employment-1",
       "source": "domain",
       "domain": "Werkgelegenheid",
-      "question": "Met hoeveel zijn de kredieten van de initiële begroting 2027 van Actiris onderschat, volgens het verslag dat het Rekenhof op 17 november 2026 goedkeurde?",
+      "question": "Welk budget in de inschakelingseconomie blijft volgens de Brusselse minister van Werk, geciteerd door Belga op 1 december 2026, in 2027 op 19 miljoen euro, zoals in 2026?",
       "options": [
-        "42,8 miljoen euro",
-        "5,3 miljoen euro",
-        "11,6 miljoen euro",
-        "107,2 miljoen euro"
+        "De begeleiding van werknemers in inschakeling",
+        "Het geheel van de tewerkstellingssteun van de sector",
+        "De dienstencheques die in Brussel worden gebruikt",
+        "De opleiding van werkzoekenden door Bruxelles Formation"
       ],
       "correct": 0,
-      "explanation": "Volgens het Rekenhof komt de onderschatting vooral doordat de indexering en de anciënniteit niet zijn meegerekend in de subsidies voor tewerkstellingssteun.",
+      "explanation": "Dat begeleidingsbudget blijft stabiel, maar de enveloppe wordt gesloten. De besparing van 4,3 miljoen euro slaat op de tewerkstellingssteun, op een jaarbudget van 64 miljoen.",
       "sourceSlug": "/nl/domeinen/employment",
       "sourceTitle": "Werkgelegenheid: doelstelling 70 %, versterkte activering en tweetaligheid",
       "provenance": {
-        "sourceLastModified": "2026-11-28",
-        "sourceContentHash": "sha256:349e8824cab1ec9218de87c2a84bb761",
-        "generatedAt": "2026-11-29T14:32:24.510Z",
+        "sourceLastModified": "2026-12-01",
+        "sourceContentHash": "sha256:13221f3e65cac02e7b3ff054aefe58b1",
+        "generatedAt": "2026-12-02T11:33:46.278Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -330,21 +330,21 @@
       "id": "domain-housing-0",
       "source": "domain",
       "domain": "Huisvesting",
-      "question": "Welk deel van de woning verwerft de koper in het model van onverdeeldheid dat citydev.brussels op 24 november 2026 aankondigde voor 52 woningen in Anderlecht?",
+      "question": "Vanaf welk verschil met de referentiehuurprijs wordt een Brusselse huurprijs vermoed onredelijk te zijn?",
       "options": [
-        "30 %, citydev.brussels behoudt 70 %",
-        "50 %, citydev.brussels behoudt 50 %",
-        "90 %, citydev.brussels behoudt 10 %",
-        "70 %, citydev.brussels behoudt 30 %"
+        "Meer dan 20 % boven de referentiehuurprijs",
+        "Meer dan 10 % boven de referentiehuurprijs",
+        "Meer dan 30 % boven de referentiehuurprijs",
+        "Meer dan 50 % boven de referentiehuurprijs"
       ],
-      "correct": 3,
-      "explanation": "De koper verwerft 70 % van de woning tegen kostprijs en bewoont ze volledig, zonder vergoeding voor het aandeel van citydev.brussels. Na tien jaar kan hij dat aandeel overkopen.",
+      "correct": 0,
+      "explanation": "De verhuurder kan dat vermoeden weerleggen met comfortelementen van de woning. Een privéstudie van november 2026 schat dat 39 % van de Immoweb-advertenties die drempel overschrijdt.",
       "sourceSlug": "/nl/domeinen/housing",
       "sourceTitle": "Huisvesting: 62.234 gezinnen op de wachtlijst, de BGHM wacht op haar 131 miljoen",
       "provenance": {
-        "sourceLastModified": "2026-11-29",
-        "sourceContentHash": "sha256:5172637837664e26789ad3e1bfb24393",
-        "generatedAt": "2026-11-29T14:32:24.510Z",
+        "sourceLastModified": "2026-11-30",
+        "sourceContentHash": "sha256:6299473c01e4c4f5003af4f3a1eb3fff",
+        "generatedAt": "2026-12-02T11:33:46.278Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -353,21 +353,21 @@
       "id": "domain-housing-1",
       "source": "domain",
       "domain": "Huisvesting",
-      "question": "Volgens het antwoord op een schriftelijke vraag, gepubliceerd op 10 november 2026: hoeveel van de 1.115 herinneringen van de Directie Gewestelijke Huisvestingsinspectie (DGHI) aan verhuurders van woningen met een verhuurverbod bleven onbeantwoord?",
+      "question": "Na hoeveel jaar kan de koper in het onverdeeldheidsmodel dat citydev.brussels op 24 november 2026 aankondigde voor 52 woningen in Anderlecht het deel van citydev.brussels terugkopen?",
       "options": [
-        "598",
-        "170",
-        "517",
-        "49"
+        "Na tien jaar",
+        "Na vijf jaar",
+        "Na vijfentwintig jaar",
+        "Na vijftig jaar"
       ],
       "correct": 0,
-      "explanation": "598 herinneringen bleven onbeantwoord; volgens het antwoord « kan niet worden uitgesloten » dat de betrokken woningen toch nog werden verhuurd.",
+      "explanation": "De koper verwerft 70 % van de woning tegen kostprijs en bewoont ze volledig. De onverdeeldheid duurt 50 jaar en kan tot 99 jaar worden verlengd.",
       "sourceSlug": "/nl/domeinen/housing",
       "sourceTitle": "Huisvesting: 62.234 gezinnen op de wachtlijst, de BGHM wacht op haar 131 miljoen",
       "provenance": {
-        "sourceLastModified": "2026-11-29",
-        "sourceContentHash": "sha256:5172637837664e26789ad3e1bfb24393",
-        "generatedAt": "2026-11-29T14:32:24.510Z",
+        "sourceLastModified": "2026-11-30",
+        "sourceContentHash": "sha256:6299473c01e4c4f5003af4f3a1eb3fff",
+        "generatedAt": "2026-12-02T11:33:46.278Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -422,21 +422,21 @@
       "id": "domain-mobility-0",
       "source": "domain",
       "domain": "Mobiliteit",
-      "question": "Tussen welke haltes heeft tram 7 van de MIVB op 27 november 2026 zijn traject over de Lambermontlaan in Schaarbeek hervat?",
+      "question": "Hoe wil het Gewest volgens het kabinet van de Brusselse minister van Mobiliteit, geciteerd door BRUZZ op 1 december 2026, het tekort aan examinatoren voor het rijbewijs oplossen?",
       "options": [
-        "Tussen Heizel en Vanderkindere",
-        "Tussen Docks Bruxsel en Meiser",
-        "Tussen Meiser en Montgomery",
-        "Tussen Docks Bruxsel en Rogier"
+        "Door zelf zijn examinatoren op te leiden in zijn twee examencentra",
+        "Door Brusselse kandidaten het examen in Wallonië te laten afleggen",
+        "Door het praktijkexamen toe te vertrouwen aan erkende rijscholen",
+        "Door zijn examinatoren te laten opleiden door Vlaanderen"
       ],
-      "correct": 1,
-      "explanation": "Tram 7 hervatte op 27 november 2026 om 12 uur zijn traject tussen Docks Bruxsel en Meiser, na geslaagde testritten. Er gold nog een snelheidsbeperking en halte Chazal werd niet bediend richting Heizel.",
+      "correct": 0,
+      "explanation": "De gesprekken met Wallonië en Vlaanderen stuitten op praktische hindernissen. De centra van Schaarbeek en Anderlecht krijgen die bevoegdheid, onder leiding van Brussel Mobiliteit, zodra een besluit is goedgekeurd.",
       "sourceSlug": "/nl/domeinen/mobility",
       "sourceTitle": "Mobiliteit: nieuw gewestelijk plan, Metro 3 bevroren, LEZ behouden",
       "provenance": {
-        "sourceLastModified": "2026-11-28",
-        "sourceContentHash": "sha256:3c31f4b04a1aa6b8030fe3ca69bf6f3f",
-        "generatedAt": "2026-11-29T14:32:24.510Z",
+        "sourceLastModified": "2026-12-02",
+        "sourceContentHash": "sha256:b392bc350b61491ee6ce825113ad51c9",
+        "generatedAt": "2026-12-02T11:33:46.278Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -445,21 +445,21 @@
       "id": "domain-mobility-1",
       "source": "domain",
       "domain": "Mobiliteit",
-      "question": "Welke prijs blijft in 2027 behouden voor het MIVB-jaarabonnement van jongeren en senioren, volgens de Brusselse minister van Mobiliteit in een Belga-bericht van 26 november 2026?",
+      "question": "Waarom kan parking.brussels volgens het agentschap, geciteerd door BRUZZ op 30 november 2026, geen personeel aanwerven om de vijftigtal defecte fietsboxen te herstellen?",
       "options": [
-        "12 euro",
-        "24 euro",
-        "60 euro",
-        "120 euro"
+        "Het aanwervingsmoratorium in de Brusselse openbare diensten",
+        "Een rechtszaak tegen de laatste aanwerving van het agentschap",
+        "Het einde van het contract met zijn onderhoudsfirma",
+        "Een overdracht van het beheer van de boxen naar de gemeenten"
       ],
       "correct": 0,
-      "explanation": "De minister zei in de commissie ook dat het aanbod van de MIVB in de begroting 2027 gevrijwaard blijft.",
+      "explanation": "Veel ervaren medewerkers zijn vertrokken en de ploeg controleert acht boxen per dag in plaats van twintig. Ongeveer 15 000 fietsers wachten op een beveiligde plaats.",
       "sourceSlug": "/nl/domeinen/mobility",
       "sourceTitle": "Mobiliteit: nieuw gewestelijk plan, Metro 3 bevroren, LEZ behouden",
       "provenance": {
-        "sourceLastModified": "2026-11-28",
-        "sourceContentHash": "sha256:3c31f4b04a1aa6b8030fe3ca69bf6f3f",
-        "generatedAt": "2026-11-29T14:32:24.510Z",
+        "sourceLastModified": "2026-12-02",
+        "sourceContentHash": "sha256:b392bc350b61491ee6ce825113ad51c9",
+        "generatedAt": "2026-12-02T11:33:46.278Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -514,21 +514,21 @@
       "id": "domain-social-0",
       "source": "domain",
       "domain": "Sociaal",
-      "question": "Welk deel van de Brusselaars woont in een zone waar de toegang tot een huisarts moeilijker is, volgens een publicatie van Vivalis van maart 2025 die op 12 november 2026 in de commissie van de GGC werd aangehaald?",
+      "question": "Onder welke voorwaarde krijgen jonge huisartsen volgens een lid van het Verenigd College van de GGC, in commissie op 12 november 2026, steun bij hun vestiging?",
       "options": [
-        "Ongeveer 15 %",
-        "Ongeveer 61 %",
-        "Ongeveer 32 %",
-        "Ongeveer 83 %"
+        "Als ze zich vestigen in een wijk met een tekort aan huisartsen",
+        "Als ze zich ertoe verbinden minstens tien jaar in Brussel te werken",
+        "Als ze een wijkgezondheidscentrum met forfait openen",
+        "Als ze de nachtdiensten van hun gemeente aanvaarden"
       ],
-      "correct": 2,
-      "explanation": "Ongeveer 32 % van de Brusselaars woont in een zone waar de toegang tot een huisarts moeilijker is, volgens Vivalis, de administratie van de GGC voor gezondheid. Volgens dezelfde publicatie aanvaardt 15 % van de huisartsen geen nieuwe patiënten meer.",
+      "correct": 0,
+      "explanation": "Praktijken die zich in die wijken vestigen, kunnen ook een hogere subsidie krijgen (Impulseo-maatregelen). Er bestaat bij de GGC nog geen formele programmatie van de eerstelijnszorg.",
       "sourceSlug": "/nl/domeinen/social",
       "sourceTitle": "Sociaal: opvangsysteem ingekrompen, Samusocial verzadigd, OCMW's onder druk",
       "provenance": {
-        "sourceLastModified": "2026-11-29",
-        "sourceContentHash": "sha256:217640703df2ed4968a9594383c750d4",
-        "generatedAt": "2026-11-29T14:32:24.510Z",
+        "sourceLastModified": "2026-11-30",
+        "sourceContentHash": "sha256:66b259191d6a4508ca0fb5db821401a9",
+        "generatedAt": "2026-12-02T11:33:46.278Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -537,21 +537,21 @@
       "id": "domain-social-1",
       "source": "domain",
       "domain": "Sociaal",
-      "question": "Hoeveel extra opvangplaatsen voor daklozen kondigden de leden van het Verenigd College van de GGC bevoegd voor Sociale Actie op 26 november 2026 aan voor de winter 2026-2027?",
+      "question": "Welke instelling is bevoegd voor de noodopvang van daklozen in Brussel?",
       "options": [
-        "200 plaatsen, waarvan 130 in WTC IV",
-        "110 plaatsen, waarvan 70 in WTC IV",
-        "1.000 plaatsen, waarvan 240 in WTC IV",
-        "285 plaatsen, waarvan 193 in WTC IV"
+        "De Gemeenschappelijke Gemeenschapscommissie (GGC)",
+        "De Franse Gemeenschapscommissie (Cocof)",
+        "De FOD Maatschappelijke Integratie",
+        "Het Brussels Hoofdstedelijk Gewest alleen"
       ],
       "correct": 0,
-      "explanation": "De 130 plaatsen in WTC IV, voor alleenstaande mannen, zijn open van 1 december 2026 tot 31 maart 2027; 70 andere komen uit bestaande voorzieningen.",
+      "explanation": "De GGC financiert onder meer Samusocial. Volgens La DH moest de organisatie eind november 2026 in één weekend 112 van de 164 alleenstaande mannen weigeren.",
       "sourceSlug": "/nl/domeinen/social",
       "sourceTitle": "Sociaal: opvangsysteem ingekrompen, Samusocial verzadigd, OCMW's onder druk",
       "provenance": {
-        "sourceLastModified": "2026-11-29",
-        "sourceContentHash": "sha256:217640703df2ed4968a9594383c750d4",
-        "generatedAt": "2026-11-29T14:32:24.510Z",
+        "sourceLastModified": "2026-11-30",
+        "sourceContentHash": "sha256:66b259191d6a4508ca0fb5db821401a9",
+        "generatedAt": "2026-12-02T11:33:46.278Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -560,21 +560,21 @@
       "id": "domain-urban-planning-0",
       "source": "domain",
       "domain": "Stedenbouw",
-      "question": "Tot welke lengte brengen de plannen van Beliris de atletiekpiste van het Jubelpark, die 356 meter lang is, volgens BRUZZ van 26 november 2026?",
+      "question": "Hoelang zou de DLUU volgens de amendementen van de meerderheid, gepubliceerd op 30 november 2026, de regularisatie van werken zonder vergunning toelaten?",
       "options": [
-        "330 meter",
-        "400 meter",
-        "300 meter",
-        "250 meter"
+        "Drie jaar vanaf een datum die de regering vastlegt",
+        "Een jaar vanaf de bekendmaking van de ordonnantie",
+        "Vijf jaar vanaf 1 januari 2027",
+        "Onbeperkt, voor alle werken van vóór 2026"
       ],
       "correct": 0,
-      "explanation": "De inkorting moet toelaten de bomenlaan van de Horta-as door te trekken; twee loopgroepen startten petities.",
+      "explanation": "De regeling is tijdelijk en sluit onder meer werken uit die aan een effectenbeoordeling onderworpen zijn, en beschermde goederen. Het dossier moet het voorafgaand advies van de DBDMH bevatten, behoudens vrijstelling.",
       "sourceSlug": "/nl/domeinen/urban-planning",
       "sourceTitle": "Stedenbouw: versnelling van vergunningen en stedenbouwkundige amnestie",
       "provenance": {
-        "sourceLastModified": "2026-11-27",
-        "sourceContentHash": "sha256:84abe3ff8950ebc578b49dd36b4f6c0c",
-        "generatedAt": "2026-11-27T13:33:57.921Z",
+        "sourceLastModified": "2026-12-02",
+        "sourceContentHash": "sha256:90000d9dbaac96b177fb78614dfdd12a",
+        "generatedAt": "2026-12-02T11:33:46.278Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -583,21 +583,21 @@
       "id": "domain-urban-planning-1",
       "source": "domain",
       "domain": "Stedenbouw",
-      "question": "Wat doet het 16de aanhangsel bij het samenwerkingsakkoord Beliris, gesloten op 23 november 2026?",
+      "question": "Hoe behandelde de Raad van State op 25 november 2026 de twee spoedadviesaanvragen van het Brussels Parlement over de amendementen bij de stedenbouwkundige amnestie (DLUU)?",
       "options": [
-        "Het wijst de federale dotaties 2025 en 2026 toe, samen 286 miljoen",
-        "Het draagt Beliris over aan het gewest met een budget van 157 miljoen",
-        "Het schrapt de federale dotatie van 2026, goed voor 143 miljoen",
-        "Het richt een gewestelijk kanaalfonds op met 55 miljoen euro"
+        "Onontvankelijk: vijf dagen is voorbehouden aan uitzonderlijke gevallen",
+        "Hij gaf een gunstig advies over de beide reeksen ingediende amendementen",
+        "Hij verwees beide aanvragen door naar het Grondwettelijk Hof",
+        "Hij gaf alleen een ongunstig advies over de reeks van de oppositie"
       ],
       "correct": 0,
-      "explanation": "Van die 286 miljoen euro gaat 157 miljoen naar tunnels, bruggen en viaducten; de rest zet projecten voort zoals Reyers, Josaphat en Biestebroeck.",
+      "explanation": "De wil om een tekst snel goed te keuren volstaat niet om de spoed te verantwoorden. De aanvraagbrief verwees nochtans naar ontvangsten die al in de begrotingstabellen stonden.",
       "sourceSlug": "/nl/domeinen/urban-planning",
       "sourceTitle": "Stedenbouw: versnelling van vergunningen en stedenbouwkundige amnestie",
       "provenance": {
-        "sourceLastModified": "2026-11-27",
-        "sourceContentHash": "sha256:84abe3ff8950ebc578b49dd36b4f6c0c",
-        "generatedAt": "2026-11-27T13:33:57.921Z",
+        "sourceLastModified": "2026-12-02",
+        "sourceContentHash": "sha256:90000d9dbaac96b177fb78614dfdd12a",
+        "generatedAt": "2026-12-02T11:33:46.278Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -813,21 +813,21 @@
       "id": "dossier-cpas-bruxellois-0",
       "source": "dossier",
       "domain": "Sociaal",
-      "question": "Waarmee komt het tekort van 3,7 miljoen euro in de ontwerpbegroting 2027 van de gemeente Schaarbeek overeen, volgens de RTBF van 24 november 2026?",
+      "question": "Welk bestuursniveau keurt de begrotingen goed van de Brusselse gemeenten, waaronder die welke in december 2026 de kosten van de werkloosheidshervorming voor hun OCMW betwisten?",
       "options": [
-        "Met het leefloon voor wie zijn werkloosheidsuitkering verliest",
-        "Met de kosten van de afsluiting van de Lambermontlaan",
-        "Met de daling van de inkomsten uit de onroerende voorheffing",
-        "Met de indexering van de lonen van het gemeentepersoneel"
+        "Het Gewest, dat het toezicht op de gemeenten uitoefent",
+        "De federale overheid, die de werkloosheidshervorming besliste",
+        "De GGC, die de Brusselse OCMW's financiert",
+        "De federatie van de Brusselse OCMW's"
       ],
       "correct": 0,
-      "explanation": "De gemeente weigert de last die de federale beperking van de werkloosheidsuitkeringen op haar OCMW afwentelt, te compenseren met besparingen of belastingen.",
+      "explanation": "Een gemeente moet een begroting in evenwicht voorleggen aan het gewestelijk toezicht. De compensatie van de kosten van de hervorming is een federale bevoegdheid.",
       "sourceSlug": "/nl/dossiers/cpas-bruxellois",
       "sourceTitle": "Brusselse OCMW's",
       "provenance": {
-        "sourceLastModified": "2026-11-28",
-        "sourceContentHash": "sha256:3a08d1a46a6f9ac85e952f80cda01e2e",
-        "generatedAt": "2026-11-29T14:32:24.510Z",
+        "sourceLastModified": "2026-12-02",
+        "sourceContentHash": "sha256:d5a7f6d2edc033b768315b4fc569a75a",
+        "generatedAt": "2026-12-02T11:33:46.278Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1158,21 +1158,21 @@
       "id": "dossier-mobilite-partagee-0",
       "source": "dossier",
       "domain": "Mobiliteit",
-      "question": "Wat bepaalt de ordonnantie over deelmobiliteit, die het Brussels Parlement op 20 november 2026 aannam, voor de deelsteps?",
+      "question": "Hoeveel fietsen mag elke vergunning van de definitieve regeling tellen volgens de Brusselse ordonnantie over fietsdelen, aangenomen op 20 november 2026?",
       "options": [
-        "Ze verdwijnen vanaf 1 januari 2027",
-        "Ze worden vanaf 2027 beperkt tot 2.500 per operator",
-        "Ze blijven toegelaten tot 1 mei 2028",
-        "Ze gaan in 2028 naar een openbare operator"
+        "Tussen 4 000 en 8 000 fietsen",
+        "Tussen 250 en 2 000 fietsen",
+        "Hoogstens 2 500 fietsen",
+        "Tussen 8 000 en 24 000 fietsen"
       ],
       "correct": 0,
-      "explanation": "De deelscooters blijven; privésteps, een federale bevoegdheid, blijven toegelaten.",
+      "explanation": "De regering kent twee of drie vergunningen toe, telkens geldig voor vijf jaar. De 2 500 fietsen per operator zijn het plafond van de overgangsregeling, tot 1 mei 2028.",
       "sourceSlug": "/nl/dossiers/mobilite-partagee",
       "sourceTitle": "Gedeelde mobiliteit",
       "provenance": {
-        "sourceLastModified": "2026-11-21",
-        "sourceContentHash": "sha256:57d4c8bd895fd0ffd8f93a009b3569da",
-        "generatedAt": "2026-11-27T13:33:57.921Z",
+        "sourceLastModified": "2026-12-01",
+        "sourceContentHash": "sha256:fa18c0626b5fe33f6db0c71981d44462",
+        "generatedAt": "2026-12-02T11:33:46.278Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1181,21 +1181,21 @@
       "id": "dossier-mobilite-partagee-1",
       "source": "dossier",
       "domain": "Mobiliteit",
-      "question": "Hoeveel deelfietsen mag een operator hoogstens aanbieden in de overgangsregeling van de Brusselse ordonnantie over deelmobiliteit, die geldt tot 1 mei 2028?",
+      "question": "Wat voorziet de Brusselse ordonnantie over deelmobiliteit, aangenomen op 20 november 2026, voor deelsteps?",
       "options": [
-        "2.500 fietsen",
-        "4.000 fietsen",
-        "8.000 fietsen",
-        "24.000 fietsen"
+        "Ze verdwijnen vanaf 1 januari 2027",
+        "Ze worden tot 2028 beperkt tot 2 500 per operator",
+        "Ze vallen onder één enkele vergunning van vijf jaar",
+        "Ze blijven toegestaan buiten de Vijfhoek"
       ],
       "correct": 0,
-      "explanation": "Volgens BRUZZ voorziet de definitieve regeling daarna twee of drie licenties van elk 4.000 tot 8.000 fietsen.",
+      "explanation": "Deelscooters blijven behouden, met een of twee vergunningen. Privésteps, een federale bevoegdheid, blijven toegestaan.",
       "sourceSlug": "/nl/dossiers/mobilite-partagee",
       "sourceTitle": "Gedeelde mobiliteit",
       "provenance": {
-        "sourceLastModified": "2026-11-21",
-        "sourceContentHash": "sha256:57d4c8bd895fd0ffd8f93a009b3569da",
-        "generatedAt": "2026-11-27T13:33:57.921Z",
+        "sourceLastModified": "2026-12-01",
+        "sourceContentHash": "sha256:fa18c0626b5fe33f6db0c71981d44462",
+        "generatedAt": "2026-12-02T11:33:46.278Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1365,21 +1365,21 @@
       "id": "dossier-reforme-administration-0",
       "source": "dossier",
       "domain": "Institutioneel",
-      "question": "Met hoeveel voltijdsequivalenten deed de aanwervingsstop het gewestelijke openbaar ambt dalen tussen januari en eind oktober 2026, volgens de Brusselse minister van Openbaar Ambt op 23 november 2026?",
+      "question": "Wat wordt Brussel Fiscaliteit op 1 januari 2027 volgens het ontwerp van ordonnantie dat op 30 november 2026 in commissie werd aangenomen?",
       "options": [
-        "746, of 3,5 %",
-        "130, of 0,6 %",
-        "1.400, of 7 %",
-        "3.500, of 15 %"
+        "Het departement voor de fiscale diensten van atlas.brussels",
+        "Een autonoom agentschap voor de inning van gewestbelastingen",
+        "Een directie van de Federale Overheidsdienst Financiën",
+        "Een cel van het Brussels Planbureau"
       ],
       "correct": 0,
-      "explanation": "Volgens de minister levert die daling een jaarlijkse besparing van 60 miljoen euro op; ze komt doordat vertrekkers niet worden vervangen.",
+      "explanation": "De integratie in atlas.brussels draagt geen nieuwe bevoegdheden over en wijzigt de opdrachten niet. Alleen de benaming in de fiscale teksten verandert.",
       "sourceSlug": "/nl/dossiers/reforme-administration",
       "sourceTitle": "Hervorming bestuur",
       "provenance": {
-        "sourceLastModified": "2026-11-24",
-        "sourceContentHash": "sha256:ebf0ae31b0f77393e9191c102a3e37d5",
-        "generatedAt": "2026-11-27T13:33:57.921Z",
+        "sourceLastModified": "2026-12-02",
+        "sourceContentHash": "sha256:902262adf7a438a3fa7bf1672fe3dcbe",
+        "generatedAt": "2026-12-02T11:33:46.278Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1503,21 +1503,21 @@
       "id": "dossier-taxis-bruxellois-0",
       "source": "dossier",
       "domain": "Mobiliteit",
-      "question": "In december 2024 vernietigde het Grondwettelijk Hof een bepaling van de Brusselse taxiordonnantie van 9 juni 2022, bij gebrek aan een samenwerkingsakkoord tussen de gewesten. Tot welke datum heeft het Hof de gevolgen van die bepaling uiterlijk gehandhaafd?",
+      "question": "Welke taxi's stelt de Brusselse ordonnantie van 20 november 2026 vrij van de verplichting om vanaf 1 januari 2027 emissievrij te zijn?",
       "options": [
-        "Tot 30 juni 2027",
-        "Tot 31 december 2025",
-        "Tot 1 januari 2027",
-        "Tot 30 juni 2026"
+        "Taxi's die aangepast zijn aan het vervoer van personen met beperkte mobiliteit",
+        "Taxi's die minder dan zeven jaar oud zijn",
+        "Taxi's die de luchthaven Brussel-Nationaal bedienen",
+        "Taxi's van een zelfstandige zonder werknemers"
       ],
       "correct": 0,
-      "explanation": "Arrest nr. 154/2024 van 19 december 2024 handhaaft de gevolgen tot de inwerkingtreding van het samenwerkingsakkoord, dat de bijzondere wet sinds 1993 oplegt, en uiterlijk tot 30 juni 2027. Op 9 juni 2026 waren de onderhandelingen tussen de gewesten niet gestart.",
+      "explanation": "De nul-emissiedeadline blijft gelden voor de andere voertuigen. De tekst verhoogt ook de maximale ouderdom van zeven naar negen jaar.",
       "sourceSlug": "/nl/dossiers/taxis-bruxellois",
       "sourceTitle": "Brusselse taxi's",
       "provenance": {
-        "sourceLastModified": "2026-09-22",
-        "sourceContentHash": "sha256:d16c8aa7c2c9307086a17fa814e647ad",
-        "generatedAt": "2026-09-22T21:25:25.970Z",
+        "sourceLastModified": "2026-12-01",
+        "sourceContentHash": "sha256:4619e9b7b213c0d18ea52c2879de4201",
+        "generatedAt": "2026-12-02T11:33:46.278Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1615,5 +1615,5 @@
       }
     }
   ],
-  "reviewedCount": 32
+  "reviewedCount": 47
 }

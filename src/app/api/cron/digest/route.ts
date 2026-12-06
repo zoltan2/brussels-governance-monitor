@@ -13,6 +13,12 @@ import type { Locale } from '@/i18n/routing';
 import { getDigestEntries } from '@/lib/content';
 import { magazineUrlForSubscriber } from '@/lib/magazine/email-link';
 import { isValidCronAuth } from '@/lib/cron-auth';
+import {
+  VERROU_DIGEST,
+  cleIdempotenceLot,
+  libererEnvoi,
+  reserverEnvoi,
+} from '@/lib/digest-envoi-garde';
 
 const SUPPORTED_DIGEST_LOCALES: Locale[] = ['fr', 'nl', 'en', 'de'];
 const BATCH_SIZE = 50;
@@ -59,6 +65,22 @@ export async function GET(request: Request) {
 
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://governance.brussels';
 
+  // Verrou commun avec l'approbation : voir src/lib/digest-envoi-garde.ts.
+  if (!reserverEnvoi(VERROU_DIGEST)) {
+    return NextResponse.json({
+      success: true,
+      action: 'none',
+      reason: 'A digest send is already in progress',
+    });
+  }
+  try {
+    return await envoiDeSecours(siteUrl);
+  } finally {
+    libererEnvoi(VERROU_DIGEST);
+  }
+}
+
+async function envoiDeSecours(siteUrl: string) {
   // 1. Check pending digest
   let file;
   try {
@@ -203,7 +225,8 @@ export async function GET(request: Request) {
   for (let i = 0; i < emailPayloads.length; i += BATCH_SIZE) {
     const batch = emailPayloads.slice(i, i + BATCH_SIZE);
     try {
-      const { error } = await resendCall(() => resend.batch.send(batch));
+      const idempotencyKey = cleIdempotenceLot(digest.week, i / BATCH_SIZE);
+      const { error } = await resendCall(() => resend.batch.send(batch, { idempotencyKey }));
       if (error) {
         errors.push(`Batch ${Math.floor(i / BATCH_SIZE)}: ${JSON.stringify(error)}`);
       } else {

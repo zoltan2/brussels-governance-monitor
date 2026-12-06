@@ -14,6 +14,13 @@ import { encartSondageDigest } from '@/lib/sondage/encart-digest';
 import type { Locale } from '@/i18n/routing';
 import { getDigestEntries } from '@/lib/content';
 import { magazineUrlForSubscriber } from '@/lib/magazine/email-link';
+import { randomUUID } from 'node:crypto';
+import {
+  VERROU_DIGEST,
+  cleIdempotenceLot,
+  libererEnvoi,
+  reserverEnvoi,
+} from '@/lib/digest-envoi-garde';
 
 const SUPPORTED_LOCALES: Locale[] = ['fr', 'nl', 'en', 'de'];
 const BATCH_SIZE = 50;
@@ -87,6 +94,15 @@ export const POST = auth(async function POST(req) {
 
   const sendNow = body.schedule !== 'monday';
   const allowResend = body.resend === true;
+
+  // Verrou pris avant la lecture du fichier : voir src/lib/digest-envoi-garde.ts
+  // (double programmation du 06/12/2026).
+  if (!reserverEnvoi(VERROU_DIGEST)) {
+    return NextResponse.json(
+      { error: "Un envoi du digest est déjà en cours. Attendez la fin avant de réessayer." },
+      { status: 409 },
+    );
+  }
 
   try {
 
@@ -207,13 +223,15 @@ export const POST = auth(async function POST(req) {
   }
 
   const resend = getResend();
+  const renvoi = allowResend ? randomUUID() : undefined;
   let sent = 0;
   const errors: string[] = [];
 
   for (let i = 0; i < emailPayloads.length; i += BATCH_SIZE) {
     const batch = emailPayloads.slice(i, i + BATCH_SIZE);
     try {
-      const { error } = await resendCall(() => resend.batch.send(batch));
+      const idempotencyKey = cleIdempotenceLot(digest.week, i / BATCH_SIZE, renvoi);
+      const { error } = await resendCall(() => resend.batch.send(batch, { idempotencyKey }));
       if (error) {
         errors.push(`Batch ${Math.floor(i / BATCH_SIZE)}: ${JSON.stringify(error)}`);
       } else {
@@ -246,5 +264,7 @@ export const POST = auth(async function POST(req) {
   } catch (err) {
     console.error('digest/approve-from-review: error:', err);
     return NextResponse.json({ error: 'Failed to approve digest' }, { status: 500 });
+  } finally {
+    libererEnvoi(VERROU_DIGEST);
   }
 });

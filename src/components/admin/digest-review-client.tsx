@@ -176,9 +176,16 @@ export function DigestReviewClient() {
       });
 
       if (!res.ok) {
-        const data = await res.json();
-        setError(data.error || 'Failed to approve');
+        // Une réponse qui n'est pas du JSON vient d'un intermédiaire : Cloudflare
+        // coupe à 100 s alors que le serveur continue d'envoyer. Ne pas laisser
+        // croire à un échec (double programmation du 06/12/2026).
+        const data = await res.json().catch(() => null);
+        setError(
+          data?.error ||
+            `Pas de réponse du serveur (${res.status}). L'envoi a peut-être eu lieu : attendez deux minutes et rechargez la page avant de réessayer.`,
+        );
         setStatus('loaded');
+        await fetchDigest();
         return;
       }
 
@@ -188,7 +195,9 @@ export function DigestReviewClient() {
       setStatus('loaded');
       await fetchDigest();
     } catch {
-      setError('Failed to approve');
+      setError(
+        "Pas de réponse du serveur. L'envoi a peut-être eu lieu : attendez deux minutes et rechargez la page avant de réessayer.",
+      );
       setStatus('loaded');
     }
   }

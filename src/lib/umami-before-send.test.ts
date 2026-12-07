@@ -105,3 +105,69 @@ describe('filtre des URL envoyées à Umami', () => {
     }
   });
 });
+
+describe('pages vues en double', () => {
+  // Le traceur envoie une page vue à chaque pushState ou replaceState qui
+  // change l'URL, fragment compris (tiroir de preuve des dossiers : #proof-…).
+  // Une fois l'URL filtrée, ces envois répètent la page précédente.
+  it("annule une page vue dont l'URL filtrée égale le référent filtré (fragment)", () => {
+    const f = charger();
+    const p = f('event', {
+      url: `${ORIGINE}/fr/dossiers/lez#proof-m1:source`,
+      referrer: `${ORIGINE}/fr/dossiers/lez`,
+    });
+    expect(p).toBeNull();
+  });
+
+  it('annule aussi quand seul un paramètre non UTM change', () => {
+    const f = charger();
+    const p = f('event', {
+      url: `${ORIGINE}/fr/radar?filtre=mobilite`,
+      referrer: `${ORIGINE}/fr/radar`,
+    });
+    expect(p).toBeNull();
+  });
+
+  it('garde la page vue quand les UTM diffèrent', () => {
+    const f = charger();
+    const p = f('event', {
+      url: `${ORIGINE}/fr/dossiers/lez?utm_source=bgm-digest`,
+      referrer: `${ORIGINE}/fr/dossiers/lez`,
+    });
+    expect(p?.url).toBe(`${ORIGINE}/fr/dossiers/lez?utm_source=bgm-digest`);
+  });
+
+  it('garde une vraie navigation vers une autre page', () => {
+    const f = charger();
+    const p = f('event', {
+      url: `${ORIGINE}/fr/dossiers/lez`,
+      referrer: `${ORIGINE}/fr/radar`,
+    });
+    expect(p?.url).toBe(`${ORIGINE}/fr/dossiers/lez`);
+  });
+
+  it("garde l'arrivée sans référent", () => {
+    const f = charger();
+    const p = f('event', { url: `${ORIGINE}/fr/dossiers/lez` });
+    expect(p?.url).toBe(`${ORIGINE}/fr/dossiers/lez`);
+  });
+
+  it('garde un événement nommé sur la même page (clic, partage)', () => {
+    const f = charger();
+    const p = f('event', {
+      name: 'share',
+      url: `${ORIGINE}/fr/dossiers/lez`,
+      referrer: `${ORIGINE}/fr/dossiers/lez`,
+    });
+    expect(p?.name).toBe('share');
+  });
+
+  it('garde les mesures de performance', () => {
+    const f = charger();
+    const p = f('performance', {
+      url: `${ORIGINE}/fr/dossiers/lez`,
+      referrer: `${ORIGINE}/fr/dossiers/lez`,
+    });
+    expect(p).not.toBeNull();
+  });
+});

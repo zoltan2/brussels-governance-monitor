@@ -20,6 +20,7 @@ import { DraftBanner } from '@/components/draft-banner';
 import { SearchExclude } from '@/components/search-exclude';
 import { MdxContent } from '@/components/mdx-content';
 import { ShareButton } from '@/components/share-button';
+import { texteDePartageCommune } from '@/lib/commune-partage';
 import { CiteButton } from '@/components/cite-button';
 import { FeedbackButton } from '@/components/feedback-button';
 import { FreshnessBadge } from '@/components/freshness-badge';
@@ -206,15 +207,15 @@ function CommuneDetail({
           <ShareButton
             url={canonicalUrl(locale, `/communes/${card.slug}`)}
             title={card.title}
-            description={`${card.mayor} (${card.mayorParty})`}
-            labels={{ share: tShare('share'), copyLink: tShare('copyLink'), copied: tShare('copied'), shareVia: tShare('shareVia'), email: tShare('email') }}
+            description={texteDePartageCommune(card)}
+            labels={{ share: tShare('share'), copyLink: tShare('copyLink'), copied: tShare('copied'), shareVia: tShare('shareVia'), email: tShare('email'), newWindow: tShare('newWindow') }}
           />
           <CiteButton
             url={canonicalUrl(locale, `/communes/${card.slug}`)}
             title={card.title}
             date={card.lastModified}
             locale={locale}
-            labels={{ cite: tShare('cite'), standard: tShare('standard'), academic: tShare('academic'), copy: tShare('copy'), copied: tShare('citationCopied'), exportBibtex: tShare('exportBibtex'), close: tShare('close') }}
+            labels={{ cite: tShare('cite'), standard: tShare('standard'), academic: tShare('academic'), copy: tShare('copy'), copied: tShare('citationCopied'), exportBibtex: tShare('exportBibtex'), close: tShare('close'), standardCitation: tShare.raw('citeStandardTemplate'), apaCitation: tShare.raw('citeApaTemplate') }}
           />
         </div>
 

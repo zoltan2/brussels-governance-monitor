@@ -65,10 +65,10 @@
       "resolved": "Resolved"
     },
     "statusCitizen": {
-      "blocked": "This issue cannot move forward without a new government.",
-      "delayed": "This issue has fallen behind its official schedule.",
-      "ongoing": "This issue is progressing normally within the current framework.",
-      "resolved": "This issue is concluded. An official decision has been taken."
+      "blocked": "This domain cannot move forward without a new government.",
+      "delayed": "This domain has fallen behind its official schedule.",
+      "ongoing": "This domain is progressing normally within the current framework.",
+      "resolved": "An official decision has been taken in this domain."
     },
     "confidence": {
       "official": "Official source",
@@ -1760,13 +1760,16 @@
     "copied": "Link copied!",
     "shareVia": "Share via",
     "email": "Email",
+    "newWindow": "(opens in a new window)",
     "cite": "Cite",
     "standard": "Standard",
     "academic": "Academic (APA)",
     "copy": "Copy",
     "citationCopied": "Citation copied!",
     "exportBibtex": "Export BibTeX",
-    "close": "Close"
+    "close": "Close",
+    "citeStandardTemplate": "Brussels Governance Monitor, “{title}”. Updated {date}. {url}",
+    "citeApaTemplate": "Brussels Governance Monitor. ({year}, {date}). {title}. Retrieved {today}, from {url}"
   },
   "feedback": {
     "button": "Report an error",

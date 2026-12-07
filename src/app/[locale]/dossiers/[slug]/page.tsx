@@ -288,7 +288,7 @@ function DossierDetail({
                 />
               </svg>
               {t('scrollyLink')}
-              <span className="text-[10px] uppercase tracking-wide text-brand-700">{t('scrollyBeta')}</span>
+              <span className="text-xs uppercase tracking-wide text-brand-700">{t('scrollyBeta')}</span>
             </a>
           )}
         </div>
@@ -309,14 +309,14 @@ function DossierDetail({
             url={`${siteUrl}/${locale}/dossiers/${getLocalizedSlug(card, locale as Locale)}`}
             title={card.title}
             description={card.summary}
-            labels={{ share: tShare('share'), copyLink: tShare('copyLink'), copied: tShare('copied'), shareVia: tShare('shareVia'), email: tShare('email') }}
+            labels={{ share: tShare('share'), copyLink: tShare('copyLink'), copied: tShare('copied'), shareVia: tShare('shareVia'), email: tShare('email'), newWindow: tShare('newWindow') }}
           />
           <CiteButton
             url={`${siteUrl}/${locale}/dossiers/${getLocalizedSlug(card, locale as Locale)}`}
             title={card.title}
             date={card.lastModified}
             locale={locale}
-            labels={{ cite: tShare('cite'), standard: tShare('standard'), academic: tShare('academic'), copy: tShare('copy'), copied: tShare('citationCopied'), exportBibtex: tShare('exportBibtex'), close: tShare('close') }}
+            labels={{ cite: tShare('cite'), standard: tShare('standard'), academic: tShare('academic'), copy: tShare('copy'), copied: tShare('citationCopied'), exportBibtex: tShare('exportBibtex'), close: tShare('close'), standardCitation: tShare.raw('citeStandardTemplate'), apaCitation: tShare.raw('citeApaTemplate') }}
           />
         </div>
 

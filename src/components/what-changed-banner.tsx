@@ -45,7 +45,7 @@ export function WhatChangedBanner({
 
   return (
     <aside className="mb-4 rounded-lg border-l-4 border-status-delayed bg-status-delayed/10 p-3">
-      <p className="mb-1 text-[11px] font-bold uppercase tracking-wide text-status-delayed">
+      <p className="mb-1 text-xs font-bold uppercase tracking-wide text-status-delayed">
         {pill}
       </p>
       {expandable ? (

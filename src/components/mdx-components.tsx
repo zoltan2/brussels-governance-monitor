@@ -48,8 +48,10 @@ export const baseMdxComponents: MdxComponents = {
     <strong className="font-semibold text-neutral-900" {...props} />
   ),
   a: (props: React.AnchorHTMLAttributes<HTMLAnchorElement>) => (
+    // wrap-break-word : une adresse écrite en clair (lien automatique) est un
+    // mot sans coupure qui élargissait la page à 320 px.
     <a
-      className="text-brand-700 underline underline-offset-2 hover:text-brand-900"
+      className="wrap-break-word text-brand-700 underline underline-offset-2 hover:text-brand-900"
       target="_blank"
       rel="noopener noreferrer"
       {...props}

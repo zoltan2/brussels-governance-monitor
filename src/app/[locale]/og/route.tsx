@@ -8,6 +8,8 @@ import { join } from 'node:path';
 import { getDomainCard, getDossierCard } from '@/lib/content';
 import { routing, type Locale } from '@/i18n/routing';
 import { isOgCardType, ogCardContent, type OgCardContent } from '@/lib/og-card';
+import { getTranslations } from 'next-intl/server';
+import { estLangue, formatHausse, getBilan, hausseEnPourcent, type Langue } from '@/lib/bilan-2026';
 
 export const runtime = 'nodejs';
 
@@ -52,6 +54,99 @@ function formatOgDate(isoDate: string): string {
   }
 }
 
+// Valeurs sRGB des tokens bilan (globals.css, variante bleu nuit) : Satori ne lit
+// pas les variables CSS. fond = bilan-fond, tuile = bilan-tuile, etc.
+const BILAN_OG = {
+  fond: '#03172c',
+  tuile: '#0d2339',
+  trait: '#2d445c',
+  texte: '#f6f9fc',
+  attenue: '#9ba6b1',
+  ambre: '#f5ae39',
+  surAmbre: '#462400',
+};
+
+/** Carte de partage du bilan 2026 : titre, et la hausse calculée depuis les données. */
+async function imageBilan(locale: Langue) {
+  const t = await getTranslations({ locale, namespace: 'bilan2026' });
+  const { projet } = getBilan();
+  const visites = (mois: string) => projet.visites.find((p) => p.mois === mois)!.visites;
+  const hausse = formatHausse(hausseEnPourcent(visites(projet.depart), visites(projet.arrivee)), locale);
+  const fonts = await loadFonts();
+  return new ImageResponse(
+    (
+      <div
+        style={{
+          height: '100%',
+          width: '100%',
+          display: 'flex',
+          gap: '24px',
+          backgroundColor: BILAN_OG.fond,
+          padding: '48px',
+          fontFamily: 'Inter, system-ui, sans-serif',
+        }}
+      >
+        <div
+          style={{
+            flex: 3,
+            display: 'flex',
+            flexDirection: 'column',
+            justifyContent: 'space-between',
+            backgroundColor: BILAN_OG.ambre,
+            color: BILAN_OG.surAmbre,
+            borderRadius: '28px',
+            padding: '40px',
+          }}
+        >
+          <span style={{ fontSize: '22px', fontWeight: 600, letterSpacing: '0.08em', textTransform: 'uppercase' }}>
+            {t('eyebrow')}
+          </span>
+          <span style={{ fontSize: '104px', fontWeight: 700, lineHeight: 0.95, letterSpacing: '-0.04em' }}>
+            {t('titre')}
+          </span>
+        </div>
+        <div
+          style={{
+            flex: 2,
+            display: 'flex',
+            flexDirection: 'column',
+            justifyContent: 'space-between',
+            backgroundColor: BILAN_OG.tuile,
+            border: `2px solid ${BILAN_OG.trait}`,
+            color: BILAN_OG.texte,
+            borderRadius: '28px',
+            padding: '40px',
+          }}
+        >
+          <span
+            style={{
+              fontSize: '22px',
+              fontWeight: 600,
+              letterSpacing: '0.08em',
+              textTransform: 'uppercase',
+              color: BILAN_OG.attenue,
+            }}
+          >
+            {t('audienceEtiquette')}
+          </span>
+          <span style={{ fontSize: '96px', fontWeight: 700, color: BILAN_OG.ambre, letterSpacing: '-0.03em' }}>
+            {hausse}
+          </span>
+          <span style={{ fontSize: '22px', fontWeight: 600, color: BILAN_OG.attenue }}>governance.brussels</span>
+        </div>
+      </div>
+    ),
+    {
+      width: 1200,
+      height: 630,
+      fonts: [
+        { name: 'Inter', data: fonts.interSemiBoldData!, weight: 600, style: 'normal' },
+        { name: 'Inter', data: fonts.interBoldData!, weight: 700, style: 'normal' },
+      ],
+    },
+  );
+}
+
 export async function GET(
   request: NextRequest,
   { params }: { params: Promise<{ locale: string }> },
@@ -61,12 +156,15 @@ export async function GET(
 
   const type = searchParams.get('type') || 'default';
 
+  // Bilan 2026 : sa propre carte, bleu nuit et ambre, relue dans les données.
+  if (type === 'bilan' && estLangue(locale)) return imageBilan(locale);
+
   // Fiche domaine ou dossier désignée par son slug : la route relit la fiche, et
   // l'URL de l'image ne change plus à chaque mise à jour (voir lib/og-card.ts).
   // Slug inconnu : l'image générique, comme pour un titre absent.
   const slug = searchParams.get('slug');
   let fiche: OgCardContent | null = null;
-  if (slug && isOgCardType(type) && (routing.locales as readonly string[]).includes(locale)) {
+  if (slug && isOgCardType(type) && type !== 'bilan' && (routing.locales as readonly string[]).includes(locale)) {
     const result =
       type === 'domain'
         ? getDomainCard(slug, locale as Locale)

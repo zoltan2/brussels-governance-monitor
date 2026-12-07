@@ -29,6 +29,7 @@ export async function generateMetadata({
     title: t('metaTitle'),
     description: t('metaDescription'),
     path: '/bilan/2026',
+    ogParams: 'type=bilan',
     noindex: provisoire,
   });
 }

@@ -68,6 +68,23 @@ export const LANGUES: readonly Langue[] = ['fr', 'nl', 'en', 'de'];
 /** Date de publication prévue (décidée le 19/11/2026) : `lastModified` du sitemap. */
 export const BILAN_2026_PUBLICATION = '2026-12-24';
 
+/** Dernier jour du bandeau d'accueil (inclus). */
+export const BILAN_2026_FIN_BANDEAU = '2027-01-31';
+
+/**
+ * Le bandeau d'accueil s'affiche du jour de publication au 31 janvier 2027
+ * inclus, et jamais tant qu'une donnée reste provisoire. `aujourdhui` en
+ * AAAA-MM-JJ (comparaison de chaînes ISO).
+ */
+export function bandeauVisible(aujourdhui: string, provisoires: string[]): boolean {
+  return provisoires.length === 0 && aujourdhui >= BILAN_2026_PUBLICATION && aujourdhui <= BILAN_2026_FIN_BANDEAU;
+}
+
+/** Date du jour à Bruxelles, en AAAA-MM-JJ. */
+export function jourABruxelles(maintenant: Date = new Date()): string {
+  return new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Brussels' }).format(maintenant);
+}
+
 const LOCALES_NOMBRES: Record<Langue, string> = {
   fr: 'fr-BE',
   nl: 'nl-BE',

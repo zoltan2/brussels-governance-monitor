@@ -65,10 +65,10 @@
       "resolved": "Gelöst"
     },
     "statusCitizen": {
-      "blocked": "Dieses Dossier kann ohne eine neue Regierung nicht vorankommen.",
-      "delayed": "Dieses Dossier hat gegenüber dem offiziellen Zeitplan Verzögerungen erfahren.",
-      "ongoing": "Dieses Dossier verläuft im aktuellen Rahmen normal.",
-      "resolved": "Dieses Dossier ist abgeschlossen. Eine offizielle Entscheidung wurde getroffen."
+      "blocked": "Dieser Bereich kann ohne eine neue Regierung nicht vorankommen.",
+      "delayed": "Dieser Bereich hat gegenüber dem offiziellen Zeitplan Verzögerungen erfahren.",
+      "ongoing": "Dieser Bereich verläuft im aktuellen Rahmen normal.",
+      "resolved": "In diesem Bereich wurde eine offizielle Entscheidung getroffen."
     },
     "confidence": {
       "official": "Offizielle Quelle",
@@ -1766,7 +1766,9 @@
     "copy": "Kopieren",
     "citationCopied": "Zitat kopiert!",
     "exportBibtex": "BibTeX exportieren",
-    "close": "Schließen"
+    "close": "Schließen",
+    "citeStandardTemplate": "Brussels Governance Monitor, „{title}“. Aktualisiert am {date}. {url}",
+    "citeApaTemplate": "Brussels Governance Monitor. ({year}, {date}). {title}. Abgerufen am {today}, von {url}"
   },
   "feedback": {
     "button": "Fehler melden",

@@ -65,10 +65,10 @@
       "resolved": "Résolu"
     },
     "statusCitizen": {
-      "blocked": "Ce dossier ne peut pas avancer sans nouveau gouvernement.",
-      "delayed": "Ce dossier a pris du retard par rapport à son calendrier officiel.",
-      "ongoing": "Ce dossier avance normalement dans le cadre actuel.",
-      "resolved": "Ce dossier est terminé. Une décision officielle a été prise."
+      "blocked": "Ce domaine ne peut pas avancer sans nouveau gouvernement.",
+      "delayed": "Ce domaine a pris du retard par rapport au calendrier officiel.",
+      "ongoing": "Ce domaine avance normalement dans le cadre actuel.",
+      "resolved": "Une décision officielle a été prise dans ce domaine."
     },
     "confidence": {
       "official": "Source officielle",
@@ -1766,7 +1766,9 @@
     "copy": "Copier",
     "citationCopied": "Citation copiée !",
     "exportBibtex": "Exporter BibTeX",
-    "close": "Fermer"
+    "close": "Fermer",
+    "citeStandardTemplate": "Brussels Governance Monitor, « {title} ». Mis à jour le {date}. {url}",
+    "citeApaTemplate": "Brussels Governance Monitor. ({year}, {date}). {title}. Récupéré le {today}, de {url}"
   },
   "feedback": {
     "button": "Signaler une erreur",

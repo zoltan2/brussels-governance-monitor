@@ -65,10 +65,10 @@
       "resolved": "Opgelost"
     },
     "statusCitizen": {
-      "blocked": "Dit dossier kan niet vooruitgaan zonder een nieuwe regering.",
-      "delayed": "Dit dossier heeft vertraging opgelopen ten opzichte van het officiële tijdschema.",
-      "ongoing": "Dit dossier verloopt normaal binnen het huidige kader.",
-      "resolved": "Dit dossier is afgerond. Er is een officieel besluit genomen."
+      "blocked": "Dit domein kan niet vooruitgaan zonder een nieuwe regering.",
+      "delayed": "Dit domein heeft vertraging opgelopen ten opzichte van het officiële tijdschema.",
+      "ongoing": "Dit domein verloopt normaal binnen het huidige kader.",
+      "resolved": "In dit domein is een officieel besluit genomen."
     },
     "confidence": {
       "official": "Officiële bron",
@@ -1766,7 +1766,9 @@
     "copy": "Kopiëren",
     "citationCopied": "Citaat gekopieerd!",
     "exportBibtex": "BibTeX exporteren",
-    "close": "Sluiten"
+    "close": "Sluiten",
+    "citeStandardTemplate": "Brussels Governance Monitor, ‘{title}’. Bijgewerkt op {date}. {url}",
+    "citeApaTemplate": "Brussels Governance Monitor. ({year}, {date}). {title}. Geraadpleegd op {today}, van {url}"
   },
   "feedback": {
     "button": "Fout melden",

@@ -153,7 +153,7 @@ function SectorDetail({
             title={card.title}
             date={card.lastModified}
             locale={locale}
-            labels={{ cite: tShare('cite'), standard: tShare('standard'), academic: tShare('academic'), copy: tShare('copy'), copied: tShare('citationCopied'), exportBibtex: tShare('exportBibtex'), close: tShare('close') }}
+            labels={{ cite: tShare('cite'), standard: tShare('standard'), academic: tShare('academic'), copy: tShare('copy'), copied: tShare('citationCopied'), exportBibtex: tShare('exportBibtex'), close: tShare('close'), standardCitation: tShare.raw('citeStandardTemplate'), apaCitation: tShare.raw('citeApaTemplate') }}
           />
         </div>
 

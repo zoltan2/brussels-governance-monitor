@@ -18,7 +18,16 @@ interface CiteButtonProps {
     copied: string;
     exportBibtex: string;
     close: string;
+    /** Modèle de `messages/*.json` (`share.citeStandardTemplate`) : {title}, {date}, {url}. */
+    standardCitation: string;
+    /** Modèle APA (`share.citeApaTemplate`) : {title}, {year}, {date}, {today}, {url}. */
+    apaCitation: string;
   };
+}
+
+/** Remplit `{nom}` dans un modèle brut (lu par `t.raw`, pas formaté par ICU). */
+function remplir(modele: string, valeurs: Record<string, string>): string {
+  return modele.replace(/\{(\w+)\}/g, (m, cle: string) => valeurs[cle] ?? m);
 }
 
 function formatCiteDate(isoDate: string, locale: string): string {
@@ -118,8 +127,8 @@ export function CiteButton({ url, title, date, locale, labels }: CiteButtonProps
   const apaDate = formatApaDate(date, locale);
   const today = formatCiteDate(new Date().toISOString(), locale);
 
-  const standardCitation = `Brussels Governance Monitor, « ${title} ». Mis à jour le ${formattedDate}. ${url}`;
-  const apaCitation = `Brussels Governance Monitor. (${year}, ${apaDate}). ${title}. Récupéré le ${today}, de ${url}`;
+  const standardCitation = remplir(labels.standardCitation, { title, date: formattedDate, url });
+  const apaCitation = remplir(labels.apaCitation, { title, year, date: apaDate, today, url });
 
   const currentCitation = tab === 'standard' ? standardCitation : apaCitation;
 

@@ -33,6 +33,15 @@
  * des navigations internes, puisqu'il reçoit l'URL de chaque envoi. `/refonte`,
  * public, reste mesuré.
  *
+ * Pages vues en double (07/12/2026) : le traceur envoie une page vue à chaque
+ * `pushState` ou `replaceState` qui change l'URL, fragment et paramètres
+ * compris (traceur servi, SHA-256 be444c28 : `V!==X&&setTimeout(q,300)`).
+ * Ouvrir le tiroir de preuve d'un dossier (`#proof-…`) en produisait donc une,
+ * identique à la précédente une fois l'URL filtrée : 171 doublons à moins de
+ * 5 s sur 5 255 pages vues en 14 jours, dont 112 sur des dossiers. Une page
+ * vue (type `event` sans `name`) dont l'URL filtrée égale le référent filtré
+ * est annulée. Les événements nommés et les mesures de performance passent.
+ *
  * Le référent compte autant que l'URL : lors d'une navigation interne, Umami
  * envoie l'URL précédente comme référent. Un lecteur qui quitte sa page de
  * préférences ferait donc partir le jeton par ce champ.
@@ -61,6 +70,7 @@ if(!p||typeof p!=='object'){return p;}
 if(p.url&&/^\\/[a-z]{2}\\/(admin|review|login)(\\/|$)/.test(new URL(p.url,location.href).pathname)){return null;}
 if(p.url){p.url=f(p.url);}
 if(p.referrer){p.referrer=f(p.referrer);}
+if(type==='event'&&!p.name&&p.url&&p.referrer&&p.url===p.referrer){return null;}
 return p;
 }catch(e){return null;}
 };

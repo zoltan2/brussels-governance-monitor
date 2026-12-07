@@ -273,7 +273,6 @@ function DossierDetail({
             <a
               href={`/${locale}/dossiers/${getLocalizedSlug(card, locale as Locale)}/scrolly`}
               className="inline-flex items-center gap-1.5 rounded-full border border-brand-600 bg-brand-50 px-3 py-1 text-sm font-medium text-brand-800 transition-colors hover:bg-brand-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-700 focus-visible:ring-offset-2"
-              aria-label="Ouvrir la vue immersive scrollytelling de ce dossier"
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -288,7 +287,7 @@ function DossierDetail({
                   clipRule="evenodd"
                 />
               </svg>
-              Vue immersive
+              {t('scrollyLink')}
               <span className="text-[10px] uppercase tracking-wide text-brand-700">{t('scrollyBeta')}</span>
             </a>
           )}

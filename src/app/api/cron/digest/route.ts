@@ -188,6 +188,7 @@ async function envoiDeSecours(siteUrl: string) {
 
     const emailProps = {
       locale,
+      week: digest.week,
       updates,
       weekOf,
       unsubscribeUrl,

@@ -43,6 +43,7 @@ describe('encart du sondage dans le digest', () => {
   it('l’email place l’encart en tête, avant « En bref », en HTML comme en texte', async () => {
     const props: DigestEmailProps = {
       locale: 'fr',
+      week: '2026-w41',
       updates: [],
       weekOf: '28 septembre — 4 octobre 2026',
       unsubscribeUrl: `${SITE}/fr/subscribe/preferences?token=x`,

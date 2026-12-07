@@ -19,6 +19,7 @@ import { render } from '@react-email/render';
 import { writeFileSync } from 'fs';
 import DigestEmail, { generateDigestPlainText } from '../src/emails/digest';
 import { collectDigestUpdates, filterUpdatesForSubscriber, generateSummaryLine } from '../src/lib/digest-updates';
+import { isoWeekString } from '../src/lib/digest-prepare-guard';
 
 const email = process.argv[2];
 const shouldSend = process.argv.includes('--send');
@@ -96,6 +97,8 @@ async function main() {
 
   const emailProps = {
     locale,
+    // Semaine en cours, comme prepare-digest le dimanche : décide du bloc « À découvrir ».
+    week: isoWeekString(now),
     updates,
     weekOf,
     unsubscribeUrl: `${siteUrl}/${locale}/subscribe/preferences?token=preview`,

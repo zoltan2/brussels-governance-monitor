@@ -2,10 +2,13 @@
 // Copyright (c) 2024-2026 Advice That SRL. All rights reserved.
 
 import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { routing } from '@/i18n/routing';
 import { buildMetadata } from '@/lib/metadata';
-import { donneesProvisoires, getBilan } from '@/lib/bilan-2026';
+import { donneesProvisoires, estLangue, getBilan } from '@/lib/bilan-2026';
+import { BilanContenu, type Traduire } from '@/components/bilan/bilan-contenu';
+import '@/components/bilan/bilan.css';
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -32,13 +35,10 @@ export async function generateMetadata({
 
 export default async function Bilan2026Page({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
+  if (!estLangue(locale)) notFound();
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: 'bilan2026' });
+  const traduire: Traduire = (cle, valeurs) => t(cle as never, valeurs as never);
 
-  return (
-    <section className="py-12">
-      <h1>{t('titre')}</h1>
-      <p>{t('c1Titre')}</p>
-    </section>
-  );
+  return <BilanContenu bilan={getBilan()} locale={locale} t={traduire} />;
 }

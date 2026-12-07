@@ -88,6 +88,42 @@ export function hausseEnPourcent(depart: number, arrivee: number): number {
   return Math.round(((arrivee - depart) / depart) * 100);
 }
 
+/** Hausse signée à la manière de la langue : `+158 %` (fr, de), `+158%` (nl, en). */
+export function formatHausse(pourcent: number, locale: Langue): string {
+  return new Intl.NumberFormat(LOCALES_NOMBRES[locale], {
+    style: 'percent',
+    signDisplay: 'always',
+    maximumFractionDigits: 0,
+  }).format(pourcent / 100);
+}
+
+/** Mois `AAAA-MM` en toutes lettres (`février`, `Februar`) ou abrégé. */
+export function nomDuMois(mois: string, locale: Langue, format: 'long' | 'short' = 'long'): string {
+  const [a, m] = mois.split('-').map(Number);
+  return new Intl.DateTimeFormat(LOCALES_NOMBRES[locale], { month: format, timeZone: 'UTC' }).format(
+    new Date(Date.UTC(a, m - 1, 15)),
+  );
+}
+
+/** Jour `AAAA-MM-JJ` sans l'année : `14 février`, `14. Februar`. */
+export function jourEtMois(jour: string, locale: Langue): string {
+  const [a, m, j] = jour.split('-').map(Number);
+  return new Intl.DateTimeFormat(LOCALES_NOMBRES[locale], { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(
+    new Date(Date.UTC(a, m - 1, j)),
+  );
+}
+
+/** Jour `AAAA-MM-JJ` complet : `14 février 2027`. */
+export function dateComplete(jour: string, locale: Langue): string {
+  const [a, m, j] = jour.split('-').map(Number);
+  return new Intl.DateTimeFormat(LOCALES_NOMBRES[locale], {
+    day: 'numeric',
+    month: 'long',
+    year: 'numeric',
+    timeZone: 'UTC',
+  }).format(new Date(Date.UTC(a, m - 1, j)));
+}
+
 /** Nombre à la manière de la langue (fr-BE : espace insécable fine). */
 export function formatNombre(n: number, locale: Langue): string {
   return n.toLocaleString(LOCALES_NOMBRES[locale]);

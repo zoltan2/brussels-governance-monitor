@@ -289,7 +289,7 @@ function DossierDetail({
                 />
               </svg>
               Vue immersive
-              <span className="text-[10px] uppercase tracking-wide text-brand-700">{t('scrollyBeta')}</span>
+              <span className="text-xs uppercase tracking-wide text-brand-700">{t('scrollyBeta')}</span>
             </a>
           )}
         </div>
@@ -310,7 +310,7 @@ function DossierDetail({
             url={`${siteUrl}/${locale}/dossiers/${getLocalizedSlug(card, locale as Locale)}`}
             title={card.title}
             description={card.summary}
-            labels={{ share: tShare('share'), copyLink: tShare('copyLink'), copied: tShare('copied'), shareVia: tShare('shareVia'), email: tShare('email') }}
+            labels={{ share: tShare('share'), copyLink: tShare('copyLink'), copied: tShare('copied'), shareVia: tShare('shareVia'), email: tShare('email'), newWindow: tShare('newWindow') }}
           />
           <CiteButton
             url={`${siteUrl}/${locale}/dossiers/${getLocalizedSlug(card, locale as Locale)}`}

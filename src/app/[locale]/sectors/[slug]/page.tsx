@@ -146,7 +146,7 @@ function SectorDetail({
             url={canonicalUrl(locale, `/sectors/${card.slug}`)}
             title={card.title}
             description={card.humanImpact || card.title}
-            labels={{ share: tShare('share'), copyLink: tShare('copyLink'), copied: tShare('copied'), shareVia: tShare('shareVia'), email: tShare('email') }}
+            labels={{ share: tShare('share'), copyLink: tShare('copyLink'), copied: tShare('copied'), shareVia: tShare('shareVia'), email: tShare('email'), newWindow: tShare('newWindow') }}
           />
           <CiteButton
             url={canonicalUrl(locale, `/sectors/${card.slug}`)}

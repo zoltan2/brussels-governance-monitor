@@ -181,6 +181,7 @@ export const POST = auth(async function POST(req) {
 
     const emailProps = {
       locale,
+      week: digest.week,
       updates,
       weekOf,
       unsubscribeUrl,

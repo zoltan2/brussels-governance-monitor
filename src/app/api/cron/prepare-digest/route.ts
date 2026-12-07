@@ -289,6 +289,7 @@ export async function GET(request: Request) {
       subject: `[PREVIEW] Digest ${week} — ${totalFrUpdates} mise${totalFrUpdates > 1 ? 's' : ''} à jour`,
       react: DigestPreviewEmail({
         locale: 'fr',
+        week,
         updates: previewUpdates,
         weekOf,
         unsubscribeUrl,

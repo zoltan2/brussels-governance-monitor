@@ -11,6 +11,7 @@ import {
   Preview,
 } from '@react-email/components';
 import type { EncartSondage } from '@/lib/sondage/encart-digest';
+import { outilDeLaSemaine } from '@/lib/digest-a-decouvrir';
 
 export interface DigestUpdate {
   title: string;
@@ -30,6 +31,8 @@ export interface DigestUpdate {
 
 export interface DigestEmailProps {
   locale: string;
+  /** Semaine ISO du digest (`2026-w50`, celle de pending-digest.json) : choisit l'outil du bloc « À découvrir ». */
+  week: string;
   updates: DigestUpdate[];
   weekOf: string;
   unsubscribeUrl: string;
@@ -81,8 +84,6 @@ const T: Record<string, {
   founderTitle: string;
   founderDesc: string;
   quizTeaser: string;
-  quizCta: string;
-  quizDesc: string;
   magazineLabel: string;
   feedbackQuestion: string;
   feedbackYes: string;
@@ -114,8 +115,6 @@ const T: Record<string, {
     founderTitle: 'Fondateur Brussels Governance Monitor',
     founderDesc: 'Brussels-based business developer & Digital Strategy Advisor',
     quizTeaser: 'Connaissez-vous vraiment Bruxelles ?',
-    quizCta: 'Testez vos connaissances',
-    quizDesc: '10 questions sur la gouvernance bruxelloise — un nouveau quiz chaque semaine.',
     magazineLabel: 'Lire en version magazine \u2192',
     feedbackQuestion: 'Ce digest vous a été utile ?',
     feedbackYes: '👍 Oui',
@@ -147,8 +146,6 @@ const T: Record<string, {
     founderTitle: 'Oprichter Brussels Governance Monitor',
     founderDesc: 'Brussels-based business developer & Digital Strategy Advisor',
     quizTeaser: 'Kent u Brussel echt?',
-    quizCta: 'Test uw kennis',
-    quizDesc: '10 vragen over het Brusselse bestuur — elke week een nieuwe quiz.',
     magazineLabel: 'Lees de magazine-versie \u2192',
     feedbackQuestion: 'Was deze digest nuttig voor u?',
     feedbackYes: '👍 Ja',
@@ -180,8 +177,6 @@ const T: Record<string, {
     founderTitle: 'Founder, Brussels Governance Monitor',
     founderDesc: 'Brussels-based business developer & Digital Strategy Advisor',
     quizTeaser: 'How well do you know Brussels?',
-    quizCta: 'Test your knowledge',
-    quizDesc: '10 questions on Brussels governance — a new quiz every week.',
     magazineLabel: 'Read the magazine edition \u2192',
     feedbackQuestion: 'Was this digest useful?',
     feedbackYes: '👍 Yes',
@@ -213,8 +208,6 @@ const T: Record<string, {
     founderTitle: 'Gründer, Brussels Governance Monitor',
     founderDesc: 'Brussels-based business developer & Digital Strategy Advisor',
     quizTeaser: 'Kennen Sie Brüssel wirklich?',
-    quizCta: 'Testen Sie Ihr Wissen',
-    quizDesc: '10 Fragen zur Brüsseler Governance — jede Woche ein neues Quiz.',
     magazineLabel: 'Magazine-Version lesen \u2192',
     feedbackQuestion: 'War dieser Digest nützlich?',
     feedbackYes: '👍 Ja',
@@ -243,8 +236,10 @@ export function generateDigestPlainText({
   siteUrl,
   magazineUrl,
   sondage,
+  week,
 }: DigestEmailProps): string {
   const t = T[locale] || T.fr;
+  const decouverte = outilDeLaSemaine(week, locale, { siteUrl, magazineUrl });
 
   // Strip markdown markers for plain text
   const plainNote = closingNote
@@ -309,6 +304,15 @@ export function generateDigestPlainText({
     // La version texte doit porter le même lien que le HTML : un client qui
     // n'affiche que le texte ne doit pas perdre la signature.
     lines.push('https://www.linkedin.com/in/zoltan');
+    lines.push('');
+  }
+
+  if (decouverte) {
+    lines.push('---', '');
+    lines.push(decouverte.intitule.toUpperCase());
+    lines.push(decouverte.nom);
+    lines.push(decouverte.description);
+    lines.push(`${t.seeButton} ${decouverte.url}`);
     lines.push('');
   }
 
@@ -384,8 +388,10 @@ export function DigestContent({
   feedbackNoUrl,
   magazineUrl,
   sondage,
+  week,
 }: DigestEmailProps) {
   const t = T[locale] || T.fr;
+  const decouverte = outilDeLaSemaine(week, locale, { siteUrl, magazineUrl });
 
   return (
     <table
@@ -896,50 +902,65 @@ export function DigestContent({
           </tr>
         )}
 
-        {/* ===== QUIZ CTA ===== */}
-        <tr>
-          <td style={{ padding: '28px 40px 0' }}>
-            <table
-              role="presentation"
-              width="100%"
-              cellPadding={0}
-              cellSpacing={0}
-              style={{
-                backgroundColor: '#f0f4f8',
-                borderRadius: '10px',
-                overflow: 'hidden' as const,
-              }}
-            >
-              <tbody>
-                <tr>
-                  <td style={{ padding: '20px 24px', textAlign: 'center' as const }}>
-                    <p style={{ margin: '0 0 6px', color: '#1e293b', fontSize: '15px', fontWeight: 600 }}>
-                      {t.quizTeaser}
-                    </p>
-                    <p style={{ margin: '0 0 14px', color: '#64748b', fontSize: '13px' }}>
-                      {t.quizDesc}
-                    </p>
-                    <Link
-                      href={`${siteUrl}/${locale}/quiz?utm_source=bgm-digest&utm_medium=email&utm_campaign=quiz&utm_content=bottom-cta`}
-                      style={{
-                        display: 'inline-block',
-                        padding: '10px 24px',
-                        backgroundColor: '#1e3a5f',
-                        borderRadius: '8px',
-                        color: '#ffffff',
-                        fontSize: '14px',
-                        fontWeight: 600,
-                        textDecoration: 'none',
-                      }}
-                    >
-                      {t.quizCta} →
-                    </Link>
-                  </td>
-                </tr>
-              </tbody>
-            </table>
-          </td>
-        </tr>
+        {/* ===== À DÉCOUVRIR : un outil du site par semaine (src/lib/digest-a-decouvrir.ts) =====
+            Remplace l'encart fixe du quiz, à la même place et dans le même style. */}
+        {decouverte ? (
+          <tr>
+            <td style={{ padding: '28px 40px 0' }}>
+              <table
+                role="presentation"
+                width="100%"
+                cellPadding={0}
+                cellSpacing={0}
+                style={{
+                  backgroundColor: '#f0f4f8',
+                  borderRadius: '10px',
+                  overflow: 'hidden' as const,
+                }}
+              >
+                <tbody>
+                  <tr>
+                    <td style={{ padding: '20px 24px', textAlign: 'center' as const }}>
+                      <p
+                        style={{
+                          margin: '0 0 8px',
+                          color: '#64748b',
+                          fontSize: '11px',
+                          fontWeight: 700,
+                          letterSpacing: '0.1em',
+                          textTransform: 'uppercase' as const,
+                        }}
+                      >
+                        {decouverte.intitule}
+                      </p>
+                      <p style={{ margin: '0 0 6px', color: '#1e293b', fontSize: '15px', fontWeight: 600 }}>
+                        {decouverte.nom}
+                      </p>
+                      <p style={{ margin: '0 0 14px', color: '#64748b', fontSize: '13px', lineHeight: '1.5' }}>
+                        {decouverte.description}
+                      </p>
+                      <Link
+                        href={decouverte.url}
+                        style={{
+                          display: 'inline-block',
+                          padding: '10px 24px',
+                          backgroundColor: '#1e3a5f',
+                          borderRadius: '8px',
+                          color: '#ffffff',
+                          fontSize: '14px',
+                          fontWeight: 600,
+                          textDecoration: 'none',
+                        }}
+                      >
+                        {t.seeButton}
+                      </Link>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </td>
+          </tr>
+        ) : null}
 
         {/* ===== FEEDBACK ===== */}
         {feedbackYesUrl && feedbackNoUrl && (

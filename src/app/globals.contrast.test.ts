@@ -514,3 +514,102 @@ describe('focus sur fond slate figé — SC 1.4.11 : anneau ≥ 3:1', () => {
     expect(contrast(jeton('clair', 'brand-700'), slate(700))).toBeLessThan(3);
   });
 });
+
+// Bilan 2026 (« Bruxelles, 2026 ») : page événement en bleu nuit par défaut et
+// sous `.dark`, avec une variante claire quand le lecteur a CHOISI le mode
+// clair dans la barre d'accessibilité (`.clair-choisi`), et une variante
+// renforcée sous `.high-contrast`.
+//
+// Pourquoi pas `.light-forced` : la barre pose cette classe chez tout lecteur
+// qui n'est pas en sombre, choix explicite ou non. La variante claire y aurait
+// remplacé le bleu nuit pour la plupart des visiteurs. `.clair-choisi` n'est
+// posée que si le lecteur a quitté le mode sombre par le bouton.
+describe('bilan 2026 : tokens de couleur, quatre thèmes', () => {
+  const BILAN_DEFAUT = readBlock('@theme');
+  const BILAN_SOMBRE = readBlock('.dark {', BILAN_DEFAUT);
+  const BILAN_SOMBRE_SYSTEME = readBlock(':root:not(.light-forced)', BILAN_DEFAUT);
+  const BILAN_CLAIR = readBlock('.clair-choisi {', BILAN_DEFAUT);
+  const BILAN_HC = readBlock('.high-contrast {', BILAN_DEFAUT);
+  const BILAN_HC_CLAIR = readBlock(':root.clair-choisi.high-contrast {', BILAN_CLAIR);
+
+  const THEMES: [string, Record<string, string>, number][] = [
+    ['défaut (bleu nuit)', BILAN_DEFAUT, 4.5],
+    ['.dark', BILAN_SOMBRE, 4.5],
+    ['sombre système', BILAN_SOMBRE_SYSTEME, 4.5],
+    ['clair choisi', BILAN_CLAIR, 4.5],
+    ['contraste élevé', BILAN_HC, 7],
+    ['contraste élevé + clair choisi', BILAN_HC_CLAIR, 7],
+  ];
+
+  // `accent` : couleur des grands chiffres et des liens posés sur une tuile
+  // ordinaire. L'ambre plein y suffit en bleu nuit, pas sur fond clair.
+  const PAIRES: [string, string][] = [
+    ['bilan-texte', 'bilan-fond'],
+    ['bilan-texte', 'bilan-tuile'],
+    ['bilan-attenue', 'bilan-fond'],
+    ['bilan-attenue', 'bilan-tuile'],
+    ['bilan-accent', 'bilan-fond'],
+    ['bilan-accent', 'bilan-tuile'],
+    ['bilan-sur-ambre', 'bilan-ambre'],
+    ['bilan-sur-clair', 'bilan-clair'],
+  ];
+
+  describe.each(THEMES)('%s', (theme, palette, seuil) => {
+    it.each(PAIRES)(`%s sur %s ≥ seuil`, (fg, bg) => {
+      expect(palette[fg], `${theme} : --color-${fg} manquant`).toBeDefined();
+      expect(palette[bg], `${theme} : --color-${bg} manquant`).toBeDefined();
+      const ratio = contrast(palette[fg], palette[bg]);
+      expect(ratio, `${theme} : ${fg} sur ${bg} = ${ratio.toFixed(2)}:1`).toBeGreaterThanOrEqual(seuil);
+    });
+
+    it('le trait des tuiles se distingue du fond', () => {
+      // Sur la variante claire, tuile et fond sont presque identiques : seule la
+      // bordure dessine la tuile. En contraste élevé, plancher SC 1.4.11 (3:1).
+      const ratio = contrast(palette['bilan-trait'], palette['bilan-fond']);
+      expect(ratio, `${theme} : trait sur fond = ${ratio.toFixed(2)}:1`).toBeGreaterThanOrEqual(seuil === 7 ? 3 : 1.5);
+    });
+  });
+
+  it('le bleu nuit est le défaut : fond sombre (luminance OKLCH < 0.3), identique sous .dark', () => {
+    expect(parseOklch(BILAN_DEFAUT['bilan-fond'])[0]).toBeLessThan(0.3);
+    expect(BILAN_SOMBRE['bilan-fond']).toBe(BILAN_DEFAUT['bilan-fond']);
+    expect(BILAN_SOMBRE_SYSTEME['bilan-fond']).toBe(BILAN_DEFAUT['bilan-fond']);
+  });
+
+  it('la variante claire est réellement claire (luminance OKLCH > 0.9)', () => {
+    expect(parseOklch(BILAN_CLAIR['bilan-fond'])[0]).toBeGreaterThan(0.9);
+    expect(parseOklch(BILAN_HC_CLAIR['bilan-fond'])[0]).toBeGreaterThan(0.9);
+  });
+
+  it('le contraste élevé remplace le texte atténué par le texte plein', () => {
+    expect(BILAN_HC['bilan-attenue']).toBe(BILAN_HC['bilan-texte']);
+    expect(BILAN_HC_CLAIR['bilan-attenue']).toBe(BILAN_HC_CLAIR['bilan-texte']);
+  });
+
+  it('cascade : variante claire, puis paire clair + contraste élevé, déclarées après le contraste élevé', () => {
+    const hc = css.indexOf('.high-contrast {');
+    const clair = css.indexOf('.clair-choisi {');
+    const paire = css.indexOf(':root.clair-choisi.high-contrast {');
+    expect(hc).toBeGreaterThan(-1);
+    expect(clair).toBeGreaterThan(hc);
+    expect(paire).toBeGreaterThan(clair);
+  });
+
+  it('impression : les tokens bilan prennent les valeurs claires, avec !important', () => {
+    const printBody = blockBody('@media print {');
+    for (const token of ['bilan-fond', 'bilan-tuile', 'bilan-trait', 'bilan-texte', 'bilan-attenue', 'bilan-accent', 'bilan-clair', 'bilan-sur-clair']) {
+      const re = new RegExp(`--color-${token}:\\s*(oklch\\([^)]*\\))\\s*!important`);
+      const m = printBody.match(re);
+      expect(m, `--color-${token} absent de @media print`).not.toBeNull();
+      expect(m![1]).toBe(BILAN_CLAIR[token]);
+    }
+  });
+
+  it('la barre d\'accessibilité et le script de démarrage posent `clair-choisi`', () => {
+    const toolbar = readFileSync(resolve(__dirname, '../components/accessibility-toolbar.tsx'), 'utf8');
+    const layout = readFileSync(resolve(__dirname, '[locale]/layout.tsx'), 'utf8');
+    expect(toolbar).toMatch(/classList\.toggle\('clair-choisi', !prefs\.dark && Boolean\(prefs\.clairChoisi\)\)/);
+    expect(toolbar).toMatch(/update\(\{ dark: !prefs\.dark, clairChoisi: prefs\.dark \}\)/);
+    expect(layout).toContain("if(!p.dark&&p.clairChoisi)document.documentElement.classList.add('clair-choisi');");
+  });
+});

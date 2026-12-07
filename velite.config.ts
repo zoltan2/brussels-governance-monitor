@@ -1,4 +1,5 @@
 import { defineCollection, defineConfig, s } from 'velite';
+import remarkConfiance from './src/lib/remark-confiance';
 
 const localeEnum = s.enum(['fr', 'nl', 'en', 'de']);
 
@@ -943,6 +944,12 @@ export default defineConfig({
     base: '/static/',
     name: '[name]-[hash:6].[ext]',
     clean: true,
+  },
+  // Libellé de confiance unique par langue et valeurs traduites dans le corps
+  // des fiches (« Confiance : *estimated* » devient « Confiance : *estimation
+  // BGM* »). Voir src/lib/remark-confiance.ts.
+  mdx: {
+    remarkPlugins: [remarkConfiance],
   },
   collections: {
     domainCards,

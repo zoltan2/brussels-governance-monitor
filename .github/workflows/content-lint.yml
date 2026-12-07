@@ -59,6 +59,9 @@ on:
       - 'src/lib/scrolly-allowlist.ts'
       - 'package-lock.json'
       - 'velite.config.ts'
+      # Greffon MDX branché dans velite.config.ts : il change le texte rendu
+      # de toutes les fiches.
+      - 'src/lib/remark-confiance.ts'
       # Un changement de la table de routage peut casser des liens dans des
       # fiches que la PR ne touche pas : il doit relancer le contrôle des liens.
       - 'src/lib/internal-links.ts'

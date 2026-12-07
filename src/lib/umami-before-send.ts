@@ -37,6 +37,32 @@
  * envoie l'URL précédente comme référent. Un lecteur qui quitte sa page de
  * préférences ferait donc partir le jeton par ce champ.
  *
+ * UTM retirées de la barre d'adresse (07/12/2026). Une adresse arrivée du
+ * digest gardait `?utm_source=bgm-digest…` : copiée et transmise, elle
+ * comptait chaque visite suivante comme une visite du digest. Le crochet
+ * retire donc les `utm_*` de l'adresse affichée, APRÈS la visite :
+ * - déclencheur : la visite de la page (type `event`, sans `name`, même
+ *   chemin que la page), une seule fois par chargement. La charge utile est
+ *   déjà construite et garde ses UTM ; le nettoyage est différé par
+ *   `setTimeout`, donc après l'appel `fetch` (keepalive) du traceur, qui suit
+ *   le crochet dans la même suite de microtâches ;
+ * - `History.prototype.replaceState`, pas `history.replaceState` : le traceur
+ *   enveloppe ce dernier et compterait une seconde visite, sans UTM, pour le
+ *   changement d'adresse ; Next.js l'enveloppe aussi. L'état `history.state`
+ *   de Next.js est repris tel quel ;
+ * - surveillance pendant 10 s (toutes les 100 ms), tant que le lecteur reste
+ *   sur la page d'arrivée : l'écriture initiale de Next.js à l'hydratation
+ *   remet l'adresse d'origine si elle arrive après le nettoyage, et les UTM
+ *   sont alors retirées de nouveau. Cette réécriture ne compte pas de visite :
+ *   le traceur, qui n'a pas vu le nettoyage, compare l'adresse à celle qu'il
+ *   connaît, identique. On n'attend pas l'état `__NA` de Next.js : sur les
+ *   pages de fiche, un `replaceState(null, …)` (metrics-context.tsx) l'efface
+ *   (constaté le 07/12/2026). Après 10 s, une adresse remise par Next.js
+ *   garderait ses UTM, comme avant ce correctif ;
+ * - les autres paramètres et le fragment restent. Envoi annulé (pages
+ *   internes), traceur bloqué ou désactivé : aucun nettoyage.
+ * Une erreur du nettoyage ne touche jamais l'envoi (try séparé).
+ *
  * Le code tourne dans le navigateur, avant le traceur, en script en ligne :
  * c'est une chaîne, pas une fonction TypeScript, parce qu'une fonction
  * transpilée puis sérialisée par `toString()` dépendrait de la chaîne de build.
@@ -55,12 +81,26 @@ x.searchParams.forEach(function(v,k){if(/^utm_[a-z]+$/.test(k)){q.append(k,v);}}
 var s=q.toString();
 return x.origin+x.pathname+(s?'?'+s:'');
 }
+var fait=false;
+function nettoyer(chemin,n){
+try{
+if(location.pathname!==chemin){return;}
+var h=window.history,H=window.History;
+if(!h||!H||!H.prototype||typeof H.prototype.replaceState!=='function'){return;}
+var x=new URL(location.href),q=new URLSearchParams(),u=false;
+x.searchParams.forEach(function(v,k){if(/^utm_[a-z]+$/.test(k)){u=true;}else{q.append(k,v);}});
+if(u){var s=q.toString();H.prototype.replaceState.call(h,h.state,'',x.pathname+(s?'?'+s:'')+x.hash);}
+if(n>0){setTimeout(function(){nettoyer(chemin,n-1);},100);}
+}catch(e){}
+}
 window.${UMAMI_BEFORE_SEND}=function(type,p){
 try{
 if(!p||typeof p!=='object'){return p;}
 if(p.url&&/^\\/[a-z]{2}\\/(admin|review|login)(\\/|$)/.test(new URL(p.url,location.href).pathname)){return null;}
+var vue=type==='event'&&!p.name&&!!p.url&&new URL(p.url,location.href).pathname===location.pathname;
 if(p.url){p.url=f(p.url);}
 if(p.referrer){p.referrer=f(p.referrer);}
+try{if(vue&&!fait&&/[?&]utm_[a-z]+=/.test(location.search)){fait=true;var c=location.pathname;setTimeout(function(){nettoyer(c,100);},0);}}catch(e){}
 return p;
 }catch(e){return null;}
 };

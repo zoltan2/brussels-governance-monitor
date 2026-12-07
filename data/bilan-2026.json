@@ -1,0 +1,436 @@
+{
+  "ouverture": {
+    "serment": {
+      "date": "2026-02-14",
+      "source": {
+        "libelle": "Source officielle à vérifier",
+        "url": "https://governance.brussels",
+        "confiance": "unconfirmed"
+      },
+      "provisoire": true
+    },
+    "lancement": "2026-02-06",
+    "chiffres": [
+      {
+        "id": "ouverture-1",
+        "etiquette": {
+          "fr": "Chiffre à choisir",
+          "nl": "Te kiezen cijfer",
+          "en": "Figure to be chosen",
+          "de": "Noch zu wählende Zahl"
+        },
+        "valeur": {
+          "fr": "à choisir",
+          "nl": "te kiezen",
+          "en": "to be chosen",
+          "de": "noch zu wählen"
+        },
+        "phrase": {
+          "fr": "Chiffre compté par BGM, à choisir et à vérifier avant publication.",
+          "nl": "Cijfer geteld door BGM, te kiezen en te controleren voor publicatie.",
+          "en": "Figure counted by BGM, to be chosen and checked before publication.",
+          "de": "Von BGM gezählte Zahl, vor der Veröffentlichung zu wählen und zu prüfen."
+        },
+        "source": {
+          "libelle": "Source à renseigner",
+          "url": "https://governance.brussels",
+          "confiance": "unconfirmed"
+        },
+        "provisoire": true
+      },
+      {
+        "id": "ouverture-2",
+        "etiquette": {
+          "fr": "Chiffre à choisir",
+          "nl": "Te kiezen cijfer",
+          "en": "Figure to be chosen",
+          "de": "Noch zu wählende Zahl"
+        },
+        "valeur": {
+          "fr": "à choisir",
+          "nl": "te kiezen",
+          "en": "to be chosen",
+          "de": "noch zu wählen"
+        },
+        "phrase": {
+          "fr": "Chiffre compté par BGM, à choisir et à vérifier avant publication.",
+          "nl": "Cijfer geteld door BGM, te kiezen en te controleren voor publicatie.",
+          "en": "Figure counted by BGM, to be chosen and checked before publication.",
+          "de": "Von BGM gezählte Zahl, vor der Veröffentlichung zu wählen und zu prüfen."
+        },
+        "source": {
+          "libelle": "Source à renseigner",
+          "url": "https://governance.brussels",
+          "confiance": "unconfirmed"
+        },
+        "provisoire": true
+      },
+      {
+        "id": "ouverture-3",
+        "etiquette": {
+          "fr": "Chiffre à choisir",
+          "nl": "Te kiezen cijfer",
+          "en": "Figure to be chosen",
+          "de": "Noch zu wählende Zahl"
+        },
+        "valeur": {
+          "fr": "à choisir",
+          "nl": "te kiezen",
+          "en": "to be chosen",
+          "de": "noch zu wählen"
+        },
+        "phrase": {
+          "fr": "Chiffre compté par BGM, à choisir et à vérifier avant publication.",
+          "nl": "Cijfer geteld door BGM, te kiezen en te controleren voor publicatie.",
+          "en": "Figure counted by BGM, to be chosen and checked before publication.",
+          "de": "Von BGM gezählte Zahl, vor der Veröffentlichung zu wählen und zu prüfen."
+        },
+        "source": {
+          "libelle": "Source à renseigner",
+          "url": "https://governance.brussels",
+          "confiance": "unconfirmed"
+        },
+        "provisoire": true
+      }
+    ]
+  },
+  "faits": [
+    {
+      "id": "vegetation",
+      "etiquette": {
+        "fr": "Climat · Région",
+        "nl": "Klimaat · Gewest",
+        "en": "Climate · Region",
+        "de": "Klima · Region"
+      },
+      "valeur": {
+        "fr": "48,7 %",
+        "nl": "48,7 %",
+        "en": "48.7%",
+        "de": "48,7 %"
+      },
+      "phrase": {
+        "fr": "du territoire régional couvert par la végétation en 2023 ; 42,6 % sans la forêt de Soignes et le bois de la Cambre.",
+        "nl": "van het gewestelijk grondgebied was in 2023 bedekt met vegetatie; zonder het Zoniënwoud en het Ter Kamerenbos is dat 42,6 %.",
+        "en": "of the regional territory was covered by vegetation in 2023; 42.6% excluding the Sonian Forest and the Bois de la Cambre.",
+        "de": "des regionalen Gebiets waren 2023 mit Vegetation bedeckt; ohne den Sonienwald und den Bois de la Cambre sind es 42,6 %."
+      },
+      "source": {
+        "libelle": "Bruxelles Environnement",
+        "url": "https://environnement.brussels/citoyen/documentation-et-outils/etat-des-lieux-de-lenvironnement/couverture-vegetale-et-qualite-biologique",
+        "confiance": "official"
+      },
+      "lien": "/dossiers/rechauffement-bruxelles",
+      "grand": true
+    },
+    {
+      "id": "fait-2",
+      "etiquette": {
+        "fr": "Fait à choisir",
+        "nl": "Te kiezen feit",
+        "en": "Fact to be chosen",
+        "de": "Noch zu wählender Fakt"
+      },
+      "valeur": {
+        "fr": "à choisir",
+        "nl": "te kiezen",
+        "en": "to be chosen",
+        "de": "noch zu wählen"
+      },
+      "phrase": {
+        "fr": "Fait à choisir et à vérifier avant publication.",
+        "nl": "Feit te kiezen en te controleren voor publicatie.",
+        "en": "Fact to be chosen and checked before publication.",
+        "de": "Fakt, vor der Veröffentlichung zu wählen und zu prüfen."
+      },
+      "source": {
+        "libelle": "Source à renseigner",
+        "url": "https://governance.brussels",
+        "confiance": "unconfirmed"
+      },
+      "provisoire": true
+    },
+    {
+      "id": "fait-3",
+      "etiquette": {
+        "fr": "Fait à choisir",
+        "nl": "Te kiezen feit",
+        "en": "Fact to be chosen",
+        "de": "Noch zu wählender Fakt"
+      },
+      "valeur": {
+        "fr": "à choisir",
+        "nl": "te kiezen",
+        "en": "to be chosen",
+        "de": "noch zu wählen"
+      },
+      "phrase": {
+        "fr": "Fait à choisir et à vérifier avant publication.",
+        "nl": "Feit te kiezen en te controleren voor publicatie.",
+        "en": "Fact to be chosen and checked before publication.",
+        "de": "Fakt, vor der Veröffentlichung zu wählen und zu prüfen."
+      },
+      "source": {
+        "libelle": "Source à renseigner",
+        "url": "https://governance.brussels",
+        "confiance": "unconfirmed"
+      },
+      "provisoire": true
+    },
+    {
+      "id": "fait-4",
+      "etiquette": {
+        "fr": "Fait à choisir",
+        "nl": "Te kiezen feit",
+        "en": "Fact to be chosen",
+        "de": "Noch zu wählender Fakt"
+      },
+      "valeur": {
+        "fr": "à choisir",
+        "nl": "te kiezen",
+        "en": "to be chosen",
+        "de": "noch zu wählen"
+      },
+      "phrase": {
+        "fr": "Fait à choisir et à vérifier avant publication.",
+        "nl": "Feit te kiezen en te controleren voor publicatie.",
+        "en": "Fact to be chosen and checked before publication.",
+        "de": "Fakt, vor der Veröffentlichung zu wählen und zu prüfen."
+      },
+      "source": {
+        "libelle": "Source à renseigner",
+        "url": "https://governance.brussels",
+        "confiance": "unconfirmed"
+      },
+      "provisoire": true
+    },
+    {
+      "id": "fait-5",
+      "etiquette": {
+        "fr": "Fait à choisir",
+        "nl": "Te kiezen feit",
+        "en": "Fact to be chosen",
+        "de": "Noch zu wählender Fakt"
+      },
+      "valeur": {
+        "fr": "à choisir",
+        "nl": "te kiezen",
+        "en": "to be chosen",
+        "de": "noch zu wählen"
+      },
+      "phrase": {
+        "fr": "Fait à choisir et à vérifier avant publication.",
+        "nl": "Feit te kiezen en te controleren voor publicatie.",
+        "en": "Fact to be chosen and checked before publication.",
+        "de": "Fakt, vor der Veröffentlichung zu wählen und zu prüfen."
+      },
+      "source": {
+        "libelle": "Source à renseigner",
+        "url": "https://governance.brussels",
+        "confiance": "unconfirmed"
+      },
+      "provisoire": true
+    },
+    {
+      "id": "fait-6",
+      "etiquette": {
+        "fr": "Fait à choisir",
+        "nl": "Te kiezen feit",
+        "en": "Fact to be chosen",
+        "de": "Noch zu wählender Fakt"
+      },
+      "valeur": {
+        "fr": "à choisir",
+        "nl": "te kiezen",
+        "en": "to be chosen",
+        "de": "noch zu wählen"
+      },
+      "phrase": {
+        "fr": "Fait à choisir et à vérifier avant publication.",
+        "nl": "Feit te kiezen en te controleren voor publicatie.",
+        "en": "Fact to be chosen and checked before publication.",
+        "de": "Fakt, vor der Veröffentlichung zu wählen und zu prüfen."
+      },
+      "source": {
+        "libelle": "Source à renseigner",
+        "url": "https://governance.brussels",
+        "confiance": "unconfirmed"
+      },
+      "provisoire": true
+    }
+  ],
+  "projet": {
+    "visites": [
+      { "mois": "2026-02", "visites": 2546 },
+      { "mois": "2026-03", "visites": 2434 },
+      { "mois": "2026-04", "visites": 1697 },
+      { "mois": "2026-05", "visites": 1848 },
+      { "mois": "2026-06", "visites": 3831 },
+      { "mois": "2026-07", "visites": 3848 },
+      { "mois": "2026-08", "visites": 4349 },
+      { "mois": "2026-09", "visites": 5807 },
+      { "mois": "2026-10", "visites": 6282 }
+    ],
+    "depart": "2026-03",
+    "arrivee": "2026-10",
+    "chiffres": [
+      {
+        "id": "domaines",
+        "etiquette": {
+          "fr": "Domaines",
+          "nl": "Domeinen",
+          "en": "Domains",
+          "de": "Bereiche"
+        },
+        "valeur": {
+          "fr": "13",
+          "nl": "13",
+          "en": "13",
+          "de": "13"
+        },
+        "phrase": {
+          "fr": "domaines suivis, chacun avec sa fiche",
+          "nl": "gevolgde domeinen, elk met een eigen fiche",
+          "en": "domains followed, each with its own page",
+          "de": "verfolgte Bereiche, jeder mit eigener Seite"
+        },
+        "source": {
+          "libelle": "Brussels Governance Monitor",
+          "url": "https://governance.brussels/fr/domaines",
+          "confiance": "official"
+        },
+        "lien": "/domains"
+      },
+      {
+        "id": "dossiers",
+        "etiquette": {
+          "fr": "Dossiers",
+          "nl": "Dossiers",
+          "en": "Dossiers",
+          "de": "Dossiers"
+        },
+        "valeur": {
+          "fr": "34",
+          "nl": "34",
+          "en": "34",
+          "de": "34"
+        },
+        "phrase": {
+          "fr": "dossiers publiés",
+          "nl": "gepubliceerde dossiers",
+          "en": "dossiers published",
+          "de": "veröffentlichte Dossiers"
+        },
+        "source": {
+          "libelle": "Brussels Governance Monitor",
+          "url": "https://governance.brussels/fr/dossiers",
+          "confiance": "official"
+        },
+        "lien": "/dossiers"
+      },
+      {
+        "id": "communes",
+        "etiquette": {
+          "fr": "Communes",
+          "nl": "Gemeenten",
+          "en": "Municipalities",
+          "de": "Gemeinden"
+        },
+        "valeur": {
+          "fr": "19",
+          "nl": "19",
+          "en": "19",
+          "de": "19"
+        },
+        "phrase": {
+          "fr": "communes, chacune avec sa fiche",
+          "nl": "gemeenten, elk met een eigen fiche",
+          "en": "municipalities, each with its own page",
+          "de": "Gemeinden, jede mit eigener Seite"
+        },
+        "source": {
+          "libelle": "Brussels Governance Monitor",
+          "url": "https://governance.brussels/fr/communes",
+          "confiance": "official"
+        },
+        "lien": "/communes"
+      },
+      {
+        "id": "langues-digest",
+        "etiquette": {
+          "fr": "Langues",
+          "nl": "Talen",
+          "en": "Languages",
+          "de": "Sprachen"
+        },
+        "valeur": {
+          "fr": "11",
+          "nl": "11",
+          "en": "11",
+          "de": "11"
+        },
+        "phrase": {
+          "fr": "langues pour le digest, 4 pour le site",
+          "nl": "talen voor de digest, 4 voor de site",
+          "en": "languages for the digest, 4 for the site",
+          "de": "Sprachen für den Digest, 4 für die Website"
+        },
+        "source": {
+          "libelle": "Brussels Governance Monitor",
+          "url": "https://governance.brussels/fr",
+          "confiance": "official"
+        }
+      }
+    ]
+  },
+  "echeances": [
+    {
+      "id": "echeance-1",
+      "date": "",
+      "titre": {
+        "fr": "Échéance à choisir, datée et sourcée",
+        "nl": "Te kiezen termijn, gedateerd en met bron",
+        "en": "Deadline to be chosen, dated and sourced",
+        "de": "Noch zu wählende Frist, datiert und belegt"
+      },
+      "source": {
+        "libelle": "Source à renseigner",
+        "url": "https://governance.brussels",
+        "confiance": "unconfirmed"
+      },
+      "provisoire": true
+    },
+    {
+      "id": "echeance-2",
+      "date": "",
+      "titre": {
+        "fr": "Échéance à choisir, datée et sourcée",
+        "nl": "Te kiezen termijn, gedateerd en met bron",
+        "en": "Deadline to be chosen, dated and sourced",
+        "de": "Noch zu wählende Frist, datiert und belegt"
+      },
+      "source": {
+        "libelle": "Source à renseigner",
+        "url": "https://governance.brussels",
+        "confiance": "unconfirmed"
+      },
+      "provisoire": true
+    },
+    {
+      "id": "echeance-3",
+      "date": "",
+      "titre": {
+        "fr": "Échéance à choisir, datée et sourcée",
+        "nl": "Te kiezen termijn, gedateerd en met bron",
+        "en": "Deadline to be chosen, dated and sourced",
+        "de": "Noch zu wählende Frist, datiert und belegt"
+      },
+      "source": {
+        "libelle": "Source à renseigner",
+        "url": "https://governance.brussels",
+        "confiance": "unconfirmed"
+      },
+      "provisoire": true
+    }
+  ]
+}

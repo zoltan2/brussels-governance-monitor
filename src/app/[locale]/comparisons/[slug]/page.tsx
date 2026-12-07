@@ -136,7 +136,7 @@ function ComparisonDetail({
             url={canonicalUrl(locale, `/comparisons/${card.slug}`)}
             title={card.title}
             description={card.indicator}
-            labels={{ share: tShare('share'), copyLink: tShare('copyLink'), copied: tShare('copied'), shareVia: tShare('shareVia'), email: tShare('email') }}
+            labels={{ share: tShare('share'), copyLink: tShare('copyLink'), copied: tShare('copied'), shareVia: tShare('shareVia'), email: tShare('email'), newWindow: tShare('newWindow') }}
           />
           <CiteButton
             url={canonicalUrl(locale, `/comparisons/${card.slug}`)}

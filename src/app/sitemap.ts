@@ -30,6 +30,7 @@ import type { Locale } from '@/i18n/routing';
 import { getRadarLastModifiedDate } from '@/lib/radar';
 import { getLatestChangelogDate } from '@/lib/changelog';
 import { SITE_LAUNCH_DATE, getExplainerLastModified } from '@/lib/explainer-dates';
+import { BILAN_2026_PUBLICATION, donneesProvisoires, getBilan } from '@/lib/bilan-2026';
 
 type Href = Parameters<typeof getPathname>[0]['href'];
 
@@ -348,6 +349,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: changeFrequency ?? 'weekly',
       priority: priority ?? 0.7,
     }, staticLastModified(href));
+  }
+
+  // ── Bilan 2026 ────────────────────────────────────────────────
+  // Hors sitemap tant qu'une donnée reste provisoire : la page est alors servie
+  // en noindex, pour la relecture (même règle que les brouillons).
+  if (donneesProvisoires(getBilan()).length === 0) {
+    addLocalizedEntries(
+      entries,
+      '/bilan/2026',
+      { changeFrequency: 'monthly', priority: 0.6 },
+      new Date(BILAN_2026_PUBLICATION),
+    );
   }
 
   return entries;

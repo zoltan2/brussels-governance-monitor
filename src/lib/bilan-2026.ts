@@ -65,6 +65,9 @@ export interface Bilan {
 
 export const LANGUES: readonly Langue[] = ['fr', 'nl', 'en', 'de'];
 
+/** Date de publication prévue (décidée le 19/11/2026) : `lastModified` du sitemap. */
+export const BILAN_2026_PUBLICATION = '2026-12-24';
+
 const LOCALES_NOMBRES: Record<Langue, string> = {
   fr: 'fr-BE',
   nl: 'nl-BE',

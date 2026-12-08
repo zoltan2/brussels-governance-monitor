@@ -121,6 +121,20 @@ describe('TachesTableau', () => {
     expect(deploiement?.children[3].textContent).toBe('selon le rythme');
   });
 
+  it('une tâche en cours le dit, sauf le relevé, qui se lit toujours pendant qu’il tourne', () => {
+    const enCours = { enCours: true, prochainPassage: null };
+    render(
+      <TachesTableau
+        lecture={lecture([
+          tache({ ...enCours, timer: 'bgm-backup.timer', libelle: 'Sauvegarde' }),
+          tache({ ...enCours, timer: 'bgm-taches-etat.timer', libelle: 'Relevé des tâches planifiées' }),
+        ])}
+      />,
+    );
+    const prochains = [...document.querySelectorAll('tbody tr')].map((tr) => tr.children[3].textContent);
+    expect(prochains).toEqual(['en cours', 'selon le rythme']);
+  });
+
   it('a un titre de tableau et des en-têtes de ligne pour un lecteur d’écran', () => {
     render(<TachesTableau lecture={lecture(DU_JOUR)} />);
     expect(document.querySelector('caption')?.textContent).toMatch(/heures de Bruxelles/);

@@ -82,6 +82,7 @@ export function phraseResume(l: Extract<LectureTaches, { etat: 'frais' | 'perime
 }
 
 const MAX_TUILE = 3;
+const MINUTERIE_DU_RELEVE = 'bgm-taches-etat.timer';
 
 export function TachesTuileVue({ lecture, href }: { lecture: LectureTaches; href: string }) {
   if (lecture.etat === 'indisponible') {
@@ -121,7 +122,9 @@ export function TachesTuileVue({ lecture, href }: { lecture: LectureTaches; href
 
 function prochain(t: TacheEvaluee, maintenant: string): string {
   if (!t.installee) return 'non installée';
-  if (t.enCours) return 'en cours';
+  // Le relevé se lit lui-même pendant qu'il tourne : sa propre ligne dirait
+  // « en cours » à chaque passage, pour toujours.
+  if (t.enCours && t.timer !== MINUTERIE_DU_RELEVE) return 'en cours';
   if (t.prochainPassage !== null) return instantLisible(t.prochainPassage, maintenant);
   return t.minuterieActive === false ? 'aucun' : 'selon le rythme';
 }

@@ -29,6 +29,7 @@ import {
 import type { Locale } from '@/i18n/routing';
 import { getRadarLastModifiedDate } from '@/lib/radar';
 import { getLatestChangelogDate } from '@/lib/changelog';
+import { entreesPubliees } from '@/lib/nouveautes';
 import { SITE_LAUNCH_DATE, getExplainerLastModified } from '@/lib/explainer-dates';
 
 type Href = Parameters<typeof getPathname>[0]['href'];
@@ -305,6 +306,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { href: '/methodology' },
     { href: '/how-to-read' },
     { href: '/changelog' },
+    { href: '/whats-new' },
     { href: '/privacy' },
     { href: '/legal' },
     { href: '/terms' },
@@ -336,6 +338,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     if (href === '/') return latestContentUpdate;
     if (href === '/radar') return getRadarLastModifiedDate();
     if (href === '/changelog') return getLatestChangelogDate();
+    if (href === '/whats-new') {
+      const derniere = entreesPubliees()[0]?.date;
+      return derniere ? new Date(`${derniere}T08:00:00Z`) : SITE_LAUNCH;
+    }
     if (typeof href === 'string' && href.startsWith(EXPLAINERS_PREFIX)) {
       const slug = href.slice(EXPLAINERS_PREFIX.length);
       return getExplainerLastModified(slug);

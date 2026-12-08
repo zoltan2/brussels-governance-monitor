@@ -227,6 +227,15 @@ export const routing = defineRouting({
       en: '/changelog',
       de: '/aenderungen',
     },
+    // Page « Nouveautés » : ce qui change sur le site lui-même, pour le public.
+    // À ne pas confondre avec `/changelog`, l'historique des mises à jour du contenu.
+    // Les fils RSS (`…/rss.xml`) sont réécrits dans next.config.ts.
+    '/whats-new': {
+      fr: '/nouveautes',
+      nl: '/nieuw',
+      en: '/whats-new',
+      de: '/neuigkeiten',
+    },
     '/transparency': {
       fr: '/transparence',
       nl: '/transparantie',

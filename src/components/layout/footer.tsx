@@ -78,6 +78,9 @@ export function Footer() {
               <NavLink zone="pied-de-page" href="/changelog" className="hover:text-neutral-700">
                 {t('changelog')}
               </NavLink>
+              <NavLink zone="pied-de-page" href="/whats-new" className="hover:text-neutral-700">
+                {t('whatsNew')}
+              </NavLink>
               <NavLink zone="pied-de-page" href="/radar" className="hover:text-neutral-700">
                 {t('radar')}
               </NavLink>

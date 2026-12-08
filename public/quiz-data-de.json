@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T12:51:54.416Z",
+  "generatedAt": "2026-12-08T15:45:55.407Z",
   "locale": "de",
   "poolSize": 70,
   "questionsPerSession": 10,
@@ -159,8 +159,8 @@
       "sourceTitle": "Digital: digitale Kluft und Verwaltungsvereinfachung",
       "provenance": {
         "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:67febe42114f87d4852b698f17c3058c",
-        "generatedAt": "2026-12-08T12:51:54.416Z",
+        "sourceContentHash": "sha256:37bcb382a7db60f35567a44599b4d68a",
+        "generatedAt": "2026-12-08T15:45:55.407Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -182,14 +182,37 @@
       "sourceTitle": "Digital: digitale Kluft und Verwaltungsvereinfachung",
       "provenance": {
         "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:67febe42114f87d4852b698f17c3058c",
-        "generatedAt": "2026-12-08T12:51:54.416Z",
+        "sourceContentHash": "sha256:37bcb382a7db60f35567a44599b4d68a",
+        "generatedAt": "2026-12-08T15:45:55.407Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
     },
     {
       "id": "domain-economy-0",
+      "source": "domain",
+      "domain": "Wirtschaft",
+      "question": "Wie viele Stellen sind laut den Gewerkschaften durch den Plan des Unternehmens Syensqo bedroht, die Laboraktivitäten an seinem Standort Brüssel-Haren einzustellen, laut einer Belga-Depesche vom 08.12.2026?",
+      "options": [
+        "24 Stellen",
+        "44 Stellen",
+        "64 Stellen",
+        "84 Stellen"
+      ],
+      "correct": 2,
+      "explanation": "Das Unternehmen selbst nennt 38 Stellen, die betroffen sein könnten, und sieben, die versetzt würden. Am 18.11.2026 wurde ein Informations- und Konsultationsverfahren mit den Personalvertretern eingeleitet.",
+      "sourceSlug": "/de/bereiche/economy",
+      "sourceTitle": "Wirtschaft: Städtische Freizone (Hafen + Audi Forest), KI-Hauptstadt",
+      "provenance": {
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:54ac7555de64e79f16db6d3d507d32ef",
+        "generatedAt": "2026-12-08T15:45:55.407Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-economy-1",
       "source": "domain",
       "domain": "Wirtschaft",
       "question": "Wie viel Bürofläche zählt die Region Brüssel im März 2026, der niedrigste Stand seit 2007, laut dem Büroobservatorium Nr. 41 von perspective.brussels, veröffentlicht am 07.12.2026?",
@@ -205,31 +228,8 @@
       "sourceTitle": "Wirtschaft: Städtische Freizone (Hafen + Audi Forest), KI-Hauptstadt",
       "provenance": {
         "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:49d2a1744fe841cc958a0cbb57b5b8e5",
-        "generatedAt": "2026-12-08T12:51:54.416Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-economy-1",
-      "source": "domain",
-      "domain": "Wirtschaft",
-      "question": "Wer legt nach dem Ordonnanzentwurf A-363/1 vom 04.12.2026, der dem Brüsseler Parlament vorliegt, die Höhe der Gebühr fest, die der Hafen von Brüssel für aus dem Kanal entnommenes Wasser erhebt?",
-      "options": [
-        "Die Brüsseler Regierung",
-        "Der Verwaltungsrat des Hafens",
-        "Das Parlament, durch jährliche Abstimmung",
-        "Brüssel Umwelt, per Erlass"
-      ],
-      "correct": 0,
-      "explanation": "Der Entwurf ermächtigt die Regierung, Berechnung und Erhebung dieser Gebühr einschließlich ihrer Höhe festzulegen. Er gilt auch für bereits erteilte Entnahmegenehmigungen.",
-      "sourceSlug": "/de/bereiche/economy",
-      "sourceTitle": "Wirtschaft: Städtische Freizone (Hafen + Audi Forest), KI-Hauptstadt",
-      "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:49d2a1744fe841cc958a0cbb57b5b8e5",
-        "generatedAt": "2026-12-08T12:51:54.416Z",
+        "sourceContentHash": "sha256:54ac7555de64e79f16db6d3d507d32ef",
+        "generatedAt": "2026-12-08T15:45:55.407Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -435,8 +435,8 @@
       "sourceTitle": "Mobilität: neuer Regionalplan, Metro 3 eingefroren, LEZ beibehalten",
       "provenance": {
         "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:81280405e2568935e86475f019389071",
-        "generatedAt": "2026-12-08T12:51:54.416Z",
+        "sourceContentHash": "sha256:1dc6eb2d5023ad4933503a1c5742a940",
+        "generatedAt": "2026-12-08T15:45:55.407Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -458,8 +458,8 @@
       "sourceTitle": "Mobilität: neuer Regionalplan, Metro 3 eingefroren, LEZ beibehalten",
       "provenance": {
         "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:81280405e2568935e86475f019389071",
-        "generatedAt": "2026-12-08T12:51:54.416Z",
+        "sourceContentHash": "sha256:1dc6eb2d5023ad4933503a1c5742a940",
+        "generatedAt": "2026-12-08T15:45:55.407Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -882,21 +882,21 @@
       "id": "dossier-enseignement-0",
       "source": "dossier",
       "domain": "Bildung",
-      "question": "Welche Institution hat laut einer Belga-Meldung vom 27.11.2026 gemeinsam mit dem Projektentwickler Befimmo den Campus Pleinlaan in Ixelles eingeweiht, der zwei niederländischsprachige Sekundarschulen beherbergt?",
+      "question": "Welchen Anteil der Kosten der ersten Phase der Sanierung des Jan-van-Ruusbroeckollege in Laeken deckt laut BRUZZ vom 08.12.2026 der Beitrag von bis zu 900.000 Euro, den die Flämische Gemeinschaftskommission (VGC) grundsätzlich genehmigt hat?",
       "options": [
-        "Die Föderation Wallonie-Brüssel",
-        "Die Region Brüssel-Hauptstadt",
-        "Die Gemeinde Ixelles",
-        "Die Flämische Gemeinschaftskommission (VGC)"
+        "Etwa ein Viertel",
+        "Etwa die Hälfte",
+        "Etwa zwei Drittel",
+        "Die gesamten Kosten"
       ],
-      "correct": 3,
-      "explanation": "Der Campus wurde von der Flämischen Gemeinschaftskommission (VGC) eingeweiht: Der niederländischsprachige Unterricht in Brüssel untersteht der Flämischen Gemeinschaft. Er beherbergt eine Schule des GO!-Netzes und eine des katholischen Netzes.",
+      "correct": 2,
+      "explanation": "Die Schulgruppe Ignatius Scholen in Beweging finanziert den Rest. Diese erste Phase umfasst den Schulhof und den Schutz des Schulgebäudes vor eindringendem Wasser.",
       "sourceSlug": "/de/dossiers/enseignement",
       "sourceTitle": "Unterricht",
       "provenance": {
-        "sourceLastModified": "2026-11-28",
-        "sourceContentHash": "sha256:d94641ea3d9ec505b503aec6fbf8e41a",
-        "generatedAt": "2026-11-29T14:32:25.753Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:5fb81cf4e453efdae4cef71e70455722",
+        "generatedAt": "2026-12-08T15:45:55.407Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -917,9 +917,9 @@
       "sourceSlug": "/de/dossiers/enseignement",
       "sourceTitle": "Unterricht",
       "provenance": {
-        "sourceLastModified": "2026-11-28",
-        "sourceContentHash": "sha256:d94641ea3d9ec505b503aec6fbf8e41a",
-        "generatedAt": "2026-11-29T14:32:25.753Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:5fb81cf4e453efdae4cef71e70455722",
+        "generatedAt": "2026-12-08T15:45:55.407Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1614,6 +1614,5 @@
         "promptVersion": "v3"
       }
     }
-  ],
-  "reviewedCount": 70
+  ]
 }

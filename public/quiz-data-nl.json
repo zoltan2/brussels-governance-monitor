@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T08:21:20.806Z",
+  "generatedAt": "2026-12-08T09:12:33.265Z",
   "locale": "nl",
   "poolSize": 70,
   "questionsPerSession": 10,
@@ -8,21 +8,21 @@
       "id": "domain-budget-0",
       "source": "domain",
       "domain": "Budget",
-      "question": "Waartoe verbond de minister van Begroting zich op 4 december 2026, bij de goedkeuring van de aanpassing van de begroting 2026 van het Gewest door het Brussels Parlement, in verband met het verschuiven van kredieten, volgens een Belga-bericht?",
+      "question": "Vanaf welk aanslagjaar dalen de gewestelijke opcentiemen op de personenbelasting van 32,591 % naar 31,258 %, volgens het ontwerp van ordonnantie A-338/1 dat de commissie Financiën van het Brussels Parlement volgens BRUZZ op 7 december 2026 goedkeurde?",
       "options": [
-        "De toestemming van het Parlement vragen voor elke verschuiving",
-        "Elke herverdeling wekelijks aan het Parlement bezorgen",
-        "Elk kwartaal een verslag bezorgen aan het Rekenhof",
-        "Geen kredieten verschuiven zonder stemming in plenaire vergadering"
+        "Aanslagjaar 2027",
+        "Aanslagjaar 2028",
+        "Aanslagjaar 2029",
+        "Aanslagjaar 2030"
       ],
       "correct": 1,
-      "explanation": "Volgens het Belga-bericht dat BRUZZ publiceerde, verdedigde de minister van Begroting de mogelijkheid om in bepaalde gevallen kredieten te verschuiven zonder toestemming van het Parlement, en verbond hij zich ertoe het Parlement elke herverdeling wekelijks te bezorgen via de regeringsnotificaties. De oppositie ziet daarin een uitholling van de parlementaire controle.",
+      "explanation": "Het ontwerp van ordonnantie geldt vanaf aanslagjaar 2028, dus voor de inkomsten van 2027. Volgens BRUZZ is de stemming in de plenaire vergadering gepland in de week van 14 december 2026.",
       "sourceSlug": "/nl/domeinen/budget",
       "sourceTitle": "Gewestelijk budget: koers op evenwicht in 2029",
       "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:6ff91821d11c5013d88f4489a7aef720",
-        "generatedAt": "2026-12-06T08:21:20.806Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:b49e119c8334b77cba2ff01773456f5a",
+        "generatedAt": "2026-12-08T09:12:33.265Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -43,15 +43,38 @@
       "sourceSlug": "/nl/domeinen/budget",
       "sourceTitle": "Gewestelijk budget: koers op evenwicht in 2029",
       "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:6ff91821d11c5013d88f4489a7aef720",
-        "generatedAt": "2026-12-06T08:21:20.806Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:b49e119c8334b77cba2ff01773456f5a",
+        "generatedAt": "2026-12-08T09:12:33.265Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
     },
     {
       "id": "domain-cleanliness-0",
+      "source": "domain",
+      "domain": "Netheid",
+      "question": "Hoeveel camera's willen de gemeente Anderlecht en Irisnet volgens La DH van 5 december 2026 bekabelen in Kuregem, in een proefproject tegen sluikstorten?",
+      "options": [
+        "20 camera's",
+        "40 camera's",
+        "60 camera's",
+        "120 camera's"
+      ],
+      "correct": 2,
+      "explanation": "Het project telt 46 bewakingscamera's en 14 camera's met nummerplaatherkenning. Volgens La DH moet het systeem eind 2027 operationeel zijn.",
+      "sourceSlug": "/nl/domeinen/cleanliness",
+      "sourceTitle": "Netheid: regionale brigades en onmiddellijke boete-inning",
+      "provenance": {
+        "sourceLastModified": "2026-12-06",
+        "sourceContentHash": "sha256:f1cb71d4546db77c70a0272ff5edf2a5",
+        "generatedAt": "2026-12-08T09:12:33.265Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-cleanliness-1",
       "source": "domain",
       "domain": "Netheid",
       "question": "Hoe werden sigarettenpeuken tussen juni en oktober 2026 gedetecteerd in het proefgebied van het systeem CortexIA van Net Brussel, in Anderlecht, Brussel-Stad en Elsene?",
@@ -67,37 +90,37 @@
       "sourceTitle": "Netheid: regionale brigades en onmiddellijke boete-inning",
       "provenance": {
         "sourceLastModified": "2026-12-06",
-        "sourceContentHash": "sha256:fac7b670384bee0eb2b74122ae8ca08c",
-        "generatedAt": "2026-12-06T08:21:20.806Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-cleanliness-1",
-      "source": "domain",
-      "domain": "Netheid",
-      "question": "Wat is de uitgebreide producentenverantwoordelijkheid (UPV), waarvan half november 2026 een raming van de ontvangsten aan de negentien Brusselse gemeenten werd bezorgd, volgens L'Avenir van 3 december 2026?",
-      "options": [
-        "Een gemeentebelasting die handelszaken betalen op elke verkochte verpakking",
-        "Statiegeld dat gezinnen terugkrijgen op hun blikjes en hun flessen",
-        "Een boete voor fabrikanten bij elk sluikstort dat op straat wordt vastgesteld",
-        "Een bijdrage van producenten aan de verwerking van zwerfvuil op straat"
-      ],
-      "correct": 3,
-      "explanation": "De UPV laat producenten van verpakkingen, tabaksproducten, vochtige doekjes, ballonnen of kauwgom bijdragen aan de verwerking van afval dat op straat wordt achtergelaten. Volgens L'Avenir bezorgde de staatssecretaris voor Openbare Netheid de gemeenten half november 2026 een raming van de ontvangsten.",
-      "sourceSlug": "/nl/domeinen/cleanliness",
-      "sourceTitle": "Netheid: regionale brigades en onmiddellijke boete-inning",
-      "provenance": {
-        "sourceLastModified": "2026-12-06",
-        "sourceContentHash": "sha256:fac7b670384bee0eb2b74122ae8ca08c",
-        "generatedAt": "2026-12-06T08:21:20.806Z",
+        "sourceContentHash": "sha256:f1cb71d4546db77c70a0272ff5edf2a5",
+        "generatedAt": "2026-12-08T09:12:33.265Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
     },
     {
       "id": "domain-climate-0",
+      "source": "domain",
+      "domain": "Klimaat",
+      "question": "Aan wie zou een gezin automatisch worden overgedragen wanneer zijn schuld voor gas en elektriciteit zestig dagen na een ingebrekestelling meer dan 400 euro bedraagt, in het model dat Brugel, de Brusselse energieregulator, voorstelt in zijn ontwerpadvies 417 van 10 juni 2026?",
+      "options": [
+        "Aan Sibelga, de netbeheerder",
+        "Aan het OCMW van de gemeente",
+        "Aan Brugel, de energieregulator",
+        "Aan een leverancier die het Gewest aanwijst"
+      ],
+      "correct": 0,
+      "explanation": "De overdracht aan Sibelga zou het contract met de oorspronkelijke leverancier beëindigen. Volgens BRUZZ van 8 december 2026 ligt het verslag van de openbare raadpleging over dit model bij de staatssecretaris voor Energie.",
+      "sourceSlug": "/nl/domeinen/climate",
+      "sourceTitle": "Klimaat: LEZ behouden, Renolution vervangen, doelstellingen onopgelost",
+      "provenance": {
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:bd0aa3606e6d081c9d4ba516eb1ca1d8",
+        "generatedAt": "2026-12-08T09:12:33.265Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-climate-1",
       "source": "domain",
       "domain": "Klimaat",
       "question": "Voor welk onderdeel van het project voor het Maximiliaanpark in Brussel zei het Gewest niet de middelen te hebben, volgens het kabinet van de staatssecretaris voor Leefmilieu, geciteerd door BRUZZ van 4 december 2026?",
@@ -112,38 +135,38 @@
       "sourceSlug": "/nl/domeinen/climate",
       "sourceTitle": "Klimaat: LEZ behouden, Renolution vervangen, doelstellingen onopgelost",
       "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:8703c5742289f86d2a8ae53396167eda",
-        "generatedAt": "2026-12-06T08:21:20.806Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-climate-1",
-      "source": "domain",
-      "domain": "Klimaat",
-      "question": "Van welk stadsvernieuwingscontract, uitgevoerd door het Brussels Gewest en de Stad Brussel, maakt de heraanleg van het Maximiliaanpark deel uit, die op 3 december 2026 in de Noordwijk begon?",
-      "options": [
-        "Het contract Heyvaert-Poincaré",
-        "Het contract Citroën-Vergote",
-        "Het contract Weststation",
-        "Het contract Brabant-Noord"
-      ],
-      "correct": 1,
-      "explanation": "De heraanleg van het Maximiliaanpark maakt deel uit van het stadsvernieuwingscontract Citroën-Vergote. De eerste werken, uitgevoerd door de Stad, vinden plaats in het noordelijke deel van het park, waar de Maximiliaanboerderij een nieuwe locatie krijgt, volgens een Belga-bericht dat BRUZZ publiceerde.",
-      "sourceSlug": "/nl/domeinen/climate",
-      "sourceTitle": "Klimaat: LEZ behouden, Renolution vervangen, doelstellingen onopgelost",
-      "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:8703c5742289f86d2a8ae53396167eda",
-        "generatedAt": "2026-12-06T08:21:20.806Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:bd0aa3606e6d081c9d4ba516eb1ca1d8",
+        "generatedAt": "2026-12-08T09:12:33.265Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
     },
     {
       "id": "domain-digital-0",
+      "source": "domain",
+      "domain": "Digitaal",
+      "question": "Welke maatregel nam de informaticadienst van de Université libre de Bruxelles (ULB) volgens La Libre van 7 december 2026 na de cyberaanval die die dag aan het personeel werd gemeld?",
+      "options": [
+        "De mailbox en Microsoft-toepassingen van het personeel afsluiten",
+        "De campussen sluiten en de examens van januari uitstellen",
+        "De wachtwoorden van alle studenten opnieuw instellen",
+        "De toegang tot de zelf gehoste systemen opschorten"
+      ],
+      "correct": 3,
+      "explanation": "De toegang tot de systemen op de infrastructuur van de universiteit werd uit veiligheidsoverwegingen opgeschort, terwijl de mailbox en de extern gehoste Microsoft-toepassingen bereikbaar bleven. Het hoger onderwijs is een bevoegdheid van de Federatie Wallonië-Brussel.",
+      "sourceSlug": "/nl/domeinen/digital",
+      "sourceTitle": "Digitaal: digitale kloof en administratieve vereenvoudiging",
+      "provenance": {
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:0e9ce09963835e561b1db07e19fa1696",
+        "generatedAt": "2026-12-08T09:12:33.265Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-digital-1",
       "source": "domain",
       "domain": "Digitaal",
       "question": "Welk platform van de Federatie Wallonië-Brussel maakte op 5 oktober 2026 bekend dat het het slachtoffer was van een cyberaanval?",
@@ -158,32 +181,9 @@
       "sourceSlug": "/nl/domeinen/digital",
       "sourceTitle": "Digitaal: digitale kloof en administratieve vereenvoudiging",
       "provenance": {
-        "sourceLastModified": "2026-10-06",
-        "sourceContentHash": "sha256:f82717f376d1da6b627e113c78f4ec0f",
-        "generatedAt": "2026-10-06T13:44:23.081Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-digital-1",
-      "source": "domain",
-      "domain": "Digitaal",
-      "question": "Welk aandeel van de Brusselse ondernemingen met 2 tot 9 werknemers gebruikte volgens het BISA in 2025 een technologie voor kunstmatige intelligentie?",
-      "options": [
-        "10 %",
-        "25 %",
-        "45 %",
-        "70 %"
-      ],
-      "correct": 1,
-      "explanation": "Het verschil met de grote structuren is groot: 70 % bij ondernemingen met meer dan 250 werknemers, volgens de cijfers die op 4 augustus 2026 werden gepubliceerd.",
-      "sourceSlug": "/nl/domeinen/digital",
-      "sourceTitle": "Digitaal: digitale kloof en administratieve vereenvoudiging",
-      "provenance": {
-        "sourceLastModified": "2026-10-06",
-        "sourceContentHash": "sha256:f82717f376d1da6b627e113c78f4ec0f",
-        "generatedAt": "2026-10-06T13:44:23.081Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:0e9ce09963835e561b1db07e19fa1696",
+        "generatedAt": "2026-12-08T09:12:33.265Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -192,21 +192,21 @@
       "id": "domain-economy-0",
       "source": "domain",
       "domain": "Economie",
-      "question": "Welk totaalbedrag keurde de Brusselse regering op 3 december 2026 goed om 28 projecten voor onderzoek en innovatie te financieren, volgens een Belga-bericht?",
+      "question": "Hoeveel kantooroppervlakte telt het Brussels Gewest in maart 2026, het laagste niveau sinds 2007, volgens het Observatorium voor kantoren nr. 41 van perspective.brussels, gepubliceerd op 7 december 2026?",
       "options": [
-        "4 miljoen euro",
-        "12 miljoen euro",
-        "16 miljoen euro",
-        "7 miljoen euro"
+        "9 miljoen m²",
+        "12 miljoen m²",
+        "15 miljoen m²",
+        "18 miljoen m²"
       ],
-      "correct": 3,
-      "explanation": "De Brusselse regering keurde de financiering van 28 projecten goed voor 7 miljoen euro, volgens een Belga-bericht dat L'Avenir en BRUZZ publiceerden. De teksten zeggen niet of dat bedrag deel uitmaakt van de enveloppe van 16 miljoen euro die voor het loket 'R&D Booster' werd aangekondigd.",
+      "correct": 1,
+      "explanation": "Het park telt zo'n 400.000 m² minder dan in september 2023. Dezelfde editie noteert een record aan kantoorconversies in 2024, vooral naar wonen.",
       "sourceSlug": "/nl/domeinen/economy",
       "sourceTitle": "Economie: Stedelijke Vrijhandelszone (Haven + Audi Forest), hoofdstad van AI",
       "provenance": {
-        "sourceLastModified": "2026-12-04",
-        "sourceContentHash": "sha256:ce0a856affb23e7a84f7ff428ae2c1ad",
-        "generatedAt": "2026-12-06T08:21:20.806Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:c3389202558d76cb81970a6e533bb953",
+        "generatedAt": "2026-12-08T09:12:33.265Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -215,21 +215,21 @@
       "id": "domain-economy-1",
       "source": "domain",
       "domain": "Economie",
-      "question": "Wat gebeurt er volgens een Belga-bericht van 2 december 2026 met de bestaande klanten van EnergyVision, in Brussel bekend onder de merknaam Brusol, nadat het bedrijf eind 2026 stopt met nieuwe installaties in het Gewest?",
+      "question": "Wie zal het bedrag vastleggen van de vergoeding die de Haven van Brussel int op water dat uit het kanaal wordt afgenomen, volgens het ontwerp van ordonnantie A-363/1 van 4 december 2026, ingediend bij het Brussels Parlement?",
       "options": [
-        "Ze blijven bevoorraad en hun installaties blijven in gebruik",
-        "Hun contracten gaan over naar een andere energieleverancier",
-        "Hun contracten eindigen na een opzegtermijn van enkele maanden",
-        "Hun panelen en laadpalen worden door het bedrijf weggehaald"
+        "De Brusselse regering",
+        "De raad van bestuur van de Haven",
+        "Het Parlement, met een jaarlijkse stemming",
+        "Leefmilieu Brussel, bij besluit"
       ],
       "correct": 0,
-      "explanation": "Volgens het bericht dat La DH publiceerde, blijven bestaande klanten bevoorraad en blijven de reeds geplaatste zonnepanelen en laadpalen in exploitatie. Het bedrijf blijft in mindere mate elektriciteitscontracten aanbieden, en zijn Brusselse gebouw wordt verkocht.",
+      "explanation": "Het ontwerp machtigt de regering om de berekening en de inning van die vergoeding te regelen, met inbegrip van het bedrag. Het geldt ook voor reeds verleende vergunningen voor waterafname.",
       "sourceSlug": "/nl/domeinen/economy",
       "sourceTitle": "Economie: Stedelijke Vrijhandelszone (Haven + Audi Forest), hoofdstad van AI",
       "provenance": {
-        "sourceLastModified": "2026-12-04",
-        "sourceContentHash": "sha256:ce0a856affb23e7a84f7ff428ae2c1ad",
-        "generatedAt": "2026-12-06T08:21:20.806Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:c3389202558d76cb81970a6e533bb953",
+        "generatedAt": "2026-12-08T09:12:33.265Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -422,21 +422,21 @@
       "id": "domain-mobility-0",
       "source": "domain",
       "domain": "Mobiliteit",
-      "question": "Hoelang duurt volgens La DH van 4 december 2026 de opleiding voor nieuwe examinatoren voor het rijbewijs die de Brusselse minister van Mobiliteit vanaf januari 2027 in het Brussels Gewest aankondigt?",
+      "question": "Bij welk rechtscollege vechten natuurverenigingen en buurtbewoners volgens BRUZZ van 7 december 2026 de stedenbouwkundige vergunning aan voor een stelplaats voor zestien trams van de MIVB, aan de Sobieskilaan in Laken?",
       "options": [
-        "Twee maanden",
-        "Zes maanden",
-        "Vier maanden",
-        "Achttien maanden"
+        "Het Grondwettelijk Hof",
+        "De rechtbank van eerste aanleg",
+        "De Raad van State",
+        "Het Milieucollege"
       ],
       "correct": 2,
-      "explanation": "Volgens La DH duurt de opleiding vier maanden en wordt ze intern gegeven door de twee examencentra, in Schaarbeek en Anderlecht, op basis van een kader dat Brussel Mobiliteit heeft goedgekeurd.",
+      "explanation": "Het beroep, volgens BRUZZ eind november 2026 ingediend, is gericht tegen de vergunning die het Gewest afleverde voor een terrein in groengebied. De milieuvergunning werd geweigerd en de MIVB tekende beroep aan tegen die weigering.",
       "sourceSlug": "/nl/domeinen/mobility",
       "sourceTitle": "Mobiliteit: nieuw gewestelijk plan, Metro 3 bevroren, LEZ behouden",
       "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:7982935e346366c6580e54d8a79974fb",
-        "generatedAt": "2026-12-06T08:21:20.806Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:e0b00baac17c44694669d961e019c441",
+        "generatedAt": "2026-12-08T09:12:33.265Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -457,9 +457,9 @@
       "sourceSlug": "/nl/domeinen/mobility",
       "sourceTitle": "Mobiliteit: nieuw gewestelijk plan, Metro 3 bevroren, LEZ behouden",
       "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:7982935e346366c6580e54d8a79974fb",
-        "generatedAt": "2026-12-06T08:21:20.806Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:e0b00baac17c44694669d961e019c441",
+        "generatedAt": "2026-12-08T09:12:33.265Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -480,9 +480,9 @@
       "sourceSlug": "/nl/domeinen/security",
       "sourceTitle": "Veiligheid: drugscommissaris, Stationsplan, misdaadcijfers stabiel",
       "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:f8f5b0f19c543373f9ef83c4488e2a8b",
-        "generatedAt": "2026-12-06T08:21:20.806Z",
+        "sourceLastModified": "2026-12-07",
+        "sourceContentHash": "sha256:98a1d65f204c957c4ace018096028a21",
+        "generatedAt": "2026-12-08T09:12:33.265Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -503,9 +503,9 @@
       "sourceSlug": "/nl/domeinen/security",
       "sourceTitle": "Veiligheid: drugscommissaris, Stationsplan, misdaadcijfers stabiel",
       "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:f8f5b0f19c543373f9ef83c4488e2a8b",
-        "generatedAt": "2026-12-06T08:21:20.806Z",
+        "sourceLastModified": "2026-12-07",
+        "sourceContentHash": "sha256:98a1d65f204c957c4ace018096028a21",
+        "generatedAt": "2026-12-08T09:12:33.265Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -514,21 +514,21 @@
       "id": "domain-social-0",
       "source": "domain",
       "domain": "Sociaal",
-      "question": "Welke instelling was in november 2026 bevoegd voor de noodopvang van daklozen in Brussel?",
+      "question": "Wat besliste het Verenigd College over de 285 opvangplaatsen voor dakloze gezinnen die de vorige winter werden geopend, volgens het verslag van de plenaire vergadering van 20 november 2026 van de Verenigde Vergadering van de Gemeenschappelijke Gemeenschapscommissie (GGC)?",
       "options": [
-        "De Franse Gemeenschapscommissie (Cocof)",
-        "De Federatie Wallonië-Brussel (Franse Gemeenschap)",
-        "De federale staat, via Fedasil",
-        "De Gemeenschappelijke Gemeenschapscommissie (GGC)"
+        "Ze het hele jaar open houden",
+        "Ze eind maart weer sluiten",
+        "Ze voorbehouden aan alleenstaande mannen",
+        "Ze vanaf januari 2027 aan Fedasil toevertrouwen"
       ],
-      "correct": 3,
-      "explanation": "De noodopvang van daklozen is een bevoegdheid van de GGC. Volgens La DH van 29 november 2026 moest Samusocial in één weekend 112 alleenstaande mannen op 164 aanvragen weigeren.",
+      "correct": 0,
+      "explanation": "Een lid van het Verenigd College zei dat die 285 plaatsen het hele jaar open blijven, maar noemde de beschikbare capaciteit ontoereikend. Eind oktober 2026 beschikte Bruss'help over 2.865 plaatsen voor noodopvang en transit.",
       "sourceSlug": "/nl/domeinen/social",
       "sourceTitle": "Sociaal: opvangsysteem ingekrompen, Samusocial verzadigd, OCMW's onder druk",
       "provenance": {
-        "sourceLastModified": "2026-12-04",
-        "sourceContentHash": "sha256:95b037bedb723a2ed43df366c651db13",
-        "generatedAt": "2026-12-06T08:21:20.806Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:925671df369e414b7399684715620f9d",
+        "generatedAt": "2026-12-08T09:12:33.265Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -549,15 +549,38 @@
       "sourceSlug": "/nl/domeinen/social",
       "sourceTitle": "Sociaal: opvangsysteem ingekrompen, Samusocial verzadigd, OCMW's onder druk",
       "provenance": {
-        "sourceLastModified": "2026-12-04",
-        "sourceContentHash": "sha256:95b037bedb723a2ed43df366c651db13",
-        "generatedAt": "2026-12-06T08:21:20.806Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:925671df369e414b7399684715620f9d",
+        "generatedAt": "2026-12-08T09:12:33.265Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
     },
     {
       "id": "domain-urban-planning-0",
+      "source": "domain",
+      "domain": "Stedenbouw",
+      "question": "Wat is de voornaamste nieuwe bestemming van Brusselse kantoren die van bestemming mogen veranderen, goed voor 70 % van de betrokken oppervlakte, volgens het Observatorium voor kantoren nr. 41 van perspective.brussels, gepubliceerd op 7 december 2026?",
+      "options": [
+        "Hotels",
+        "Winkels",
+        "Scholen",
+        "Wonen"
+      ],
+      "correct": 3,
+      "explanation": "In de projecten die in 2023 en 2024 werden vergund, zijn bijna 2.000 woningen gepland. Met bijna 250.000 m² kantoren die van bestemming mogen veranderen, is 2024 een record sinds 1997.",
+      "sourceSlug": "/nl/domeinen/urban-planning",
+      "sourceTitle": "Stedenbouw: versnelling van vergunningen en stedenbouwkundige amnestie",
+      "provenance": {
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:b6dbc8ae5d36686061e2aa3ebcaad9bd",
+        "generatedAt": "2026-12-08T09:12:33.265Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-urban-planning-1",
       "source": "domain",
       "domain": "Stedenbouw",
       "question": "Volgens BRUZZ nam het Brussels Parlement op 4 december 2026 in plenaire vergadering een resolutie aan over de 3-30-300-regel. Waarvoor staat het getal 300 in die regel?",
@@ -572,32 +595,9 @@
       "sourceSlug": "/nl/domeinen/urban-planning",
       "sourceTitle": "Stedenbouw: versnelling van vergunningen en stedenbouwkundige amnestie",
       "provenance": {
-        "sourceLastModified": "2026-12-06",
-        "sourceContentHash": "sha256:2b90d5e5e07cd9c68cc58086117eabc8",
-        "generatedAt": "2026-12-06T08:21:20.806Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-urban-planning-1",
-      "source": "domain",
-      "domain": "Stedenbouw",
-      "question": "Tot welke lengte wordt de atletiekpiste van het Jubelpark in Brussel ingekort, zoals Beliris bevestigt volgens La DH van 5 december 2026?",
-      "options": [
-        "330 meter",
-        "300 meter",
-        "356 meter",
-        "400 meter"
-      ],
-      "correct": 0,
-      "explanation": "Beliris, dat met federale middelen de renovatie van het park financiert, verantwoordt de 330 meter met het herstel van een bomenrij langs de sportzone, met respect voor de historische compositie van dit beschermde park.",
-      "sourceSlug": "/nl/domeinen/urban-planning",
-      "sourceTitle": "Stedenbouw: versnelling van vergunningen en stedenbouwkundige amnestie",
-      "provenance": {
-        "sourceLastModified": "2026-12-06",
-        "sourceContentHash": "sha256:2b90d5e5e07cd9c68cc58086117eabc8",
-        "generatedAt": "2026-12-06T08:21:20.806Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:b6dbc8ae5d36686061e2aa3ebcaad9bd",
+        "generatedAt": "2026-12-08T09:12:33.265Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1377,9 +1377,9 @@
       "sourceSlug": "/nl/dossiers/reforme-administration",
       "sourceTitle": "Hervorming bestuur",
       "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:deb9db26fcaad80a87fc6093b5663b82",
-        "generatedAt": "2026-12-06T08:21:20.806Z",
+        "sourceLastModified": "2026-12-07",
+        "sourceContentHash": "sha256:6472309153755f9c9013196923ff0e71",
+        "generatedAt": "2026-12-08T09:12:33.265Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1411,21 +1411,21 @@
       "id": "dossier-seniors-a-bruxelles-0",
       "source": "dossier",
       "domain": "Sociaal",
-      "question": "Hoeveel van de negentien Brusselse gemeenten hebben een adviesraad voor ouderen (ouderenraad), volgens BRUZZ (17 november 2026)?",
+      "question": "Wat doen de gemeente Etterbeek en haar OCMW na het faillissement van rusthuis Lothaire, uitgesproken op 30 november 2026, volgens een persbericht van de gemeente van 7 december 2026?",
       "options": [
-        "6 gemeenten",
-        "3 gemeenten",
-        "12 gemeenten",
-        "19 gemeenten"
+        "Ze nemen de uitbating van de residentie blijvend over",
+        "Ze verzekeren de zorg tot de bewoners verhuisd zijn",
+        "Ze kopen het gebouw om er gezinnen te huisvesten",
+        "Ze sluiten de residentie binnen achtenveertig uur"
       ],
-      "correct": 0,
-      "explanation": "Het gaat om Ukkel, Brussel-Stad, Etterbeek, Sint-Gillis, Watermaal-Bosvoorde en Sint-Pieters-Woluwe. Een financiering uit een ordonnantie van 2017 werd nooit uitgevoerd, bij gebrek aan uitvoeringsbesluit.",
+      "correct": 1,
+      "explanation": "Politiebesluiten van de burgemeester waarborgen de zorg voor de 25 bewoners, zonder dat de gemeente de uitbating overneemt. De erkenning en de financiering van rusthuizen vallen onder Iriscare, de instelling van de GGC.",
       "sourceSlug": "/nl/dossiers/seniors-a-bruxelles",
       "sourceTitle": "Senioren",
       "provenance": {
-        "sourceLastModified": "2026-11-18",
-        "sourceContentHash": "sha256:671172af0aeabd3a2131e556c40a3b48",
-        "generatedAt": "2026-11-19T08:38:41.078Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:b7f46825fb14581b15035dac60d116e9",
+        "generatedAt": "2026-12-08T09:12:33.265Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1614,6 +1614,5 @@
         "promptVersion": "v3"
       }
     }
-  ],
-  "reviewedCount": 34
+  ]
 }

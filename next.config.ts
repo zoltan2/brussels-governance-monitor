@@ -49,6 +49,12 @@ const nextConfig: NextConfig = {
       // En production, Caddy intercepte `/u/*` AVANT l'application : ce bloc ne
       // sert qu'au developpement et a un deploiement sans Caddy.
       { source: '/u/script.js', destination: 'https://analytics.governance.brussels/script.js' },
+      // Fils RSS des nouveautés. Une adresse avec un point échappe au proxy
+      // next-intl, qui ne traduit donc pas le segment : on le fait ici. L'anglais
+      // (/en/whats-new/rss.xml) tombe directement sur la route.
+      { source: '/fr/nouveautes/rss.xml', destination: '/fr/whats-new/rss.xml' },
+      { source: '/nl/nieuw/rss.xml', destination: '/nl/whats-new/rss.xml' },
+      { source: '/de/neuigkeiten/rss.xml', destination: '/de/whats-new/rss.xml' },
     ];
   },
   async headers() {

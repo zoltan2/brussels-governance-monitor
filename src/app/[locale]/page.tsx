@@ -27,6 +27,7 @@ import { getActiveSignals } from '@/lib/radar';
 import { getHomepageBlurb, selectHomepageSignals } from '@/lib/homepage-signals';
 import { getSiteStats } from '@/lib/site-stats';
 import { getLatestUpdate } from '@/lib/changelog';
+import { BandeauNouveautes } from '@/components/bandeau-nouveautes';
 import { editionUrl, isMagazineLocale, type MagazineLocale } from '@/lib/magazine/locales';
 import { cn, formatDate } from '@/lib/utils';
 import { Link } from '@/i18n/navigation';
@@ -268,6 +269,9 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       <DomainsPreview cards={homeDomains} locale={locale} totalCount={domainCards.length} />
 
       <SectorsPreview cards={homeSectors} locale={locale} totalCount={sectorCards.length} />
+
+      {/* Nouveautés du site : entre « Secteurs clés » et le quiz (choix du 08/12/2026). */}
+      <BandeauNouveautes locale={loc} />
 
       {/* Dans cet ordre : le quiz, puis les chiffres et l'appel au soutien, juste
           avant « Restez informé ». */}

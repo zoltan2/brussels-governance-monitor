@@ -1526,6 +1526,13 @@ function SectionEssentiel({
   const u = umami.status === 'ok' ? umami.donnees : null;
   const ecart = g ? formatEcart(g.clicsBelgique, g.clicsBelgiquePrecedents) : null;
   const inscriptions = u?.inscriptions ?? null;
+  // Même phrase que pour les clics. Sans fenêtre précédente transmise par
+  // la collecte, aucune comparaison n'est affichée.
+  const suffixeEcart = ' par rapport aux 28 jours précédents';
+  const ecartVisites = u ? formatEcart(u.visites, u.precedente?.visites ?? null) : null;
+  const ecartInscriptions = inscriptions
+    ? formatEcart(inscriptions.total, u?.precedente?.inscriptions ?? null)
+    : null;
   const fenetreTexte = formatFenetreLongue(gsc.fenetre);
   const fenetrePrecedenteTexte = formatFenetrePrecedente(gsc.fenetre);
   return (
@@ -1539,14 +1546,20 @@ function SectionEssentiel({
         <Stat
           label="Clics depuis la Belgique"
           value={formatNombre(g?.clicsBelgique ?? null)}
-          detail={ecart ? `${ecart} par rapport aux 28 jours précédents` : null}
+          detail={ecart ? `${ecart}${suffixeEcart}` : null}
         />
-        <Stat label="Visites" value={formatNombre(u?.visites ?? null)} />
+        <Stat
+          label="Visites"
+          value={formatNombre(u?.visites ?? null)}
+          detail={ecartVisites ? `${ecartVisites}${suffixeEcart}` : null}
+        />
         <Stat
           label="Inscriptions envoyées"
           value={formatNombre(inscriptions?.total ?? null)}
           detail={
-            inscriptions
+            ecartInscriptions
+              ? `${ecartInscriptions}${suffixeEcart}`
+              : inscriptions
               ? inscriptions.visites !== null
                 ? `dans ${formatNombre(inscriptions.visites)} ${inscriptions.visites > 1 ? 'visites' : 'visite'}, réinscriptions comprises`
                 : 'réinscriptions comprises'

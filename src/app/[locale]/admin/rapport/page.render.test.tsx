@@ -2069,6 +2069,48 @@ describe('AdminRapportPage', () => {
       ?.querySelector('dd')?.textContent;
   }
 
+  function detailEssentiel(label: string): string | null | undefined {
+    return Array.from(screen.getByTestId('essentiel').querySelectorAll(':scope > div'))
+      .find((d) => d.querySelector('dt')?.textContent === label)
+      ?.querySelectorAll('dd')[1]?.textContent;
+  }
+
+  // Relevé réel du 08/12/2026 : 7 175 visites contre 5 532, 54 inscriptions
+  // contre 32. Avant, seuls les clics belges disaient leur évolution.
+  it('compare aussi les visites et les inscriptions aux 28 jours précédents', async () => {
+    vi.mocked(readSeoReport).mockResolvedValue({
+      blocs: {
+        gsc: blocOk(DONNEES_GSC_VIDES),
+        umami: blocOk({
+          ...DONNEES_UMAMI_VIDES,
+          visites: 7175,
+          inscriptions: { total: 54, visites: 42, parPageEntree: [] },
+          precedente: { visites: 5532, inscriptions: 32 },
+        }),
+        crawl: blocOk(DONNEES_CRAWL_VIDES),
+      },
+      fraicheur: { gsc: null, umami: null, crawl: null },
+    } satisfies RapportSeo);
+    await rendrePage();
+    // Le séparateur de milliers de fr-BE est une espace fine insécable.
+    expect(detailEssentiel('Visites')).toMatch(/^\+1\s643 \(\+29,7 %\) par rapport aux 28 jours précédents$/);
+    expect(detailEssentiel('Inscriptions envoyées')).toBe('+22 (+68,8 %) par rapport aux 28 jours précédents');
+  });
+
+  it('sans fenêtre précédente transmise, n’invente aucune comparaison', async () => {
+    vi.mocked(readSeoReport).mockResolvedValue({
+      blocs: {
+        gsc: blocOk(DONNEES_GSC_VIDES),
+        umami: blocOk({ ...DONNEES_UMAMI_VIDES, visites: 7175, inscriptions: { total: 54, visites: 42, parPageEntree: [] } }),
+        crawl: blocOk(DONNEES_CRAWL_VIDES),
+      },
+      fraicheur: { gsc: null, umami: null, crawl: null },
+    } satisfies RapportSeo);
+    await rendrePage();
+    expect(detailEssentiel('Visites')).toBeUndefined();
+    expect(detailEssentiel('Inscriptions envoyées')).toBe('dans 42 visites, réinscriptions comprises');
+  });
+
   // Chiffres réels du relevé du 09/11/2026 : 860 clics belges contre 1 012,
   // 5 511 visites, 33 inscriptions, 383 visites d'assistants, et un jour
   // isolé à 106 clics dans la fenêtre précédente.

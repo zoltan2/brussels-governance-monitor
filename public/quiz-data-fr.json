@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T12:51:51.211Z",
+  "generatedAt": "2026-12-08T15:45:51.867Z",
   "locale": "fr",
   "poolSize": 70,
   "questionsPerSession": 10,
@@ -159,8 +159,8 @@
       "sourceTitle": "Numérique : fracture digitale et simplification administrative",
       "provenance": {
         "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:72396de452a67f356deb8a90631b22c8",
-        "generatedAt": "2026-12-08T12:51:51.211Z",
+        "sourceContentHash": "sha256:f7e57cc9151dc03fada370a093411d30",
+        "generatedAt": "2026-12-08T15:45:51.867Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -182,14 +182,37 @@
       "sourceTitle": "Numérique : fracture digitale et simplification administrative",
       "provenance": {
         "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:72396de452a67f356deb8a90631b22c8",
-        "generatedAt": "2026-12-08T12:51:51.211Z",
+        "sourceContentHash": "sha256:f7e57cc9151dc03fada370a093411d30",
+        "generatedAt": "2026-12-08T15:45:51.867Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
     },
     {
       "id": "domain-economy-0",
+      "source": "domain",
+      "domain": "Économie",
+      "question": "Selon une dépêche Belga du 8 décembre 2026, combien d'emplois sont menacés, selon les syndicats, par le projet de l'entreprise Syensqo de mettre fin aux activités de laboratoire de son site de Bruxelles-Haren ?",
+      "options": [
+        "24 emplois",
+        "44 emplois",
+        "64 emplois",
+        "84 emplois"
+      ],
+      "correct": 2,
+      "explanation": "L'entreprise évoque de son côté 38 postes qui pourraient être touchés et sept qui seraient réaffectés. Une procédure d'information et de consultation des représentants du personnel a été entamée le 18 novembre 2026.",
+      "sourceSlug": "/fr/domaines/economy",
+      "sourceTitle": "Économie : Zone Franche Urbaine (Port + Audi Forest), capitale de l'IA",
+      "provenance": {
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:ea096ef89af575fef6ae8942b81db494",
+        "generatedAt": "2026-12-08T15:45:51.867Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-economy-1",
       "source": "domain",
       "domain": "Économie",
       "question": "Selon l'Observatoire des bureaux n° 41 de perspective.brussels, publié le 7 décembre 2026, quelle surface de bureaux la Région bruxelloise compte-t-elle en mars 2026, son niveau le plus bas depuis 2007 ?",
@@ -205,31 +228,8 @@
       "sourceTitle": "Économie : Zone Franche Urbaine (Port + Audi Forest), capitale de l'IA",
       "provenance": {
         "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:f7aa948b38e6c271c5deccd99fe5b12d",
-        "generatedAt": "2026-12-08T12:51:51.211Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-economy-1",
-      "source": "domain",
-      "domain": "Économie",
-      "question": "Selon le projet d'ordonnance A-363/1 du 4 décembre 2026, déposé au Parlement bruxellois, qui fixera le montant de la redevance que le Port de Bruxelles perçoit sur l'eau prélevée dans le canal ?",
-      "options": [
-        "Le gouvernement bruxellois",
-        "Le conseil d'administration du Port",
-        "Le Parlement, par un vote annuel",
-        "Bruxelles Environnement, par arrêté"
-      ],
-      "correct": 0,
-      "explanation": "Le projet habilite le gouvernement à fixer le calcul et la perception de cette redevance, montant compris. Il s'applique aussi aux autorisations de prise d'eau déjà accordées.",
-      "sourceSlug": "/fr/domaines/economy",
-      "sourceTitle": "Économie : Zone Franche Urbaine (Port + Audi Forest), capitale de l'IA",
-      "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:f7aa948b38e6c271c5deccd99fe5b12d",
-        "generatedAt": "2026-12-08T12:51:51.211Z",
+        "sourceContentHash": "sha256:ea096ef89af575fef6ae8942b81db494",
+        "generatedAt": "2026-12-08T15:45:51.867Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -435,8 +435,8 @@
       "sourceTitle": "Mobilité : nouveau plan régional, Métro 3 gelé, LEZ maintenue",
       "provenance": {
         "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:31e082c3296d80fccb00df7fcfb27718",
-        "generatedAt": "2026-12-08T12:51:51.211Z",
+        "sourceContentHash": "sha256:2c03bf6a7a0cdcfc8a59574a5fac5cee",
+        "generatedAt": "2026-12-08T15:45:51.867Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -458,8 +458,8 @@
       "sourceTitle": "Mobilité : nouveau plan régional, Métro 3 gelé, LEZ maintenue",
       "provenance": {
         "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:31e082c3296d80fccb00df7fcfb27718",
-        "generatedAt": "2026-12-08T12:51:51.211Z",
+        "sourceContentHash": "sha256:2c03bf6a7a0cdcfc8a59574a5fac5cee",
+        "generatedAt": "2026-12-08T15:45:51.867Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -882,21 +882,21 @@
       "id": "dossier-enseignement-0",
       "source": "dossier",
       "domain": "Enseignement",
-      "question": "Selon une dépêche Belga du 27 novembre 2026, quelle institution a inauguré avec le promoteur Befimmo le campus Pleinlaan, à Ixelles, qui accueille deux écoles secondaires néerlandophones ?",
+      "question": "Selon BRUZZ du 8 décembre 2026, quelle part environ du coût de la première phase de rénovation du Jan-van-Ruusbroeckollege, à Laeken, couvre la contribution de 900 000 euros au plus approuvée en principe par la Commission communautaire flamande (VGC) ?",
       "options": [
-        "La Fédération Wallonie-Bruxelles",
-        "La Région de Bruxelles-Capitale",
-        "La commune d'Ixelles",
-        "La Commission communautaire flamande (VGC)"
+        "Environ un quart",
+        "Environ la moitié",
+        "Environ deux tiers",
+        "La totalité du coût"
       ],
-      "correct": 3,
-      "explanation": "Le campus a été inauguré par la Commission communautaire flamande (VGC) : l'enseignement néerlandophone à Bruxelles relève de la Communauté flamande. Il accueille une école du réseau GO! et une école du réseau catholique.",
+      "correct": 2,
+      "explanation": "Le groupe scolaire Ignatius Scholen in Beweging finance le reste. Cette première phase porte sur la cour de récréation et sur la protection du bâtiment contre les infiltrations d'eau.",
       "sourceSlug": "/fr/dossiers/enseignement",
       "sourceTitle": "Enseignement",
       "provenance": {
-        "sourceLastModified": "2026-11-28",
-        "sourceContentHash": "sha256:56674255866a9b3fb6b10b3112b4c2d2",
-        "generatedAt": "2026-11-29T14:31:01.980Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:dd52a9898a04d0690c853706410f4462",
+        "generatedAt": "2026-12-08T15:45:51.867Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -917,9 +917,9 @@
       "sourceSlug": "/fr/dossiers/enseignement",
       "sourceTitle": "Enseignement",
       "provenance": {
-        "sourceLastModified": "2026-11-28",
-        "sourceContentHash": "sha256:56674255866a9b3fb6b10b3112b4c2d2",
-        "generatedAt": "2026-11-29T14:31:01.980Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:dd52a9898a04d0690c853706410f4462",
+        "generatedAt": "2026-12-08T15:45:51.867Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1614,6 +1614,5 @@
         "promptVersion": "v3"
       }
     }
-  ],
-  "reviewedCount": 70
+  ]
 }

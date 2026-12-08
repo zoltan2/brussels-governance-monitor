@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T12:51:52.287Z",
+  "generatedAt": "2026-12-08T15:45:53.032Z",
   "locale": "nl",
   "poolSize": 70,
   "questionsPerSession": 10,
@@ -159,8 +159,8 @@
       "sourceTitle": "Digitaal: digitale kloof en administratieve vereenvoudiging",
       "provenance": {
         "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:0e9ce09963835e561b1db07e19fa1696",
-        "generatedAt": "2026-12-08T12:51:52.287Z",
+        "sourceContentHash": "sha256:cb5cc18dcc2b708a73b721a85253f04b",
+        "generatedAt": "2026-12-08T15:45:53.032Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -182,14 +182,37 @@
       "sourceTitle": "Digitaal: digitale kloof en administratieve vereenvoudiging",
       "provenance": {
         "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:0e9ce09963835e561b1db07e19fa1696",
-        "generatedAt": "2026-12-08T12:51:52.287Z",
+        "sourceContentHash": "sha256:cb5cc18dcc2b708a73b721a85253f04b",
+        "generatedAt": "2026-12-08T15:45:53.032Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
     },
     {
       "id": "domain-economy-0",
+      "source": "domain",
+      "domain": "Economie",
+      "question": "Hoeveel banen zijn volgens de vakbonden bedreigd door het project van het bedrijf Syensqo om de laboratoriumactiviteiten op zijn site in Brussel-Haren stop te zetten, volgens een Belga-bericht van 8 december 2026?",
+      "options": [
+        "24 banen",
+        "44 banen",
+        "64 banen",
+        "84 banen"
+      ],
+      "correct": 2,
+      "explanation": "Het bedrijf zelf spreekt van 38 betrekkingen die geraakt kunnen worden en zeven die zouden worden herplaatst. Op 18 november 2026 is een informatie- en raadplegingsprocedure met de personeelsvertegenwoordigers gestart.",
+      "sourceSlug": "/nl/domeinen/economy",
+      "sourceTitle": "Economie: Stedelijke Vrijhandelszone (Haven + Audi Forest), hoofdstad van AI",
+      "provenance": {
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:1e248672f707e9dce1cd2d4b3062c008",
+        "generatedAt": "2026-12-08T15:45:53.032Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-economy-1",
       "source": "domain",
       "domain": "Economie",
       "question": "Hoeveel kantooroppervlakte telt het Brussels Gewest in maart 2026, het laagste niveau sinds 2007, volgens het Observatorium voor kantoren nr. 41 van perspective.brussels, gepubliceerd op 7 december 2026?",
@@ -205,31 +228,8 @@
       "sourceTitle": "Economie: Stedelijke Vrijhandelszone (Haven + Audi Forest), hoofdstad van AI",
       "provenance": {
         "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:c3389202558d76cb81970a6e533bb953",
-        "generatedAt": "2026-12-08T12:51:52.287Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-economy-1",
-      "source": "domain",
-      "domain": "Economie",
-      "question": "Wie zal het bedrag vastleggen van de vergoeding die de Haven van Brussel int op water dat uit het kanaal wordt afgenomen, volgens het ontwerp van ordonnantie A-363/1 van 4 december 2026, ingediend bij het Brussels Parlement?",
-      "options": [
-        "De Brusselse regering",
-        "De raad van bestuur van de Haven",
-        "Het Parlement, met een jaarlijkse stemming",
-        "Leefmilieu Brussel, bij besluit"
-      ],
-      "correct": 0,
-      "explanation": "Het ontwerp machtigt de regering om de berekening en de inning van die vergoeding te regelen, met inbegrip van het bedrag. Het geldt ook voor reeds verleende vergunningen voor waterafname.",
-      "sourceSlug": "/nl/domeinen/economy",
-      "sourceTitle": "Economie: Stedelijke Vrijhandelszone (Haven + Audi Forest), hoofdstad van AI",
-      "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:c3389202558d76cb81970a6e533bb953",
-        "generatedAt": "2026-12-08T12:51:52.287Z",
+        "sourceContentHash": "sha256:1e248672f707e9dce1cd2d4b3062c008",
+        "generatedAt": "2026-12-08T15:45:53.032Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -435,8 +435,8 @@
       "sourceTitle": "Mobiliteit: nieuw gewestelijk plan, Metro 3 bevroren, LEZ behouden",
       "provenance": {
         "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:e0b00baac17c44694669d961e019c441",
-        "generatedAt": "2026-12-08T12:51:52.287Z",
+        "sourceContentHash": "sha256:333470a938e58d5c6c889c46d639bfd7",
+        "generatedAt": "2026-12-08T15:45:53.032Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -458,8 +458,8 @@
       "sourceTitle": "Mobiliteit: nieuw gewestelijk plan, Metro 3 bevroren, LEZ behouden",
       "provenance": {
         "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:e0b00baac17c44694669d961e019c441",
-        "generatedAt": "2026-12-08T12:51:52.287Z",
+        "sourceContentHash": "sha256:333470a938e58d5c6c889c46d639bfd7",
+        "generatedAt": "2026-12-08T15:45:53.032Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -882,21 +882,21 @@
       "id": "dossier-enseignement-0",
       "source": "dossier",
       "domain": "Onderwijs",
-      "question": "Welke instelling heeft volgens een Belga-bericht van 27 november 2026 samen met projectontwikkelaar Befimmo de campus Pleinlaan in Elsene ingehuldigd, waar twee Nederlandstalige secundaire scholen gevestigd zijn?",
+      "question": "Welk deel van de kosten van de eerste fase van de vernieuwing van het Jan-van-Ruusbroeckollege in Laken dekt de bijdrage van maximaal 900.000 euro die de Vlaamse Gemeenschapscommissie (VGC) principieel goedkeurde, volgens BRUZZ van 8 december 2026?",
       "options": [
-        "De Franse Gemeenschap",
-        "Het Brussels Hoofdstedelijk Gewest",
-        "De gemeente Elsene",
-        "De Vlaamse Gemeenschapscommissie (VGC)"
+        "Ongeveer een kwart",
+        "Ongeveer de helft",
+        "Ongeveer twee derde",
+        "De volledige kosten"
       ],
-      "correct": 3,
-      "explanation": "De campus werd ingehuldigd door de Vlaamse Gemeenschapscommissie (VGC): het Nederlandstalig onderwijs in Brussel valt onder de Vlaamse Gemeenschap. Er zijn een school van het GO! en een school van het katholieke net gevestigd.",
+      "correct": 2,
+      "explanation": "De scholengroep Ignatius Scholen in Beweging financiert de rest. Die eerste fase omvat de speelplaats en de bescherming van het schoolgebouw tegen waterinsijpeling.",
       "sourceSlug": "/nl/dossiers/enseignement",
       "sourceTitle": "Onderwijs",
       "provenance": {
-        "sourceLastModified": "2026-11-28",
-        "sourceContentHash": "sha256:2ed26fce709e56a06acda5101464e677",
-        "generatedAt": "2026-11-29T14:32:24.510Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:4a90935ffe8887432ff6328e5d27a4dd",
+        "generatedAt": "2026-12-08T15:45:53.032Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -917,9 +917,9 @@
       "sourceSlug": "/nl/dossiers/enseignement",
       "sourceTitle": "Onderwijs",
       "provenance": {
-        "sourceLastModified": "2026-11-28",
-        "sourceContentHash": "sha256:2ed26fce709e56a06acda5101464e677",
-        "generatedAt": "2026-11-29T14:32:24.510Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:4a90935ffe8887432ff6328e5d27a4dd",
+        "generatedAt": "2026-12-08T15:45:53.032Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1615,5 +1615,5 @@
       }
     }
   ],
-  "reviewedCount": 70
+  "reviewedCount": 67
 }

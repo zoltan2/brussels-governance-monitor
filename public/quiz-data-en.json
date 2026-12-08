@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T12:51:53.345Z",
+  "generatedAt": "2026-12-08T15:45:54.182Z",
   "locale": "en",
   "poolSize": 70,
   "questionsPerSession": 10,
@@ -159,8 +159,8 @@
       "sourceTitle": "Digital: bridging the digital divide and administrative simplification",
       "provenance": {
         "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:6c769331719104daebee0b90f6a12c6e",
-        "generatedAt": "2026-12-08T12:51:53.345Z",
+        "sourceContentHash": "sha256:d801852737e07aaa11d0dce9789070b2",
+        "generatedAt": "2026-12-08T15:45:54.182Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -182,14 +182,37 @@
       "sourceTitle": "Digital: bridging the digital divide and administrative simplification",
       "provenance": {
         "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:6c769331719104daebee0b90f6a12c6e",
-        "generatedAt": "2026-12-08T12:51:53.345Z",
+        "sourceContentHash": "sha256:d801852737e07aaa11d0dce9789070b2",
+        "generatedAt": "2026-12-08T15:45:54.182Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
     },
     {
       "id": "domain-economy-0",
+      "source": "domain",
+      "domain": "Economy",
+      "question": "According to a Belga dispatch of 8 December 2026, how many jobs are at risk, according to the unions, under the company Syensqo's plan to end the laboratory activities of its Brussels-Haren site?",
+      "options": [
+        "24 jobs",
+        "44 jobs",
+        "64 jobs",
+        "84 jobs"
+      ],
+      "correct": 2,
+      "explanation": "The company itself mentions 38 positions that could be affected and seven that would be reassigned. An information and consultation procedure with staff representatives was opened on 18 November 2026.",
+      "sourceSlug": "/en/domains/economy",
+      "sourceTitle": "Economy: Urban Free Zone (Port + Audi Forest), AI capital",
+      "provenance": {
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:ca7de73a5c0a0be453ba9f776c84c571",
+        "generatedAt": "2026-12-08T15:45:54.182Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-economy-1",
       "source": "domain",
       "domain": "Economy",
       "question": "According to Office Observatory no. 41 of perspective.brussels, published on 7 December 2026, how much office space does the Brussels Region have in March 2026, its lowest level since 2007?",
@@ -205,31 +228,8 @@
       "sourceTitle": "Economy: Urban Free Zone (Port + Audi Forest), AI capital",
       "provenance": {
         "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:7537774de90b719db1174b0c0ed6cb17",
-        "generatedAt": "2026-12-08T12:51:53.345Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-economy-1",
-      "source": "domain",
-      "domain": "Economy",
-      "question": "Under draft ordinance A-363/1 of 4 December 2026, tabled in the Brussels Parliament, who will set the amount of the fee the Port of Brussels charges for water withdrawn from the canal?",
-      "options": [
-        "The Brussels government",
-        "The Port's board of directors",
-        "Parliament, by an annual vote",
-        "Brussels Environment, by decree"
-      ],
-      "correct": 0,
-      "explanation": "The draft empowers the government to set how this fee is calculated and collected, including its amount. It also applies to water intake authorisations already granted.",
-      "sourceSlug": "/en/domains/economy",
-      "sourceTitle": "Economy: Urban Free Zone (Port + Audi Forest), AI capital",
-      "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:7537774de90b719db1174b0c0ed6cb17",
-        "generatedAt": "2026-12-08T12:51:53.345Z",
+        "sourceContentHash": "sha256:ca7de73a5c0a0be453ba9f776c84c571",
+        "generatedAt": "2026-12-08T15:45:54.182Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -435,8 +435,8 @@
       "sourceTitle": "Mobility: new regional plan, Metro 3 frozen, LEZ maintained",
       "provenance": {
         "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:88ee475c6b6b7ec599e7ac2934998b15",
-        "generatedAt": "2026-12-08T12:51:53.345Z",
+        "sourceContentHash": "sha256:aa45d76930074e9e0feb8f8c86f5a790",
+        "generatedAt": "2026-12-08T15:45:54.182Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -458,8 +458,8 @@
       "sourceTitle": "Mobility: new regional plan, Metro 3 frozen, LEZ maintained",
       "provenance": {
         "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:88ee475c6b6b7ec599e7ac2934998b15",
-        "generatedAt": "2026-12-08T12:51:53.345Z",
+        "sourceContentHash": "sha256:aa45d76930074e9e0feb8f8c86f5a790",
+        "generatedAt": "2026-12-08T15:45:54.182Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -882,21 +882,21 @@
       "id": "dossier-enseignement-0",
       "source": "dossier",
       "domain": "Education",
-      "question": "According to a Belga dispatch of 27 November 2026, which institution opened the Pleinlaan campus in Ixelles with the developer Befimmo, a campus housing two Dutch-language secondary schools?",
+      "question": "According to BRUZZ of 8 December 2026, roughly what share of the cost of the first phase of renovating the Jan-van-Ruusbroeckollege, in Laeken, is covered by the contribution of up to EUR 900,000 approved in principle by the Flemish Community Commission (VGC)?",
       "options": [
-        "The Wallonia-Brussels Federation",
-        "The Brussels-Capital Region",
-        "The municipality of Ixelles",
-        "The Flemish Community Commission (VGC)"
+        "About a quarter",
+        "About half",
+        "About two thirds",
+        "The full cost"
       ],
-      "correct": 3,
-      "explanation": "The campus was opened by the Flemish Community Commission (VGC): Dutch-language education in Brussels falls under the Flemish Community. It houses one school from the GO! network and one from the Catholic network.",
+      "correct": 2,
+      "explanation": "The school group Ignatius Scholen in Beweging finances the rest. This first phase covers the playground and the protection of the building against water infiltration.",
       "sourceSlug": "/en/dossiers/enseignement",
       "sourceTitle": "Education",
       "provenance": {
-        "sourceLastModified": "2026-11-28",
-        "sourceContentHash": "sha256:bdacbcc25e29de7c960db4333c03d19b",
-        "generatedAt": "2026-11-29T14:32:25.190Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:a85e70755aab6bad6fa0676bed0d40a7",
+        "generatedAt": "2026-12-08T15:45:54.182Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -917,9 +917,9 @@
       "sourceSlug": "/en/dossiers/enseignement",
       "sourceTitle": "Education",
       "provenance": {
-        "sourceLastModified": "2026-11-28",
-        "sourceContentHash": "sha256:bdacbcc25e29de7c960db4333c03d19b",
-        "generatedAt": "2026-11-29T14:32:25.190Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:a85e70755aab6bad6fa0676bed0d40a7",
+        "generatedAt": "2026-12-08T15:45:54.182Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1615,5 +1615,5 @@
       }
     }
   ],
-  "reviewedCount": 70
+  "reviewedCount": 67
 }

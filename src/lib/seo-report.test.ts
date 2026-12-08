@@ -482,6 +482,33 @@ describe('readSeoReport', () => {
     expect(d.visitesParLangue).toEqual([{ langue: 'nl', visites: 400 }]);
   });
 
+  // 8 décembre 2026 : seuls les clics belges avaient une comparaison à
+  // l'écran ; la collecte transmet pourtant la fenêtre précédente d'Umami.
+  it('lit la fenêtre précédente d’Umami, et la dit absente plutôt que nulle', async () => {
+    fichiers(
+      { schemaVersion: 3, bloc: 'gsc', status: 'ok', donnees: {} },
+      {
+        schemaVersion: 3,
+        bloc: 'umami',
+        status: 'ok',
+        donnees: { precedente: { visites: 5532, inscriptions: { total: 32, visites: 28 }, debut: '2026-10-12T00:00:00Z', fin: '2026-11-09T00:00:00Z' } },
+      },
+    );
+    expect((await readSeoReport()).blocs.umami.donnees?.precedente).toEqual({ visites: 5532, inscriptions: 32 });
+
+    fichiers(
+      { schemaVersion: 3, bloc: 'gsc', status: 'ok', donnees: {} },
+      { schemaVersion: 3, bloc: 'umami', status: 'ok', donnees: { precedente: { visites: 'beaucoup' } } },
+    );
+    expect((await readSeoReport()).blocs.umami.donnees?.precedente).toEqual({ visites: null, inscriptions: null });
+
+    fichiers(
+      { schemaVersion: 3, bloc: 'gsc', status: 'ok', donnees: {} },
+      { schemaVersion: 3, bloc: 'umami', status: 'ok', donnees: {} },
+    );
+    expect((await readSeoReport()).blocs.umami.donnees?.precedente).toBeNull();
+  });
+
   it("distingue des événements absents (colonne event_name introuvable, null) d'une liste vide constatée", async () => {
     fichiers(
       { schemaVersion: 3, bloc: 'gsc', status: 'ok', donnees: {} },

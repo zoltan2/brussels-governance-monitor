@@ -283,6 +283,16 @@ export interface UmamiDonnees {
   evenementsParNom: EvenementNomme[] | null;
   inscriptions: Inscriptions | null;
   visitesParLangue: LangueVisites[] | null;
+  // Les 28 jours d'avant, pour dire l'évolution des visites et des
+  // inscriptions comme celle des clics. `null` = la collecte ne transmet pas
+  // la fenêtre précédente : aucune comparaison affichée. Optionnel dans le
+  // type pour les constructions de test.
+  precedente?: PrecedenteUmami | null;
+}
+
+export interface PrecedenteUmami {
+  visites: number | null;
+  inscriptions: number | null;
 }
 
 export interface PageCrawl {
@@ -820,6 +830,15 @@ function asInscriptions(value: unknown): Inscriptions | null {
   };
 }
 
+function asPrecedenteUmami(value: unknown): PrecedenteUmami | null {
+  if (value === null || typeof value !== 'object' || Array.isArray(value)) return null;
+  const record = value as Record<string, unknown>;
+  return {
+    visites: asCompte(record.visites),
+    inscriptions: asCompte(asRecord(record.inscriptions).total),
+  };
+}
+
 function asVisitesParLangue(value: unknown): LangueVisites[] | null {
   if (!Array.isArray(value)) return null;
   const items: LangueVisites[] = [];
@@ -845,6 +864,7 @@ function asUmamiDonnees(value: unknown): UmamiDonnees {
     evenementsParNom: asEvenementsParNom(record.evenementsParNom),
     inscriptions: asInscriptions(record.inscriptions),
     visitesParLangue: asVisitesParLangue(record.visitesParLangue),
+    precedente: asPrecedenteUmami(record.precedente),
   };
 }
 

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T08:20:02.969Z",
+  "generatedAt": "2026-12-08T12:51:53.345Z",
   "locale": "en",
   "poolSize": 70,
   "questionsPerSession": 10,
@@ -8,21 +8,21 @@
       "id": "domain-budget-0",
       "source": "domain",
       "domain": "Budget",
-      "question": "On 4 December 2026, when the Brussels Parliament adopted the adjustment of the Region's 2026 budget, what did the Budget minister undertake to do about movements of appropriations, according to a Belga dispatch?",
+      "question": "From which tax year do the regional surcharges on personal income tax fall from 32.591% to 31.258%, under draft ordinance A-338/1, approved on 7 December 2026 by the Finance committee of the Brussels Parliament according to BRUZZ?",
       "options": [
-        "Ask for Parliament's consent before each movement",
-        "Send Parliament every reallocation each week",
-        "Submit a report to the Court of Audit every quarter",
-        "Give up moving appropriations without a plenary vote"
+        "Tax year 2027",
+        "Tax year 2028",
+        "Tax year 2029",
+        "Tax year 2030"
       ],
       "correct": 1,
-      "explanation": "According to the Belga dispatch published by BRUZZ, the Budget minister defended the possibility of moving appropriations in some cases without Parliament's consent, and undertook to send Parliament every reallocation each week, through the government notifications. The opposition sees this as a weakening of parliamentary scrutiny.",
+      "explanation": "The draft ordinance applies from tax year 2028, that is to income earned in 2027. According to BRUZZ, the plenary vote is planned for the week of 14 December 2026.",
       "sourceSlug": "/en/domains/budget",
       "sourceTitle": "Regional budget: targeting balance by 2029",
       "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:6aa24b78dc51d222dece9a18158e15aa",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:2ee59e10975139159cbb03546fcc9b61",
+        "generatedAt": "2026-12-08T12:51:53.345Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -43,15 +43,38 @@
       "sourceSlug": "/en/domains/budget",
       "sourceTitle": "Regional budget: targeting balance by 2029",
       "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:6aa24b78dc51d222dece9a18158e15aa",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:2ee59e10975139159cbb03546fcc9b61",
+        "generatedAt": "2026-12-08T12:51:53.345Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
     },
     {
       "id": "domain-cleanliness-0",
+      "source": "domain",
+      "domain": "Cleanliness",
+      "question": "According to La DH of 5 December 2026, how many cameras do the municipality of Anderlecht and Irisnet plan to cable in Cureghem, in a pilot project against illegal dumping?",
+      "options": [
+        "20 cameras",
+        "40 cameras",
+        "60 cameras",
+        "120 cameras"
+      ],
+      "correct": 2,
+      "explanation": "The project comprises 46 video surveillance cameras and 14 number plate recognition cameras. According to La DH, the system is due to be operational at the end of 2027.",
+      "sourceSlug": "/en/domains/cleanliness",
+      "sourceTitle": "Cleanliness: regional brigades and immediate fine collection",
+      "provenance": {
+        "sourceLastModified": "2026-12-06",
+        "sourceContentHash": "sha256:aaed880ffc3fe54f1ca30d16ffcbbc53",
+        "generatedAt": "2026-12-08T12:51:53.345Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-cleanliness-1",
       "source": "domain",
       "domain": "Cleanliness",
       "question": "In the pilot area of Bruxelles-Propreté's CortexIA system, in Anderlecht, the City of Brussels and Ixelles, how were cigarette butts detected between June and October 2026?",
@@ -67,37 +90,37 @@
       "sourceTitle": "Cleanliness: regional brigades and immediate fine collection",
       "provenance": {
         "sourceLastModified": "2026-12-06",
-        "sourceContentHash": "sha256:922ea03d283e6376430856e36a22104c",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-cleanliness-1",
-      "source": "domain",
-      "domain": "Cleanliness",
-      "question": "What is extended producer responsibility (EPR), of which a revenue estimate was sent in mid-November 2026 to the nineteen Brussels municipalities, according to L'Avenir of 3 December 2026?",
-      "options": [
-        "A municipal tax paid by shops on every item of packaging sold",
-        "A deposit refunded to households on cans and bottles",
-        "A fine imposed on manufacturers for every case of fly-tipping recorded in the street",
-        "A contribution by producers to the treatment of litter left in the street"
-      ],
-      "correct": 3,
-      "explanation": "EPR makes producers of packaging, tobacco products, wet wipes, balloons or chewing gum contribute to the treatment of litter left in the street. According to L'Avenir, the state secretary for public cleanliness sent the municipalities an estimate of the revenue in mid-November 2026.",
-      "sourceSlug": "/en/domains/cleanliness",
-      "sourceTitle": "Cleanliness: regional brigades and immediate fine collection",
-      "provenance": {
-        "sourceLastModified": "2026-12-06",
-        "sourceContentHash": "sha256:922ea03d283e6376430856e36a22104c",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
+        "sourceContentHash": "sha256:aaed880ffc3fe54f1ca30d16ffcbbc53",
+        "generatedAt": "2026-12-08T12:51:53.345Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
     },
     {
       "id": "domain-climate-0",
+      "source": "domain",
+      "domain": "Climate",
+      "question": "Under the model proposed by Brugel, the Brussels energy regulator, in its draft opinion 417 of 10 June 2026, to whom would a household be automatically transferred when its gas and electricity debt exceeds 400 euros sixty days after a formal notice?",
+      "options": [
+        "To Sibelga, the grid operator",
+        "To the household's local CPAS",
+        "To Brugel, the energy regulator",
+        "To a supplier named by the Region"
+      ],
+      "correct": 0,
+      "explanation": "The transfer to Sibelga would end the contract with the original supplier. According to BRUZZ of 8 December 2026, the report on the public consultation on this model is with the state secretary for Energy.",
+      "sourceSlug": "/en/domains/climate",
+      "sourceTitle": "Climate: LEZ maintained, Renolution replaced, targets pending",
+      "provenance": {
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:81d7d4a6dd278baf0d2a56f45039fc7d",
+        "generatedAt": "2026-12-08T12:51:53.345Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-climate-1",
       "source": "domain",
       "domain": "Climate",
       "question": "According to BRUZZ of 4 December 2026, which part of the Maximilien park project, in Brussels, did the Region say it could not afford to carry out, according to the office of the Environment state secretary?",
@@ -112,38 +135,38 @@
       "sourceSlug": "/en/domains/climate",
       "sourceTitle": "Climate: LEZ maintained, Renolution replaced, targets pending",
       "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:6c0f546073afc18279e7be8384e718c1",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-climate-1",
-      "source": "domain",
-      "domain": "Climate",
-      "question": "Which urban renewal contract, run by the Brussels Region and the City of Brussels, includes the redesign of Maximilien park, which began on 3 December 2026 in the North Quarter?",
-      "options": [
-        "The Heyvaert-Poincaré contract",
-        "The Citroën-Vergote contract",
-        "The Gare de l'Ouest contract",
-        "The Brabant-Nord contract"
-      ],
-      "correct": 1,
-      "explanation": "The redesign of Maximilien park is part of the Citroën-Vergote urban renewal contract. The first works, carried out by the City, concern the northern part of the park, where the Maximilien park farm is to be set up, according to a Belga dispatch published by BRUZZ.",
-      "sourceSlug": "/en/domains/climate",
-      "sourceTitle": "Climate: LEZ maintained, Renolution replaced, targets pending",
-      "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:6c0f546073afc18279e7be8384e718c1",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:81d7d4a6dd278baf0d2a56f45039fc7d",
+        "generatedAt": "2026-12-08T12:51:53.345Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
     },
     {
       "id": "domain-digital-0",
+      "source": "domain",
+      "domain": "Digital",
+      "question": "According to La Libre of 7 December 2026, what measure did the IT department of the Université libre de Bruxelles (ULB) take after the cyberattack reported to its staff that day?",
+      "options": [
+        "Cut off staff email and the Microsoft suite",
+        "Close the campuses and postpone January exams",
+        "Reset the passwords of every student",
+        "Suspend access to the systems it hosts itself"
+      ],
+      "correct": 3,
+      "explanation": "Access to the systems hosted on the university's own infrastructure was suspended as a security measure, while email and the externally hosted Microsoft suite stayed available. Higher education is a competence of the Wallonia-Brussels Federation.",
+      "sourceSlug": "/en/domains/digital",
+      "sourceTitle": "Digital: bridging the digital divide and administrative simplification",
+      "provenance": {
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:6c769331719104daebee0b90f6a12c6e",
+        "generatedAt": "2026-12-08T12:51:53.345Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-digital-1",
       "source": "domain",
       "domain": "Digital",
       "question": "Which platform of the Wallonia-Brussels Federation announced on 5 October 2026 that it had suffered a cyberattack?",
@@ -158,32 +181,9 @@
       "sourceSlug": "/en/domains/digital",
       "sourceTitle": "Digital: bridging the digital divide and administrative simplification",
       "provenance": {
-        "sourceLastModified": "2026-10-06",
-        "sourceContentHash": "sha256:a5801aba89108bc217e680dc0db8411e",
-        "generatedAt": "2026-10-06T13:44:23.883Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-digital-1",
-      "source": "domain",
-      "domain": "Digital",
-      "question": "According to IBSA, what share of Brussels companies with 2 to 9 employees used an artificial intelligence technology in 2025?",
-      "options": [
-        "10%",
-        "25%",
-        "45%",
-        "70%"
-      ],
-      "correct": 1,
-      "explanation": "The gap with large organisations is wide: 70% among companies with more than 250 employees, according to figures published on 4 August 2026.",
-      "sourceSlug": "/en/domains/digital",
-      "sourceTitle": "Digital: bridging the digital divide and administrative simplification",
-      "provenance": {
-        "sourceLastModified": "2026-10-06",
-        "sourceContentHash": "sha256:a5801aba89108bc217e680dc0db8411e",
-        "generatedAt": "2026-10-06T13:44:23.883Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:6c769331719104daebee0b90f6a12c6e",
+        "generatedAt": "2026-12-08T12:51:53.345Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -192,21 +192,21 @@
       "id": "domain-economy-0",
       "source": "domain",
       "domain": "Economy",
-      "question": "According to a Belga dispatch, what total envelope did the Brussels government approve on 3 December 2026 to fund 28 research and innovation projects?",
+      "question": "According to Office Observatory no. 41 of perspective.brussels, published on 7 December 2026, how much office space does the Brussels Region have in March 2026, its lowest level since 2007?",
       "options": [
-        "4 million euros",
-        "12 million euros",
-        "16 million euros",
-        "7 million euros"
+        "9 million m²",
+        "12 million m²",
+        "15 million m²",
+        "18 million m²"
       ],
-      "correct": 3,
-      "explanation": "The Brussels government approved funding for 28 projects worth 7 million euros, according to a Belga dispatch published by L'Avenir and BRUZZ. The texts do not say whether this amount belongs to the 16-million-euro envelope announced for the 'R&D Booster' window.",
+      "correct": 1,
+      "explanation": "The stock is some 400,000 m² smaller than in September 2023. The same edition records a record year for office conversions in 2024, mostly into housing.",
       "sourceSlug": "/en/domains/economy",
       "sourceTitle": "Economy: Urban Free Zone (Port + Audi Forest), AI capital",
       "provenance": {
-        "sourceLastModified": "2026-12-04",
-        "sourceContentHash": "sha256:b4b5996ab7725aca3f1fd2a91b4b887f",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:7537774de90b719db1174b0c0ed6cb17",
+        "generatedAt": "2026-12-08T12:51:53.345Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -215,21 +215,21 @@
       "id": "domain-economy-1",
       "source": "domain",
       "domain": "Economy",
-      "question": "According to a Belga dispatch of 2 December 2026, what happens to the existing customers of EnergyVision, known in Brussels under the brand Brusol, after it stops its new installations in the Region at the end of 2026?",
+      "question": "Under draft ordinance A-363/1 of 4 December 2026, tabled in the Brussels Parliament, who will set the amount of the fee the Port of Brussels charges for water withdrawn from the canal?",
       "options": [
-        "They remain supplied and their installations stay in operation",
-        "Their contracts are transferred to another energy supplier",
-        "Their contracts end after a notice period of several months",
-        "Their panels and charging points are dismantled by the company"
+        "The Brussels government",
+        "The Port's board of directors",
+        "Parliament, by an annual vote",
+        "Brussels Environment, by decree"
       ],
       "correct": 0,
-      "explanation": "According to the dispatch published by La DH, existing customers remain supplied and the solar panels and charging points already installed stay in operation. The company continues, to a lesser extent, to offer electricity contracts, and its Brussels building will be sold.",
+      "explanation": "The draft empowers the government to set how this fee is calculated and collected, including its amount. It also applies to water intake authorisations already granted.",
       "sourceSlug": "/en/domains/economy",
       "sourceTitle": "Economy: Urban Free Zone (Port + Audi Forest), AI capital",
       "provenance": {
-        "sourceLastModified": "2026-12-04",
-        "sourceContentHash": "sha256:b4b5996ab7725aca3f1fd2a91b4b887f",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:7537774de90b719db1174b0c0ed6cb17",
+        "generatedAt": "2026-12-08T12:51:53.345Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -422,21 +422,21 @@
       "id": "domain-mobility-0",
       "source": "domain",
       "domain": "Mobility",
-      "question": "According to La DH of 4 December 2026, how long will the training last for the new driving test examiners that the Brussels Mobility minister announces in the Brussels Region from January 2027?",
+      "question": "According to BRUZZ of 7 December 2026, before which court are nature associations and local residents challenging the planning permit for a STIB depot for sixteen trams on avenue Sobieski in Laeken?",
       "options": [
-        "Two months",
-        "Six months",
-        "Four months",
-        "Eighteen months"
+        "The Constitutional Court",
+        "The court of first instance",
+        "The Council of State",
+        "The Environment Board"
       ],
       "correct": 2,
-      "explanation": "According to La DH, the training will last four months and will be given in-house by the two test centres, in Schaerbeek and Anderlecht, on the basis of a framework approved by Brussels Mobility.",
+      "explanation": "The appeal, lodged at the end of November 2026 according to BRUZZ, targets the permit issued by the Region for a site in a green zone. The environmental permit was refused and the STIB has appealed against that refusal.",
       "sourceSlug": "/en/domains/mobility",
       "sourceTitle": "Mobility: new regional plan, Metro 3 frozen, LEZ maintained",
       "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:c567ce4e80d7298ff4cca9b2f42cfde3",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:88ee475c6b6b7ec599e7ac2934998b15",
+        "generatedAt": "2026-12-08T12:51:53.345Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -457,9 +457,9 @@
       "sourceSlug": "/en/domains/mobility",
       "sourceTitle": "Mobility: new regional plan, Metro 3 frozen, LEZ maintained",
       "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:c567ce4e80d7298ff4cca9b2f42cfde3",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:88ee475c6b6b7ec599e7ac2934998b15",
+        "generatedAt": "2026-12-08T12:51:53.345Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -480,9 +480,9 @@
       "sourceSlug": "/en/domains/security",
       "sourceTitle": "Security: anti-drug commissioner, Stations Plan, stable crime rate",
       "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:4da5b6e129195c2020037f5311dd3497",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
+        "sourceLastModified": "2026-12-07",
+        "sourceContentHash": "sha256:b90cc126d8e172a2baad821adf244aad",
+        "generatedAt": "2026-12-08T12:51:53.345Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -503,9 +503,9 @@
       "sourceSlug": "/en/domains/security",
       "sourceTitle": "Security: anti-drug commissioner, Stations Plan, stable crime rate",
       "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:4da5b6e129195c2020037f5311dd3497",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
+        "sourceLastModified": "2026-12-07",
+        "sourceContentHash": "sha256:b90cc126d8e172a2baad821adf244aad",
+        "generatedAt": "2026-12-08T12:51:53.345Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -514,21 +514,21 @@
       "id": "domain-social-0",
       "source": "domain",
       "domain": "Social",
-      "question": "In November 2026, which institution was responsible for emergency shelter for homeless people in Brussels?",
+      "question": "According to the record of the 20 November 2026 plenary session of the United Assembly of the Common Community Commission (Cocom), what did the United College decide for the 285 shelter places for homeless families opened the previous winter?",
       "options": [
-        "The French Community Commission (Cocof)",
-        "The Wallonia-Brussels Federation (French Community)",
-        "The federal state, through Fedasil",
-        "The Common Community Commission (Cocom)"
+        "Keep them open all year round",
+        "Close them at the end of March",
+        "Reserve them for homeless single men",
+        "Hand them to Fedasil from January 2027"
       ],
-      "correct": 3,
-      "explanation": "Emergency shelter for homeless people is a Cocom competence. According to La DH of 29 November 2026, the Samusocial had to turn away 112 single men out of 164 requests in one weekend.",
+      "correct": 0,
+      "explanation": "A member of the United College said these 285 places stay open all year, while judging the available capacity insufficient. At the end of October 2026, Bruss'help had 2,865 emergency and transit places.",
       "sourceSlug": "/en/domains/social",
       "sourceTitle": "Social affairs: reception scheme cut back, Samusocial saturated, CPAS under strain",
       "provenance": {
-        "sourceLastModified": "2026-12-04",
-        "sourceContentHash": "sha256:a3e41df14489b2d096f319cbc34771f2",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:a6a47ddcad430db2b03e198a95c073ff",
+        "generatedAt": "2026-12-08T12:51:53.345Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -549,15 +549,38 @@
       "sourceSlug": "/en/domains/social",
       "sourceTitle": "Social affairs: reception scheme cut back, Samusocial saturated, CPAS under strain",
       "provenance": {
-        "sourceLastModified": "2026-12-04",
-        "sourceContentHash": "sha256:a3e41df14489b2d096f319cbc34771f2",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:a6a47ddcad430db2b03e198a95c073ff",
+        "generatedAt": "2026-12-08T12:51:53.345Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
     },
     {
       "id": "domain-urban-planning-0",
+      "source": "domain",
+      "domain": "Urban Planning",
+      "question": "According to Office Observatory no. 41 of perspective.brussels, published on 7 December 2026, what is the main new use of Brussels offices authorised to change use, accounting for 70% of the floor area concerned?",
+      "options": [
+        "Hotels",
+        "Shops",
+        "Schools",
+        "Housing"
+      ],
+      "correct": 3,
+      "explanation": "Nearly 2,000 homes are planned in the projects authorised in 2023 and 2024. With nearly 250,000 m² of offices authorised to change use, 2024 set a record since 1997.",
+      "sourceSlug": "/en/domains/urban-planning",
+      "sourceTitle": "Urban Planning: faster permits and planning amnesty",
+      "provenance": {
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:02c33b18aa653eac9f19a18b12c47ed6",
+        "generatedAt": "2026-12-08T12:51:53.345Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-urban-planning-1",
       "source": "domain",
       "domain": "Urban Planning",
       "question": "According to BRUZZ, the Brussels Parliament adopted in plenary, on 4 December 2026, a resolution on the 3-30-300 rule. What does the number 300 stand for in this rule?",
@@ -572,32 +595,9 @@
       "sourceSlug": "/en/domains/urban-planning",
       "sourceTitle": "Urban Planning: faster permits and planning amnesty",
       "provenance": {
-        "sourceLastModified": "2026-12-06",
-        "sourceContentHash": "sha256:39bf7b41d551df8687dc6e174cc0ffb7",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-urban-planning-1",
-      "source": "domain",
-      "domain": "Urban Planning",
-      "question": "According to La DH of 5 December 2026, to what length does Beliris confirm that the athletics track of the Cinquantenaire park, in Brussels, will be cut?",
-      "options": [
-        "330 metres",
-        "300 metres",
-        "356 metres",
-        "400 metres"
-      ],
-      "correct": 0,
-      "explanation": "Beliris, which funds the renovation of the park with federal money, justifies the 330 metres by the restoration of a row of trees along the sports area, in keeping with the historical composition of this listed park.",
-      "sourceSlug": "/en/domains/urban-planning",
-      "sourceTitle": "Urban Planning: faster permits and planning amnesty",
-      "provenance": {
-        "sourceLastModified": "2026-12-06",
-        "sourceContentHash": "sha256:39bf7b41d551df8687dc6e174cc0ffb7",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:02c33b18aa653eac9f19a18b12c47ed6",
+        "generatedAt": "2026-12-08T12:51:53.345Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1377,9 +1377,9 @@
       "sourceSlug": "/en/dossiers/reforme-administration",
       "sourceTitle": "Admin Reform",
       "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:1191d5a4c8ff8940b49b965202213e38",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
+        "sourceLastModified": "2026-12-07",
+        "sourceContentHash": "sha256:afe24b810e7aa41ebe1435e67256c0c4",
+        "generatedAt": "2026-12-08T12:51:53.345Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1411,21 +1411,21 @@
       "id": "dossier-seniors-a-bruxelles-0",
       "source": "dossier",
       "domain": "Social",
-      "question": "According to BRUZZ (17 November 2026), how many of the nineteen Brussels municipalities have an advisory council for older people?",
+      "question": "According to a statement by the municipality of Etterbeek dated 7 December 2026, what are the municipality and its CPAS doing after the Lothaire nursing home was declared bankrupt on 30 November 2026?",
       "options": [
-        "6 municipalities",
-        "3 municipalities",
-        "12 municipalities",
-        "19 municipalities"
+        "Taking over the running of the home for good",
+        "Ensuring continuity of care during the transfers",
+        "Buying the building to house families there",
+        "Closing the home within forty-eight hours"
       ],
-      "correct": 0,
-      "explanation": "They are Uccle, Brussels City, Etterbeek, Saint-Gilles, Watermael-Boitsfort and Woluwe-Saint-Pierre. Funding provided for by a 2017 ordinance was never implemented, for lack of an implementing order.",
+      "correct": 1,
+      "explanation": "Police orders issued by the mayor guarantee care for the 25 residents, without the municipality taking over operations. Approval and funding of nursing homes fall to Iriscare, the Cocom body.",
       "sourceSlug": "/en/dossiers/seniors-a-bruxelles",
       "sourceTitle": "Seniors",
       "provenance": {
-        "sourceLastModified": "2026-11-18",
-        "sourceContentHash": "sha256:2bf4c730d18866afbf00b84141b3159b",
-        "generatedAt": "2026-11-19T08:38:41.676Z",
+        "sourceLastModified": "2026-12-08",
+        "sourceContentHash": "sha256:d31eeab02ad7ac429e2634fa91098390",
+        "generatedAt": "2026-12-08T12:51:53.345Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1614,6 +1614,5 @@
         "promptVersion": "v3"
       }
     }
-  ],
-  "reviewedCount": 70
+  ]
 }

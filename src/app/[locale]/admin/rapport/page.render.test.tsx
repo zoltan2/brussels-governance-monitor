@@ -116,7 +116,7 @@ describe('AdminRapportPage', () => {
       'En bref',
       "L'essentiel",
       'À faire',
-      'Ce qui monte, ce qui baisse',
+      'Recherche Google',
       "D'où viennent les lecteurs",
       'Pages modifiées récemment',
       'Santé technique',
@@ -441,7 +441,7 @@ describe('AdminRapportPage', () => {
     const section = container.querySelector('section#actions');
     expect(section?.querySelector('h2')?.textContent).toBe('À faire');
     const sousTitres = Array.from(section?.querySelectorAll('h3') ?? []).map((h) => h.textContent);
-    expect(sousTitres).toEqual(['Actions suggérées', 'Bilan des actions passées', 'Titres à revoir']);
+    expect(sousTitres).toEqual(['Actions suggérées', 'Titres à revoir']);
   });
 
   it('dit la panne du bloc GSC dans la section Actions, jamais « aucune action »', async () => {
@@ -1358,11 +1358,12 @@ describe('AdminRapportPage', () => {
     expect(envois?.textContent).toMatch(/stuut/);
     expect(envois?.textContent).not.toMatch(/chatgpt\.com/);
 
-    // chatgpt.com une seule fois sur toute la page, avec le compte de
+    // ChatGPT (chatgpt.com, nommé en clair) une seule fois sur toute la page, avec le compte de
     // visitesIa (110), jamais celui de la campagne (236).
     const assistants = screen.getByText(/^Assistants/, { selector: 'h3' }).closest('div');
-    expect(assistants?.textContent).toMatch(/chatgpt\.com110/);
-    expect(screen.getAllByText('chatgpt.com')).toHaveLength(1);
+    expect(assistants?.textContent).toMatch(/ChatGPT110/);
+    expect(screen.getAllByText('ChatGPT')).toHaveLength(1);
+    expect(screen.queryByText('chatgpt.com')).toBeNull();
     expect(texte).not.toMatch(/236/);
     expect(texte).not.toMatch(/seconde fois/);
   });
@@ -1912,7 +1913,7 @@ describe('AdminRapportPage', () => {
       },
     } satisfies RapportSeo);
     await rendrePage();
-    const section = screen.getByText('Par langue', { selector: 'h2' }).closest('section');
+    const section = screen.getByTestId('par-langue');
     const lignes = Array.from(section?.querySelectorAll('tbody tr') ?? []).map((tr) =>
       Array.from(tr.querySelectorAll('td')).map((td) => td.textContent),
     );
@@ -1931,7 +1932,8 @@ describe('AdminRapportPage', () => {
   it("n'affiche pas « Par langue » tant qu'aucune des deux sources ne la transmet", async () => {
     vi.mocked(readSeoReport).mockResolvedValue(RAPPORT_NEUTRE);
     await rendrePage();
-    expect(screen.queryByText('Par langue', { selector: 'h2' })).toBeNull();
+    expect(screen.queryByTestId('par-langue')).toBeNull();
+    expect(screen.queryByText('Par langue')).toBeNull();
   });
 
   it('affiche les inscriptions, avec la réserve sur les réinscriptions, et les événements par nom', async () => {
@@ -2249,9 +2251,9 @@ describe('AdminRapportPage', () => {
     ).toBeTruthy();
     expect(valeurEssentiel('Visites')).toBe('5 511');
     expect(valeurEssentiel("Visites d'assistants")).toBe('383');
-    expect(screen.getByText('chatgpt.com')).toBeDefined();
+    expect(screen.getByText('ChatGPT')).toBeDefined();
     const mouvements = screen
-      .getByText('Ce qui monte, ce qui baisse', { selector: 'h2' })
+      .getByText('Recherche Google', { selector: 'h2' })
       .closest('section');
     expect(mouvements?.textContent).toMatch(/indisponible/);
   });
@@ -2301,10 +2303,12 @@ describe('AdminRapportPage', () => {
       },
     } satisfies RapportSeo);
     await rendrePage();
-    const section = screen
-      .getByText('Ce qui monte, ce qui baisse', { selector: 'h2' })
-      .closest('section');
-    const lignes = Array.from(section?.querySelectorAll('tbody tr') ?? []).map((tr) =>
+    // Le tableau des pages, pas celui des requêtes qui le précède.
+    const tableau = screen
+      .getByText(/^Pages les plus cliquées depuis la Belgique/, { selector: 'caption' })
+      .closest('table');
+    const section = tableau?.closest('section');
+    const lignes = Array.from(tableau?.querySelectorAll('tbody tr') ?? []).map((tr) =>
       Array.from(tr.querySelectorAll('td')).map((td) => td.textContent),
     );
     expect(lignes).toEqual([
@@ -2327,7 +2331,7 @@ describe('AdminRapportPage', () => {
     );
     expect(resumes).toEqual([
       'Chiffres détaillés par source',
-      'Requêtes les plus cliquées',
+      'Bilan des actions passées',
       "Pages d'entrée",
       'Événements par nom',
       "Pages d'entrée des inscrits",
@@ -2342,17 +2346,119 @@ describe('AdminRapportPage', () => {
     expect(container.querySelector('details pre code')?.textContent).toMatch(/sha256sum$/);
   });
 
-  it('place « Par langue » entre les sources et les pages modifiées', async () => {
+  // Relecture de lisibilité du 08/12/2026 : « Par langue » et le bilan des
+  // actions sont du détail à la demande, plus des sections du parcours.
+  it('range « Par langue » parmi les annexes repliées, après le bilan des actions', async () => {
     vi.mocked(readSeoReport).mockResolvedValue({
       ...RAPPORT_NEUTRE,
       blocs: { ...RAPPORT_NEUTRE.blocs, gsc: blocOk(GSC_V4) },
     } satisfies RapportSeo);
     await rendrePage();
-    const titres = screen.getAllByRole('heading', { level: 2 }).map((h) => h.textContent);
-    expect(titres.slice(4, 7)).toEqual([
-      "D'où viennent les lecteurs",
-      'Par langue',
-      'Pages modifiées récemment',
+    expect(screen.getAllByRole('heading', { level: 2 }).map((h) => h.textContent)).not.toContain('Par langue');
+    const annexes = screen.getByText('Annexes', { selector: 'h2' }).closest('section');
+    const resumes = Array.from(annexes?.querySelectorAll(':scope > details > summary') ?? []).map((x) => x.textContent);
+    expect(resumes.slice(0, 3)).toEqual(['Chiffres détaillés par source', 'Bilan des actions passées', 'Par langue']);
+    expect(screen.getByTestId('par-langue').closest('details')?.hasAttribute('open')).toBe(false);
+    expect(screen.getByTestId('bilans-actions').closest('details')?.hasAttribute('open')).toBe(false);
+  });
+
+  it('ouvre par un sommaire dont chaque lien mène à une section présente', async () => {
+    vi.mocked(readSeoReport).mockResolvedValue(RAPPORT_NEUTRE);
+    const { container } = await rendrePage();
+    const liens = Array.from(screen.getByRole('navigation', { name: 'Sommaire' }).querySelectorAll('a'));
+    expect(liens.map((a) => a.textContent)).toEqual(['En bref', 'À faire', 'Recherche Google', 'Lecteurs', 'Pages modifiées', 'Santé', 'Annexes']);
+    for (const a of liens) {
+      const cible = container.querySelector(a.getAttribute('href')!);
+      expect(cible?.tagName, a.getAttribute('href')!).toBe('SECTION');
+    }
+  });
+
+  it('montre les requêtes les plus cliquées dans « Recherche Google », plus en annexe', async () => {
+    vi.mocked(readSeoReport).mockResolvedValue({
+      ...RAPPORT_NEUTRE,
+      blocs: { ...RAPPORT_NEUTRE.blocs, gsc: blocOk(GSC_V4) },
+    } satisfies RapportSeo);
+    await rendrePage();
+    const section = screen.getByText('Recherche Google', { selector: 'h2' }).closest('section');
+    const sousTitres = Array.from(section?.querySelectorAll('h3') ?? []).map((h) => h.textContent);
+    expect(sousTitres[0]).toBe('Requêtes les plus cliquées');
+    const tableau = screen.getByText(/^Requêtes les plus cliquées/, { selector: 'caption' }).closest('table');
+    expect(section?.contains(tableau!)).toBe(true);
+    expect(tableau?.closest('details')).toBeNull();
+  });
+
+  it('nomme les sources en clair et réunit les deux écritures d’un même assistant', async () => {
+    vi.mocked(readSeoReport).mockResolvedValue({
+      ...RAPPORT_NEUTRE,
+      blocs: {
+        ...RAPPORT_NEUTRE.blocs,
+        umami: blocOk({
+          ...DONNEES_UMAMI_VIDES,
+          visitesIa: [
+            { source: 'chatgpt.com', visites: 410 },
+            { source: 'perplexity.ai', visites: 19 },
+            { source: 'perplexity', visites: 3 },
+            { source: 'un-assistant-inconnu.example', visites: 2 },
+          ],
+          referents: {
+            moteursHorsGoogle: { liste: [], total: 0 },
+            sitesReferents: [],
+            canauxFermes: [
+              { source: 'com.google.android.gm', visites: 15 },
+              { source: 'mail.google.com', visites: 5 },
+              { source: 'teams.public.onecdn.static.microsoft', visites: 12 },
+            ],
+            campagnes: [],
+            sansReferent: 0,
+          },
+        }),
+      },
+    } satisfies RapportSeo);
+    await rendrePage();
+    const section = screen.getByText("D'où viennent les lecteurs", { selector: 'h2' }).closest('section');
+    const lignes = Array.from(section?.querySelectorAll('li') ?? []).map((li) => li.textContent);
+    // Les deux écritures de Perplexity (adresse d'origine et lien marqué)
+    // font une ligne ; une source inconnue garde son nom brut.
+    expect(lignes).toEqual([
+      'ChatGPT410',
+      'Perplexity22',
+      'un-assistant-inconnu.example2',
+      'Gmail (application Android)15',
+      'Teams12',
+      'Gmail (web)5',
     ]);
+  });
+
+  it('dit la nature d’une action en clair, sans nom de règle ni numéro de priorité', async () => {
+    vi.mocked(readSeoReport).mockResolvedValue({
+      ...RAPPORT_NEUTRE,
+      blocs: {
+        ...RAPPORT_NEUTRE.blocs,
+        gsc: blocOk({
+          ...GSC_V4,
+          actions: [
+            { regle: 'demande-a-servir', priorite: 7, titre: 'Demande à servir : « crèche bruxelles 2026 »', preuve: '137 impressions belges contre 0, position 10,4', raison: null, geste: 'Ajouter un intertitre.', url: 'https://governance.brussels/fr/dossiers/petite-enfance', fenetre: null },
+            { regle: 'regle-future', priorite: 2, titre: 'Autre', preuve: 'x', raison: null, geste: null, url: 'https://governance.brussels/fr', fenetre: null },
+          ],
+        }),
+      },
+    } satisfies RapportSeo);
+    await rendrePage();
+    const texte = screen.getByTestId('actions-suggerees').textContent ?? '';
+    expect(texte).not.toMatch(/Règle :|priorité|demande-a-servir/);
+    expect(texte).toContain('Une recherche sans réponse sur le site');
+    // Une règle que la page ne connaît pas encore garde son nom : mieux
+    // qu'une étiquette inventée.
+    expect(texte).toContain('regle-future');
+  });
+
+  it('réduit une section vide à une seule ligne', async () => {
+    vi.mocked(readSeoReport).mockResolvedValue(RAPPORT_NEUTRE);
+    await rendrePage();
+    expect(Array.from(screen.getByTestId('titres-a-revoir').querySelectorAll('p')).map((x) => x.textContent)).toEqual([
+      'Aucune page ne remplit ces conditions sur la période.',
+    ]);
+    const publications = screen.getByText('Pages modifiées récemment', { selector: 'h2' }).closest('section');
+    expect(publications?.querySelectorAll('p').length).toBe(1);
   });
 });

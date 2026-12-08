@@ -519,6 +519,52 @@ function TableauEnveloppe({ legende, children }: { legende: string; children: Re
 // courte.
 const TRONCATURE_LISTES_REFERENTS = 5;
 
+/**
+ * Nom lisible d'une source dont l'identité ne fait aucun doute. Umami
+ * transmet un nom d'hôte ou un identifiant d'application Android, illisibles
+ * tels quels (« com.google.android.gm »). Une source absente de cette liste
+ * garde son nom brut : jamais d'étiquette devinée.
+ */
+const NOMS_SOURCES: Record<string, string> = {
+  'chatgpt.com': 'ChatGPT',
+  'perplexity.ai': 'Perplexity',
+  perplexity: 'Perplexity',
+  'gemini.google.com': 'Gemini',
+  'copilot.microsoft.com': 'Copilot',
+  'claude.ai': 'Claude',
+  'com.google.android.gm': 'Gmail (application Android)',
+  'mail.google.com': 'Gmail (web)',
+  'teams.public.onecdn.static.microsoft': 'Teams',
+  'com.linkedin.android': 'LinkedIn (application Android)',
+  'com.reddit.frontpage': 'Reddit (application Android)',
+  'linkedin.com': 'LinkedIn',
+  'facebook.com': 'Facebook',
+  'reddit.com': 'Reddit',
+  'go.bsky.app': 'Bluesky',
+  'euc-word-edit.officeapps.live.com': 'Word en ligne',
+};
+
+/** Nomme chaque source en clair et réunit celles qui portent le même nom
+ * (un assistant repéré à la fois par son adresse et par son lien marqué).
+ * Les noms bruts restent disponibles au survol, pour vérifier. */
+export function nommerSources(
+  liste: SourceVisites[],
+): { source: string; visites: number | null; bruts: string[] }[] {
+  const parNom = new Map<string, { source: string; visites: number | null; bruts: string[] }>();
+  for (const s of liste) {
+    const nom = NOMS_SOURCES[s.source] ?? s.source;
+    const deja = parNom.get(nom);
+    if (!deja) {
+      parNom.set(nom, { source: nom, visites: s.visites, bruts: [s.source] });
+    } else {
+      deja.bruts.push(s.source);
+      if (s.visites !== null) deja.visites = (deja.visites ?? 0) + s.visites;
+    }
+  }
+  // Tri stable : l'ordre transmis départage les égalités.
+  return [...parNom.values()].sort((a, b) => (b.visites ?? -1) - (a.visites ?? -1));
+}
+
 /** Liste à une colonne (jamais un tableau large) : chaque source avec son
  * compte de visites, en pile verticale, lisible sur téléphone. */
 function ListeSources({
@@ -530,25 +576,31 @@ function ListeSources({
   liste: SourceVisites[];
   videTexte: string | null;
 }) {
+  const lignes = nommerSources(liste);
   return (
     <div className="mt-4">
       <h3 className="mb-1 text-sm font-semibold text-neutral-900">{titre}</h3>
-      {liste.length === 0 ? (
+      {lignes.length === 0 ? (
         videTexte && <p className="text-sm text-neutral-600">{videTexte}</p>
       ) : (
         <>
-          {liste.length > TRONCATURE_LISTES_REFERENTS && (
+          {lignes.length > TRONCATURE_LISTES_REFERENTS && (
             <p className="mb-1 text-xs text-neutral-500">
-              {TRONCATURE_LISTES_REFERENTS} premiers sur {liste.length}.
+              {TRONCATURE_LISTES_REFERENTS} premiers sur {lignes.length}.
             </p>
           )}
           <ul className="space-y-1">
-            {liste.slice(0, TRONCATURE_LISTES_REFERENTS).map((s) => (
+            {lignes.slice(0, TRONCATURE_LISTES_REFERENTS).map((s) => (
               <li
                 key={s.source}
                 className="flex justify-between gap-3 rounded border border-neutral-200 bg-neutral-50 px-3 py-1.5 text-sm"
               >
-                <span className="break-all text-neutral-800">{s.source}</span>
+                <span
+                  className="break-all text-neutral-800"
+                  title={s.bruts.join(', ') === s.source ? undefined : s.bruts.join(', ')}
+                >
+                  {s.source}
+                </span>
                 <span className="shrink-0 tabular-nums text-neutral-700">
                   {formatNombre(s.visites)}
                 </span>
@@ -657,7 +709,7 @@ function SectionSources({ umami }: { umami: Bloc<UmamiDonnees> }) {
   );
 
   return (
-    <section className="mb-10" aria-labelledby="titre-sources">
+    <section id="lecteurs" className="mb-10 scroll-mt-4" aria-labelledby="titre-sources">
       <h2 id="titre-sources" className="mb-3 text-xl font-semibold text-neutral-900">
         D&apos;où viennent les lecteurs
       </h2>
@@ -792,6 +844,13 @@ function NoteCouverture({
   );
 }
 
+function aDesLangues(gsc: Bloc<GscDonnees>, umami: Bloc<UmamiDonnees>): boolean {
+  return (
+    (gsc.status === 'ok' && (gsc.donnees?.parLangue ?? null) !== null) ||
+    (umami.status === 'ok' && (umami.donnees?.visitesParLangue ?? null) !== null)
+  );
+}
+
 function SectionLangues({ gsc, umami }: { gsc: Bloc<GscDonnees>; umami: Bloc<UmamiDonnees> }) {
   const clics = gsc.status === 'ok' ? (gsc.donnees?.parLangue ?? null) : null;
   const visites = umami.status === 'ok' ? (umami.donnees?.visitesParLangue ?? null) : null;
@@ -808,8 +867,7 @@ function SectionLangues({ gsc, umami }: { gsc: Bloc<GscDonnees>; umami: Bloc<Uma
     return vb - va || cb - ca || a.localeCompare(b);
   });
   return (
-    <section className="mb-10">
-      <h2 className="mb-3 text-xl font-semibold text-neutral-900">Par langue</h2>
+    <div data-testid="par-langue">
       <p className="mb-2 text-sm text-neutral-600">
         Visites (Umami, selon la page d&apos;entrée) et clics depuis la Belgique (Search Console),
         regroupés par langue du chemin. Deux sources : ne pas additionner les colonnes. Les visites
@@ -854,7 +912,7 @@ function SectionLangues({ gsc, umami }: { gsc: Bloc<GscDonnees>; umami: Bloc<Uma
           })}
         </tbody>
       </TableauEnveloppe>
-    </section>
+    </div>
   );
 }
 
@@ -911,14 +969,16 @@ function SectionPublications({ gsc }: { gsc: Bloc<GscDonnees> }) {
   const tropRecentes = toutes.length - pages.length;
 
   return (
-    <section className="mb-10">
+    <section id="pages-modifiees" className="mb-10 scroll-mt-4">
       <h2 className="mb-3 text-xl font-semibold text-neutral-900">Pages modifiées récemment</h2>
-      <p className="mb-4 text-sm text-neutral-600">
-        Les pages modifiées pendant la fenêtre du relevé (date du plan du site, propre à chaque
-        langue), avec leurs clics depuis la Belgique, leurs impressions et leurs visites Umami.
-        Seules les pages qui ont au moins {JOURS_AVANT_JUGEMENT} jours de données sont listées ; un
-        zéro constaté y est mis en évidence, distinct d&apos;une mesure indisponible.
-      </p>
+      {pages.length > 0 && (
+        <p className="mb-4 text-sm text-neutral-600">
+          Les pages modifiées pendant la fenêtre du relevé (date du plan du site, propre à chaque
+          langue), avec leurs clics depuis la Belgique, leurs impressions et leurs visites Umami.
+          Seules les pages qui ont au moins {JOURS_AVANT_JUGEMENT} jours de données sont listées ;
+          un zéro constaté y est mis en évidence, distinct d&apos;une mesure indisponible.
+        </p>
+      )}
       {!disponible && (
         <p className="text-sm text-neutral-600">
           indisponible : le bloc Search Console n&apos;est pas à jour (voir l&apos;état des sources
@@ -939,11 +999,6 @@ function SectionPublications({ gsc }: { gsc: Bloc<GscDonnees> }) {
             {tropRecentes > 0 &&
               ` ${tropRecentes} ${tropRecentes > 1 ? 'ont' : 'a'} moins de ${JOURS_AVANT_JUGEMENT} jours de données : trop tôt pour juger, ${tropRecentes > 1 ? 'elles ne sont pas listées' : 'elle n’est pas listée'}.`}
           </p>
-          {pages.length === 0 && (
-            <p className="text-sm text-neutral-600">
-              Aucune page transmise n&apos;a encore assez de recul pour être jugée.
-            </p>
-          )}
           <ul className="space-y-3">
             {pages.map((p) => (
               <li key={p.chemin} className="rounded border border-neutral-200 bg-neutral-50 p-3">
@@ -1003,14 +1058,31 @@ function accorderPreuve(preuve: string): string {
  * n'est pas traité comme « aucune action » : c'est un payload
  * suspect, indisponible comme une panne.
  */
-function SectionAFaire({ bloc, bilans }: { bloc: Bloc<GscDonnees>; bilans: BilanAction[] | null }) {
+/** Ce qu'une règle de la collecte veut dire, en clair. Une règle que la
+ * page ne connaît pas encore garde son nom : mieux qu'une étiquette inventée. */
+const NATURES_ACTIONS: Record<string, string> = {
+  'demande-a-servir': 'Une recherche sans réponse sur le site',
+  'chute-clics-be': 'Une page qui perd des clics',
+  'position-glisse': 'Une page qui recule dans Google',
+  'opportunite-titre': 'Un titre peu cliqué',
+  'page-en-erreur': 'Une page en erreur',
+  'canonical-incoherent': 'Une adresse de référence incohérente',
+  'traduction-manquante': 'Une traduction manquante',
+  'page-ia-perimee': 'Une page citée par les assistants, à mettre à jour',
+  'inscriptions-en-baisse': 'Des inscriptions en baisse',
+};
+
+function natureAction(regle: string): string {
+  return NATURES_ACTIONS[regle] ?? regle;
+}
+
+function SectionAFaire({ bloc }: { bloc: Bloc<GscDonnees> }) {
   return (
     <section id="actions" className="mb-10 scroll-mt-4" aria-labelledby="titre-a-faire">
       <h2 id="titre-a-faire" className="mb-3 text-xl font-semibold text-neutral-900">
         À faire
       </h2>
       <ListeActions bloc={bloc} />
-      <BilansActions bilans={bilans} />
       <TitresARevoir bloc={bloc} />
     </section>
   );
@@ -1083,8 +1155,7 @@ function comparaisonBilan(b: BilanAction): string | null {
  */
 function BilansActions({ bilans }: { bilans: BilanAction[] | null }) {
   return (
-    <div className="mt-6" data-testid="bilans-actions">
-      <h3 className="mb-2 text-lg font-semibold text-neutral-900">Bilan des actions passées</h3>
+    <div data-testid="bilans-actions">
       <p className="mb-3 text-sm text-neutral-600">
         Ce que sont devenues les pages visées, quatre et huit semaines après la première apparition
         de l&apos;action, à côté des clics belges du site sur les mêmes fenêtres. Le bilan ne sait
@@ -1112,7 +1183,7 @@ function BilansActions({ bilans }: { bilans: BilanAction[] | null }) {
                   {b.titre ?? b.regle}
                 </p>
                 <p className="mt-1 text-xs text-neutral-500">
-                  Règle : {b.regle}
+                  {natureAction(b.regle)}
                   {b.semainesAffichee !== null &&
                     ` · montrée dans ${b.semainesAffichee.toLocaleString('fr-BE')} ${b.semainesAffichee === 1 ? 'relevé' : 'relevés'}`}
                 </p>
@@ -1204,12 +1275,7 @@ function ListeActions({ bloc }: { bloc: Bloc<GscDonnees> }) {
                     {titreAffiche}
                   </p>
                 )}
-                <p className="mt-1 text-xs text-neutral-500">
-                  Règle : {action.regle}
-                  {action.priorite !== null
-                    ? ` · priorité ${action.priorite}`
-                    : ' · priorité indisponible'}
-                </p>
+                <p className="mt-1 text-xs text-neutral-500">{natureAction(action.regle)}</p>
                 <p className="mt-2 text-sm text-neutral-700">{accorderPreuve(action.preuve)}</p>
                 {action.raison && (
                   <p className="mt-2 text-sm text-neutral-900">
@@ -1266,11 +1332,13 @@ function TitresARevoir({ bloc }: { bloc: Bloc<GscDonnees> }) {
   return (
     <div className="mt-6" data-testid="titres-a-revoir">
       <h3 className="mb-2 text-lg font-semibold text-neutral-900">Titres à revoir</h3>
-      <p className="mb-3 text-sm text-neutral-600">
-        Pages en première page de Google depuis la Belgique, vues au moins 300 fois, mais deux fois
-        moins cliquées que les pages de même position. Le titre ou la description affichés dans les
-        résultats ne donnent probablement pas envie de cliquer.
-      </p>
+      {occasions.length > 0 && (
+        <p className="mb-3 text-sm text-neutral-600">
+          Pages en première page de Google depuis la Belgique, vues au moins 300 fois, mais deux
+          fois moins cliquées que les pages de même position. Le titre ou la description affichés
+          dans les résultats ne donnent probablement pas envie de cliquer.
+        </p>
+      )}
       {occasions.length === 0 ? (
         <p className="text-sm text-neutral-600">
           Aucune page ne remplit ces conditions sur la période.
@@ -1447,7 +1515,7 @@ function LigneEtatSource({
 function SectionEnBref({ rapport }: { rapport: RapportSeo }) {
   const phrases = verdictRapport(rapport);
   return (
-    <section className="mb-10" aria-labelledby="titre-en-bref">
+    <section id="en-bref" className="mb-10 scroll-mt-4" aria-labelledby="titre-en-bref">
       <h2 id="titre-en-bref" className="mb-2 text-xl font-semibold text-neutral-900">
         En bref
       </h2>
@@ -1560,10 +1628,10 @@ function SectionEssentiel({
             ecartInscriptions
               ? `${ecartInscriptions}${suffixeEcart}`
               : inscriptions
-              ? inscriptions.visites !== null
-                ? `dans ${formatNombre(inscriptions.visites)} ${inscriptions.visites > 1 ? 'visites' : 'visite'}, réinscriptions comprises`
-                : 'réinscriptions comprises'
-              : null
+                ? inscriptions.visites !== null
+                  ? `dans ${formatNombre(inscriptions.visites)} ${inscriptions.visites > 1 ? 'visites' : 'visite'}, réinscriptions comprises`
+                  : 'réinscriptions comprises'
+                : null
           }
         />
         <Stat
@@ -1635,9 +1703,9 @@ function SectionMouvements({ gsc }: { gsc: Bloc<GscDonnees> }) {
   const donnees = gsc.status === 'ok' ? gsc.donnees : null;
   const couverture = couvertureDe(donnees);
   return (
-    <section className="mb-10" aria-labelledby="titre-mouvements">
+    <section id="recherche" className="mb-10 scroll-mt-4" aria-labelledby="titre-mouvements">
       <h2 id="titre-mouvements" className="mb-3 text-xl font-semibold text-neutral-900">
-        Ce qui monte, ce qui baisse
+        Recherche Google
       </h2>
       {!donnees ? (
         <p className="text-sm text-neutral-600">
@@ -1646,6 +1714,10 @@ function SectionMouvements({ gsc }: { gsc: Bloc<GscDonnees> }) {
       ) : (
         <>
           <h3 className="mb-1 text-lg font-semibold text-neutral-900">
+            Requêtes les plus cliquées
+          </h3>
+          <TableauRequetes donnees={donnees} />
+          <h3 className="mt-6 mb-1 text-lg font-semibold text-neutral-900">
             Pages les plus cliquées depuis la Belgique
           </h3>
           {couverture && <NoteCouverture couverture={couverture} />}
@@ -1796,7 +1868,7 @@ function SectionSante({ crawl }: { crawl: Bloc<CrawlDonnees> }) {
   const synthese = donnees ? syntheseAnomaliesCrawl(donnees) : null;
   const fenetreTexte = formatFenetreLongue(crawl.fenetre);
   return (
-    <section className="mb-10" aria-labelledby="titre-sante">
+    <section id="sante" className="mb-10 scroll-mt-4" aria-labelledby="titre-sante">
       <h2 id="titre-sante" className="mb-1 text-xl font-semibold text-neutral-900">
         Santé technique
       </h2>
@@ -1943,9 +2015,7 @@ function ChiffresCrawl({
   );
 }
 
-function AnnexeRequetes({ bloc }: { bloc: Bloc<GscDonnees> }) {
-  const donnees = bloc.status === 'ok' ? bloc.donnees : null;
-  if (!donnees) return <p className="text-sm text-neutral-600">indisponible.</p>;
+function TableauRequetes({ donnees }: { donnees: GscDonnees }) {
   if (donnees.requetes.length === 0)
     return <p className="text-sm text-neutral-600">Aucune requête transmise.</p>;
   return (
@@ -2180,7 +2250,7 @@ function SectionAnnexes({ rapport }: { rapport: RapportSeo }) {
   const { gsc, umami, crawl } = rapport.blocs;
   const u = umami.status === 'ok' ? umami.donnees : null;
   return (
-    <section className="mb-10" aria-labelledby="titre-annexes">
+    <section id="annexes" className="mb-10 scroll-mt-4" aria-labelledby="titre-annexes">
       <h2 id="titre-annexes" className="mb-3 text-xl font-semibold text-neutral-900">
         Annexes
       </h2>
@@ -2189,9 +2259,14 @@ function SectionAnnexes({ rapport }: { rapport: RapportSeo }) {
         <ChiffresUmami bloc={umami} freshness={rapport.fraicheur.umami} />
         <ChiffresCrawl bloc={crawl} freshness={rapport.fraicheur.crawl} />
       </Annexe>
-      <Annexe titre="Requêtes les plus cliquées">
-        <AnnexeRequetes bloc={gsc} />
+      <Annexe titre="Bilan des actions passées">
+        <BilansActions bilans={rapport.bilans ?? null} />
       </Annexe>
+      {aDesLangues(gsc, umami) && (
+        <Annexe titre="Par langue">
+          <SectionLangues gsc={gsc} umami={umami} />
+        </Annexe>
+      )}
       <Annexe titre="Pages d'entrée">
         <AnnexePagesEntree donnees={u} />
       </Annexe>
@@ -2216,6 +2291,18 @@ function SectionAnnexes({ rapport }: { rapport: RapportSeo }) {
     </section>
   );
 }
+
+/** Une entrée par section toujours rendue : un lien de sommaire ne mène
+ * jamais à une section absente (test de rendu). */
+const SOMMAIRE = [
+  { ancre: 'en-bref', libelle: 'En bref' },
+  { ancre: 'actions', libelle: 'À faire' },
+  { ancre: 'recherche', libelle: 'Recherche Google' },
+  { ancre: 'lecteurs', libelle: 'Lecteurs' },
+  { ancre: 'pages-modifiees', libelle: 'Pages modifiées' },
+  { ancre: 'sante', libelle: 'Santé' },
+  { ancre: 'annexes', libelle: 'Annexes' },
+];
 
 export default async function AdminRapportPage({
   params,
@@ -2262,16 +2349,30 @@ export default async function AdminRapportPage({
         </ul>
       </header>
 
+      <nav aria-label="Sommaire" className="mb-8 border-y border-neutral-200 py-2">
+        <ul className="flex flex-wrap gap-x-4 gap-y-1 text-sm">
+          {SOMMAIRE.map((entree) => (
+            <li key={entree.ancre}>
+              <a
+                href={`#${entree.ancre}`}
+                className="text-brand-700 underline-offset-4 hover:underline"
+              >
+                {entree.libelle}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+
       <EtatBloc nom={NOMS_BLOCS.gsc} bloc={gsc} />
       <EtatBloc nom={NOMS_BLOCS.umami} bloc={umami} />
       <EtatBloc nom={NOMS_BLOCS.crawl} bloc={crawl} />
 
       <SectionEnBref rapport={rapport} />
       <SectionEssentiel gsc={gsc} umami={umami} serie={rapport.serie ?? null} />
-      <SectionAFaire bloc={gsc} bilans={rapport.bilans ?? null} />
+      <SectionAFaire bloc={gsc} />
       <SectionMouvements gsc={gsc} />
       <SectionSources umami={umami} />
-      <SectionLangues gsc={gsc} umami={umami} />
       <SectionPublications gsc={gsc} />
       <SectionSante crawl={crawl} />
       <SectionAnnexes rapport={rapport} />

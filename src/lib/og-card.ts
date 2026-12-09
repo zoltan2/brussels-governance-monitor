@@ -10,10 +10,11 @@
  * et le slug canonique ; la route `[locale]/og` relit la fiche elle-même.
  */
 
-export type OgCardType = 'domain' | 'dossier';
+/** `bilan` : carte du bilan 2026, sans slug (la route relit data/bilan-2026.json). */
+export type OgCardType = 'domain' | 'dossier' | 'bilan';
 
 export function isOgCardType(value: string | null): value is OgCardType {
-  return value === 'domain' || value === 'dossier';
+  return value === 'domain' || value === 'dossier' || value === 'bilan';
 }
 
 /** Chaîne de requête de l'image d'une fiche, à passer à `buildMetadata({ ogParams })`. */

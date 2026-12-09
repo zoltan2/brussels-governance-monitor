@@ -68,6 +68,24 @@
   --color-choro-3: oklch(0.67 0.08 250);
   --color-choro-4: oklch(0.52 0.09 250);
   --color-choro-5: oklch(0.36 0.08 250);
+
+  /* Bilan 2026 (page /bilan/2026) : bleu nuit par défaut, dans les deux modes
+     du site (choix de design de la page événement). Pas redéfinis sous `.dark`
+     ni sous le @media sombre : mêmes valeurs. Variantes : `.clair-choisi`
+     (le lecteur a choisi le mode clair), `.high-contrast`, et la paire des deux,
+     plus bas. Garde : `globals.contrast.test.ts`, « bilan 2026 ».
+     `accent` = ambre lisible comme texte sur fond et tuile ; `clair` = tuile
+     contrastée (blanche sur bleu nuit) et `sur-clair` son texte. */
+  --color-bilan-fond: oklch(0.2 0.05 250);
+  --color-bilan-tuile: oklch(0.25 0.05 250);
+  --color-bilan-trait: oklch(0.38 0.05 250);
+  --color-bilan-texte: oklch(0.98 0.005 250);
+  --color-bilan-attenue: oklch(0.72 0.02 250);
+  --color-bilan-ambre: oklch(0.8 0.15 75);
+  --color-bilan-sur-ambre: oklch(0.3 0.08 70);
+  --color-bilan-accent: oklch(0.8 0.15 75);
+  --color-bilan-clair: oklch(0.98 0.005 250);
+  --color-bilan-sur-clair: oklch(0.2 0.05 250);
 }
 
 /* Dark mode — inverted neutral + brand palette */
@@ -323,6 +341,19 @@ mark {
   --color-confirmed-bg: oklch(0.98 0.015 195);
   --color-confirmed-border: oklch(0.42 0.07 195);
   --color-confirmed-fg: oklch(0.3 0.06 195);
+
+  /* Bilan 2026, contraste élevé : bleu nuit plus profond, texte blanc pur,
+     texte atténué remplacé par le texte plein (7:1 visé). */
+  --color-bilan-fond: oklch(0.15 0.04 250);
+  --color-bilan-tuile: oklch(0.18 0.05 250);
+  --color-bilan-trait: oklch(0.75 0.03 250);
+  --color-bilan-texte: oklch(1 0 0);
+  --color-bilan-attenue: oklch(1 0 0);
+  --color-bilan-ambre: oklch(0.86 0.14 80);
+  --color-bilan-sur-ambre: oklch(0.2 0.06 70);
+  --color-bilan-accent: oklch(0.86 0.14 80);
+  --color-bilan-clair: oklch(1 0 0);
+  --color-bilan-sur-clair: oklch(0.15 0.04 250);
 }
 
 /* `:root.dark.high-contrast` (0,3,0), déclaré APRÈS le @media sombre : le
@@ -353,6 +384,39 @@ mark {
   --color-confirmed-bg: oklch(0.12 0.025 195);
   --color-confirmed-border: oklch(0.75 0.08 195);
   --color-confirmed-fg: oklch(0.92 0.05 195);
+}
+
+/* Bilan 2026, variante claire : seulement quand le lecteur a CHOISI le mode
+   clair (bouton de la barre d'accessibilité). Pas `.light-forced`, que la barre
+   pose chez tout lecteur qui n'est pas en sombre : le bleu nuit, apparence par
+   défaut de la page, aurait disparu pour la plupart des visiteurs.
+   Déclarée après `.high-contrast` (même spécificité) : la paire des deux est
+   traitée juste en dessous. Les tuiles « clair » deviennent bleu nuit. */
+.clair-choisi {
+  --color-bilan-fond: oklch(0.985 0.003 250);
+  --color-bilan-tuile: oklch(0.97 0.01 250);
+  --color-bilan-trait: oklch(0.82 0.03 250);
+  --color-bilan-texte: oklch(0.25 0.05 250);
+  --color-bilan-attenue: oklch(0.45 0.04 250);
+  --color-bilan-ambre: oklch(0.8 0.15 75);
+  --color-bilan-sur-ambre: oklch(0.3 0.08 70);
+  --color-bilan-accent: oklch(0.47 0.12 65);
+  --color-bilan-clair: oklch(0.25 0.05 250);
+  --color-bilan-sur-clair: oklch(0.98 0.005 250);
+}
+
+/* Bilan 2026, clair choisi + contraste élevé (0,3,0, déclaré en dernier). */
+:root.clair-choisi.high-contrast {
+  --color-bilan-fond: oklch(1 0 0);
+  --color-bilan-tuile: oklch(0.98 0.005 250);
+  --color-bilan-trait: oklch(0.35 0.05 250);
+  --color-bilan-texte: oklch(0.15 0.05 250);
+  --color-bilan-attenue: oklch(0.15 0.05 250);
+  --color-bilan-ambre: oklch(0.86 0.14 80);
+  --color-bilan-sur-ambre: oklch(0.2 0.06 70);
+  --color-bilan-accent: oklch(0.36 0.09 60);
+  --color-bilan-clair: oklch(0.15 0.05 250);
+  --color-bilan-sur-clair: oklch(1 0 0);
 }
 
 
@@ -442,6 +506,17 @@ mark {
     --color-choro-3: oklch(0.67 0.08 250) !important;
     --color-choro-4: oklch(0.52 0.09 250) !important;
     --color-choro-5: oklch(0.36 0.08 250) !important;
+
+    /* Bilan 2026 : la variante claire sur papier (le bleu nuit ne s'imprime
+       pas, le texte clair resterait seul sur le blanc). */
+    --color-bilan-fond: oklch(0.985 0.003 250) !important;
+    --color-bilan-tuile: oklch(0.97 0.01 250) !important;
+    --color-bilan-trait: oklch(0.82 0.03 250) !important;
+    --color-bilan-texte: oklch(0.25 0.05 250) !important;
+    --color-bilan-attenue: oklch(0.45 0.04 250) !important;
+    --color-bilan-accent: oklch(0.47 0.12 65) !important;
+    --color-bilan-clair: oklch(0.25 0.05 250) !important;
+    --color-bilan-sur-clair: oklch(0.98 0.005 250) !important;
   }
 
   /* Sections à gradient littéral (slate/brand) et texte blanc en dur :

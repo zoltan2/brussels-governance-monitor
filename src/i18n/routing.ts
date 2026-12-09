@@ -273,6 +273,14 @@ export const routing = defineRouting({
       de: '/ueber-uns',
     },
     '/radar': '/radar',
+    // Bilan de fin d'année (data/bilan-2026.json) : l'année dans le chemin, pour
+    // qu'un bilan 2027 reste possible sans casser l'adresse.
+    '/bilan/2026': {
+      fr: '/bilan/2026',
+      nl: '/jaaroverzicht/2026',
+      en: '/year-in-review/2026',
+      de: '/jahresrueckblick/2026',
+    },
     '/dossiers': '/dossiers',
     '/dossiers/[slug]': '/dossiers/[slug]',
     '/archives/[slug]': {

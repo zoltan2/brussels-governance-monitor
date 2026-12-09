@@ -41,6 +41,7 @@ import { CORE_DIGEST_LOCALES } from '@/lib/digest-langs';
 // Table des noms natifs réutilisée, jamais recopiée : un doublon divergerait.
 import { nativeName } from '@/components/publications-band';
 import { GovernmentDayCounter } from '@/components/government-day-counter';
+import { BandeauBilan } from '@/components/bilan/bandeau-accueil';
 import governmentData from '../../../data/government.json';
 import { CommitmentsBarometer } from '@/components/commitments-barometer';
 import commitmentsData from '../../../data/commitments.json';
@@ -224,6 +225,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
     : null;
   return (
     <>
+      {/* Bilan 2026 : du 24/12/2026 au 31/01/2027, une fois les données vérifiées. */}
+      <BandeauBilan locale={locale} />
       <Hero cta={getHomepageCta(locale)} locale={locale} />
 
       <LatestUpdateBar

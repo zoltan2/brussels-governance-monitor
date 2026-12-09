@@ -1,0 +1,258 @@
+/*
+  Bilan 2026 (page /bilan/2026) : quatre chapitres en bento.
+
+  Importé par la page seule. Next ne retire pas une feuille importée quand on
+  quitte la page : toutes les règles sont donc limitées aux classes `bilan-*`,
+  et la règle sur <html> passe par `:has(.bilan-page)`, inactive ailleurs.
+
+  Couleurs : uniquement les tokens `--color-bilan-*` de globals.css (variantes
+  bleu nuit, clair choisi, contraste élevé). Garde : bilan.render.test.tsx.
+*/
+
+/* Arrêt doux sur chaque chapitre, décalé de la hauteur de l'en-tête collant
+   (69 px, jusqu'à 81 px sur deux lignes). */
+html:has(.bilan-page) {
+  scroll-snap-type: y proximity;
+  scroll-padding-top: 5.25rem;
+}
+
+.bilan-page {
+  --bilan-ecart: 12px;
+  --bilan-entete: 5.25rem;
+  padding-bottom: var(--bilan-ecart);
+}
+
+/* Un chapitre fait AU MOINS un écran (sous l'en-tête) ; il s'allonge si le
+   texte grandit (zoom 200 %, --font-scale 1.5, allemand). Jamais de hauteur
+   bloquée. */
+.bilan-chapitre {
+  min-height: 100svh;
+  min-height: calc(100svh - var(--bilan-entete));
+  padding: 1.75rem 2rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--bilan-ecart);
+  scroll-snap-align: start;
+}
+
+/* Fil du chapitre : numéro, titre, barre de progression, sous-titre. */
+.bilan-fil {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 0.75rem;
+  row-gap: 0.25rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.bilan-fil-titre {
+  font-size: inherit;
+  font-weight: 600;
+  letter-spacing: inherit;
+}
+.bilan-fil-num {
+  font-weight: 700;
+}
+.bilan-barre {
+  flex: 1 1 6rem;
+  height: 2px;
+  border-radius: 2px;
+  position: relative;
+  background: var(--color-bilan-trait);
+}
+.bilan-barre-plein {
+  position: absolute;
+  inset: 0 auto 0 0;
+  border-radius: 2px;
+  background: var(--color-bilan-ambre);
+}
+
+.bilan-grille {
+  flex: 1;
+  display: grid;
+  gap: var(--bilan-ecart);
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  /* Pistes « auto » : elles grandissent avec le contenu, et s'étirent pour
+     remplir le chapitre quand il y a de la place. */
+  grid-auto-rows: minmax(7.5rem, auto);
+  align-content: stretch;
+}
+
+.bilan-col-1 { grid-column: span 1; }
+.bilan-col-2 { grid-column: span 2; }
+.bilan-col-3 { grid-column: span 3; }
+.bilan-col-4 { grid-column: span 4; }
+.bilan-col-6 { grid-column: span 6; }
+.bilan-lig-2 { grid-row: span 2; }
+.bilan-lig-3 { grid-row: span 3; }
+
+.bilan-tuile {
+  container-type: inline-size;
+  min-width: 0;
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 20px;
+  padding: 1.375rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.625rem;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+.bilan-tuile-ligne {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.bilan-etiquette {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+/* Grand chiffre : un seul nombre, jamais coupé. La taille suit la largeur de
+   la tuile : `--bilan-car` (nombre de caractères, posé par GrandChiffre) fois
+   `--bilan-em` (largeur moyenne d'un caractère, en em) ne dépasse jamais la
+   largeur utile de la tuile (100cqi). */
+.bilan-chiffre {
+  white-space: nowrap;
+  font-weight: 900;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+}
+.bilan-xxl {
+  font-size: min(9.25rem, max(2.5rem, 9vw), calc(100cqi / (var(--bilan-car, 6) * var(--bilan-em, 0.66))));
+}
+.bilan-xl {
+  font-size: min(5rem, max(2rem, 5vw), calc(100cqi / (var(--bilan-car, 4) * var(--bilan-em, 0.66))));
+}
+/* OpenDyslexic est plus large qu'Inter. */
+.dyslexic-font .bilan-page {
+  --bilan-em: 0.86;
+}
+
+/* Titre de la page : passe à la ligne entre les mots, jamais dans un mot. */
+.bilan-titre {
+  font-weight: 900;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  font-size: min(9.25rem, max(2.5rem, 9vw), 14cqi);
+}
+.bilan-titre span {
+  display: block;
+}
+
+.bilan-l {
+  font-size: clamp(1.25rem, 2.4vw, 2.25rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+.bilan-p {
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+.bilan-p-grand {
+  font-size: 1.125rem;
+  max-width: 34ch;
+}
+
+.bilan-src {
+  font-size: 0.75rem;
+  line-height: 1.4;
+  border-top-width: 1px;
+  border-top-style: solid;
+  padding-top: 0.5rem;
+}
+.bilan-src a,
+.bilan-lien {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.bilan-lien {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.bilan-provisoire {
+  display: inline-block;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 99px;
+  border: 1px dashed currentColor;
+}
+
+/* Mosaïque des 19 communes : décorative (aria-hidden), le lien porte le sens. */
+.bilan-mosaique {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+  width: min(220px, 100%);
+  flex: none;
+}
+.bilan-mosaique span {
+  aspect-ratio: 1;
+  border-radius: 8px;
+}
+
+.bilan-courbe {
+  width: 100%;
+  height: auto;
+}
+.bilan-courbe text {
+  font-size: 12px;
+  font-family: inherit;
+}
+
+.bilan-bouton {
+  display: inline-block;
+  font-weight: 800;
+  padding: 0.875rem 1.375rem;
+  border-radius: 99px;
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+/* Anneau de focus : la couleur du lien lui-même (accent, texte sur ambre ou
+   sur tuile claire), lisible sur sa tuile dans chaque variante. Le contour
+   global (brand-700) tombait sous 3:1 sur le bleu nuit. */
+:root .bilan-page a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+/* Le bouton d'abonnement est posé sur la tuile ambre : son texte (accent)
+   y disparaîtrait comme anneau. */
+:root .bilan-page .bilan-bouton:focus-visible {
+  outline-color: var(--color-bilan-sur-ambre);
+}
+
+@media (max-width: 760px) {
+  .bilan-chapitre {
+    min-height: auto;
+    padding: 1.25rem 1rem;
+  }
+  .bilan-grille {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: auto;
+  }
+  .bilan-grille > .bilan-tuile {
+    grid-column: span 2;
+    grid-row: auto;
+  }
+  .bilan-grille > .bilan-tuile.bilan-demi {
+    grid-column: span 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:has(.bilan-page) {
+    scroll-snap-type: none;
+  }
+}

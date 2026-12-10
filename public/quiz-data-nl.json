@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T15:45:53.032Z",
+  "generatedAt": "2026-12-10T15:53:56.676Z",
   "locale": "nl",
   "poolSize": 70,
   "questionsPerSession": 10,
@@ -192,21 +192,21 @@
       "id": "domain-economy-0",
       "source": "domain",
       "domain": "Economie",
-      "question": "Hoeveel banen zijn volgens de vakbonden bedreigd door het project van het bedrijf Syensqo om de laboratoriumactiviteiten op zijn site in Brussel-Haren stop te zetten, volgens een Belga-bericht van 8 december 2026?",
+      "question": "Welke Brusselse gewestelijke instelling had volgens BRUZZ van 9 december 2026 aan Audi Brussels de innovatiesteun toegekend die het bedrijf aan het Gewest heeft terugbetaald, voor 4,9 miljoen euro?",
       "options": [
-        "24 banen",
-        "44 banen",
-        "64 banen",
-        "84 banen"
+        "hub.brussels",
+        "citydev.brussels",
+        "Innoviris",
+        "finance&invest.brussels"
       ],
       "correct": 2,
-      "explanation": "Het bedrijf zelf spreekt van 38 betrekkingen die geraakt kunnen worden en zeven die zouden worden herplaatst. Op 18 november 2026 is een informatie- en raadplegingsprocedure met de personeelsvertegenwoordigers gestart.",
+      "explanation": "Innoviris financiert onderzoek en innovatie in het Brussels Gewest. Volgens BRUZZ besloot een juridische analyse dat verschillende voorwaarden van de steun niet vervuld waren na de sluiting van de fabriek in Vorst, waaronder de verbintenis om tien jaar actief te blijven in Brussel.",
       "sourceSlug": "/nl/domeinen/economy",
       "sourceTitle": "Economie: Stedelijke Vrijhandelszone (Haven + Audi Forest), hoofdstad van AI",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:1e248672f707e9dce1cd2d4b3062c008",
-        "generatedAt": "2026-12-08T15:45:53.032Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:6019ecda233ca03730c77a5beb7d8b3b",
+        "generatedAt": "2026-12-10T15:53:56.676Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -227,9 +227,9 @@
       "sourceSlug": "/nl/domeinen/economy",
       "sourceTitle": "Economie: Stedelijke Vrijhandelszone (Haven + Audi Forest), hoofdstad van AI",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:1e248672f707e9dce1cd2d4b3062c008",
-        "generatedAt": "2026-12-08T15:45:53.032Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:6019ecda233ca03730c77a5beb7d8b3b",
+        "generatedAt": "2026-12-10T15:53:56.676Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -388,9 +388,9 @@
       "sourceSlug": "/nl/domeinen/institutional",
       "sourceTitle": "Institutionele hervorming: fusie van 25 structuren in 4 pijlers",
       "provenance": {
-        "sourceLastModified": "2026-12-04",
-        "sourceContentHash": "sha256:dbf3efa371f14f748ff015688af819ec",
-        "generatedAt": "2026-12-06T08:21:20.806Z",
+        "sourceLastModified": "2026-12-09",
+        "sourceContentHash": "sha256:4ef2dea59dff132e1719d1c6a8d96564",
+        "generatedAt": "2026-12-10T15:53:56.676Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -411,9 +411,9 @@
       "sourceSlug": "/nl/domeinen/institutional",
       "sourceTitle": "Institutionele hervorming: fusie van 25 structuren in 4 pijlers",
       "provenance": {
-        "sourceLastModified": "2026-12-04",
-        "sourceContentHash": "sha256:dbf3efa371f14f748ff015688af819ec",
-        "generatedAt": "2026-12-06T08:21:20.806Z",
+        "sourceLastModified": "2026-12-09",
+        "sourceContentHash": "sha256:4ef2dea59dff132e1719d1c6a8d96564",
+        "generatedAt": "2026-12-10T15:53:56.676Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -434,9 +434,9 @@
       "sourceSlug": "/nl/domeinen/mobility",
       "sourceTitle": "Mobiliteit: nieuw gewestelijk plan, Metro 3 bevroren, LEZ behouden",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:333470a938e58d5c6c889c46d639bfd7",
-        "generatedAt": "2026-12-08T15:45:53.032Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:2c52950949c5de86fc516303608897de",
+        "generatedAt": "2026-12-10T15:53:56.676Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -457,9 +457,9 @@
       "sourceSlug": "/nl/domeinen/mobility",
       "sourceTitle": "Mobiliteit: nieuw gewestelijk plan, Metro 3 bevroren, LEZ behouden",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:333470a938e58d5c6c889c46d639bfd7",
-        "generatedAt": "2026-12-08T15:45:53.032Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:2c52950949c5de86fc516303608897de",
+        "generatedAt": "2026-12-10T15:53:56.676Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -468,21 +468,21 @@
       "id": "domain-security-0",
       "source": "domain",
       "domain": "Veiligheid",
-      "question": "Bij welke overheid kondigt een federaal Kamerlid volgens La DH van 27 november 2026 aan het dossier van de federale veiligheidsdotatie voor het Brussels Gewest in te dienen?",
+      "question": "Welk orgaan heeft de Brusselse minister van Gelijke Kansen, volgens zijn antwoord in de commissie van het Brussels Parlement op 17 november 2026, gevraagd specifiek rond antisemitisme te werken?",
       "options": [
-        "Het Rekenhof",
-        "De Raad van State",
-        "De Inspectie van Financiën",
-        "De procureur des Konings"
+        "De Brusselse Raad voor personen met een handicap",
+        "De Brusselse Raad voor de uitbanning van racisme",
+        "Het interfederaal gelijkekansencentrum Unia",
+        "De gewestelijke dienst equal.brussels"
       ],
-      "correct": 3,
-      "explanation": "Volgens La DH vindt het Kamerlid die dotatie ondoorzichtig en wil hij het dossier bij de procureur des Konings van Brussel indienen; hij preciseert dat het aan het parket is om te beslissen of er al dan niet een onderzoek wordt geopend.",
+      "correct": 1,
+      "explanation": "Volgens de minister krijgt antisemitisme een volwaardig eigen hoofdstuk in het Brusselse plan tegen racisme. Hij heeft ook een Brusselse barometer van racisme aan de regering voorgesteld.",
       "sourceSlug": "/nl/domeinen/security",
       "sourceTitle": "Veiligheid: drugscommissaris, Stationsplan, misdaadcijfers stabiel",
       "provenance": {
-        "sourceLastModified": "2026-12-07",
-        "sourceContentHash": "sha256:98a1d65f204c957c4ace018096028a21",
-        "generatedAt": "2026-12-08T12:51:52.287Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:55e4c25989ffbc3637c34a630eba09e5",
+        "generatedAt": "2026-12-10T15:53:56.676Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -503,9 +503,9 @@
       "sourceSlug": "/nl/domeinen/security",
       "sourceTitle": "Veiligheid: drugscommissaris, Stationsplan, misdaadcijfers stabiel",
       "provenance": {
-        "sourceLastModified": "2026-12-07",
-        "sourceContentHash": "sha256:98a1d65f204c957c4ace018096028a21",
-        "generatedAt": "2026-12-08T12:51:52.287Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:55e4c25989ffbc3637c34a630eba09e5",
+        "generatedAt": "2026-12-10T15:53:56.676Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -526,9 +526,9 @@
       "sourceSlug": "/nl/domeinen/social",
       "sourceTitle": "Sociaal: opvangsysteem ingekrompen, Samusocial verzadigd, OCMW's onder druk",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:925671df369e414b7399684715620f9d",
-        "generatedAt": "2026-12-08T12:51:52.287Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:0d3ec203a2b63921815d9ca17cb79e42",
+        "generatedAt": "2026-12-10T15:53:56.676Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -537,21 +537,21 @@
       "id": "domain-social-1",
       "source": "domain",
       "domain": "Sociaal",
-      "question": "Hoeveel extra plaatsen voor alleenstaande dakloze mannen werden aangekondigd in WTC IV, in Brussel, voor de winter van 1 december 2026 tot 31 maart 2027?",
+      "question": "Tegen wanneer moet het ene gewestelijke plan voor gelijke kansen klaar zijn, volgens de Brusselse minister van Gelijke Kansen in de commissie van het Brussels Parlement op 17 november 2026?",
       "options": [
-        "80 plaatsen",
-        "130 plaatsen",
-        "240 plaatsen",
-        "382 plaatsen"
+        "Eind 2026",
+        "Midden 2027",
+        "Eind 2027",
+        "Eind 2029"
       ],
-      "correct": 1,
-      "explanation": "De 130 plaatsen die in WTC IV zijn aangekondigd, komen bovenop de 240 plaatsen waarover Samusocial sinds 1 oktober 2026 beschikt voor alleenstaande mannen.",
+      "correct": 2,
+      "explanation": "De verenigingen worden geraadpleegd en werkgroepen moeten de schriftelijke raadpleging van het middenveld aanvullen. De LGBTQIA+-maatregelen uit dat plan kunnen worden opgenomen in het interfederale actieplan 2026-2030.",
       "sourceSlug": "/nl/domeinen/social",
       "sourceTitle": "Sociaal: opvangsysteem ingekrompen, Samusocial verzadigd, OCMW's onder druk",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:925671df369e414b7399684715620f9d",
-        "generatedAt": "2026-12-08T12:51:52.287Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:0d3ec203a2b63921815d9ca17cb79e42",
+        "generatedAt": "2026-12-10T15:53:56.676Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -614,13 +614,13 @@
         "Zeven dagen op zeven, van 7 tot 23 uur"
       ],
       "correct": 2,
-      "explanation": "Die reizigers konden alleen met de minibussen van de MIVB reizen, van maandag tot vrijdag van 6 tot 20 uur. De geleidelijke vervanging van de minibussen door aangepaste taxi's van groot formaat moet hun dezelfde uren bieden als de andere klanten van Taxibus.",
+      "explanation": "Volgens de MIVB konden die reizigers alleen met haar minibussen reizen, van maandag tot vrijdag van 6 tot 20 uur. De geleidelijke vervanging van de minibussen door aangepaste taxi's van groot formaat moet hun dezelfde uren bieden als de andere klanten van Taxibus.",
       "sourceSlug": "/nl/dossiers/accessibilite-pmr",
       "sourceTitle": "Toegankelijkheid PBM",
       "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:269a473cc858280b4aaa341018e23082",
-        "generatedAt": "2026-12-06T08:21:20.806Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:3e579557cbb1ac4ecbe6fa645bb6fd28",
+        "generatedAt": "2026-12-10T15:53:56.676Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -825,9 +825,9 @@
       "sourceSlug": "/nl/dossiers/cpas-bruxellois",
       "sourceTitle": "Brusselse OCMW's",
       "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:79783d5518ceebb6cf39e0b3615c0d1e",
-        "generatedAt": "2026-12-06T08:21:20.806Z",
+        "sourceLastModified": "2026-12-09",
+        "sourceContentHash": "sha256:e6cdd0d72d0564bc2b79254b0c698d81",
+        "generatedAt": "2026-12-10T15:53:56.676Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -848,9 +848,9 @@
       "sourceSlug": "/nl/dossiers/data-centers-ia-energie",
       "sourceTitle": "Datacenters & AI",
       "provenance": {
-        "sourceLastModified": "2026-09-06",
-        "sourceContentHash": "sha256:067706e951a1d359a1ed94bac433abab",
-        "generatedAt": "2026-09-18T13:39:34.731Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:4eee7cf1b574d4241831ed2ad7eb6162",
+        "generatedAt": "2026-12-10T15:53:56.676Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -871,9 +871,9 @@
       "sourceSlug": "/nl/dossiers/data-centers-ia-energie",
       "sourceTitle": "Datacenters & AI",
       "provenance": {
-        "sourceLastModified": "2026-09-06",
-        "sourceContentHash": "sha256:067706e951a1d359a1ed94bac433abab",
-        "generatedAt": "2026-09-18T13:39:34.731Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:4eee7cf1b574d4241831ed2ad7eb6162",
+        "generatedAt": "2026-12-10T15:53:56.676Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1170,9 +1170,9 @@
       "sourceSlug": "/nl/dossiers/mobilite-partagee",
       "sourceTitle": "Gedeelde mobiliteit",
       "provenance": {
-        "sourceLastModified": "2026-12-01",
-        "sourceContentHash": "sha256:fa18c0626b5fe33f6db0c71981d44462",
-        "generatedAt": "2026-12-02T11:33:46.278Z",
+        "sourceLastModified": "2026-12-09",
+        "sourceContentHash": "sha256:091d4570ae9a627f1f14b66aa6753855",
+        "generatedAt": "2026-12-10T15:53:56.676Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1193,9 +1193,9 @@
       "sourceSlug": "/nl/dossiers/mobilite-partagee",
       "sourceTitle": "Gedeelde mobiliteit",
       "provenance": {
-        "sourceLastModified": "2026-12-01",
-        "sourceContentHash": "sha256:fa18c0626b5fe33f6db0c71981d44462",
-        "generatedAt": "2026-12-02T11:33:46.278Z",
+        "sourceLastModified": "2026-12-09",
+        "sourceContentHash": "sha256:091d4570ae9a627f1f14b66aa6753855",
+        "generatedAt": "2026-12-10T15:53:56.676Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1377,9 +1377,9 @@
       "sourceSlug": "/nl/dossiers/reforme-administration",
       "sourceTitle": "Hervorming bestuur",
       "provenance": {
-        "sourceLastModified": "2026-12-07",
-        "sourceContentHash": "sha256:6472309153755f9c9013196923ff0e71",
-        "generatedAt": "2026-12-08T12:51:52.287Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:99a95fea269cbe3e8ee465591e2f1098",
+        "generatedAt": "2026-12-10T15:53:56.676Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1515,9 +1515,9 @@
       "sourceSlug": "/nl/dossiers/taxis-bruxellois",
       "sourceTitle": "Brusselse taxi's",
       "provenance": {
-        "sourceLastModified": "2026-12-01",
-        "sourceContentHash": "sha256:4619e9b7b213c0d18ea52c2879de4201",
-        "generatedAt": "2026-12-02T11:33:46.278Z",
+        "sourceLastModified": "2026-12-09",
+        "sourceContentHash": "sha256:1673f5c56d316e86736ebdccca9c5c86",
+        "generatedAt": "2026-12-10T15:53:56.676Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1584,9 +1584,9 @@
       "sourceSlug": "/nl/dossiers/vivaqua",
       "sourceTitle": "Vivaqua",
       "provenance": {
-        "sourceLastModified": "2026-09-29",
-        "sourceContentHash": "sha256:a64887b842319b7ac342b39b6a440082",
-        "generatedAt": "2026-10-09T06:43:50.633Z",
+        "sourceLastModified": "2026-12-09",
+        "sourceContentHash": "sha256:2d6cd27398b8a29bf7e15c38be0a3751",
+        "generatedAt": "2026-12-10T15:53:56.676Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1615,5 +1615,5 @@
       }
     }
   ],
-  "reviewedCount": 70
+  "reviewedCount": 66
 }

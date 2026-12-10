@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T15:45:51.867Z",
+  "generatedAt": "2026-12-10T15:53:55.792Z",
   "locale": "fr",
   "poolSize": 70,
   "questionsPerSession": 10,
@@ -192,21 +192,21 @@
       "id": "domain-economy-0",
       "source": "domain",
       "domain": "Économie",
-      "question": "Selon une dépêche Belga du 8 décembre 2026, combien d'emplois sont menacés, selon les syndicats, par le projet de l'entreprise Syensqo de mettre fin aux activités de laboratoire de son site de Bruxelles-Haren ?",
+      "question": "Selon BRUZZ du 9 décembre 2026, quel organisme régional bruxellois avait accordé à Audi Brussels les aides à l'innovation que l'entreprise a remboursées à la Région, pour 4,9 millions d'euros ?",
       "options": [
-        "24 emplois",
-        "44 emplois",
-        "64 emplois",
-        "84 emplois"
+        "hub.brussels",
+        "citydev.brussels",
+        "Innoviris",
+        "finance&invest.brussels"
       ],
       "correct": 2,
-      "explanation": "L'entreprise évoque de son côté 38 postes qui pourraient être touchés et sept qui seraient réaffectés. Une procédure d'information et de consultation des représentants du personnel a été entamée le 18 novembre 2026.",
+      "explanation": "Innoviris finance la recherche et l'innovation en Région bruxelloise. Selon BRUZZ, une analyse juridique a conclu que plusieurs conditions des aides n'étaient pas remplies après la fermeture de l'usine de Forest, dont l'engagement de rester actif dix ans à Bruxelles.",
       "sourceSlug": "/fr/domaines/economy",
       "sourceTitle": "Économie : Zone Franche Urbaine (Port + Audi Forest), capitale de l'IA",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:ea096ef89af575fef6ae8942b81db494",
-        "generatedAt": "2026-12-08T15:45:51.867Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:200c551f10c3b73d04968fc44a13ab93",
+        "generatedAt": "2026-12-10T15:53:55.792Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -227,9 +227,9 @@
       "sourceSlug": "/fr/domaines/economy",
       "sourceTitle": "Économie : Zone Franche Urbaine (Port + Audi Forest), capitale de l'IA",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:ea096ef89af575fef6ae8942b81db494",
-        "generatedAt": "2026-12-08T15:45:51.867Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:200c551f10c3b73d04968fc44a13ab93",
+        "generatedAt": "2026-12-10T15:53:55.792Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -388,9 +388,9 @@
       "sourceSlug": "/fr/domaines/institutional",
       "sourceTitle": "Réforme institutionnelle : fusion de 25 structures en 4 piliers",
       "provenance": {
-        "sourceLastModified": "2026-12-04",
-        "sourceContentHash": "sha256:e276adf8b757e5ae6342851379361b3d",
-        "generatedAt": "2026-12-06T08:17:23.098Z",
+        "sourceLastModified": "2026-12-09",
+        "sourceContentHash": "sha256:c140919b2f85433779ae5c05d5a1768b",
+        "generatedAt": "2026-12-10T15:53:55.792Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -411,9 +411,9 @@
       "sourceSlug": "/fr/domaines/institutional",
       "sourceTitle": "Réforme institutionnelle : fusion de 25 structures en 4 piliers",
       "provenance": {
-        "sourceLastModified": "2026-12-04",
-        "sourceContentHash": "sha256:e276adf8b757e5ae6342851379361b3d",
-        "generatedAt": "2026-12-06T08:17:23.098Z",
+        "sourceLastModified": "2026-12-09",
+        "sourceContentHash": "sha256:c140919b2f85433779ae5c05d5a1768b",
+        "generatedAt": "2026-12-10T15:53:55.792Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -434,9 +434,9 @@
       "sourceSlug": "/fr/domaines/mobility",
       "sourceTitle": "Mobilité : nouveau plan régional, Métro 3 gelé, LEZ maintenue",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:2c03bf6a7a0cdcfc8a59574a5fac5cee",
-        "generatedAt": "2026-12-08T15:45:51.867Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:336c271a23f46fb478cbdb89870e7daf",
+        "generatedAt": "2026-12-10T15:53:55.792Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -457,9 +457,9 @@
       "sourceSlug": "/fr/domaines/mobility",
       "sourceTitle": "Mobilité : nouveau plan régional, Métro 3 gelé, LEZ maintenue",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:2c03bf6a7a0cdcfc8a59574a5fac5cee",
-        "generatedAt": "2026-12-08T15:45:51.867Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:336c271a23f46fb478cbdb89870e7daf",
+        "generatedAt": "2026-12-10T15:53:55.792Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -468,21 +468,21 @@
       "id": "domain-security-0",
       "source": "domain",
       "domain": "Sécurité",
-      "question": "Selon La DH du 27 novembre 2026, devant quelle autorité un député fédéral annonce-t-il porter le dossier de la dotation fédérale de sécurité versée à la Région bruxelloise ?",
+      "question": "Selon le ministre bruxellois de l'Égalité des chances, entendu en commission du Parlement bruxellois le 17 novembre 2026, à quel organe a-t-il demandé de travailler spécifiquement sur l'antisémitisme ?",
       "options": [
-        "La Cour des comptes",
-        "Le Conseil d'État",
-        "L'Inspection des finances",
-        "Le procureur du Roi"
+        "Le Conseil bruxellois des personnes en situation de handicap",
+        "Le Conseil bruxellois pour l'élimination du racisme",
+        "Le centre interfédéral pour l'égalité des chances Unia",
+        "Le service régional equal.brussels"
       ],
-      "correct": 3,
-      "explanation": "Selon La DH, le député juge cette dotation opaque et veut saisir le procureur du Roi de Bruxelles, en précisant qu'il appartiendra au parquet de décider d'ouvrir ou non une enquête.",
+      "correct": 1,
+      "explanation": "Selon le ministre, l'antisémitisme fera l'objet d'un chapitre à part entière du plan bruxellois de lutte contre le racisme. Il a aussi présenté au gouvernement un baromètre bruxellois des racismes.",
       "sourceSlug": "/fr/domaines/security",
       "sourceTitle": "Sécurité : commissaire anti-drogues, Plan Gares, criminalité stable",
       "provenance": {
-        "sourceLastModified": "2026-12-07",
-        "sourceContentHash": "sha256:768b87d26124c492014dbdf4b10be5d0",
-        "generatedAt": "2026-12-08T12:51:51.211Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:7fe70d2b870af46f012985a535bbda02",
+        "generatedAt": "2026-12-10T15:53:55.792Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -503,9 +503,9 @@
       "sourceSlug": "/fr/domaines/security",
       "sourceTitle": "Sécurité : commissaire anti-drogues, Plan Gares, criminalité stable",
       "provenance": {
-        "sourceLastModified": "2026-12-07",
-        "sourceContentHash": "sha256:768b87d26124c492014dbdf4b10be5d0",
-        "generatedAt": "2026-12-08T12:51:51.211Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:7fe70d2b870af46f012985a535bbda02",
+        "generatedAt": "2026-12-10T15:53:55.792Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -526,9 +526,9 @@
       "sourceSlug": "/fr/domaines/social",
       "sourceTitle": "Social : dispositif d'accueil réduit, Samusocial saturé, CPAS sous pression",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:55c962d4ae0409b13d0da3d138018d0b",
-        "generatedAt": "2026-12-08T12:51:51.211Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:0429d7f2b05d86fc0e44165404bd54c0",
+        "generatedAt": "2026-12-10T15:53:55.792Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -537,21 +537,21 @@
       "id": "domain-social-1",
       "source": "domain",
       "domain": "Social",
-      "question": "Combien de places supplémentaires pour les hommes seuls sans abri ont été annoncées au WTC IV, à Bruxelles, pour l'hiver du 1er décembre 2026 au 31 mars 2027 ?",
+      "question": "Selon le ministre bruxellois de l'Égalité des chances, entendu en commission du Parlement bruxellois le 17 novembre 2026, pour quand la finalisation du plan régional unique d'égalité des chances est-elle prévue ?",
       "options": [
-        "80 places",
-        "130 places",
-        "240 places",
-        "382 places"
+        "Fin 2026",
+        "Mi-2027",
+        "Fin 2027",
+        "Fin 2029"
       ],
-      "correct": 1,
-      "explanation": "Les 130 places annoncées au WTC IV s'ajoutent aux 240 places dont le Samusocial dispose pour les hommes seuls depuis le 1er octobre 2026.",
+      "correct": 2,
+      "explanation": "Les associations sont consultées et des groupes de travail doivent compléter la consultation écrite de la société civile. Les mesures LGBTQIA+ de ce plan pourront être intégrées au plan d'action interfédéral 2026-2030.",
       "sourceSlug": "/fr/domaines/social",
       "sourceTitle": "Social : dispositif d'accueil réduit, Samusocial saturé, CPAS sous pression",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:55c962d4ae0409b13d0da3d138018d0b",
-        "generatedAt": "2026-12-08T12:51:51.211Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:0429d7f2b05d86fc0e44165404bd54c0",
+        "generatedAt": "2026-12-10T15:53:55.792Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -614,13 +614,13 @@
         "Sept jours sur sept, de 7 h à 23 h"
       ],
       "correct": 2,
-      "explanation": "Ces voyageurs ne pouvaient voyager qu'à bord des minibus de la STIB, du lundi au vendredi de 6 h à 20 h. Le remplacement progressif des minibus par des taxis de grand gabarit adaptés doit leur ouvrir les mêmes horaires que les autres clients du Taxibus.",
+      "explanation": "Selon la STIB, ces voyageurs ne pouvaient voyager qu'à bord de ses minibus, du lundi au vendredi de 6 h à 20 h. Le remplacement progressif des minibus par des taxis de grand gabarit adaptés doit leur ouvrir les mêmes horaires que les autres clients du Taxibus.",
       "sourceSlug": "/fr/dossiers/accessibilite-pmr",
       "sourceTitle": "Accessibilité PMR",
       "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:b852d46e1b76c1ec7f5fce95b0d1b0a2",
-        "generatedAt": "2026-12-06T08:17:23.098Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:c50cae7e5a53112a4b861d038f5e36af",
+        "generatedAt": "2026-12-10T15:53:55.792Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -825,9 +825,9 @@
       "sourceSlug": "/fr/dossiers/cpas-bruxellois",
       "sourceTitle": "CPAS bruxellois",
       "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:39f3d3e8e3a25911a3d528da0871700f",
-        "generatedAt": "2026-12-06T08:17:23.098Z",
+        "sourceLastModified": "2026-12-09",
+        "sourceContentHash": "sha256:d57b43a303e312b6b02512c2bd759a3d",
+        "generatedAt": "2026-12-10T15:53:55.792Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -848,9 +848,9 @@
       "sourceSlug": "/fr/dossiers/data-centers-ia-energie",
       "sourceTitle": "Data Centers & IA",
       "provenance": {
-        "sourceLastModified": "2026-09-06",
-        "sourceContentHash": "sha256:dbd2dda087bcb218bb802045b15fe68e",
-        "generatedAt": "2026-09-18T12:51:47.041Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:e456c12d9e304a6c69e77bfb9ea1dc6d",
+        "generatedAt": "2026-12-10T15:53:55.792Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -871,9 +871,9 @@
       "sourceSlug": "/fr/dossiers/data-centers-ia-energie",
       "sourceTitle": "Data Centers & IA",
       "provenance": {
-        "sourceLastModified": "2026-09-06",
-        "sourceContentHash": "sha256:dbd2dda087bcb218bb802045b15fe68e",
-        "generatedAt": "2026-09-18T12:51:47.041Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:e456c12d9e304a6c69e77bfb9ea1dc6d",
+        "generatedAt": "2026-12-10T15:53:55.792Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1170,9 +1170,9 @@
       "sourceSlug": "/fr/dossiers/mobilite-partagee",
       "sourceTitle": "Mobilité partagée",
       "provenance": {
-        "sourceLastModified": "2026-12-01",
-        "sourceContentHash": "sha256:7977d459a0f404ebcbb588225435d4d1",
-        "generatedAt": "2026-12-02T11:30:37.027Z",
+        "sourceLastModified": "2026-12-09",
+        "sourceContentHash": "sha256:59628fb9dac0cea174df601434f7e639",
+        "generatedAt": "2026-12-10T15:53:55.792Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1193,9 +1193,9 @@
       "sourceSlug": "/fr/dossiers/mobilite-partagee",
       "sourceTitle": "Mobilité partagée",
       "provenance": {
-        "sourceLastModified": "2026-12-01",
-        "sourceContentHash": "sha256:7977d459a0f404ebcbb588225435d4d1",
-        "generatedAt": "2026-12-02T11:30:37.027Z",
+        "sourceLastModified": "2026-12-09",
+        "sourceContentHash": "sha256:59628fb9dac0cea174df601434f7e639",
+        "generatedAt": "2026-12-10T15:53:55.792Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1377,9 +1377,9 @@
       "sourceSlug": "/fr/dossiers/reforme-administration",
       "sourceTitle": "Réforme administration",
       "provenance": {
-        "sourceLastModified": "2026-12-07",
-        "sourceContentHash": "sha256:8883640fa2a22c0e5c2ab1fbf46995cd",
-        "generatedAt": "2026-12-08T12:51:51.211Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:78d594c68eaca0ed4164693772d6b042",
+        "generatedAt": "2026-12-10T15:53:55.792Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1515,9 +1515,9 @@
       "sourceSlug": "/fr/dossiers/taxis-bruxellois",
       "sourceTitle": "Taxis bruxellois",
       "provenance": {
-        "sourceLastModified": "2026-12-01",
-        "sourceContentHash": "sha256:c5867a719c83fc174e3452103b300454",
-        "generatedAt": "2026-12-02T11:30:37.027Z",
+        "sourceLastModified": "2026-12-09",
+        "sourceContentHash": "sha256:b0fb5c7340d94052091d36ef575f8c43",
+        "generatedAt": "2026-12-10T15:53:55.792Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1584,9 +1584,9 @@
       "sourceSlug": "/fr/dossiers/vivaqua",
       "sourceTitle": "Vivaqua",
       "provenance": {
-        "sourceLastModified": "2026-09-22",
-        "sourceContentHash": "sha256:cf65db6ef432b31c977e13e006b8924b",
-        "generatedAt": "2026-09-23T10:11:28.744Z",
+        "sourceLastModified": "2026-12-09",
+        "sourceContentHash": "sha256:f3c82ea5c2bb45e60c0d36c5858d0140",
+        "generatedAt": "2026-12-10T15:53:55.792Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1615,5 +1615,5 @@
       }
     }
   ],
-  "reviewedCount": 70
+  "reviewedCount": 66
 }

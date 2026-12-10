@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T15:45:54.182Z",
+  "generatedAt": "2026-12-10T15:24:57.687Z",
   "locale": "en",
   "poolSize": 70,
   "questionsPerSession": 10,
@@ -192,21 +192,21 @@
       "id": "domain-economy-0",
       "source": "domain",
       "domain": "Economy",
-      "question": "According to a Belga dispatch of 8 December 2026, how many jobs are at risk, according to the unions, under the company Syensqo's plan to end the laboratory activities of its Brussels-Haren site?",
+      "question": "According to BRUZZ of 9 December 2026, which Brussels regional body had granted Audi Brussels the innovation aid that the company repaid to the Region, for 4.9 million euros?",
       "options": [
-        "24 jobs",
-        "44 jobs",
-        "64 jobs",
-        "84 jobs"
+        "hub.brussels",
+        "citydev.brussels",
+        "Innoviris",
+        "finance&invest.brussels"
       ],
       "correct": 2,
-      "explanation": "The company itself mentions 38 positions that could be affected and seven that would be reassigned. An information and consultation procedure with staff representatives was opened on 18 November 2026.",
+      "explanation": "Innoviris funds research and innovation in the Brussels Region. According to BRUZZ, a legal analysis concluded that several conditions of the aid were not met after the Forest plant closed, including the commitment to remain active in Brussels for ten years.",
       "sourceSlug": "/en/domains/economy",
       "sourceTitle": "Economy: Urban Free Zone (Port + Audi Forest), AI capital",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:ca7de73a5c0a0be453ba9f776c84c571",
-        "generatedAt": "2026-12-08T15:45:54.182Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:2f3e485e7b37ae0606c8682888bc0a75",
+        "generatedAt": "2026-12-10T15:24:57.687Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -227,9 +227,9 @@
       "sourceSlug": "/en/domains/economy",
       "sourceTitle": "Economy: Urban Free Zone (Port + Audi Forest), AI capital",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:ca7de73a5c0a0be453ba9f776c84c571",
-        "generatedAt": "2026-12-08T15:45:54.182Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:2f3e485e7b37ae0606c8682888bc0a75",
+        "generatedAt": "2026-12-10T15:24:57.687Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -388,9 +388,9 @@
       "sourceSlug": "/en/domains/institutional",
       "sourceTitle": "Institutional reform: merging 25 structures into 4 pillars",
       "provenance": {
-        "sourceLastModified": "2026-12-04",
-        "sourceContentHash": "sha256:61509e4f6e70a13c073510a4cfee3657",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
+        "sourceLastModified": "2026-12-09",
+        "sourceContentHash": "sha256:068dd7e60a0331af9d24efdac2635326",
+        "generatedAt": "2026-12-10T15:24:57.687Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -411,9 +411,9 @@
       "sourceSlug": "/en/domains/institutional",
       "sourceTitle": "Institutional reform: merging 25 structures into 4 pillars",
       "provenance": {
-        "sourceLastModified": "2026-12-04",
-        "sourceContentHash": "sha256:61509e4f6e70a13c073510a4cfee3657",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
+        "sourceLastModified": "2026-12-09",
+        "sourceContentHash": "sha256:068dd7e60a0331af9d24efdac2635326",
+        "generatedAt": "2026-12-10T15:24:57.687Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -434,9 +434,9 @@
       "sourceSlug": "/en/domains/mobility",
       "sourceTitle": "Mobility: new regional plan, Metro 3 frozen, LEZ maintained",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:aa45d76930074e9e0feb8f8c86f5a790",
-        "generatedAt": "2026-12-08T15:45:54.182Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:b4e9c4f1a71e2e9ec9e244636791ab39",
+        "generatedAt": "2026-12-10T15:24:57.687Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -457,9 +457,9 @@
       "sourceSlug": "/en/domains/mobility",
       "sourceTitle": "Mobility: new regional plan, Metro 3 frozen, LEZ maintained",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:aa45d76930074e9e0feb8f8c86f5a790",
-        "generatedAt": "2026-12-08T15:45:54.182Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:b4e9c4f1a71e2e9ec9e244636791ab39",
+        "generatedAt": "2026-12-10T15:24:57.687Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -468,21 +468,21 @@
       "id": "domain-security-0",
       "source": "domain",
       "domain": "Security",
-      "question": "According to La DH of 27 November 2026, to which authority does a federal MP announce he will take the file on the federal security grant paid to the Brussels Region?",
+      "question": "According to the Brussels Equal Opportunities minister, speaking in a committee of the Brussels Parliament on 17 November 2026, which body did he ask to work specifically on antisemitism?",
       "options": [
-        "The Court of Audit",
-        "The Council of State",
-        "The Finance Inspectorate",
-        "The King's Prosecutor"
+        "The Brussels Council for persons with disabilities",
+        "The Brussels Council for the elimination of racism",
+        "The interfederal equal opportunities centre Unia",
+        "The regional department equal.brussels"
       ],
-      "correct": 3,
-      "explanation": "According to La DH, the MP considers this grant opaque and wants to take the file to the King's Prosecutor of Brussels, adding that it will be for the public prosecutor's office to decide whether or not to open an investigation.",
+      "correct": 1,
+      "explanation": "According to the minister, antisemitism will have a chapter of its own in the Brussels plan against racism. He has also presented a Brussels barometer of racism to the government.",
       "sourceSlug": "/en/domains/security",
       "sourceTitle": "Security: anti-drug commissioner, Stations Plan, stable crime rate",
       "provenance": {
-        "sourceLastModified": "2026-12-07",
-        "sourceContentHash": "sha256:b90cc126d8e172a2baad821adf244aad",
-        "generatedAt": "2026-12-08T12:51:53.345Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:1c17510b95c8989f5044665263610e70",
+        "generatedAt": "2026-12-10T15:24:57.687Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -503,9 +503,9 @@
       "sourceSlug": "/en/domains/security",
       "sourceTitle": "Security: anti-drug commissioner, Stations Plan, stable crime rate",
       "provenance": {
-        "sourceLastModified": "2026-12-07",
-        "sourceContentHash": "sha256:b90cc126d8e172a2baad821adf244aad",
-        "generatedAt": "2026-12-08T12:51:53.345Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:1c17510b95c8989f5044665263610e70",
+        "generatedAt": "2026-12-10T15:24:57.687Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -526,9 +526,9 @@
       "sourceSlug": "/en/domains/social",
       "sourceTitle": "Social affairs: reception scheme cut back, Samusocial saturated, CPAS under strain",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:a6a47ddcad430db2b03e198a95c073ff",
-        "generatedAt": "2026-12-08T12:51:53.345Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:d431e9a45b10ba732389daf1b0293032",
+        "generatedAt": "2026-12-10T15:24:57.687Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -537,21 +537,21 @@
       "id": "domain-social-1",
       "source": "domain",
       "domain": "Social",
-      "question": "How many additional places for homeless single men were announced at WTC IV, in Brussels, for the winter from 1 December 2026 to 31 March 2027?",
+      "question": "According to the Brussels Equal Opportunities minister, speaking in a committee of the Brussels Parliament on 17 November 2026, when is the single regional plan for equal opportunities due to be finalised?",
       "options": [
-        "80 places",
-        "130 places",
-        "240 places",
-        "382 places"
+        "End of 2026",
+        "Mid-2027",
+        "End of 2027",
+        "End of 2029"
       ],
-      "correct": 1,
-      "explanation": "The 130 places announced at WTC IV come on top of the 240 places the Samusocial has had for single men since 1 October 2026.",
+      "correct": 2,
+      "explanation": "Associations are being consulted and working groups are to complete the written consultation of civil society. The plan's LGBTQIA+ measures can be included in the interfederal action plan 2026-2030.",
       "sourceSlug": "/en/domains/social",
       "sourceTitle": "Social affairs: reception scheme cut back, Samusocial saturated, CPAS under strain",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:a6a47ddcad430db2b03e198a95c073ff",
-        "generatedAt": "2026-12-08T12:51:53.345Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:d431e9a45b10ba732389daf1b0293032",
+        "generatedAt": "2026-12-10T15:24:57.687Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -614,13 +614,13 @@
         "Seven days a week, from 7 am to 11 pm"
       ],
       "correct": 2,
-      "explanation": "These passengers could only travel on STIB minibuses, Monday to Friday from 6 am to 8 pm. The gradual replacement of the minibuses by adapted large taxis is to give them the same hours as the other Taxibus customers.",
+      "explanation": "According to STIB, these passengers could only travel on its minibuses, Monday to Friday from 6 am to 8 pm. The gradual replacement of the minibuses by adapted large taxis is to give them the same hours as the other Taxibus customers.",
       "sourceSlug": "/en/dossiers/accessibilite-pmr",
       "sourceTitle": "Accessibility PRM",
       "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:eb39bbecce854ee119cd3abd65a479ec",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:31bce4ee3bdb0134f80f9880b4b011f8",
+        "generatedAt": "2026-12-10T15:24:57.687Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -825,9 +825,9 @@
       "sourceSlug": "/en/dossiers/cpas-bruxellois",
       "sourceTitle": "Brussels CPASs",
       "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:6d46304a030fa9550f062a4aa65b1dec",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
+        "sourceLastModified": "2026-12-09",
+        "sourceContentHash": "sha256:41107563db108e6b5169f59c20b5b9f0",
+        "generatedAt": "2026-12-10T15:24:57.687Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -848,9 +848,9 @@
       "sourceSlug": "/en/dossiers/data-centers-ia-energie",
       "sourceTitle": "Data Centers & AI",
       "provenance": {
-        "sourceLastModified": "2026-09-06",
-        "sourceContentHash": "sha256:80b0d774f2ad8114203bf4e2ba0983dd",
-        "generatedAt": "2026-09-18T14:05:03.243Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:7b1e2b16286da60fec54e9943288f522",
+        "generatedAt": "2026-12-10T15:24:57.687Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -871,9 +871,9 @@
       "sourceSlug": "/en/dossiers/data-centers-ia-energie",
       "sourceTitle": "Data Centers & AI",
       "provenance": {
-        "sourceLastModified": "2026-09-06",
-        "sourceContentHash": "sha256:80b0d774f2ad8114203bf4e2ba0983dd",
-        "generatedAt": "2026-09-18T14:05:03.243Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:7b1e2b16286da60fec54e9943288f522",
+        "generatedAt": "2026-12-10T15:24:57.687Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1170,9 +1170,9 @@
       "sourceSlug": "/en/dossiers/mobilite-partagee",
       "sourceTitle": "Shared Mobility",
       "provenance": {
-        "sourceLastModified": "2026-12-01",
-        "sourceContentHash": "sha256:bb418569fba6512c511156da9d8fd969",
-        "generatedAt": "2026-12-02T11:33:46.561Z",
+        "sourceLastModified": "2026-12-09",
+        "sourceContentHash": "sha256:36d2e778440a76b83ca42b64dd5f95f3",
+        "generatedAt": "2026-12-10T15:24:57.687Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1193,9 +1193,9 @@
       "sourceSlug": "/en/dossiers/mobilite-partagee",
       "sourceTitle": "Shared Mobility",
       "provenance": {
-        "sourceLastModified": "2026-12-01",
-        "sourceContentHash": "sha256:bb418569fba6512c511156da9d8fd969",
-        "generatedAt": "2026-12-02T11:33:46.561Z",
+        "sourceLastModified": "2026-12-09",
+        "sourceContentHash": "sha256:36d2e778440a76b83ca42b64dd5f95f3",
+        "generatedAt": "2026-12-10T15:24:57.687Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1377,9 +1377,9 @@
       "sourceSlug": "/en/dossiers/reforme-administration",
       "sourceTitle": "Admin Reform",
       "provenance": {
-        "sourceLastModified": "2026-12-07",
-        "sourceContentHash": "sha256:afe24b810e7aa41ebe1435e67256c0c4",
-        "generatedAt": "2026-12-08T12:51:53.345Z",
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:90ff394d4dce7e58ac31643e9e64e018",
+        "generatedAt": "2026-12-10T15:24:57.687Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1515,9 +1515,9 @@
       "sourceSlug": "/en/dossiers/taxis-bruxellois",
       "sourceTitle": "Brussels taxis",
       "provenance": {
-        "sourceLastModified": "2026-12-01",
-        "sourceContentHash": "sha256:03c73d046396eac143bf0e3d24c25f99",
-        "generatedAt": "2026-12-02T11:33:46.561Z",
+        "sourceLastModified": "2026-12-09",
+        "sourceContentHash": "sha256:2e3b03aca0278a779c538f7eb1a928b4",
+        "generatedAt": "2026-12-10T15:24:57.687Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1584,9 +1584,9 @@
       "sourceSlug": "/en/dossiers/vivaqua",
       "sourceTitle": "Vivaqua",
       "provenance": {
-        "sourceLastModified": "2026-09-22",
-        "sourceContentHash": "sha256:c5951d5ab6f77ddcc007463736f02a14",
-        "generatedAt": "2026-09-23T10:11:30.340Z",
+        "sourceLastModified": "2026-12-09",
+        "sourceContentHash": "sha256:1dcf21eaf77127f0e03e05e9a2e9a48f",
+        "generatedAt": "2026-12-10T15:24:57.687Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1614,6 +1614,5 @@
         "promptVersion": "v3"
       }
     }
-  ],
-  "reviewedCount": 67
+  ]
 }

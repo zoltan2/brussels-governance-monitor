@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T15:53:55.792Z",
+  "generatedAt": "2026-12-10T17:31:16.067Z",
   "locale": "fr",
-  "poolSize": 70,
+  "poolSize": 71,
   "questionsPerSession": 10,
   "questions": [
     {
@@ -874,6 +874,29 @@
         "sourceLastModified": "2026-12-10",
         "sourceContentHash": "sha256:e456c12d9e304a6c69e77bfb9ea1dc6d",
         "generatedAt": "2026-12-10T15:53:55.792Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "dossier-egalite-des-chances-0",
+      "source": "dossier",
+      "domain": "Social",
+      "question": "Selon le budget général des dépenses 2026 de la Région de Bruxelles-Capitale, comment le programme budgétaire consacré à l'égalité des chances évolue-t-il entre le budget initial 2024 et le budget initial 2026 ?",
+      "options": [
+        "Il augmente d'environ 10 %",
+        "Il reste stable",
+        "Il baisse d'environ 30 %",
+        "Il baisse d'environ 60 %"
+      ],
+      "correct": 2,
+      "explanation": "Le programme passe de 4,99 millions d'euros au budget initial 2024 à 3,48 millions au budget initial 2026. Il finance surtout des subventions et ne comprend pas le personnel d'equal.brussels, inscrit dans d'autres programmes.",
+      "sourceSlug": "/fr/dossiers/egalite-des-chances",
+      "sourceTitle": "Égalité des chances",
+      "provenance": {
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:5774b2caed895692269d66627dba8270",
+        "generatedAt": "2026-12-10T17:31:16.067Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }

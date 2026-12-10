@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T15:53:56.676Z",
+  "generatedAt": "2026-12-10T17:31:18.301Z",
   "locale": "nl",
-  "poolSize": 70,
+  "poolSize": 71,
   "questionsPerSession": 10,
   "questions": [
     {
@@ -874,6 +874,29 @@
         "sourceLastModified": "2026-12-10",
         "sourceContentHash": "sha256:4eee7cf1b574d4241831ed2ad7eb6162",
         "generatedAt": "2026-12-10T15:53:56.676Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "dossier-egalite-des-chances-0",
+      "source": "dossier",
+      "domain": "Sociaal",
+      "question": "Hoe evolueert, volgens de algemene uitgavenbegroting 2026 van het Brussels Hoofdstedelijk Gewest, het begrotingsprogramma voor gelijke kansen tussen de initiële begroting 2024 en de initiële begroting 2026?",
+      "options": [
+        "Het stijgt met ongeveer 10 %",
+        "Het blijft stabiel",
+        "Het daalt met ongeveer 30 %",
+        "Het daalt met ongeveer 60 %"
+      ],
+      "correct": 2,
+      "explanation": "Het programma gaat van 4,99 miljoen euro in de initiële begroting 2024 naar 3,48 miljoen euro in de initiële begroting 2026. Het financiert vooral subsidies en omvat niet het personeel van equal.brussels, dat in andere programma's is ingeschreven.",
+      "sourceSlug": "/nl/dossiers/egalite-des-chances",
+      "sourceTitle": "Gelijke kansen",
+      "provenance": {
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:90e38d1d17fd41050e36d1094a93de1f",
+        "generatedAt": "2026-12-10T17:31:18.301Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }

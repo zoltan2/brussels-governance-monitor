@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T15:53:57.518Z",
+  "generatedAt": "2026-12-10T17:31:19.636Z",
   "locale": "en",
-  "poolSize": 70,
+  "poolSize": 71,
   "questionsPerSession": 10,
   "questions": [
     {
@@ -874,6 +874,29 @@
         "sourceLastModified": "2026-12-10",
         "sourceContentHash": "sha256:7b1e2b16286da60fec54e9943288f522",
         "generatedAt": "2026-12-10T15:53:57.518Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "dossier-egalite-des-chances-0",
+      "source": "dossier",
+      "domain": "Social",
+      "question": "According to the general expenditure budget 2026 of the Brussels-Capital Region, how does the budget programme for equal opportunities change between the initial budget 2024 and the initial budget 2026?",
+      "options": [
+        "It rises by about 10%",
+        "It stays stable",
+        "It falls by about 30%",
+        "It falls by about 60%"
+      ],
+      "correct": 2,
+      "explanation": "The programme goes from EUR 4.99 million in the initial budget 2024 to EUR 3.48 million in the initial budget 2026. It mainly funds grants and does not include the staff of equal.brussels, entered under other programmes.",
+      "sourceSlug": "/en/dossiers/egalite-des-chances",
+      "sourceTitle": "Equal opportunities",
+      "provenance": {
+        "sourceLastModified": "2026-12-10",
+        "sourceContentHash": "sha256:a541680746c84ccc66457fca7a5a06db",
+        "generatedAt": "2026-12-10T17:31:19.636Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }

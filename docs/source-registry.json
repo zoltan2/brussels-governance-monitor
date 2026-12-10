@@ -277,8 +277,8 @@
         "social"
       ],
       "frequency": "weekly",
-      "enabled": true,
-      "notes": "Impact sur les communes, CPAS, finances communales Challenge anti-bot JS depuis le 2026-07-26 : aucune route sans JavaScript (sitemap, robots, RSS servent la même page). Récupérée par navigateur piloté.",
+      "enabled": false,
+      "notes": "Impact sur les communes, CPAS, finances communales Challenge anti-bot JS depuis le 2026-07-26 : aucune route sans JavaScript (sitemap, robots, RSS servent la même page). Récupérée par navigateur piloté. Désactivée le 2026-12-10 : le serveur de collecte n'a pas de navigateur ; suivie à la main par Zoltán via LUCID (sa décision).",
       "tier": "editorial",
       "domaines": [
         "budget",
@@ -3493,9 +3493,9 @@
       "cardsAffected": [],
       "frequency": "monthly",
       "radarCategory": "ong-internationales",
-      "notes": "Biodiversité EU. Rend 403 à l'agent du collecteur, qui se déclare robot, mais répond 200 à un navigateur. Récupérée par navigateur piloté depuis le 2026-09-18.",
+      "notes": "Biodiversité EU. Rend 403 à l'agent du collecteur, qui se déclare robot, mais répond 200 à un navigateur. Récupérée par navigateur piloté depuis le 2026-09-18. Désactivée le 2026-12-10 : le serveur de collecte n'a pas de navigateur ; suivie à la main par Zoltán via LUCID (sa décision).",
       "tier": "radar",
-      "enabled": true,
+      "enabled": false,
       "id": "watch-174",
       "domaines": [
         "climate"
@@ -3589,9 +3589,9 @@
       "cardsAffected": [],
       "frequency": "monthly",
       "radarCategory": "ong-internationales",
-      "notes": "ONG paix globale. Rue Belliard. Rend 403 à l'agent du collecteur, qui se déclare robot, mais répond 200 à un navigateur. Récupérée par navigateur piloté depuis le 2026-09-18.",
+      "notes": "ONG paix globale. Rue Belliard. Rend 403 à l'agent du collecteur, qui se déclare robot, mais répond 200 à un navigateur. Récupérée par navigateur piloté depuis le 2026-09-18. Désactivée le 2026-12-10 : le serveur de collecte n'a pas de navigateur ; suivie à la main par Zoltán via LUCID (sa décision).",
       "tier": "radar",
-      "enabled": true,
+      "enabled": false,
       "id": "watch-179",
       "domaines": [
         "social"
@@ -4069,9 +4069,9 @@
       "cardsAffected": [],
       "frequency": "monthly",
       "radarCategory": "medias-etrangers",
-      "notes": "Presse européenne. Reporting influence à Bruxelles. Rend 403 à l'agent du collecteur, qui se déclare robot, mais répond 200 à un navigateur. Récupérée par navigateur piloté depuis le 2026-09-18.",
+      "notes": "Presse européenne. Reporting influence à Bruxelles. Rend 403 à l'agent du collecteur, qui se déclare robot, mais répond 200 à un navigateur. Récupérée par navigateur piloté depuis le 2026-09-18. Désactivée le 2026-12-10 : le serveur de collecte n'a pas de navigateur ; suivie à la main par Zoltán via LUCID (sa décision).",
       "tier": "radar",
-      "enabled": true,
+      "enabled": false,
       "id": "watch-204",
       "domaines": [
         "institutional"
@@ -4165,7 +4165,7 @@
       "cardsAffected": [],
       "frequency": "monthly",
       "radarCategory": "culture-communautaire",
-      "notes": "PV conseils communaux, archives numérisées depuis XIXe siècle. Chaîne TLS incomplète : le certificat intermédiaire n'est pas servi, le fetch de Node échoue donc avec UNABLE_TO_VERIFY_LEAF_SIGNATURE là où curl et un navigateur aboutissent. Récupérée par navigateur piloté depuis le 2026-09-18.",
+      "notes": "PV conseils communaux, archives numérisées depuis XIXe siècle. Chaîne TLS incomplète : le certificat intermédiaire n'est pas servi, le fetch de Node échoue donc avec UNABLE_TO_VERIFY_LEAF_SIGNATURE là où curl et un navigateur aboutissent. Lue en mode direct depuis le 2026-12-10 : le collecteur complète lui-même la chaîne de certificats (bgm-ops, src/tls-intermediaire.ts).",
       "tier": "radar",
       "enabled": true,
       "id": "watch-209",
@@ -4173,7 +4173,7 @@
         "institutional"
       ],
       "document_trust_tier": "P0",
-      "fetchMode": "browser"
+      "fetchMode": "direct"
     },
     {
       "name": "Centre Culturel Congolais",
@@ -5239,16 +5239,16 @@
         "social",
         "institutional"
       ],
-      "frequency": "monthly",
+      "frequency": "weekly",
       "enabled": true,
-      "notes": "Organisme régional pour l'égalité des chances. Note : certificat SSL parfois instable. Chaîne TLS incomplète : le certificat intermédiaire n'est pas servi, le fetch de Node échoue donc avec UNABLE_TO_VERIFY_LEAF_SIGNATURE là où curl et un navigateur aboutissent. Récupérée par navigateur piloté depuis le 2026-09-18.",
+      "notes": "Organisme régional pour l'égalité des chances. Note : certificat SSL parfois instable. Chaîne TLS incomplète : le certificat intermédiaire n'est pas servi, le fetch de Node échoue donc avec UNABLE_TO_VERIFY_LEAF_SIGNATURE là où curl et un navigateur aboutissent. Lue en mode direct depuis le 2026-12-10 : le collecteur complète lui-même la chaîne de certificats (bgm-ops, src/tls-intermediaire.ts).",
       "tier": "editorial",
       "domaines": [
         "institutional",
         "social"
       ],
       "document_trust_tier": "P0",
-      "fetchMode": "browser"
+      "fetchMode": "direct"
     },
     {
       "id": "watch-275",
@@ -6247,9 +6247,9 @@
         "institutional"
       ],
       "frequency": "weekly",
-      "enabled": true,
+      "enabled": false,
       "fetchMode": "browser",
-      "notes": "ASBL au service des 19 communes + 19 CPAS. Magazine Trait d'Union, guides, analyses juridiques. Source institutionnelle riche. Challenge anti-bot JS depuis le 2026-07-26 : aucune route sans JavaScript (sitemap, robots, RSS servent la même page). Récupérée par navigateur piloté.",
+      "notes": "ASBL au service des 19 communes + 19 CPAS. Magazine Trait d'Union, guides, analyses juridiques. Source institutionnelle riche. Challenge anti-bot JS depuis le 2026-07-26 : aucune route sans JavaScript (sitemap, robots, RSS servent la même page). Récupérée par navigateur piloté. Désactivée le 2026-12-10 : le serveur de collecte n'a pas de navigateur ; suivie à la main par Zoltán via LUCID (sa décision).",
       "tier": "editorial",
       "domaines": [
         "institutional"

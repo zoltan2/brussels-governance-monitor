@@ -2,6 +2,43 @@
   "lastVeille": "2026-12-12",
   "entries": [
     {
+      "id": "2026-12-12-federal-demission-acceptee-affaires-courantes",
+      "date": "2026-12-12",
+      "confidence": "estimated",
+      "status": "active",
+      "cards": [
+        "chute-gouvernement-federal",
+        "institutional"
+      ],
+      "promotedSection": "dossiers",
+      "promotedTo": "chute-gouvernement-federal",
+      "archivedAt": null,
+      "period": "gouvernement-2026",
+      "source": {
+        "label": "La Libre : le Roi accepte la démission du Premier ministre, le gouvernement en affaires courantes (12/12/2026)",
+        "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/12/crise-gouvernementale-bart-de-wever-remet-la-demission-du-gouvernement-au-roi-YIIAO7LJ4JHDLNJP5D4CVUZGLA/",
+        "accessedAt": "2026-12-12"
+      },
+      "summary": {
+        "fr": "Fédéral : le Roi accepte la démission du gouvernement, en affaires courantes depuis le 12 décembre 2026.",
+        "nl": "Federaal: de Koning aanvaardt het ontslag van de regering, in lopende zaken sinds 12 december 2026.",
+        "en": "Federal level: the King accepts the government's resignation; caretaker government since 12 December 2026.",
+        "de": "Föderale Ebene: Der König nimmt den Rücktritt der Regierung an, die seit dem 12.12.2026 die laufenden Geschäfte führt."
+      },
+      "descriptions": {
+        "fr": "Le samedi 12 décembre 2026, le Roi a accepté la démission du gouvernement fédéral et l'a chargé d'expédier les affaires courantes, après l'échec des négociations budgétaires. Une première démission, remise le 2 novembre, avait été refusée le 6 novembre. Le gouvernement et le Parlement bruxellois restent en fonction. Le projet de loi de finances 2027, qui autorise les transferts à la Région et des crédits provisoires de janvier à mars 2027, n'avait pas de vote final à la Chambre le 12 décembre.",
+        "nl": "Op zaterdag 12 december 2026 heeft de Koning het ontslag van de federale regering aanvaard en haar belast met het afhandelen van de lopende zaken, na het mislukken van de begrotingsonderhandelingen. Een eerste ontslag, aangeboden op 2 november, was op 6 november geweigerd. De Brusselse regering en het Brussels Parlement blijven in functie. Over het ontwerp van Financiewet 2027, dat de transfers naar het Gewest en voorlopige kredieten van januari tot maart 2027 machtigt, was op 12 december nog geen eindstemming in de Kamer gehouden.",
+        "en": "On Saturday 12 December 2026, the King accepted the resignation of the federal government and instructed it to handle current affairs, after the failure of the budget negotiations. A first resignation, tendered on 2 November, had been refused on 6 November. The Brussels government and Parliament remain in office. The 2027 finance bill, which authorises the transfers to the Region and provisional credits from January to March 2027, had not had a final vote in the Chamber on 12 December.",
+        "de": "Am Samstag, dem 12. Dezember 2026, hat der König den Rücktritt der Föderalregierung angenommen und sie nach dem Scheitern der Haushaltsverhandlungen mit der Führung der laufenden Geschäfte beauftragt. Ein erster Rücktritt, am 2. November eingereicht, war am 6. November abgelehnt worden. Die Brüsseler Regierung und das Brüsseler Parlament bleiben im Amt. Der Entwurf des Finanzgesetzes 2027, der die Transfers an die Region und vorläufige Haushaltsmittel von Januar bis März 2027 ermächtigt, war am 12. Dezember in der Kammer noch nicht abschließend verabschiedet."
+      },
+      "nextStep": {
+        "fr": "Vote de la loi de finances 2027 à la Chambre (DOC 56 1912) ; décision sur une dissolution de la Chambre ou sur un nouveau gouvernement.",
+        "nl": "Stemming over de Financiewet 2027 in de Kamer (DOC 56 1912); beslissing over een ontbinding van de Kamer of over een nieuwe regering.",
+        "en": "Vote on the 2027 finance bill in the Chamber (DOC 56 1912); decision on a dissolution of the Chamber or on a new government.",
+        "de": "Verabschiedung des Finanzgesetzes 2027 in der Kammer (DOC 56 1912); Entscheidung über eine Auflösung der Kammer oder über eine neue Regierung."
+      }
+    },
+    {
       "id": "2026-12-12-plan-securite-prevention-2027-2029-quatre-priorites",
       "date": "2026-12-12",
       "confidence": "unconfirmed",
@@ -4780,13 +4817,13 @@
       "id": "2026-11-02-federal-demission-roi-suspens",
       "date": "2026-11-02",
       "confidence": "official",
-      "status": "active",
+      "status": "archived",
       "cards": [
         "institutional"
       ],
       "promotedSection": "domains",
       "promotedTo": "institutional",
-      "archivedAt": null,
+      "archivedAt": "2026-12-12",
       "period": "gouvernement-2026",
       "source": {
         "label": "La DH : le Premier ministre remet sa démission, le Roi tient sa décision en suspens (2 novembre 2026)",

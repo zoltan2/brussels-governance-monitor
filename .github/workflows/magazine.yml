@@ -9,10 +9,13 @@ on:
       - 'content/digest/**.en.mdx'
       - 'src/lib/magazine/**'
       - 'scripts/build-magazine.ts'
+      - 'scripts/check-magazine-live.sh'
+      - '.github/workflows/magazine.yml'
   workflow_dispatch:
 
 permissions:
   contents: write
+  pages: write
 
 concurrency:
   group: magazine-deploy
@@ -51,3 +54,13 @@ jobs:
           publish_dir: ./docs/magazine
           keep_files: true
           commit_message: "magazine: publish ${{ github.sha }}"
+
+      # gh-pages peut être bon et la page servie vide (cache GitHub Pages,
+      # /s50/ le 13/12/2026) : on vérifie ce que lisent les visiteurs.
+      - name: Check served magazine pages
+        if: steps.build.outputs.status == 'built'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          sleep 20
+          scripts/check-magazine-live.sh docs/magazine

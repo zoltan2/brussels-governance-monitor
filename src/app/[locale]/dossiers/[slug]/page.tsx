@@ -44,6 +44,7 @@ import { RelatedDossiers } from '@/components/related-dossiers';
 import { TableOfContents } from '@/components/table-of-contents';
 import { SupportBanner } from '@/components/support-cta';
 import { TrackedLink } from '@/components/tracked-link';
+import { getAlerteSpeciale } from '@/lib/a-la-une';
 
 /**
  * Un seul nom d'événement Umami pour tous les liens internes de la page ; la
@@ -169,6 +170,8 @@ export default async function DossierDetailPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
       />
+      {/* Repère lu par globals.css : l'alerte du haut de page ne renvoie pas vers la page où l'on est déjà. */}
+      {getAlerteSpeciale(locale as Locale)?.slug === card.slug && <span hidden data-masque-alerte="" />}
       <DossierDetail card={card} locale={locale as Locale} isFallback={isFallback} siteUrl={siteUrl} />
     </>
   );

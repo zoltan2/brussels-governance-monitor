@@ -169,3 +169,9 @@ check_data_texts() {
 check_verification_overdue() {
   npx tsx "$CONTENT_LINT_DIR/verification-overdue.ts"
 }
+
+# Alerte du haut de page (data/a-la-une.json) : rappel au 28e jour, jamais bloquant ;
+# seule une date « depuis » illisible ou future fait échouer.
+check_alerte_age() {
+  npx tsx "$CONTENT_LINT_DIR/alerte-age.ts"
+}

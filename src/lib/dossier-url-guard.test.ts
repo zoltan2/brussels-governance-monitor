@@ -73,6 +73,12 @@ interface AllowEntry {
 
 const ALLOWLIST: AllowEntry[] = [
   {
+    file: 'src/components/alerte-speciale.tsx',
+    expr: 'alerte.slugLocalise',
+    reason:
+      "slugLocalise est calculé par getLocalizedSlug dans construireAlerte (src/lib/a-la-une.ts, testé dans a-la-une.test.ts) : le composant ne reçoit que la valeur déjà localisée.",
+  },
+  {
     file: 'src/app/[locale]/dossiers/[slug]/page.tsx',
     expr: 'slug',
     reason:

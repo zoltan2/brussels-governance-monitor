@@ -21,6 +21,7 @@ check_slug_redirects "$BASE_REF" || rc=1
 # échéance se dépasse sans qu'aucun fichier change). Avertissement non
 # bloquant ; seule une date illisible ou future fait échouer.
 check_verification_overdue || rc=1
+check_alerte_age || rc=1
 
 # changeType cohérent avec le changelog, sur tout le dépôt ; puis textes ajoutés
 # ou réécrits de data/radar.json et data/changelog.json. Avant le filtre des

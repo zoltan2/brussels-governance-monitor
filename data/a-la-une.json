@@ -1,0 +1,26 @@
+{
+  "_comment": "Mise en avant éditoriale, modifiable sans toucher au code. « dossier » est le slug (identifiant interne, celui du nom de fichier) du dossier du moment : il sert à la carte « À la une » de l'accueil, au mail de bienvenue et au lien de l'alerte. Vide (\"\"), le dernier dossier publié prend sa place. « alerte » : bandeau sous l'en-tête de toutes les pages, tant que « active » vaut true. Il n'a pas de date de fin : on l'éteint à la main (active: false). « depuis » est le jour de mise en ligne ; le pré-vol rappelle l'alerte au bout de 28 jours, sans rien bloquer.",
+  "dossier": "chute-gouvernement-federal",
+  "alerte": {
+    "active": true,
+    "depuis": "2026-12-13",
+    "libelle": {
+      "fr": "Alerte",
+      "nl": "Alert",
+      "en": "Alert",
+      "de": "Wichtig"
+    },
+    "message": {
+      "fr": "Le gouvernement fédéral est en affaires courantes depuis le 12 décembre 2026.",
+      "nl": "De federale regering is sinds 12 december 2026 in lopende zaken.",
+      "en": "The federal government has been a caretaker government since 12 December 2026.",
+      "de": "Die Föderalregierung führt seit dem 12.12.2026 nur noch die laufenden Geschäfte."
+    },
+    "lien": {
+      "fr": "Ce qui change pour Bruxelles",
+      "nl": "Wat er verandert voor Brussel",
+      "en": "What changes for Brussels",
+      "de": "Was sich für Brüssel ändert"
+    }
+  }
+}

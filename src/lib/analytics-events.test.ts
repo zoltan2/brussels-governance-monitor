@@ -98,6 +98,10 @@ const EVENEMENTS_LIENS = [
   'accueil-quiz',
   'accueil-whatsapp',
   'accueil-inscription',
+  // Carte « À la une » de l'accueil et bandeau d'alerte de toutes les pages
+  // (data/a-la-une.json), avec le slug du dossier en propriété.
+  'accueil-a-la-une',
+  'alerte-speciale-clic',
   // Jeux natifs du panneau : les sorties vers le site.
   'jeux-stuut-dossier',
   'jeux-amai-barometre',

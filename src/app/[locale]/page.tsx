@@ -14,6 +14,8 @@ import { LatestUpdateBar } from '@/components/latest-update-bar';
 import { GovernmentTable } from '@/components/government-table';
 import { SupportCtaHome } from '@/components/support-cta';
 import { domainBadgeClass, dossierBadgeClass } from '@/lib/status-badge';
+import { CarteALaUne } from '@/components/carte-a-la-une';
+import { getDossierDuMoment } from '@/lib/a-la-une';
 import {
   getDomainCards,
   getSectorCards,
@@ -236,6 +238,9 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         anchor={latestUpdate.anchor}
         locale={locale}
       />
+
+      {/* Le dossier du moment (data/a-la-une.json), juste sous les faits du jour. */}
+      <CarteALaUne dossier={getDossierDuMoment(loc)} locale={loc} />
 
       <section className="py-6 md:py-8">
         {/* La paire de l'accueil : surveiller à gauche,

@@ -180,6 +180,10 @@ fi
 #    seule une date illisible ou future bloque. Même fonction que la CI.
 check_verification_overdue || rc=1
 
+# 2 nonies) Alerte du haut de page (data/a-la-une.json) : rappel au 28e jour,
+#    jamais bloquant. Même fonction que la CI.
+check_alerte_age || rc=1
+
 if [ "$rc" != 0 ]; then
   echo ""
   echo "preflight a bloqué le push. Corrige les points ci-dessus,"

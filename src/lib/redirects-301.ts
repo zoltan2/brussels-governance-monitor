@@ -135,6 +135,14 @@ export const SLUG_REDIRECTS_301: ReadonlyArray<SlugRedirect301> = [
   { from: '/de/refonte/preview/thermometre', to: '/de/refonte' },
   { from: '/de/refonte/preview/texte-fort', to: '/de/refonte' },
   { from: '/de/refonte/preview/multilingue', to: '/de/refonte' },
+  // Sondage lecteurs (clos le 06/12/2026, page retirée après la restitution du
+  // 14/12/2026) : le lien des digests de l'automne mène aux nouveautés du site (la racine
+  // d'une langue n'est pas une cible admise par la garde). En et de
+  // répondaient 404 (sondage jamais proposé), redirigés aussi pour la garde.
+  { from: '/fr/sondage', to: '/fr/nouveautes' },
+  { from: '/nl/enquete', to: '/nl/nieuw' },
+  { from: '/en/sondage', to: '/en/whats-new' },
+  { from: '/de/sondage', to: '/de/neuigkeiten' },
   // Communes sous leur nom néerlandais (2026-11-13) : les pages commune n'existent
   // que sous le slug français, et /nl/gemeenten/sint-joost-ten-node répondait 404.
   // Un lecteur ou un moteur qui tape le nom néerlandais, dans n'importe quelle

@@ -91,6 +91,62 @@ export const ENTREES: readonly EntreeNouveaute[] = [
     },
   },
   {
+    id: 'dossier-chute-gouvernement-federal',
+    date: '2026-12-12',
+    type: 'nouveau',
+    etiquettes: ['fiches-dossiers'],
+    textes: {
+      fr: {
+        titre: "Nouveau dossier : la chute du gouvernement fédéral, ce qui change pour Bruxelles",
+        texte:
+          "Le Roi a accepté le 12 décembre 2026 la démission du gouvernement fédéral. Un dossier explique, dans les quatre langues, ce que cela change et ne change pas pour Bruxelles : institutions régionales, financement de la Région, lois déjà votées, projets en cours. Pendant la crise, une alerte en haut de chaque page y mène.",
+      },
+      nl: {
+        titre: "Nieuw dossier: de val van de federale regering, wat er verandert voor Brussel",
+        texte:
+          "De Koning heeft op 12 december 2026 het ontslag van de federale regering aanvaard. Een dossier legt in de vier talen uit wat dat wel en niet verandert voor Brussel: gewestelijke instellingen, financiering van het Gewest, reeds gestemde wetten, lopende projecten. Tijdens de crisis leidt een melding bovenaan elke pagina ernaartoe.",
+      },
+      en: {
+        titre: "New dossier: the fall of the federal government, what changes for Brussels",
+        texte:
+          "On 12 December 2026 the King accepted the resignation of the federal government. A dossier explains, in all four languages, what this does and does not change for Brussels: regional institutions, the Region's funding, laws already passed, ongoing projects. During the crisis, an alert at the top of every page leads to it.",
+      },
+      de: {
+        titre: "Neues Dossier: der Sturz der Föderalregierung, was sich für Brüssel ändert",
+        texte:
+          "Der König hat am 12. Dezember 2026 den Rücktritt der Föderalregierung angenommen. Ein Dossier erklärt in allen vier Sprachen, was sich für Brüssel ändert und was nicht: regionale Institutionen, Finanzierung der Region, bereits verabschiedete Gesetze, laufende Projekte. Während der Krise führt ein Hinweis oben auf jeder Seite dorthin.",
+      },
+    },
+  },
+  {
+    id: 'dossier-egalite-des-chances',
+    date: '2026-12-10',
+    type: 'nouveau',
+    etiquettes: ['fiches-dossiers'],
+    textes: {
+      fr: {
+        titre: "Nouveau dossier : l'égalité des chances à Bruxelles",
+        texte:
+          "Un dossier fait le point sur le plan régional unique d'égalité des chances en préparation, sur les six plans qui l'ont précédé et sur leurs évaluations, dans les quatre langues.",
+      },
+      nl: {
+        titre: "Nieuw dossier: gelijke kansen in Brussel",
+        texte:
+          "Een dossier geeft in de vier talen een overzicht van het ene gewestelijke plan voor gelijke kansen dat in voorbereiding is, van de zes plannen die eraan voorafgingen en van hun evaluaties.",
+      },
+      en: {
+        titre: "New dossier: equal opportunities in Brussels",
+        texte:
+          "A dossier takes stock of the single regional equal opportunities plan now in preparation, the six plans that came before it and their evaluations, in all four languages.",
+      },
+      de: {
+        titre: "Neues Dossier: Chancengleichheit in Brüssel",
+        texte:
+          "Ein Dossier gibt in allen vier Sprachen einen Überblick über den geplanten einheitlichen regionalen Plan für Chancengleichheit, die sechs vorangegangenen Pläne und ihre Evaluationen.",
+      },
+    },
+  },
+  {
     id: 'petits-plus-2026-12',
     date: '2026-12-07',
     type: 'ameliore',

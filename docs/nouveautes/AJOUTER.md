@@ -14,6 +14,17 @@ On n'ajoute rien pour l'outillage interne (administration, contrôles, surveilla
 mises à jour de contenu au quotidien, qui ont leur page « Mises à jour ». Un ajout de contenu
 marquant (nouveau dossier, nouveau domaine) a sa place.
 
+## Proposition automatique
+
+Chaque samedi, le serveur (dépôt privé bgm-ops, workflow « Nouveautés, proposition hebdomadaire »)
+relève les PR fusionnées de la semaine, fait rédiger les entrées en quatre langues selon ce
+document et ouvre une PR `content/nouveautes-AAAA-MM-JJ`. Rien n'est publié avant la fusion :
+relire chaque entrée, choisir la vedette du mois s'il y a lieu, compléter les « Petits plus »
+signalés dans la description de la PR. Une PR fermée sans fusion vaut refus.
+
+On peut toujours ajouter une entrée à la main dans sa propre PR : le serveur écarte alors cette
+PR de sa proposition.
+
 ## Comment
 
 1. Ouvrir `src/lib/nouveautes/entrees.ts`.

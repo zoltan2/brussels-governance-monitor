@@ -88,7 +88,7 @@ function GlossaryView({
                 }`}
               >
                 {t(`categories.${cat}`)}
-                <span className="ml-1.5 opacity-60">{count}</span>
+                <span className="ml-1.5 font-normal tabular-nums">{count}</span>
               </a>
             );
           })}

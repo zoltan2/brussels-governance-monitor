@@ -43,10 +43,10 @@ describe('Header — recherche visible sous lg', () => {
 
     // Sous lg : dans le groupe `lg:hidden`, pas dans la nav large `hidden lg:flex`.
     expect(loupe.closest('.lg\\:hidden')).not.toBeNull();
-    expect(loupe.closest('nav[aria-label="Main"]')).toBeNull();
+    expect(loupe.closest('nav[aria-label="nav.mainNavLabel"]')).toBeNull();
 
     // À côté du bouton menu, et avant lui dans l'ordre de tabulation.
-    const menu = screen.getByRole('button', { name: 'Menu' });
+    const menu = screen.getByRole('button', { name: 'nav.menuLabel' });
     expect(loupe.parentElement).toBe(menu.parentElement);
     expect(loupe.compareDocumentPosition(menu) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
 

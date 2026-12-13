@@ -187,9 +187,9 @@ function liensNonMesures(rendre: () => HTMLElement): string[] {
 
 function enteteMenusOuverts(): HTMLElement {
   const { container, getByText, getByLabelText } = render(<Header />);
-  fireEvent.click(getByText('explore', { selector: 'nav[aria-label="Main"] button' }));
-  fireEvent.click(getByLabelText('Menu', { selector: 'button' }));
-  fireEvent.click(getByText('explore', { selector: 'nav[aria-label="Menu"] button' }));
+  fireEvent.click(getByText('explore', { selector: 'nav[aria-label="mainNavLabel"] button' }));
+  fireEvent.click(getByLabelText('menuLabel', { selector: 'button' }));
+  fireEvent.click(getByText('explore', { selector: 'nav[aria-label="menuLabel"] button' }));
   return container;
 }
 
@@ -204,14 +204,14 @@ describe('liens de navigation commune', () => {
     const container = enteteMenusOuverts();
     // Témoin : les trois zones sont bien rendues, sinon le test ne prouverait rien.
     expect(container.querySelectorAll('[role="menuitem"]').length).toBeGreaterThan(0);
-    expect(container.querySelectorAll('nav[aria-label="Menu"] a').length).toBeGreaterThan(5);
+    expect(container.querySelectorAll('nav[aria-label="menuLabel"] a').length).toBeGreaterThan(5);
     cleanup();
     expect(liensNonMesures(enteteMenusOuverts)).toEqual([]);
   });
 
   it('mesure le soutien de l’en-tête dans la famille soutien-clic', () => {
     const { container } = render(<Header />);
-    const a = container.querySelector('nav[aria-label="Main"] a[href="/support"]')!;
+    const a = container.querySelector('nav[aria-label="mainNavLabel"] a[href="/support"]')!;
     a.addEventListener('click', (e) => e.preventDefault());
     fireEvent.click(a);
     expect(trackMock.mock.calls).toEqual([['soutien-clic', { position: 'entete' }]]);

@@ -39,7 +39,7 @@ export default async function QuizPage({
   const t = await getTranslations({ locale, namespace: 'quiz' });
 
   return (
-    <main className="mx-auto max-w-2xl px-4 py-12 sm:px-6">
+    <div className="mx-auto max-w-2xl px-4 py-12 sm:px-6">
       <div className="mb-8">
         <h1 className="text-2xl font-medium text-neutral-900">
           {t('pageTitle')}
@@ -50,6 +50,6 @@ export default async function QuizPage({
       </div>
 
       <QuizLoader sourcesSuivies={getSourcesSuivies()} langues={getNombreDeLangues()} />
-    </main>
+    </div>
   );
 }

@@ -499,7 +499,7 @@ function WhatWeWatch({
     // La gouttière vient désormais du lg:gap-x-8 de la grille parente, plus d'une
     // marge intérieure : sans elle, les colonnes se touchaient et ce titre percutait
     // « Tout l'historique ».
-    <div aria-labelledby="watch-title" className="min-w-0">
+    <section aria-labelledby="watch-title" className="min-w-0">
       {/* Titre de colonne avec son icône. Le libellé reste
           « Ce qu'on surveille » et non « Suivre » : titre choisi en cours de projet. */}
       <div className="mb-4 flex items-center gap-2">
@@ -572,7 +572,7 @@ function WhatWeWatch({
           </div>
         </div>
       </div>
-    </div>
+    </section>
   );
 }
 
@@ -605,7 +605,7 @@ function UnderstandColumn({ locale }: { locale: string }) {
   ];
 
   return (
-    <div aria-labelledby="understand-title" className="min-w-0">
+    <section aria-labelledby="understand-title" className="min-w-0">
       <div className="mb-4 flex items-center gap-2">
         <BookOpen size={18} className="text-neutral-500" aria-hidden={true} />
         <h2
@@ -647,7 +647,7 @@ function UnderstandColumn({ locale }: { locale: string }) {
       <div className="mt-4">
         <GovernmentTable locale={locale} inline />
       </div>
-    </div>
+    </section>
   );
 }
 
@@ -750,8 +750,8 @@ function DossiersPreview({
                 eventData={{ type: 'dossier', slug: card.slug }}
                 className={cn(cardClass, i >= MOBILE_CARDS && 'max-md:hidden')}
               >
-                <div className="flex items-start justify-between gap-3">
-                  <h3 className="text-base font-semibold leading-snug text-neutral-900">
+                <div className="flex flex-wrap items-start justify-between gap-3">
+                  <h3 className="min-w-0 hyphens-auto break-words text-base font-semibold leading-snug text-neutral-900">
                     {card.title}
                   </h3>
                   <span className={dossierBadgeClass(card.phase)}>{td(`phase.${card.phase}`)}</span>

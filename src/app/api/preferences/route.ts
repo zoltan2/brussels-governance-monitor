@@ -2,6 +2,7 @@
 // Copyright (c) 2024-2026 Advice That SRL. All rights reserved.
 
 import { NextResponse } from 'next/server';
+import { readJsonCapped } from '@/lib/request-guards';
 import { verifyUnsubscribeToken } from '@/lib/token';
 import {
   getResend,
@@ -80,12 +81,12 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: 'Too many requests' }, { status: 429 });
   }
 
-  let body: { token?: string; topics?: unknown; locale?: string; motMensuel?: unknown };
-  try {
-    body = await request.json();
-  } catch {
-    return NextResponse.json({ error: 'Invalid JSON' }, { status: 400 });
+  // Lecture plafonnée (64 Kio, audit du 13/12/2026).
+  const lu = await readJsonCapped(request);
+  if (!lu.ok) {
+    return NextResponse.json({ error: lu.error }, { status: lu.status });
   }
+  const body = (lu.value ?? {}) as { token?: string; topics?: unknown; locale?: string; motMensuel?: unknown };
 
   const { token, topics, locale, motMensuel } = body;
 

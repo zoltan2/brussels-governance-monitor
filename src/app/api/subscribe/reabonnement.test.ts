@@ -75,6 +75,17 @@ describe('POST /api/subscribe : personne désinscrite', () => {
   });
 });
 
+describe('POST /api/subscribe : adresse inconnue (audit du 13/12/2026)', () => {
+  it('au plus trois emails par adresse et par 24 heures, depuis des IP différentes, même réponse ensuite', async () => {
+    for (let i = 0; i < 5; i++) {
+      const res = await POST(requete(i % 2 ? 'Cible@Example.org' : 'cible@example.org'));
+      expect(res.status).toBe(200);
+      expect(await res.json()).toEqual({ success: true, requiresConfirmation: true });
+    }
+    expect(send).toHaveBeenCalledTimes(3);
+  });
+});
+
 type Rendu = { confirmUrl: string; locale: string; topics?: string[] };
 const rendu = (appel: number, cle: 'confirm' | 'dejaAbonne'): Rendu =>
   send.mock.calls[appel][0].react[cle];

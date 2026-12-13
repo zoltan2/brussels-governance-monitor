@@ -2,6 +2,7 @@
 // Copyright (c) 2024-2026 Advice That SRL. All rights reserved.
 
 import { NextResponse } from 'next/server';
+import { readJsonCapped } from '@/lib/request-guards';
 import { z } from 'zod';
 import {
   getResend,
@@ -173,7 +174,13 @@ export async function POST(request: Request) {
       );
     }
 
-    const body = await request.json();
+    // Lecture plafonnée (64 Kio) : `request.json()` mettait en mémoire un corps
+    // de taille quelconque, y compris envoyé en morceaux (audit du 13/12/2026).
+    const lu = await readJsonCapped(request);
+    if (!lu.ok) {
+      return NextResponse.json({ error: lu.error }, { status: lu.status });
+    }
+    const body = lu.value;
     const parsed = preorderSchema.safeParse(body);
 
     if (!parsed.success) {

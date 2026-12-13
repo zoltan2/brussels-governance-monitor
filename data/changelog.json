@@ -1,6 +1,54 @@
 [
     {
         "date": "2026-12-12",
+        "type": "updated",
+        "section": "dossiers",
+        "targetSlug": "enseignement",
+        "descriptions": {
+            "fr": "Enseignement flamand : un Onderwijspact approuvé, jusqu'à 209 millions d'euros par an dès 2028, selon BRUZZ. Le pacte ne prévoit pas de prime bruxelloise pour les enseignants ; le 8 décembre 2026, la VGC avait approuvé jusqu'à 900 000 euros pour une école de Laeken.",
+            "nl": "Vlaams onderwijs: een Onderwijspact goedgekeurd, tot 209 miljoen euro per jaar vanaf 2028, volgens BRUZZ. Het pact voorziet geen Brusselpremie voor leerkrachten; op 8 december 2026 keurde de VGC tot 900.000 euro goed voor een school in Laken.",
+            "en": "Flemish education: an Onderwijspact approved, up to EUR 209 million a year from 2028, BRUZZ reports. The pact includes no Brussels premium for teachers; on 8 December 2026 the VGC had approved up to EUR 900,000 for a school in Laeken.",
+            "de": "Flämischer Unterricht: Ein Onderwijspact genehmigt, bis zu 209 Millionen Euro pro Jahr ab 2028, laut BRUZZ. Der Pakt sieht keine Brüsseler Prämie für Lehrkräfte vor; am 08.12.2026 hatte die VGC bis zu 900.000 Euro für eine Schule in Laeken genehmigt."
+        }
+    },
+    {
+        "date": "2026-12-12",
+        "type": "updated",
+        "section": "communes",
+        "targetSlug": "uccle",
+        "descriptions": {
+            "fr": "Uccle : le centre commercial de la Bascule a un nouvel acquéreur, que la commune doit rencontrer, selon La DH. Selon le même journal, les propriétaires occupants verront aussi 80 euros déduits d'office de leur précompte immobilier dès 2027.",
+            "nl": "Ukkel: het winkelcentrum Bascule heeft een nieuwe koper, die de gemeente moet ontmoeten, volgens La DH. Volgens dezelfde krant krijgen eigenaar-bewoners vanaf 2027 ook automatisch 80 euro korting op hun onroerende voorheffing.",
+            "en": "Uccle: the Bascule shopping centre has a new buyer, whom the municipality is due to meet, La DH reports. According to the same paper, owner-occupiers will also have EUR 80 deducted automatically from their property tax from 2027.",
+            "de": "Uccle: Das Einkaufszentrum Bascule hat einen neuen Käufer, den die Gemeinde treffen soll, laut La DH. Laut derselben Zeitung werden Eigentümern, die selbst im Haus wohnen, ab 2027 außerdem automatisch 80 Euro vom Immobilienvorabzug abgezogen."
+        }
+    },
+    {
+        "date": "2026-12-12",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "employment",
+        "descriptions": {
+            "fr": "Emploi : la proposition de prime à l'emploi vise 600 euros par an au plus et un premier paiement en 2028. Le texte déposé le 29 octobre 2026 prévoit une prime versée automatiquement, sans démarche, à partir des données de la sécurité sociale.",
+            "nl": "Werkgelegenheid: het voorstel van jobbonus mikt op maximaal 600 euro per jaar en een eerste uitbetaling in 2028. De tekst, ingediend op 29 oktober 2026, voorziet een automatisch uitbetaalde premie, zonder aanvraag, op basis van de gegevens van de sociale zekerheid.",
+            "en": "Employment: the job bonus proposal aims at up to EUR 600 a year and a first payment in 2028. The text tabled on 29 October 2026 provides for a bonus paid automatically, with no application, from social security data.",
+            "de": "Beschäftigung: Die vorgeschlagene Prämie sieht höchstens 600 Euro pro Jahr vor, erste Auszahlung 2028. Der am 29.10.2026 eingereichte Text sieht eine automatisch gezahlte Prämie ohne Antrag auf Grundlage der Daten der sozialen Sicherheit vor."
+        }
+    },
+    {
+        "date": "2026-12-12",
+        "type": "updated",
+        "section": "domains",
+        "targetSlug": "climate",
+        "descriptions": {
+            "fr": "Énergie : le budget 2027 de Brugel, 7,3 millions d'euros, est approuvé en commission du Parlement bruxellois. Le rapport du 2 décembre 2026 compte neuf voix et quatre abstentions ; Brugel annonce une nouvelle structure tarifaire de l'électricité fondée sur la puissance demandée et trois plages horaires.",
+            "nl": "Energie: de begroting 2027 van Brugel, 7,3 miljoen euro, is goedgekeurd in de commissie van het Brussels Parlement. Het verslag van 2 december 2026 vermeldt negen stemmen en vier onthoudingen; Brugel kondigt een nieuwe tariefstructuur voor elektriciteit aan, gebaseerd op het gevraagde vermogen en drie tijdvakken.",
+            "en": "Energy: Brugel's 2027 budget, EUR 7.3 million, is approved in a Brussels Parliament committee. The report of 2 December 2026 records nine votes and four abstentions; Brugel announces a new electricity tariff structure based on the capacity requested and three time bands.",
+            "de": "Energie: Der Haushalt 2027 von Brugel, 7,3 Millionen Euro, ist im Ausschuss des Brüsseler Parlaments genehmigt. Der Bericht vom 02.12.2026 verzeichnet neun Stimmen und vier Enthaltungen; Brugel kündigt eine neue Stromtarifstruktur an, die auf der angeforderten Leistung und drei Zeitfenstern beruht."
+        }
+    },
+    {
+        "date": "2026-12-12",
         "type": "added",
         "section": "dossiers",
         "targetSlug": "chute-gouvernement-federal",
@@ -165,18 +213,6 @@
             "nl": "Sint-Joost-ten-Node: ook het OCMW indexeerde het presentiegeld van zijn raadsleden foutief, volgens BRUZZ. De brief van de gemeente die het medium citeert, legt het plafond op 234,80 euro bruto per vergadering; de gemeenteraadsleden moeten elk enkele duizenden euro terugbetalen, en de OCMW-raadsleden hadden op 11 december 2026 nog geen brief ontvangen.",
             "en": "Saint-Josse-ten-Noode: the CPAS also wrongly indexed its council members' attendance fees, according to BRUZZ. The municipality's letter quoted by the outlet sets the ceiling at EUR 234.80 gross per sitting; municipal councillors must each repay a few thousand euros, and CPAS council members had not yet received a letter on 11 December 2026.",
             "de": "Saint-Josse-ten-Noode: Laut BRUZZ hat auch das ÖSHZ die Sitzungsgelder seiner Ratsmitglieder falsch indexiert. Das vom Medium zitierte Schreiben der Gemeinde legt die Obergrenze auf 234,80 Euro brutto pro Sitzung fest; die Gemeinderatsmitglieder müssen je einige tausend Euro zurückzahlen, die ÖSHZ-Ratsmitglieder hatten am 11.12.2026 noch kein Schreiben erhalten."
-        }
-    },
-    {
-        "date": "2026-12-12",
-        "type": "updated",
-        "section": "communes",
-        "targetSlug": "uccle",
-        "descriptions": {
-            "fr": "Uccle : dès 2027, 80 euros déduits d'office du précompte immobilier des propriétaires occupants, selon La DH. Une prime de 80 à 250 euros, sur demande, est prévue pour les propriétaires aux revenus modestes sans autre bien ; le règlement 2027 sera publié à partir du 1er mars.",
-            "nl": "Ukkel: vanaf 2027 automatisch 80 euro minder onroerende voorheffing voor eigenaar-bewoners, volgens La DH. Een premie van 80 tot 250 euro, op aanvraag, is voorzien voor eigenaars met een bescheiden inkomen zonder ander onroerend goed; het reglement 2027 verschijnt vanaf 1 maart.",
-            "en": "Uccle: from 2027, EUR 80 automatically deducted from owner-occupiers' property tax, according to La DH. A premium of EUR 80 to 250, on application, is planned for lower-income owners with no other property; the 2027 regulation will be published from 1 March.",
-            "de": "Uccle: Ab 2027 werden laut La DH 80 Euro automatisch vom Immobilienvorabzug selbstnutzender Eigentümer abgezogen. Eine Prämie von 80 bis 250 Euro auf Antrag ist für Eigentümer mit geringem Einkommen ohne weitere Immobilie vorgesehen; die Regelung 2027 erscheint ab dem 01.03.2027."
         }
     },
     {

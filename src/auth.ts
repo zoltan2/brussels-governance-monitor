@@ -5,8 +5,6 @@ import NextAuth from 'next-auth';
 import Credentials from 'next-auth/providers/credentials';
 import bcrypt from 'bcryptjs';
 import { clientIp } from '@/lib/client-ip';
-import { getResend, EMAIL_FROM, resendCall } from '@/lib/resend';
-import { adresseAlertes } from '@/lib/adresse-alertes';
 
 // Simple in-memory rate limiter for login attempts
 const loginAttempts = new Map<string, { count: number; resetAt: number }>();
@@ -68,7 +66,11 @@ function compterEchec(ip: string): void {
  * autant qu'on veut, et la règle Cloudflare de l'offre gratuite compte aussi
  * par adresse (10 s au plus). Ce plafond ne regarde pas l'adresse : au-delà de
  * GLOBAL_MAX échecs dans la fenêtre, TOUTE tentative est refusée jusqu'à la fin
- * de la fenêtre, bon mot de passe compris, et une alerte part une seule fois.
+ * de la fenêtre, bon mot de passe compris. Le dépassement est écrit UNE fois
+ * par fenêtre dans les journaux (console.error). Pas de courriel d'ici :
+ * l'adresse d'alertes privée est réservée aux tâches planifiées et au webhook
+ * Resend (garde dans adresse-alertes.test.ts), et ce chemin est déclenché par
+ * un visiteur.
  *
  * Le prix assumé : un attaquant peut fermer l'admin pendant une heure. Avec un
  * seul administrateur, c'est préférable à des essais sans limite. Un redémarrage
@@ -77,7 +79,7 @@ function compterEchec(ip: string): void {
 export const GLOBAL_MAX = 30;
 export const GLOBAL_WINDOW_MS = 60 * 60 * 1000; // 1 heure
 let echecsGlobaux: number[] = [];
-let alerteEnvoyeeJusqua = 0;
+let signaleJusqua = 0;
 
 function echecsRecents(now: number): number {
   echecsGlobaux = echecsGlobaux.filter((t) => now - t < GLOBAL_WINDOW_MS);
@@ -91,32 +93,15 @@ function plafondGlobalAtteint(now: number): boolean {
 /** Remise à zéro, pour les tests seulement. */
 export function _reinitialiserPlafondGlobal(): void {
   echecsGlobaux = [];
-  alerteEnvoyeeJusqua = 0;
+  signaleJusqua = 0;
   loginAttempts.clear();
 }
 
 function compterEchecGlobal(now: number): void {
   echecsGlobaux.push(now);
-  if (echecsRecents(now) < GLOBAL_MAX || now < alerteEnvoyeeJusqua) return;
-  alerteEnvoyeeJusqua = now + GLOBAL_WINDOW_MS;
+  if (echecsRecents(now) < GLOBAL_MAX || now < signaleJusqua) return;
+  signaleJusqua = now + GLOBAL_WINDOW_MS;
   console.error(`[auth] plafond global atteint : ${GLOBAL_MAX} échecs de connexion en une heure, admin fermée`);
-  const destinataire = adresseAlertes();
-  if (!destinataire || !process.env.RESEND_API_KEY) return;
-  // Sans attendre : la réponse de connexion ne dépend pas de l'envoi.
-  void resendCall(() =>
-    getResend().emails.send({
-      from: EMAIL_FROM,
-      to: destinataire,
-      subject: '[BGM] Connexion admin fermée : trop d\'échecs',
-      text: [
-        `${GLOBAL_MAX} échecs de connexion à l'admin en moins d'une heure, toutes adresses confondues.`,
-        "Toute connexion est refusée jusqu'à la fin de la fenêtre d'une heure, y compris avec le bon mot de passe.",
-        'Pour rouvrir plus tôt : redémarrer le conteneur bgm-app.',
-        'Les adresses en cause sont dans les journaux du conteneur ([auth] échec de connexion).',
-      ].join('\n'),
-      tags: [{ name: 'type', value: 'alerte-connexion' }],
-    }),
-  ).catch((e) => console.error('[auth] alerte du plafond global non envoyée', e));
 }
 
 export interface AdminConnecte {

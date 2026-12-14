@@ -10,21 +10,17 @@ import * as J from './journal';
 import { contenuDuRendezVous, contenuIncomplet } from './envoi';
 import { contientRepereSondage, nettoyerCorps } from './corps';
 import { BLOCAGE_MINUTES } from './journal';
-import { routing } from '@/i18n/routing';
 import { estJourDEnvoi, moisValide, premierJeudi, prochainRendezVous } from './calendrier';
 import { jourABruxelles } from '@/lib/jours-ecoules';
 import { HEURE_ENVOI } from './programme';
 
 /**
- * Chemins du sondage dans toutes les langues (« /sondage », « /enquete » en nl),
- * lus dans la table de routage : un lien en dur dans le texte de la bienvenue
- * se repère quelle que soit la langue (17/11/2026, seul « /sondage » était vu).
+ * Chemins de l'ancien sondage (« /sondage », « /enquete » en nl). La page est
+ * retirée depuis la clôture (06/12/2026) et redirige vers l'accueil : un lien
+ * resté en dur dans le texte de la bienvenue reste à signaler. Écrits en clair,
+ * la table de routage ne les porte plus.
  */
-const LIEN_SONDAGE = new RegExp(
-  `/(?:${[...new Set(Object.values(routing.pathnames['/sondage']))]
-    .map((c) => c.replace(/^\//, '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
-    .join('|')})\\b`,
-);
+const LIEN_SONDAGE = /\/(?:sondage|enquete)\b/;
 
 // HTML de l'éditeur : les balises comptent, d'où une marge large.
 export const LONGUEUR_MAX = 60_000;

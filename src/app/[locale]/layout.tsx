@@ -217,7 +217,7 @@ export default async function LocaleLayout({
             <Footer />
           </div>
           <AccessibilityToolbar />
-          {/* Bulle du chat et panneau de jeux, sauf sur le sondage lecteurs. */}
+          {/* Bulle du chat et panneau de jeux. */}
           <WidgetsFlottants locale={locale} />
         </NextIntlClientProvider>
       </body>

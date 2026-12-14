@@ -125,10 +125,10 @@ describe('robots.txt', () => {
     }
   });
 
-  it('exclut le sondage lecteurs sous ses deux chemins, dans chaque groupe ouvert', async () => {
+  it("n'exclut plus l'ancien sondage : la page est retirée et redirige (clôture du 06/12/2026)", async () => {
     const { rules } = await robots();
-    for (const groupe of (rules as Groupe[]).filter((g) => g.allow !== undefined)) {
-      expect(groupe.disallow).toEqual(expect.arrayContaining(['/*/sondage', '/*/enquete']));
+    for (const groupe of rules as Groupe[]) {
+      expect(groupe.disallow ?? []).not.toEqual(expect.arrayContaining(['/*/sondage']));
     }
   });
 

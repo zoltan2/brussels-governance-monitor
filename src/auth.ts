@@ -59,6 +59,51 @@ function compterEchec(ip: string): void {
   }
 }
 
+/**
+ * PLAFOND GLOBAL DES ÉCHECS, TOUTES ADRESSES CONFONDUES (check final du 13/12/2026).
+ *
+ * Le limiteur ci-dessus compte par adresse : un bloc IPv6 /64 en fournit
+ * autant qu'on veut, et la règle Cloudflare de l'offre gratuite compte aussi
+ * par adresse (10 s au plus). Ce plafond ne regarde pas l'adresse : au-delà de
+ * GLOBAL_MAX échecs dans la fenêtre, TOUTE tentative est refusée jusqu'à la fin
+ * de la fenêtre, bon mot de passe compris. Le dépassement est écrit UNE fois
+ * par fenêtre dans les journaux (console.error). Pas de courriel d'ici :
+ * l'adresse d'alertes privée est réservée aux tâches planifiées et au webhook
+ * Resend (voir le test de garde du module des alertes), et ce chemin est déclenché par
+ * un visiteur.
+ *
+ * Le prix assumé : un attaquant peut fermer l'admin pendant une heure. Avec un
+ * seul administrateur, c'est préférable à des essais sans limite. Un redémarrage
+ * du conteneur remet le compteur à zéro.
+ */
+export const GLOBAL_MAX = 30;
+export const GLOBAL_WINDOW_MS = 60 * 60 * 1000; // 1 heure
+let echecsGlobaux: number[] = [];
+let signaleJusqua = 0;
+
+function echecsRecents(now: number): number {
+  echecsGlobaux = echecsGlobaux.filter((t) => now - t < GLOBAL_WINDOW_MS);
+  return echecsGlobaux.length;
+}
+
+function plafondGlobalAtteint(now: number): boolean {
+  return echecsRecents(now) >= GLOBAL_MAX;
+}
+
+/** Remise à zéro, pour les tests seulement. */
+export function _reinitialiserPlafondGlobal(): void {
+  echecsGlobaux = [];
+  signaleJusqua = 0;
+  loginAttempts.clear();
+}
+
+function compterEchecGlobal(now: number): void {
+  echecsGlobaux.push(now);
+  if (echecsRecents(now) < GLOBAL_MAX || now < signaleJusqua) return;
+  signaleJusqua = now + GLOBAL_WINDOW_MS;
+  console.error(`[auth] plafond global atteint : ${GLOBAL_MAX} échecs de connexion en une heure, admin fermée`);
+}
+
 export interface AdminConnecte {
   id: string;
   email: string;
@@ -102,7 +147,7 @@ export async function authorizeAdmin(
      change : `clientIp` reste correct le jour où cette configuration bougerait,
      puisque le comportement par défaut de Caddy est d'AJOUTER au lieu de
      remplacer, et qu'alors la première valeur serait celle du client. */
-  if (isRateLimited(ip)) return rendreAprèsPlancher(null, debut);
+  if (isRateLimited(ip) || plafondGlobalAtteint(Date.now())) return rendreAprèsPlancher(null, debut);
 
   const adminEmail = process.env.ADMIN_EMAIL;
   const adminHash = process.env.ADMIN_PASSWORD_HASH;
@@ -116,6 +161,7 @@ export async function authorizeAdmin(
 
   if (!emailOk || !motDePasseOk) {
     compterEchec(ip);
+    compterEchecGlobal(Date.now());
     console.warn(`[auth] échec de connexion depuis ${ip}`);
     return rendreAprèsPlancher(null, debut);
   }

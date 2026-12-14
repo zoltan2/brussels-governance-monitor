@@ -1,6 +1,6 @@
 import { describe, it, expect, beforeEach, vi } from 'vitest';
 import bcrypt from 'bcryptjs';
-import { authorizeAdmin } from './auth';
+import { authorizeAdmin, GLOBAL_MAX, GLOBAL_WINDOW_MS, _reinitialiserPlafondGlobal } from './auth';
 
 const MDP = 'un-mot-de-passe-de-test-1234';
 let hash: string;
@@ -9,6 +9,8 @@ beforeEach(async () => {
   hash = await bcrypt.hash(MDP, 10);
   vi.stubEnv('ADMIN_EMAIL', 'admin@bgm.be');
   vi.stubEnv('ADMIN_PASSWORD_HASH', hash);
+  vi.stubEnv('RESEND_API_KEY', '');
+  _reinitialiserPlafondGlobal();
 });
 
 describe('authorizeAdmin', () => {
@@ -79,4 +81,38 @@ describe('authorizeAdmin', () => {
     expect(await authorizeAdmin('admin@bgm.be', MDP, '203.0.113.6')).toBeNull();
     expect(performance.now() - t0).toBeGreaterThan(300);
   });
+});
+
+/* PLAFOND GLOBAL (check final du 13/12/2026). Le limiteur par adresse se
+   contourne en changeant d'adresse (bloc IPv6 /64) : ici, chaque échec vient
+   d'une adresse DIFFÉRENTE, donc aucune n'atteint ses cinq essais. Sans plafond
+   global, le bon mot de passe passerait encore. */
+describe('authorizeAdmin, plafond global des échecs', () => {
+  const echecsDepuisAdressesDistinctes = (n: number) =>
+    Promise.all(
+      Array.from({ length: n }, (_, i) => authorizeAdmin('admin@bgm.be', 'faux', `2001:db8::${i + 1}`)),
+    );
+
+  it(`ferme l'admin après ${GLOBAL_MAX} échecs venus d'adresses toutes différentes`, async () => {
+    await echecsDepuisAdressesDistinctes(GLOBAL_MAX);
+    expect(await authorizeAdmin('admin@bgm.be', MDP, '203.0.113.99')).toBeNull();
+  }, 30_000);
+
+  it('laisse passer le bon mot de passe juste sous le plafond', async () => {
+    await echecsDepuisAdressesDistinctes(GLOBAL_MAX - 1);
+    const u = await authorizeAdmin('admin@bgm.be', MDP, '203.0.113.98');
+    expect(u?.email).toBe('admin@bgm.be');
+  }, 30_000);
+
+  it("rouvre une fois la fenêtre d'une heure passée", async () => {
+    await echecsDepuisAdressesDistinctes(GLOBAL_MAX);
+    const vrai = Date.now;
+    vi.spyOn(Date, 'now').mockImplementation(() => vrai() + GLOBAL_WINDOW_MS + 1000);
+    try {
+      const u = await authorizeAdmin('admin@bgm.be', MDP, '203.0.113.97');
+      expect(u?.email).toBe('admin@bgm.be');
+    } finally {
+      vi.restoreAllMocks();
+    }
+  }, 30_000);
 });

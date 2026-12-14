@@ -48,7 +48,7 @@ export function LocaleSwitcher() {
         className="appearance-none rounded-md border border-neutral-500 bg-neutral-50 px-3 py-1.5 pr-8 text-sm text-neutral-700 hover:border-neutral-600 focus-visible:border-brand-600 focus-visible:ring-1 focus-visible:ring-brand-600"
       >
         {routing.locales.map((l) => (
-          <option key={l} value={l}>
+          <option key={l} value={l} lang={l}>
             {t(l)}
           </option>
         ))}

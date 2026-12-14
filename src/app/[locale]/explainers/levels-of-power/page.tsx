@@ -114,7 +114,18 @@ function LevelsOfPowerView() {
           {/* Federal */}
           <h2 className="text-lg font-semibold text-neutral-900">{t('federal.title')}</h2>
           <p>{t('federal.competences')}</p>
-          <p>{t('federal.asymmetry')}</p>
+          <p>
+            {t.rich('federal.asymmetry', {
+              link: (chunks) => (
+                <Link
+                  href={{ pathname: '/dossiers/[slug]', params: { slug: 'chute-gouvernement-federal' } }}
+                  className="text-brand-700 underline underline-offset-2 hover:text-brand-900"
+                >
+                  {chunks}
+                </Link>
+              ),
+            })}
+          </p>
 
           {/* Regions */}
           <h2 className="text-lg font-semibold text-neutral-900">{t('regions.title')}</h2>

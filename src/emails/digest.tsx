@@ -10,6 +10,7 @@ import {
   Link,
   Preview,
 } from '@react-email/components';
+import { avecUtm } from '@/lib/utm';
 import { outilDeLaSemaine } from '@/lib/digest-a-decouvrir';
 
 export interface DigestUpdate {
@@ -253,7 +254,7 @@ export function generateDigestPlainText({
     weeklyNumber.label,
     weeklyNumber.source,
     '',
-    ...(magazineUrl ? [`${t.magazineLabel} ${magazineUrl}`, ''] : []),
+    ...(magazineUrl ? [`${t.magazineLabel} ${avecUtm(magazineUrl, { source: 'bgm-digest', campagne: 'weekly', contenu: 'magazine' })}`, ''] : []),
     `${t.commitmentsTitle}: ${commitmentCount} ${t.commitmentsDesc}`,
     `${siteUrl}/${locale}/${t.commitmentsLink}?utm_source=bgm-digest&utm_medium=email&utm_campaign=weekly&utm_content=commitments`,
     '',
@@ -312,7 +313,7 @@ export function generateDigestPlainText({
   }
 
   lines.push('---', '');
-  lines.push(`${t.managePrefs}: ${unsubscribeUrl}`);
+  lines.push(`${t.managePrefs}: ${avecUtm(unsubscribeUrl, { source: 'bgm-digest', campagne: 'weekly', contenu: 'preferences' })}`);
   lines.push('');
   lines.push(`${t.brand} — governance.brussels`);
   lines.push(t.entity);
@@ -352,7 +353,7 @@ function renderFormattedText(
         );
       } else if (part.startsWith('http://') || part.startsWith('https://')) {
         result.push(
-          <a key={key} href={part} style={{ ...baseStyle, color: '#d97706', textDecoration: 'underline' }}>
+          <a key={key} href={avecUtm(part, { source: 'bgm-digest', campagne: 'weekly', contenu: 'texte' })} style={{ ...baseStyle, color: '#d97706', textDecoration: 'underline' }}>
             {part}
           </a>,
         );
@@ -592,7 +593,7 @@ export function DigestContent({
           <tr>
             <td style={{ padding: '16px 40px 0', textAlign: 'center' as const }}>
               <Button
-                href={magazineUrl}
+                href={avecUtm(magazineUrl, { source: 'bgm-digest', campagne: 'weekly', contenu: 'magazine' })}
                 style={{
                   display: 'inline-block',
                   backgroundColor: '#0f172a',
@@ -940,7 +941,7 @@ export function DigestContent({
                           <tr>
                             <td style={{ paddingRight: '10px' }}>
                               <Link
-                                href={feedbackYesUrl}
+                                href={avecUtm(feedbackYesUrl, { source: 'bgm-digest', campagne: 'weekly', contenu: 'feedback-oui' })}
                                 style={{
                                   display: 'inline-block',
                                   padding: '8px 20px',
@@ -957,7 +958,7 @@ export function DigestContent({
                             </td>
                             <td>
                               <Link
-                                href={feedbackNoUrl}
+                                href={avecUtm(feedbackNoUrl, { source: 'bgm-digest', campagne: 'weekly', contenu: 'feedback-non' })}
                                 style={{
                                   display: 'inline-block',
                                   padding: '8px 20px',
@@ -1001,14 +1002,14 @@ export function DigestContent({
                   >
                     <p style={{ margin: '0 0 8px' }}>
                       <Link
-                        href={unsubscribeUrl}
+                        href={avecUtm(unsubscribeUrl, { source: 'bgm-digest', campagne: 'weekly', contenu: 'preferences' })}
                         style={{ color: '#64748b', fontSize: '12px', textDecoration: 'underline' }}
                       >
                         {t.managePrefs}
                       </Link>
                       <span style={{ color: '#cbd5e1', padding: '0 8px' }}>|</span>
                       <Link
-                        href={unsubscribeUrl}
+                        href={avecUtm(unsubscribeUrl, { source: 'bgm-digest', campagne: 'weekly', contenu: 'desabonnement' })}
                         style={{ color: '#64748b', fontSize: '12px', textDecoration: 'underline' }}
                       >
                         {t.unsubscribe}
@@ -1016,7 +1017,7 @@ export function DigestContent({
                     </p>
                     <p style={{ margin: '0 0 4px', color: '#94a3b8', fontSize: '11px' }}>
                       {t.brand} —{' '}
-                      <Link href={siteUrl} style={{ color: '#94a3b8', textDecoration: 'none' }}>
+                      <Link href={avecUtm(siteUrl, { source: 'bgm-digest', campagne: 'weekly', contenu: 'pied-site' })} style={{ color: '#94a3b8', textDecoration: 'none' }}>
                         governance.brussels
                       </Link>
                     </p>

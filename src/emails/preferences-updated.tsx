@@ -13,6 +13,7 @@ import {
   Section,
   Text,
 } from '@react-email/components';
+import { avecUtm } from '@/lib/utm';
 import { getTopicLabels } from './topic-labels';
 
 interface PreferencesUpdatedEmailProps {
@@ -129,7 +130,7 @@ export default function PreferencesUpdatedEmail({
 
           <Hr style={styles.hr} />
 
-          <Link href={preferencesUrl} style={styles.manageLink}>
+          <Link href={avecUtm(preferencesUrl, { source: 'bgm-email', campagne: 'preferences-modifiees', contenu: 'preferences' })} style={styles.manageLink}>
             {t.manage}
           </Link>
 

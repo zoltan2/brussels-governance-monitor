@@ -22,6 +22,7 @@ import {
 } from '@react-email/components';
 import { getTopicLabels } from './topic-labels';
 import type { DossierBienvenue } from '@/lib/bienvenue';
+import { avecUtm } from '@/lib/utm';
 
 interface WelcomeEmailProps {
   locale: string;
@@ -210,7 +211,7 @@ export default function WelcomeEmail({
               <Text style={styles.kicker}>{t.dossierKicker}</Text>
               <Text style={styles.dossierTitle}>{dossier.titre}</Text>
               <Text style={styles.dossierText}>{dossier.description}</Text>
-              <Link href={dossier.url} style={styles.button}>
+              <Link href={avecUtm(dossier.url, { source: 'bgm-email', campagne: 'bienvenue', contenu: 'dossier' })} style={styles.button}>
                 {t.dossierCta}
               </Link>
             </Section>
@@ -218,7 +219,7 @@ export default function WelcomeEmail({
           <Section style={styles.magazine} data-bloc="magazine">
             <Text style={styles.magazineTitle}>{t.magazineTitle}</Text>
             <Text style={styles.small}>{t.magazineText}</Text>
-            <Link href={magazineUrl} style={styles.textLink}>
+            <Link href={avecUtm(magazineUrl, { source: 'bgm-email', campagne: 'bienvenue', contenu: 'magazine' })} style={styles.textLink}>
               {t.magazineCta}
             </Link>
           </Section>
@@ -230,7 +231,7 @@ export default function WelcomeEmail({
           <Text style={styles.role}>{t.role}</Text>
 
           <Hr style={styles.hr} />
-          <Link href={unsubscribeUrl} style={styles.unsubscribeLink}>
+          <Link href={avecUtm(unsubscribeUrl, { source: 'bgm-email', campagne: 'bienvenue', contenu: 'preferences' })} style={styles.unsubscribeLink}>
             {t.unsubscribe}
           </Link>
           <Text style={styles.footer}>{t.footer}</Text>

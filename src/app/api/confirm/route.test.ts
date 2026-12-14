@@ -202,7 +202,7 @@ describe('POST /api/confirm : mail de bienvenue', () => {
     const { renderToStaticMarkup } = await import('react-dom/server');
     const html = renderToStaticMarkup(send.mock.calls[0][0].react);
     expect(html).toContain('Chute du gouvernement fédéral');
-    expect(html).toContain('href="https://governance.brussels/fr/dossiers/chute-gouvernement-federal"');
-    expect(html).toContain('href="https://magazine.governance.brussels/latest/"');
+    expect(html).toContain('href="https://governance.brussels/fr/dossiers/chute-gouvernement-federal?utm_source=bgm-email&amp;utm_medium=email&amp;utm_campaign=bienvenue&amp;utm_content=dossier"');
+    expect(html).toContain('href="https://magazine.governance.brussels/latest/?utm_source=bgm-email&amp;utm_medium=email&amp;utm_campaign=bienvenue&amp;utm_content=magazine"');
   });
 });

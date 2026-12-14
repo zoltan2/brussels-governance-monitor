@@ -2,6 +2,7 @@
 // Copyright (c) 2024-2026 Advice That SRL. All rights reserved.
 
 import { NextResponse } from 'next/server';
+import { avecUtm } from '@/lib/utm';
 import { readJsonCapped } from '@/lib/request-guards';
 import { z } from 'zod';
 import {
@@ -29,6 +30,11 @@ const preorderSchema = z.object({
 
 /** Étiquette d'origine portée par le contact, via le jeton de confirmation. */
 const SOURCE = 'livre-precommande';
+
+/** Lien du site marqué UTM, échappé pour un attribut HTML. */
+function lienLivre(url: string, contenu: string): string {
+  return avecUtm(url, { source: 'bgm-email', campagne: 'livre-precommande', contenu }).replace(/&/g, '&amp;');
+}
 
 function buildConfirmationEmail(firstName: string): string {
   const safeName = escapeHtml(firstName);
@@ -64,13 +70,13 @@ Tu seras parmi les premiers inform&eacute;s de la date de parution et du prix d&
 
 <table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 24px;">
 <tr><td style="padding:4px 0;font-size:14px;line-height:1.5;color:#374151;">
-&rarr; <a href="https://governance.brussels" style="color:#1B3A6B;text-decoration:underline;">governance.brussels</a> &mdash; la plateforme de veille citoyenne
+&rarr; <a href="${lienLivre('https://governance.brussels', 'site')}" style="color:#1B3A6B;text-decoration:underline;">governance.brussels</a> &mdash; la plateforme de veille citoyenne
 </td></tr>
 <tr><td style="padding:4px 0;font-size:14px;line-height:1.5;color:#374151;">
 &rarr; <a href="https://www.linkedin.com/newsletters/le-signal-bgm-7430513857359527936/" style="color:#1B3A6B;text-decoration:underline;">Le Signal</a> &mdash; la newsletter hebdomadaire BGM sur LinkedIn
 </td></tr>
 <tr><td style="padding:4px 0;font-size:14px;line-height:1.5;color:#374151;">
-&rarr; <a href="https://podcast.governance.brussels/@lebriefingbgm/episodes" style="color:#1B3A6B;text-decoration:underline;">Le Briefing BGM</a> &mdash; le podcast
+&rarr; <a href="${lienLivre('https://podcast.governance.brussels/@lebriefingbgm/episodes', 'podcast')}" style="color:#1B3A6B;text-decoration:underline;">Le Briefing BGM</a> &mdash; le podcast
 </td></tr>
 </table>
 
@@ -86,10 +92,10 @@ Je construis des outils pour rendre la gouvernance bruxelloise lisible. Si tu tr
 </p>
 <p style="margin:0 0 12px;font-size:13px;color:#6b7280;">
 Tu peux aussi soutenir BGM directement&nbsp;:<br>
-<a href="https://governance.brussels/soutenir" style="color:#1B3A6B;text-decoration:underline;">governance.brussels/soutenir</a>
+<a href="${lienLivre('https://governance.brussels/soutenir', 'soutenir')}" style="color:#1B3A6B;text-decoration:underline;">governance.brussels/soutenir</a>
 </p>
 <p style="margin:0;font-size:12px;color:#6b7280;">
-<a href="https://governance.brussels" style="color:#6b7280;text-decoration:underline;">governance.brussels</a> &middot; <a href="mailto:contact@brusselsgovernance.be" style="color:#6b7280;text-decoration:underline;">contact@brusselsgovernance.be</a>
+<a href="${lienLivre('https://governance.brussels', 'pied-site')}" style="color:#6b7280;text-decoration:underline;">governance.brussels</a> &middot; <a href="mailto:contact@brusselsgovernance.be" style="color:#6b7280;text-decoration:underline;">contact@brusselsgovernance.be</a>
 </p>
 </td></tr>
 

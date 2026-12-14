@@ -2,6 +2,7 @@
 // Copyright (c) 2024-2026 Advice That SRL. All rights reserved.
 
 import { NextResponse } from 'next/server';
+import { readJsonCapped } from '@/lib/request-guards';
 import Stripe from 'stripe';
 import { rateLimit } from '@/lib/rate-limit';
 import { routing } from '@/i18n/routing';
@@ -32,15 +33,21 @@ export async function POST(request: Request) {
     );
   }
 
-  const body = await request.json().catch(() => null);
+  // Lecture plafonnée (64 Kio, audit du 13/12/2026).
+  const lu = await readJsonCapped(request);
+  if (!lu.ok && lu.status === 413) {
+    return NextResponse.json({ error: lu.error }, { status: 413 });
+  }
+  const body = (lu.ok ? lu.value : null) as { cents?: unknown; locale?: unknown } | null;
   const cents = String(body?.cents ?? '');
   const priceId = PRICE_IDS[cents];
   if (!priceId) {
     return NextResponse.json({ error: 'Invalid amount' }, { status: 400 });
   }
 
-  const locale = routing.locales.includes(body?.locale)
-    ? body.locale
+  const demandee = typeof body?.locale === 'string' ? body.locale : '';
+  const locale = (routing.locales as readonly string[]).includes(demandee)
+    ? demandee
     : routing.defaultLocale;
 
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';

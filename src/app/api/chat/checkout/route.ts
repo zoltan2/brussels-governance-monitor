@@ -2,6 +2,7 @@
 // Copyright (c) 2024-2026 Advice That SRL. All rights reserved.
 
 import { NextResponse } from 'next/server';
+import { readJsonCapped } from '@/lib/request-guards';
 import Stripe from 'stripe';
 import { rateLimit } from '@/lib/rate-limit';
 import { clientIp } from '@/lib/client-ip';
@@ -40,10 +41,14 @@ export async function POST(request: Request) {
   // (revue white du 29/09/2026 : l'accès est une vente de service numérique,
   // directive 2011/83/UE art. 16 m). Le widget ne l'envoie que case cochée.
   let corps: { locale?: unknown; renonciation?: unknown } = {};
-  try {
-    corps = await request.json();
-  } catch {
-    /* corps absent ou illisible : refusé ci-dessous */
+  // Lecture plafonnée (64 Kio, audit du 13/12/2026) ; corps absent ou
+  // illisible : refusé ci-dessous, comme avant.
+  const lu = await readJsonCapped(request);
+  if (!lu.ok && lu.status === 413) {
+    return NextResponse.json({ error: lu.error }, { status: 413 });
+  }
+  if (lu.ok && lu.value && typeof lu.value === 'object') {
+    corps = lu.value as typeof corps;
   }
   if (corps.renonciation !== true) {
     return NextResponse.json({ error: 'Waiver required' }, { status: 400 });

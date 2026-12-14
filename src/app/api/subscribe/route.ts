@@ -169,6 +169,18 @@ export async function POST(request: Request) {
           windowMs: UN_JOUR_MS,
         });
         if (!relanceAutorisee) return reponse();
+      } else {
+        // Adresse inconnue : jusqu'au 13/12/2026, seul le plafond par IP
+        // (5 par minute) limitait les envois. Depuis plusieurs adresses IP, un
+        // tiers pouvait inonder une personne de mails de confirmation (audit du
+        // 13/12/2026). Trois par adresse et par 24 heures laissent réessayer
+        // quelqu'un qui n'a rien reçu ; la réponse reste la même.
+        const { allowed: confirmationAutorisee } = rateLimit(pseudonymeEmail(email), {
+          bucket: 'subscribe-nouveau',
+          max: 3,
+          windowMs: UN_JOUR_MS,
+        });
+        if (!confirmationAutorisee) return reponse();
       }
 
       // New subscriber — send confirmation email

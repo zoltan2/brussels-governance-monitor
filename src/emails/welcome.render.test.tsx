@@ -28,8 +28,9 @@ describe('mail de bienvenue', () => {
     const html = rendu(locale);
     const t = welcomeTranslation(locale);
     expect(html).toContain(DOSSIER.titre);
-    expect(html).toContain(`href="${DOSSIER.url}"`);
-    expect(html).toContain('href="https://magazine.governance.brussels/latest/"');
+    expect(html).toContain(`href="${DOSSIER.url}?utm_source=bgm-email&amp;utm_medium=email&amp;utm_campaign=bienvenue&amp;utm_content=dossier"`);
+    expect(html).toContain('href="https://magazine.governance.brussels/latest/?utm_source=bgm-email&amp;utm_medium=email&amp;utm_campaign=bienvenue&amp;utm_content=magazine"');
+    expect(html).toContain('subscribe/preferences?token=t&amp;utm_source=bgm-email');
     expect(html).toContain('Zoltán Jánosi');
     expect(html).toContain('subscribe/preferences?token=t');
     expect(html).toContain(t.question.replace(/'/g, '&#x27;'));

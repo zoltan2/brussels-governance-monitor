@@ -12,6 +12,7 @@ import {
   Preview,
   Text,
 } from '@react-email/components';
+import { avecUtm } from '@/lib/utm';
 
 interface GoodbyeEmailProps {
   locale: string;
@@ -97,7 +98,7 @@ export default function GoodbyeEmail({ locale, siteUrl }: GoodbyeEmailProps) {
           <Text style={styles.text}>{t.thanks}</Text>
           <Text style={styles.text}>{t.resubscribe}</Text>
 
-          <Link href={siteUrl} style={styles.siteLink}>
+          <Link href={avecUtm(siteUrl, { source: 'bgm-email', campagne: 'au-revoir', contenu: 'site' })} style={styles.siteLink}>
             {t.visitSite}
           </Link>
 

@@ -69,7 +69,7 @@ function compterEchec(ip: string): void {
  * de la fenêtre, bon mot de passe compris. Le dépassement est écrit UNE fois
  * par fenêtre dans les journaux (console.error). Pas de courriel d'ici :
  * l'adresse d'alertes privée est réservée aux tâches planifiées et au webhook
- * Resend (garde dans adresse-alertes.test.ts), et ce chemin est déclenché par
+ * Resend (voir le test de garde du module des alertes), et ce chemin est déclenché par
  * un visiteur.
  *
  * Le prix assumé : un attaquant peut fermer l'admin pendant une heure. Avec un

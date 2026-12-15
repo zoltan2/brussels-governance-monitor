@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-10T17:31:19.636Z",
+  "generatedAt": "2026-12-15T09:47:31.262Z",
   "locale": "en",
-  "poolSize": 71,
+  "poolSize": 72,
   "questionsPerSession": 10,
   "questions": [
     {
       "id": "domain-budget-0",
       "source": "domain",
       "domain": "Budget",
-      "question": "From which tax year do the regional surcharges on personal income tax fall from 32.591% to 31.258%, under draft ordinance A-338/1, approved on 7 December 2026 by the Finance committee of the Brussels Parliament according to BRUZZ?",
+      "question": "According to the report of the Finance Committee of the Brussels Parliament (document A-346/2), by how many votes were the 2027 revenue budget and expenditure budget of the Brussels-Capital Region each adopted in committee?",
       "options": [
-        "Tax year 2027",
-        "Tax year 2028",
-        "Tax year 2029",
-        "Tax year 2030"
+        "13 votes to 2",
+        "9 votes to 6",
+        "8 votes to 7",
+        "12 votes to 3"
       ],
       "correct": 1,
-      "explanation": "The draft ordinance applies from tax year 2028, that is to income earned in 2027. According to BRUZZ, the plenary vote is planned for the week of 14 December 2026.",
+      "explanation": "DéFI's eight amendments were rejected by 9 votes to 6 and the Ecolo amendment was withdrawn. The plenary vote is planned for 18 December 2026.",
       "sourceSlug": "/en/domains/budget",
       "sourceTitle": "Regional budget: targeting balance by 2029",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:2ee59e10975139159cbb03546fcc9b61",
-        "generatedAt": "2026-12-08T12:51:53.345Z",
+        "sourceLastModified": "2026-12-15",
+        "sourceContentHash": "sha256:d5c4ced777dd5130b0b4de16b67cf838",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -31,21 +31,21 @@
       "id": "domain-budget-1",
       "source": "domain",
       "domain": "Budget",
-      "question": "According to La DH of 5 December 2026, what is required in return for the long-term regional loans approved on 3 December 2026 by the Brussels government for Molenbeek-Saint-Jean, Saint-Josse-ten-Noode and Berchem-Sainte-Agathe?",
+      "question": "According to the federal finance bill for 2027, tabled in the Chamber on 25 November 2026, how much are the federal State's transfers to the Brussels-Capital Region estimated at for 2027?",
       "options": [
-        "Full regional oversight of the whole municipal budget",
-        "A mandatory increase in municipal tax surcharges",
-        "A better-management plan supervised by a regional inspector",
-        "A freeze on municipal recruitment for the duration of the loan"
+        "2,843.2 million euros",
+        "5,352.2 million euros",
+        "4,148.7 million euros",
+        "1,986.4 million euros"
       ],
       "correct": 2,
-      "explanation": "According to La DH, the three municipalities commit to a better-management plan, supervised by a regional inspector. According to the minister for Local Authorities, the aim is to ask them to show a path back to balance, not to impose austerity on them.",
+      "explanation": "These transfers are calculated under the Special Financing Act: federal and regional personal income tax, regional taxes collected by the federal State, and traffic fines.",
       "sourceSlug": "/en/domains/budget",
       "sourceTitle": "Regional budget: targeting balance by 2029",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:2ee59e10975139159cbb03546fcc9b61",
-        "generatedAt": "2026-12-08T12:51:53.345Z",
+        "sourceLastModified": "2026-12-15",
+        "sourceContentHash": "sha256:d5c4ced777dd5130b0b4de16b67cf838",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -54,21 +54,21 @@
       "id": "domain-cleanliness-0",
       "source": "domain",
       "domain": "Cleanliness",
-      "question": "According to La DH of 5 December 2026, how many cameras do the municipality of Anderlecht and Irisnet plan to cable in Cureghem, in a pilot project against illegal dumping?",
+      "question": "According to La DH of 14 December 2026, what premium does the Brussels government pay the social economy organisations that collect used textiles, such as Terre, Oxfam and Les Petits Riens?",
       "options": [
-        "20 cameras",
-        "40 cameras",
-        "60 cameras",
-        "120 cameras"
+        "150 euros per tonne",
+        "100 euros per tonne",
+        "250 euros per tonne",
+        "300 euros per tonne"
       ],
-      "correct": 2,
-      "explanation": "The project comprises 46 video surveillance cameras and 14 number plate recognition cameras. According to La DH, the system is due to be operational at the end of 2027.",
+      "correct": 0,
+      "explanation": "This aid comes to 817,616 euros in 2026, according to the paper. The operators put their collection costs at 200 euros per tonne and ask at least for it to be kept.",
       "sourceSlug": "/en/domains/cleanliness",
       "sourceTitle": "Cleanliness: regional brigades and immediate fine collection",
       "provenance": {
-        "sourceLastModified": "2026-12-06",
-        "sourceContentHash": "sha256:aaed880ffc3fe54f1ca30d16ffcbbc53",
-        "generatedAt": "2026-12-08T12:51:53.345Z",
+        "sourceLastModified": "2026-12-15",
+        "sourceContentHash": "sha256:9348f2cabdc1342ed25fafb946d70d76",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -77,21 +77,21 @@
       "id": "domain-cleanliness-1",
       "source": "domain",
       "domain": "Cleanliness",
-      "question": "In the pilot area of Bruxelles-Propreté's CortexIA system, in Anderlecht, the City of Brussels and Ixelles, how were cigarette butts detected between June and October 2026?",
+      "question": "According to BRUZZ of 12 December 2026, what is the bill of about 5 million euros from the Port of Brussels, which Bruxelles-Propreté refuses to pay, for?",
       "options": [
-        "By cameras mounted on cleaning vehicles",
-        "By fixed cameras installed on public squares",
-        "By manual counts entrusted to street sweepers",
-        "By sensors placed in public ashtrays"
+        "Transporting waste by barge on the canal",
+        "Using quays to store waste containers",
+        "Dredging the canal near the incinerator",
+        "The canal water that cools the incinerator"
       ],
-      "correct": 0,
-      "explanation": "Cameras mounted on cleaning vehicles scan the streets and identify waste using artificial intelligence. According to Bruxelles-Propreté, more than two million cigarette butt detections were recorded between June and October 2026 in the three municipalities.",
+      "correct": 3,
+      "explanation": "According to BRUZZ, a court ruled in favour of Bruxelles-Propreté because regional legislation provides no legal basis, and the Port has appealed.",
       "sourceSlug": "/en/domains/cleanliness",
       "sourceTitle": "Cleanliness: regional brigades and immediate fine collection",
       "provenance": {
-        "sourceLastModified": "2026-12-06",
-        "sourceContentHash": "sha256:aaed880ffc3fe54f1ca30d16ffcbbc53",
-        "generatedAt": "2026-12-08T12:51:53.345Z",
+        "sourceLastModified": "2026-12-15",
+        "sourceContentHash": "sha256:9348f2cabdc1342ed25fafb946d70d76",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -100,21 +100,21 @@
       "id": "domain-climate-0",
       "source": "domain",
       "domain": "Climate",
-      "question": "Under the model proposed by Brugel, the Brussels energy regulator, in its draft opinion 417 of 10 June 2026, to whom would a household be automatically transferred when its gas and electricity debt exceeds 400 euros sixty days after a formal notice?",
+      "question": "According to BRUZZ of 13 December 2026, which free Brussels Environment service, suspended since 18 September 2026, has the Brussels government decided to restart through a new public contract?",
       "options": [
-        "To Sibelga, the grid operator",
-        "To the household's local CPAS",
-        "To Brugel, the energy regulator",
-        "To a supplier named by the Region"
+        "The renovation grants desk",
+        "The Sustainable Building Facilitator",
+        "The Info-Environment information line",
+        "The energy advice service for tenants"
       ],
-      "correct": 0,
-      "explanation": "The transfer to Sibelga would end the contract with the original supplier. According to BRUZZ of 8 December 2026, the report on the public consultation on this model is with the state secretary for Energy.",
+      "correct": 1,
+      "explanation": "This helpdesk advises building professionals and co-owned buildings on energy-saving renovations. According to BRUZZ, the contract is due to be awarded in January 2027.",
       "sourceSlug": "/en/domains/climate",
       "sourceTitle": "Climate: LEZ maintained, Renolution replaced, targets pending",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:81d7d4a6dd278baf0d2a56f45039fc7d",
-        "generatedAt": "2026-12-08T12:51:53.345Z",
+        "sourceLastModified": "2026-12-14",
+        "sourceContentHash": "sha256:f746e3d97807a4f59116b38d7c9af0a6",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -123,21 +123,21 @@
       "id": "domain-climate-1",
       "source": "domain",
       "domain": "Climate",
-      "question": "According to BRUZZ of 4 December 2026, which part of the Maximilien park project, in Brussels, did the Region say it could not afford to carry out, according to the office of the Environment state secretary?",
+      "question": "According to the report of the Environment committee of the Brussels Parliament dated 2 December 2026, how much is the draft 2027 budget of Brugel, the Brussels energy regulator, in commitment appropriations?",
       "options": [
-        "Setting up the park farm",
-        "Creating vegetable gardens and play areas",
-        "Uncovering the Senne river",
-        "Laying out cycling paths"
+        "4.9 million euros",
+        "12.5 million euros",
+        "7.3 million euros",
+        "17.3 million euros"
       ],
       "correct": 2,
-      "explanation": "According to BRUZZ, the Region is spending 5 million euros on the northern part of the park, far less than the 18 million euros budgeted for a park with the Senne uncovered over 650 metres. The office says this 'does not rule out' the idea being implemented later.",
+      "explanation": "The committee approved this budget by nine votes and four abstentions. The fall in grants is made up by drawing on Brugel's own treasury.",
       "sourceSlug": "/en/domains/climate",
       "sourceTitle": "Climate: LEZ maintained, Renolution replaced, targets pending",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:81d7d4a6dd278baf0d2a56f45039fc7d",
-        "generatedAt": "2026-12-08T12:51:53.345Z",
+        "sourceLastModified": "2026-12-14",
+        "sourceContentHash": "sha256:f746e3d97807a4f59116b38d7c9af0a6",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -192,21 +192,21 @@
       "id": "domain-economy-0",
       "source": "domain",
       "domain": "Economy",
-      "question": "According to BRUZZ of 9 December 2026, which Brussels regional body had granted Audi Brussels the innovation aid that the company repaid to the Region, for 4.9 million euros?",
+      "question": "According to BRUZZ of 9 December 2026, which unmet commitment helped lead Audi Brussels, after its Forest plant closed at the end of February 2025, to repay 4.9 million euros in innovation aid to the Brussels Region?",
       "options": [
-        "hub.brussels",
-        "citydev.brussels",
-        "Innoviris",
-        "finance&invest.brussels"
+        "Remaining active in Brussels for ten years",
+        "Creating a hundred jobs for researchers",
+        "Publishing the results of the projects",
+        "Funding half of the projects itself"
       ],
-      "correct": 2,
-      "explanation": "Innoviris funds research and innovation in the Brussels Region. According to BRUZZ, a legal analysis concluded that several conditions of the aid were not met after the Forest plant closed, including the commitment to remain active in Brussels for ten years.",
+      "correct": 0,
+      "explanation": "The analysis commissioned by Innoviris, the regional body that had granted the aid, found that several conditions had not been met. Audi repaid without court proceedings, according to BRUZZ.",
       "sourceSlug": "/en/domains/economy",
       "sourceTitle": "Economy: Urban Free Zone (Port + Audi Forest), AI capital",
       "provenance": {
-        "sourceLastModified": "2026-12-10",
-        "sourceContentHash": "sha256:2f3e485e7b37ae0606c8682888bc0a75",
-        "generatedAt": "2026-12-10T15:53:57.518Z",
+        "sourceLastModified": "2026-12-12",
+        "sourceContentHash": "sha256:7b94d67b31ec5cba1a0681d44ee64b3c",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -215,21 +215,21 @@
       "id": "domain-economy-1",
       "source": "domain",
       "domain": "Economy",
-      "question": "According to Office Observatory no. 41 of perspective.brussels, published on 7 December 2026, how much office space does the Brussels Region have in March 2026, its lowest level since 2007?",
+      "question": "According to BRUZZ of 9 December 2026, which is the only Belgian entity whose assent is missing to complete Belgium's ratification of CETA, the free trade agreement between the European Union and Canada?",
       "options": [
-        "9 million m²",
-        "12 million m²",
-        "15 million m²",
-        "18 million m²"
+        "The Walloon Region",
+        "The German-speaking Community",
+        "The Wallonia-Brussels Federation",
+        "The Brussels-Capital Region"
       ],
-      "correct": 1,
-      "explanation": "The stock is some 400,000 m² smaller than in September 2023. The same edition records a record year for office conversions in 2024, mostly into housing.",
+      "correct": 3,
+      "explanation": "BRUZZ quotes a written answer from the Brussels Minister-President to a question from a member of parliament. According to BRUZZ, the federal minister for foreign affairs confirmed it too.",
       "sourceSlug": "/en/domains/economy",
       "sourceTitle": "Economy: Urban Free Zone (Port + Audi Forest), AI capital",
       "provenance": {
-        "sourceLastModified": "2026-12-10",
-        "sourceContentHash": "sha256:2f3e485e7b37ae0606c8682888bc0a75",
-        "generatedAt": "2026-12-10T15:53:57.518Z",
+        "sourceLastModified": "2026-12-12",
+        "sourceContentHash": "sha256:7b94d67b31ec5cba1a0681d44ee64b3c",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -284,21 +284,21 @@
       "id": "domain-employment-0",
       "source": "domain",
       "domain": "Employment",
-      "question": "Which jobseekers are targeted by the Job Boost hiring premium, approved by the Brussels government on 3 December 2026 to replace the Activa scheme?",
+      "question": "According to La DH of 13 December 2026, how many social insertion economy projects receive a mandate for 2027-2031, approved by the Brussels government on 10 December 2026?",
       "options": [
-        "Those under 30 or over 57",
-        "Those under 25 or over 55",
-        "Those under 26 or over 60",
-        "Those under 35 or over 50"
+        "90 projects",
+        "140 projects",
+        "180 projects",
+        "220 projects"
       ],
-      "correct": 0,
-      "explanation": "With Job Boost, the employer receives 550 euros a month for twelve months if it hires, on a contract of at least one year, a jobseeker under 30 or over 57. According to a Belga dispatch, this is an approval at first reading.",
+      "correct": 1,
+      "explanation": "For 136 of them the mandate expired on 31 December 2026; four are new projects run by public authorities. The budget is more than 80 million euros a year.",
       "sourceSlug": "/en/domains/employment",
       "sourceTitle": "Employment: 70% target, enhanced activation and bilingualism",
       "provenance": {
-        "sourceLastModified": "2026-12-04",
-        "sourceContentHash": "sha256:b2b5627afb8683b22f127c6a74ede679",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
+        "sourceLastModified": "2026-12-14",
+        "sourceContentHash": "sha256:12843f6b01fc277844d6209b3f4442b2",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -307,21 +307,21 @@
       "id": "domain-employment-1",
       "source": "domain",
       "domain": "Employment",
-      "question": "According to L'Echo of 3 December 2026, how did the Brussels government react to the refusal of the Actiris management committee to adopt the body's 2027 budget?",
+      "question": "According to the labour force survey published by Statbel on 10 December 2026, what share of Brussels residents aged 20 to 64 were in work in the third quarter of 2026?",
       "options": [
-        "It withdrew the budget in order to rewrite it",
-        "It lodged an appeal against this refusal",
-        "It replaced the members of the management committee",
-        "It asked the Court of Audit for an opinion"
+        "58.9%",
+        "70.0%",
+        "65.2%",
+        "73.0%"
       ],
-      "correct": 1,
-      "explanation": "According to L'Echo, the government lodged an appeal, which it may do in case of disagreement with the social partners. The paper puts the deficit at 48 million euros, meant to cover wage indexation and the thirteenth month.",
+      "correct": 2,
+      "explanation": "The rate was 64.7% in the second quarter of 2026; according to Statbel, the change is not statistically significant. It reaches 77.2% in Flanders and 68.1% in Wallonia.",
       "sourceSlug": "/en/domains/employment",
       "sourceTitle": "Employment: 70% target, enhanced activation and bilingualism",
       "provenance": {
-        "sourceLastModified": "2026-12-04",
-        "sourceContentHash": "sha256:b2b5627afb8683b22f127c6a74ede679",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
+        "sourceLastModified": "2026-12-14",
+        "sourceContentHash": "sha256:12843f6b01fc277844d6209b3f4442b2",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -330,21 +330,21 @@
       "id": "domain-housing-0",
       "source": "domain",
       "domain": "Housing",
-      "question": "According to BRUZZ, what did the board of directors of the SLRB report to the Brussels state secretary for housing in a letter of 2 December 2026?",
+      "question": "Under the text adopted by the Finance Committee of the Brussels Parliament (document A-351/4, dated 7 December 2026), to what amount is the Be Home premium, granted to owners who live in their own home, raised in 2027?",
       "options": [
-        "A halt to renovation works",
-        "A risk of late payment",
-        "A collective resignation of its members",
-        "A refusal to sell the Birmingham site"
+        "328 euros",
+        "164 euros",
+        "250 euros",
+        "400 euros"
       ],
-      "correct": 1,
-      "explanation": "According to BRUZZ, the SLRB wrote on 2 December 2026 to report a risk of late payment: its tranche of 131 million euros had been blocked since September 2026 and about 70% is to be used to pay invoices from construction companies.",
+      "correct": 0,
+      "explanation": "The premium is 164 euros in 2026. The committee adopted the bill by 13 votes to 2; it still has to be voted on in plenary.",
       "sourceSlug": "/en/domains/housing",
       "sourceTitle": "Housing: 62,234 households waiting, the SLRB awaits its 131 million",
       "provenance": {
-        "sourceLastModified": "2026-12-04",
-        "sourceContentHash": "sha256:966c99c5369ae8418db12f5d7a4cf44a",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
+        "sourceLastModified": "2026-12-15",
+        "sourceContentHash": "sha256:cb69759d8d444d363926656b4318b28c",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -353,21 +353,21 @@
       "id": "domain-housing-1",
       "source": "domain",
       "domain": "Housing",
-      "question": "In November 2026, in Brussels, from what gap above the reference rent of the official rent grid was a rent presumed abusive?",
+      "question": "The draft ordinance adopted by the Finance Committee of the Brussels Parliament (document A-351/4, dated 7 December 2026) creates, for 2027 only, a premium separate from the Be Home premium. Which landlords is it meant for?",
       "options": [
-        "More than 10%",
-        "More than 15%",
-        "More than 30%",
-        "More than 20%"
+        "Those who let through a social rental agency",
+        "Those who renovate a home they let",
+        "Those who let to a family with dependent children",
+        "Those whose rent is below the reference rent"
       ],
       "correct": 3,
-      "explanation": "Above the threshold of 20% over the reference rent, the rent is presumed abusive; the landlord can rebut this presumption by citing comfort features of the dwelling.",
+      "explanation": "The premium is 328 euros when the rent is below 80% of the reference rent and 164 euros between 80 and 100%. Leases concluded by a social rental agency are excluded.",
       "sourceSlug": "/en/domains/housing",
       "sourceTitle": "Housing: 62,234 households waiting, the SLRB awaits its 131 million",
       "provenance": {
-        "sourceLastModified": "2026-12-04",
-        "sourceContentHash": "sha256:966c99c5369ae8418db12f5d7a4cf44a",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
+        "sourceLastModified": "2026-12-15",
+        "sourceContentHash": "sha256:cb69759d8d444d363926656b4318b28c",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -376,21 +376,21 @@
       "id": "domain-institutional-0",
       "source": "domain",
       "domain": "Institutional",
-      "question": "According to BRUZZ of 4 December 2026, to which administration is the Brussels government representative who left for Rabat in September 2026 attached?",
+      "question": "According to BRUZZ of 14 December 2026, what did the Brussels Minister-President confirm in a Brussels Parliament committee about the appointment of the Region's permanent representative in Rabat, Morocco?",
       "options": [
-        "Brussels International",
-        "hub.brussels",
-        "visit.brussels",
-        "Brussels Economy and Employment"
+        "An external panel ranked several candidates",
+        "No call for applications was organised",
+        "The post was reserved for career diplomats",
+        "The selection was entrusted to a private firm"
       ],
-      "correct": 0,
-      "explanation": "According to BRUZZ, this representative has a strictly political role and is attached to Brussels International, the regional administration for international relations; he complements the hub.brussels economic and trade attaché without replacing him.",
+      "correct": 1,
+      "explanation": "According to the Minister-President, the government examined the appointee's career and judged the profile suited to the mission. The representative is appointed at level A5 and attached to Brussels International.",
       "sourceSlug": "/en/domains/institutional",
       "sourceTitle": "Institutional reform: merging 25 structures into 4 pillars",
       "provenance": {
-        "sourceLastModified": "2026-12-09",
-        "sourceContentHash": "sha256:068dd7e60a0331af9d24efdac2635326",
-        "generatedAt": "2026-12-10T15:53:57.518Z",
+        "sourceLastModified": "2026-12-15",
+        "sourceContentHash": "sha256:0113b33e2907b35e389b241d5ecfad13",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -399,21 +399,21 @@
       "id": "domain-institutional-1",
       "source": "domain",
       "domain": "Institutional",
-      "question": "According to BRUZZ, to which federal body did the Vlaamse Volksbeweging, which presented on 25 November 2026 a black book on the use of Dutch in Brussels hospitals, take complaints?",
+      "question": "On 12 December 2026, the King accepted the resignation of the federal government. Why do the Brussels Parliament and the government of the Region remain in office?",
       "options": [
-        "The Common Community Commission of Brussels-Capital",
-        "The Council of State, administrative litigation section",
-        "The Permanent Commission for Linguistic Control",
-        "The Constitutional Court, through an action for annulment"
+        "The King extended their term by royal decree",
+        "The Chamber passed a continuity law",
+        "Regional Parliaments are elected for five years",
+        "The Concertation Committee confirmed them"
       ],
       "correct": 2,
-      "explanation": "The Permanent Commission for Linguistic Control (CPCL) is the federal body that oversees compliance with the language laws; it confirms to BRUZZ that it upheld, among others, the complaints against Saint-Pierre hospital.",
+      "explanation": "Under Articles 117 and 122 of the Constitution, regional Parliaments are elected for five years and regional governments are elected by their Parliament.",
       "sourceSlug": "/en/domains/institutional",
       "sourceTitle": "Institutional reform: merging 25 structures into 4 pillars",
       "provenance": {
-        "sourceLastModified": "2026-12-09",
-        "sourceContentHash": "sha256:068dd7e60a0331af9d24efdac2635326",
-        "generatedAt": "2026-12-10T15:53:57.518Z",
+        "sourceLastModified": "2026-12-15",
+        "sourceContentHash": "sha256:0113b33e2907b35e389b241d5ecfad13",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -422,21 +422,21 @@
       "id": "domain-mobility-0",
       "source": "domain",
       "domain": "Mobility",
-      "question": "According to BRUZZ of 7 December 2026, before which court are nature associations and local residents challenging the planning permit for a STIB depot for sixteen trams on avenue Sobieski in Laeken?",
+      "question": "According to La Libre of 14 December 2026, what amount does the Beliris amendment for 2025 and 2026, agreed between the federal and Brussels governments, provide for the Loi-Belliard tunnel in Brussels?",
       "options": [
-        "The Constitutional Court",
-        "The court of first instance",
-        "The Council of State",
-        "The Environment Board"
+        "Up to 100 million euros",
+        "Up to 29.5 million euros",
+        "Up to 50 million euros",
+        "Up to 286 million euros"
       ],
-      "correct": 2,
-      "explanation": "The appeal, lodged at the end of November 2026 according to BRUZZ, targets the permit issued by the Region for a site in a green zone. The environmental permit was refused and the STIB has appealed against that refusal.",
+      "correct": 0,
+      "explanation": "The agreement covers 286 million euros, including 157.75 million for tunnels, bridges and viaducts. According to the paper, the amendment still had to be approved by the federal Council of Ministers.",
       "sourceSlug": "/en/domains/mobility",
       "sourceTitle": "Mobility: new regional plan, Metro 3 frozen, LEZ maintained",
       "provenance": {
-        "sourceLastModified": "2026-12-10",
-        "sourceContentHash": "sha256:b4e9c4f1a71e2e9ec9e244636791ab39",
-        "generatedAt": "2026-12-10T15:53:57.518Z",
+        "sourceLastModified": "2026-12-15",
+        "sourceContentHash": "sha256:8d63b0871ba00df5b733194325fa33fd",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -445,21 +445,21 @@
       "id": "domain-mobility-1",
       "source": "domain",
       "domain": "Mobility",
-      "question": "According to a STIB press release of 3 December 2026, quoted in a Belga dispatch, why will the twelve minibuses of the Taxibus service no longer be allowed to run in Brussels from 2028?",
+      "question": "The federal finance bill for 2027, tabled in the Chamber on 25 November 2026, sets a ceiling of 29.5 million euros for Beliris. What does this amount represent?",
       "options": [
-        "The leasing contract for the vehicles is expiring",
-        "Regional environmental rules prohibit it",
-        "The federal roadworthiness test withdraws their approval",
-        "The STIB management contract provides for their resale"
+        "The Beliris envelope for the whole of 2027",
+        "The payments made to the Region for 2026",
+        "The Loi-Belliard tunnel budget until 2029",
+        "New commitments from January to March 2027"
       ],
-      "correct": 1,
-      "explanation": "According to STIB, these twelve minibuses, which are reaching the end of their life, will no longer be allowed to run in Brussels from 2028 because of regional environmental rules. Adapted large taxis are to replace them gradually for passengers in large wheelchairs.",
+      "correct": 3,
+      "explanation": "It is the maximum the provisional credits allow. It is neither an amount paid out nor the annual Beliris envelope, which has not been published.",
       "sourceSlug": "/en/domains/mobility",
       "sourceTitle": "Mobility: new regional plan, Metro 3 frozen, LEZ maintained",
       "provenance": {
-        "sourceLastModified": "2026-12-10",
-        "sourceContentHash": "sha256:b4e9c4f1a71e2e9ec9e244636791ab39",
-        "generatedAt": "2026-12-10T15:53:57.518Z",
+        "sourceLastModified": "2026-12-15",
+        "sourceContentHash": "sha256:8d63b0871ba00df5b733194325fa33fd",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -468,21 +468,21 @@
       "id": "domain-security-0",
       "source": "domain",
       "domain": "Security",
-      "question": "According to the Brussels Equal Opportunities minister, speaking in a committee of the Brussels Parliament on 17 November 2026, which body did he ask to work specifically on antisemitism?",
+      "question": "According to a Belga dispatch published by BRUZZ, what is the first priority of the Global Security and Prevention Plan 2027-2029, whose strategic objectives the Brussels government approved on 11 December 2026?",
       "options": [
-        "The Brussels Council for persons with disabilities",
-        "The Brussels Council for the elimination of racism",
-        "The interfederal equal opportunities centre Unia",
-        "The regional department equal.brussels"
+        "Road safety",
+        "Drug-related crime",
+        "Theft on public transport",
+        "Cybercrime"
       ],
       "correct": 1,
-      "explanation": "According to the minister, antisemitism will have a chapter of its own in the Brussels plan against racism. He has also presented a Brussels barometer of racism to the government.",
+      "explanation": "The other priorities are zero tolerance for psychological, physical and sexual violence, juvenile delinquency, and radicalism and violent extremism.",
       "sourceSlug": "/en/domains/security",
       "sourceTitle": "Security: anti-drug commissioner, Stations Plan, stable crime rate",
       "provenance": {
-        "sourceLastModified": "2026-12-10",
-        "sourceContentHash": "sha256:1c17510b95c8989f5044665263610e70",
-        "generatedAt": "2026-12-10T15:53:57.518Z",
+        "sourceLastModified": "2026-12-12",
+        "sourceContentHash": "sha256:dab8092b63e6fd6c39b39f6f64abab6f",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -491,21 +491,21 @@
       "id": "domain-security-1",
       "source": "domain",
       "domain": "Security",
-      "question": "According to BRUZZ of 4 December 2026, a superintendent of the Midi police zone reports 1,457 arrests since the start of 2025. Which Brussels municipalities does this police zone cover?",
+      "question": "According to the annual report of the Observatory of safe.brussels published on 4 December 2026, how many judicial offences did the police record in the Brussels Region in 2025?",
       "options": [
-        "Uccle, Forest and Saint-Gilles",
-        "Anderlecht, Saint-Gilles and Forest",
-        "Anderlecht, Molenbeek and Koekelberg",
-        "Ixelles, Saint-Gilles and Etterbeek"
+        "98,500 offences",
+        "135,600 offences",
+        "152,042 offences",
+        "210,300 offences"
       ],
-      "correct": 1,
-      "explanation": "The Midi police zone covers Anderlecht, Saint-Gilles and Forest; according to the superintendent quoted by BRUZZ, 425,000 euros, seventeen vehicles and seven firearms were also seized there during these operations.",
+      "correct": 2,
+      "explanation": "That is 11% fewer than in 2024 and 7% more than in 2016, an average of 121 offences per 1,000 inhabitants.",
       "sourceSlug": "/en/domains/security",
       "sourceTitle": "Security: anti-drug commissioner, Stations Plan, stable crime rate",
       "provenance": {
-        "sourceLastModified": "2026-12-10",
-        "sourceContentHash": "sha256:1c17510b95c8989f5044665263610e70",
-        "generatedAt": "2026-12-10T15:53:57.518Z",
+        "sourceLastModified": "2026-12-12",
+        "sourceContentHash": "sha256:dab8092b63e6fd6c39b39f6f64abab6f",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -787,6 +787,29 @@
       }
     },
     {
+      "id": "dossier-chute-gouvernement-federal-0",
+      "source": "dossier",
+      "domain": "Institutional",
+      "question": "What cause does the Royal Palace statement of 12 December 2026 give for the resignation of the Belgian federal government, accepted by the King that day?",
+      "options": [
+        "The failure of the budget negotiations",
+        "The withdrawal of a majority party",
+        "The passing of a motion of no confidence",
+        "A disagreement over state reform"
+      ],
+      "correct": 0,
+      "explanation": "The King instructed the government to handle current affairs. A first resignation, tendered on 2 November 2026, had been refused on 6 November.",
+      "sourceSlug": "/en/dossiers/chute-gouvernement-federal",
+      "sourceTitle": "Fall of the federal government",
+      "provenance": {
+        "sourceLastModified": "2026-12-15",
+        "sourceContentHash": "sha256:114218bcf4771cbcbe3e63450d80d3fd",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
       "id": "dossier-commissaire-europe-0",
       "source": "dossier",
       "domain": "Institutional",
@@ -813,21 +836,21 @@
       "id": "dossier-cpas-bruxellois-0",
       "source": "dossier",
       "domain": "Social",
-      "question": "According to a Belga dispatch, what amount does the second adjustment of the 2026 general expenditure budget, adopted by the Chamber on 3 December 2026, add to the 300 million euros initially budgeted to compensate the CPASs?",
+      "question": "According to the federal finance bill for 2027, tabled in the Chamber on 25 November 2026, how much is the need for the federal grant for the social integration income estimated at for the whole country in 2027?",
       "options": [
-        "110 million euros",
-        "210 million euros",
-        "150 million euros",
-        "260 million euros"
+        "1,250.6 million euros",
+        "1,962.4 million euros",
+        "3,910.5 million euros",
+        "2,843.2 million euros"
       ],
-      "correct": 1,
-      "explanation": "The adjustment provides 210 million euros more to compensate the CPASs, which pay the integration income to people excluded by the time limit on unemployment benefits.",
+      "correct": 3,
+      "explanation": "The bill also provides a derogation of 414.4 million euros in the first quarter of 2027, because this is a volume-related credit subject to legal payment obligations.",
       "sourceSlug": "/en/dossiers/cpas-bruxellois",
       "sourceTitle": "Brussels CPASs",
       "provenance": {
-        "sourceLastModified": "2026-12-09",
-        "sourceContentHash": "sha256:41107563db108e6b5169f59c20b5b9f0",
-        "generatedAt": "2026-12-10T15:53:57.518Z",
+        "sourceLastModified": "2026-12-12",
+        "sourceContentHash": "sha256:3becf339930cd3e2d47a2ccddc98ab0b",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -905,21 +928,21 @@
       "id": "dossier-enseignement-0",
       "source": "dossier",
       "domain": "Education",
-      "question": "According to BRUZZ of 8 December 2026, roughly what share of the cost of the first phase of renovating the Jan-van-Ruusbroeckollege, in Laeken, is covered by the contribution of up to EUR 900,000 approved in principle by the Flemish Community Commission (VGC)?",
+      "question": "According to BRUZZ of 11 December 2026, what does the Onderwijspact, the education pact approved that day by the Flemish government, not provide for Brussels?",
       "options": [
-        "About a quarter",
-        "About half",
-        "About two thirds",
-        "The full cost"
+        "Replacement funding for schools",
+        "A premium for teachers in the capital",
+        "Funding for nursery education",
+        "A replacement teacher role"
       ],
-      "correct": 2,
-      "explanation": "The school group Ignatius Scholen in Beweging finances the rest. This first phase covers the playground and the protection of the building against water infiltration.",
+      "correct": 1,
+      "explanation": "According to the Flemish education minister, two measures meet this demand: replacement funding paid at the start of the school year and a \"connect\" teacher role.",
       "sourceSlug": "/en/dossiers/enseignement",
       "sourceTitle": "Education",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:a85e70755aab6bad6fa0676bed0d40a7",
-        "generatedAt": "2026-12-08T15:45:54.182Z",
+        "sourceLastModified": "2026-12-12",
+        "sourceContentHash": "sha256:0cf47db2a60a9f72913fa77d48e888a8",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -928,21 +951,21 @@
       "id": "dossier-enseignement-1",
       "source": "dossier",
       "domain": "Education",
-      "question": "According to the Lokaal Overlegplatform (LOP) quoted by BRUZZ on 19 November 2026, how many permanent exclusions did Dutch-language secondary schools in Brussels issue in 2025-2026?",
+      "question": "According to BRUZZ of 11 December 2026, how much more a year does the Flemish government promise education from September 2028 in its Onderwijspact, the education pact?",
       "options": [
-        "161, against 179 in 2024-2025",
-        "179, against 161 in 2024-2025",
-        "105, against 132 in 2024-2025",
-        "57, against 32 in 2024-2025"
+        "Up to 109 million euros",
+        "Up to 309 million euros",
+        "Up to 209 million euros",
+        "Up to 409 million euros"
       ],
-      "correct": 0,
-      "explanation": "According to the LOP, 65 % of permanently excluded pupils, 105 pupils, do not find a new school.",
+      "correct": 2,
+      "explanation": "Of that amount, 156 million euros go to nursery education from the 2028-2029 school year. The schools' 38 separate funding streams would be replaced by three envelopes.",
       "sourceSlug": "/en/dossiers/enseignement",
       "sourceTitle": "Education",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:a85e70755aab6bad6fa0676bed0d40a7",
-        "generatedAt": "2026-12-08T15:45:54.182Z",
+        "sourceLastModified": "2026-12-12",
+        "sourceContentHash": "sha256:0cf47db2a60a9f72913fa77d48e888a8",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1020,21 +1043,21 @@
       "id": "dossier-fusion-polices-0",
       "source": "dossier",
       "domain": "Security",
-      "question": "Which municipalities filed a challenge on 17 September 2026 against the merger of the six Brussels police zones?",
+      "question": "On what date was the law merging the six Brussels police zones, adopted in plenary by the Chamber on 13 May 2026, published in the Belgian Official Gazette?",
       "options": [
-        "Auderghem, Woluwe-Saint-Pierre and Koekelberg",
-        "Anderlecht, Saint-Gilles and Forest",
-        "Evere, Schaerbeek and Jette",
-        "Uccle, Ixelles and Etterbeek"
+        "On 22 June 2026",
+        "On 15 May 2026",
+        "On 1 July 2026",
+        "On 3 September 2026"
       ],
       "correct": 0,
-      "explanation": "The three municipalities were among the four this card listed as deliberating at the time of the vote of 13 May 2026, alongside Evere. The mayor of Auderghem puts forward two grievances: discrimination, the merger being mandatory for the nineteen Brussels municipalities while it remains optional elsewhere in the country, and a loss of local autonomy, the municipality holding less than 2% of the votes on the police council after the merger. That last figure is quoted by the mayor and not verified against documents.",
+      "explanation": "The law is dated 25 May 2026. It remains in force now that the federal government has been handling current affairs since 12 December 2026.",
       "sourceSlug": "/en/dossiers/fusion-polices",
       "sourceTitle": "Police Zone Merger",
       "provenance": {
-        "sourceLastModified": "2026-09-18",
-        "sourceContentHash": "sha256:aa947733879be94da7cc06dd645f61f5",
-        "generatedAt": "2026-09-18T16:04:43.585Z",
+        "sourceLastModified": "2026-12-15",
+        "sourceContentHash": "sha256:25e79335f0d78b4b736c8bc866278d60",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1181,6 +1204,29 @@
       "id": "dossier-mobilite-partagee-0",
       "source": "dossier",
       "domain": "Mobility",
+      "question": "According to the written answer of the Brussels minister-president published on 3 December 2026, for which electric scooters has wearing a helmet been compulsory since 1 September 2026?",
+      "options": [
+        "Those weighing more than 20 kg unladen",
+        "Those with a motor above 250 watts",
+        "Shared ones that can reach 25 km/h",
+        "Those designed to exceed 20 km/h"
+      ],
+      "correct": 3,
+      "explanation": "The obligation covers scooters whose maximum design speed exceeds 20 km/h. According to the minister-president, the police cannot always establish that speed during a check.",
+      "sourceSlug": "/en/dossiers/mobilite-partagee",
+      "sourceTitle": "Shared Mobility",
+      "provenance": {
+        "sourceLastModified": "2026-12-11",
+        "sourceContentHash": "sha256:805b10e392a08d90bbd2f00ac43fb337",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "dossier-mobilite-partagee-1",
+      "source": "dossier",
+      "domain": "Mobility",
       "question": "Under the Brussels ordinance on bike sharing adopted on 20 November 2026, how many bikes can each permit of the permanent scheme cover?",
       "options": [
         "Between 4,000 and 8,000 bikes",
@@ -1193,32 +1239,9 @@
       "sourceSlug": "/en/dossiers/mobilite-partagee",
       "sourceTitle": "Shared Mobility",
       "provenance": {
-        "sourceLastModified": "2026-12-09",
-        "sourceContentHash": "sha256:36d2e778440a76b83ca42b64dd5f95f3",
-        "generatedAt": "2026-12-10T15:53:57.518Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "dossier-mobilite-partagee-1",
-      "source": "dossier",
-      "domain": "Mobility",
-      "question": "What does the Brussels ordinance on shared mobility, adopted on 20 November 2026, provide for shared e-scooters?",
-      "options": [
-        "They disappear from 1 January 2027",
-        "They are capped at 2,500 per operator until 2028",
-        "They come under a single five-year permit",
-        "They remain allowed outside the Pentagon"
-      ],
-      "correct": 0,
-      "explanation": "Shared mopeds are kept, with one or two permits. Private e-scooters, a federal matter, remain allowed.",
-      "sourceSlug": "/en/dossiers/mobilite-partagee",
-      "sourceTitle": "Shared Mobility",
-      "provenance": {
-        "sourceLastModified": "2026-12-09",
-        "sourceContentHash": "sha256:36d2e778440a76b83ca42b64dd5f95f3",
-        "generatedAt": "2026-12-10T15:53:57.518Z",
+        "sourceLastModified": "2026-12-11",
+        "sourceContentHash": "sha256:805b10e392a08d90bbd2f00ac43fb337",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1342,21 +1365,21 @@
       "id": "dossier-plan-securite-0",
       "source": "dossier",
       "domain": "Security",
-      "question": "What did the Brussels minister-president's first field visit to Brussels-South station, on 17 February 2026, reveal?",
+      "question": "According to a Belga dispatch published by BRUZZ, what amount does the safe.brussels budget plan for implementing the Global Security and Prevention Plan 2027-2029, whose strategic objectives the Brussels government approved on 11 December 2026?",
       "options": [
-        "A need for coordination between security actors",
-        "A lack of surveillance cameras in the station",
-        "Insufficient federal police staffing levels",
-        "A failure to maintain the railway infrastructure"
+        "38.4 million euros",
+        "68.9 million euros",
+        "92.5 million euros",
+        "120.6 million euros"
       ],
-      "correct": 0,
-      "explanation": "Six police zones, the federal railway police, SNCB security and Stib guards all operate on the same site. That is what the 10 million euros earmarked for the South and North stations are about.",
+      "correct": 1,
+      "explanation": "According to the dispatch, 55 million euros come from the federal allocation linked to European summits.",
       "sourceSlug": "/en/dossiers/plan-securite",
       "sourceTitle": "Security Plan",
       "provenance": {
-        "sourceLastModified": "2026-08-05",
-        "sourceContentHash": "sha256:e18552764a3cc7e36757577b971bf047",
-        "generatedAt": "2026-08-05T21:13:00.476Z",
+        "sourceLastModified": "2026-12-13",
+        "sourceContentHash": "sha256:5af5f29cbaae1d2e8c3c9f393508f403",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1457,21 +1480,21 @@
       "id": "dossier-slrb-0",
       "source": "dossier",
       "domain": "Housing",
-      "question": "According to BRUZZ of 3 December 2026, what does a deal within the Brussels government on the 131-million-euro tranche intended for the SLRB seem to have to go hand in hand with?",
+      "question": "According to La DH, what amount does the regional solidarity allowance paid to the Brussels public service housing companies reach in 2026, after the top-up approved by the Brussels government on 10 December 2026?",
       "options": [
-        "Proposals to reform regional social housing",
-        "A court ruling on the sale of SLRB buildings",
-        "The adoption of the 2027 regional budget by the Brussels Parliament",
-        "An audit of the SLRB accounts requested by the government"
+        "45.30 million euros",
+        "52.75 million euros",
+        "69.14 million euros",
+        "88.60 million euros"
       ],
-      "correct": 0,
-      "explanation": "According to BRUZZ, several majority parties are waiting for proposals from the housing state secretary to reform social housing following the inquiry committee on the Foyer anderlechtois. On 3 December 2026, the government did not decide on releasing the tranche.",
+      "correct": 2,
+      "explanation": "The top-up is 24.14 million euros. This allowance offsets 75% of the social deficit of the public service housing companies.",
       "sourceSlug": "/en/dossiers/slrb",
       "sourceTitle": "SLRB",
       "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:928d2b0d5eede19244241ece691e10c9",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
+        "sourceLastModified": "2026-12-12",
+        "sourceContentHash": "sha256:032e9b6cbed8bffd2fda601fc3535190",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1480,21 +1503,21 @@
       "id": "dossier-slrb-1",
       "source": "dossier",
       "domain": "Housing",
-      "question": "According to the Rassemblement bruxellois pour le droit à l'habitat (RBDH), quoted in a Belga dispatch after its press release of 3 December 2026, how many social homes were planned on the Birmingham industrial site, in Molenbeek-Saint-Jean, put up for sale by the SLRB?",
+      "question": "According to a Belga dispatch published by BRUZZ, on what amount intended for the SLRB, the Brussels Regional Housing Company, did the Brussels government fail to reach an agreement at its meeting of 11 December 2026?",
       "options": [
-        "330 social homes",
-        "45 social homes",
-        "120 social homes",
-        "75 social homes"
+        "95 million euros",
+        "175 million euros",
+        "210 million euros",
+        "131 million euros"
       ],
       "correct": 3,
-      "explanation": "The RBDH refers to 75 social homes planned on this site of almost 4,500 m² acquired in 2016, and asks for the sale to be suspended. The office of the housing state secretary confirms the sale and links it to a decision of the previous government.",
+      "explanation": "The roughly 150 million euros in grants approved on 10 December 2026, according to La DH, do not concern this 131 million recapitalisation.",
       "sourceSlug": "/en/dossiers/slrb",
       "sourceTitle": "SLRB",
       "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:928d2b0d5eede19244241ece691e10c9",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
+        "sourceLastModified": "2026-12-12",
+        "sourceContentHash": "sha256:032e9b6cbed8bffd2fda601fc3535190",
+        "generatedAt": "2026-12-15T09:47:31.262Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1638,5 +1661,5 @@
       }
     }
   ],
-  "reviewedCount": 70
+  "reviewedCount": 43
 }

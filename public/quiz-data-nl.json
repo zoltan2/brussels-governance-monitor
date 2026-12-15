@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T09:47:30.156Z",
+  "generatedAt": "2026-12-15T11:40:46.073Z",
   "locale": "nl",
   "poolSize": 72,
   "questionsPerSession": 10,
@@ -54,21 +54,21 @@
       "id": "domain-cleanliness-0",
       "source": "domain",
       "domain": "Netheid",
-      "question": "Welke premie betaalt de Brusselse regering volgens La DH van 14 december 2026 aan de spelers uit de sociale economie die gebruikt textiel inzamelen, zoals Terre, Oxfam en Les Petits Riens?",
+      "question": "Hoeveel bedraagt in 2026 de steun van de Brusselse regering aan de sociale-economiebedrijven die gebruikt textiel inzamelen, volgens een Belga-bericht van 14 december 2026, tegenover ongeveer 676.000 euro in 2025?",
       "options": [
-        "150 euro per ton",
-        "100 euro per ton",
-        "250 euro per ton",
-        "300 euro per ton"
+        "Ongeveer 500.000 euro",
+        "Ongeveer 700.000 euro",
+        "Meer dan 817.000 euro",
+        "Meer dan 1,2 miljoen euro"
       ],
-      "correct": 0,
-      "explanation": "Die steun bedraagt volgens de krant 817.616 euro in 2026. De operatoren ramen hun inzamelingskosten op 200 euro per ton en vragen minstens het behoud ervan.",
+      "correct": 2,
+      "explanation": "De subsidie, uitzonderlijk genoemd, wordt berekend op de werkelijk ingezamelde hoeveelheden textiel. De directeur van Les Petits Riens noemt ze ruim onvoldoende, volgens de RTBF van 15 december 2026.",
       "sourceSlug": "/nl/domeinen/cleanliness",
       "sourceTitle": "Netheid: regionale brigades en onmiddellijke boete-inning",
       "provenance": {
         "sourceLastModified": "2026-12-15",
-        "sourceContentHash": "sha256:1abeaec9aad45f9c042337db71462e17",
-        "generatedAt": "2026-12-15T09:47:30.156Z",
+        "sourceContentHash": "sha256:767685b68e080007394cb7ef5024e0d4",
+        "generatedAt": "2026-12-15T11:40:46.073Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -77,21 +77,21 @@
       "id": "domain-cleanliness-1",
       "source": "domain",
       "domain": "Netheid",
-      "question": "Waarover gaat volgens BRUZZ van 12 december 2026 de factuur van zowat 5 miljoen euro van de Haven van Brussel die Net Brussel weigert te betalen?",
+      "question": "Sinds welke datum is het in het Brussels Gewest verboden gebruikt textiel in de witte zakken te gooien?",
       "options": [
-        "Het vervoer van afval per schip over het kanaal",
-        "Het gebruik van kaaien voor containeropslag",
-        "Het baggeren van het kanaal bij de verbrandingsoven",
-        "Het kanaalwater dat de verbrandingsoven koelt"
+        "1 januari 2023",
+        "1 januari 2025",
+        "1 juli 2026",
+        "1 januari 2028"
       ],
-      "correct": 3,
-      "explanation": "Volgens BRUZZ gaf een rechtbank Net Brussel gelijk, omdat de gewestelijke wetgeving geen juridische basis bevat, en ging de Haven in beroep.",
+      "correct": 1,
+      "explanation": "De inzameling gebeurt door spelers uit de sociale economie zoals Terre, Oxfam en Les Petits Riens. Een uitgebreide producentenverantwoordelijkheid voor textiel wordt in 2028 verwacht.",
       "sourceSlug": "/nl/domeinen/cleanliness",
       "sourceTitle": "Netheid: regionale brigades en onmiddellijke boete-inning",
       "provenance": {
         "sourceLastModified": "2026-12-15",
-        "sourceContentHash": "sha256:1abeaec9aad45f9c042337db71462e17",
-        "generatedAt": "2026-12-15T09:47:30.156Z",
+        "sourceContentHash": "sha256:767685b68e080007394cb7ef5024e0d4",
+        "generatedAt": "2026-12-15T11:40:46.073Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -468,21 +468,21 @@
       "id": "domain-security-0",
       "source": "domain",
       "domain": "Veiligheid",
-      "question": "Wat is volgens een Belga-bericht, gepubliceerd door BRUZZ, de eerste prioriteit van het Globaal Veiligheids- en Preventieplan 2027-2029, waarvan de Brusselse regering de strategische doelstellingen goedkeurde op 11 december 2026?",
+      "question": "Hoeveel Brusselse gemeenten hebben een protocolakkoord ondertekend om de wet betreffende de bestuurlijke aanpak toe te passen, volgens de Brusselse minister-president in de commissie voor Binnenlandse Zaken op 8 december 2026?",
       "options": [
-        "De verkeersveiligheid",
-        "De drugsgerelateerde criminaliteit",
-        "De diefstallen in het openbaar vervoer",
-        "De cybercriminaliteit"
+        "Drie",
+        "Tien",
+        "Veertien",
+        "Negentien"
       ],
       "correct": 1,
-      "explanation": "De andere prioriteiten zijn nultolerantie voor psychisch, fysiek en seksueel geweld, jeugddelinquentie, en radicalisme en gewelddadig extremisme.",
+      "explanation": "Drie gemeenten hebben daarnaast het politiereglement aangenomen dat nodig is voor integriteitsonderzoeken. De minister-president erkent dat de invoering van deze instrumenten tegen georganiseerde misdaad te traag verloopt.",
       "sourceSlug": "/nl/domeinen/security",
       "sourceTitle": "Veiligheid: drugscommissaris, Stationsplan, misdaadcijfers stabiel",
       "provenance": {
-        "sourceLastModified": "2026-12-12",
-        "sourceContentHash": "sha256:c8a791cc4aba1d2712aa1ddf6edfb433",
-        "generatedAt": "2026-12-15T09:47:30.156Z",
+        "sourceLastModified": "2026-12-15",
+        "sourceContentHash": "sha256:a2ac00646801564956325e868d2235d2",
+        "generatedAt": "2026-12-15T11:40:46.073Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -491,21 +491,21 @@
       "id": "domain-security-1",
       "source": "domain",
       "domain": "Veiligheid",
-      "question": "Hoeveel gerechtelijke misdrijven registreerde de politie in 2025 in het Brussels Gewest, volgens het jaarverslag van het Observatorium van safe.brussels dat op 4 december 2026 werd gepubliceerd?",
+      "question": "Hoeveel bedraagt per jaar het federale fonds dat de Brusselse minister-president opnieuw op veiligheid wil richten, zoals hij op 8 december 2026 zei in een commissie van het Brussels Parlement?",
       "options": [
-        "98.500 misdrijven",
-        "135.600 misdrijven",
-        "152.042 misdrijven",
-        "210.300 misdrijven"
+        "35 miljoen euro",
+        "55 miljoen euro",
+        "68,9 miljoen euro",
+        "120 miljoen euro"
       ],
-      "correct": 2,
-      "explanation": "Dat is 11 % minder dan in 2024 en 7 % meer dan in 2016, gemiddeld 121 feiten per 1.000 inwoners.",
+      "correct": 1,
+      "explanation": "Hij wil dat elke euro uit het fonds een duidelijk aanwijsbaar veiligheidsdoel heeft. Over de bezorging van de verslagen van de Inspectie van Financiën aan het Parlement kondigde hij geen beslissing of tijdschema aan.",
       "sourceSlug": "/nl/domeinen/security",
       "sourceTitle": "Veiligheid: drugscommissaris, Stationsplan, misdaadcijfers stabiel",
       "provenance": {
-        "sourceLastModified": "2026-12-12",
-        "sourceContentHash": "sha256:c8a791cc4aba1d2712aa1ddf6edfb433",
-        "generatedAt": "2026-12-15T09:47:30.156Z",
+        "sourceLastModified": "2026-12-15",
+        "sourceContentHash": "sha256:a2ac00646801564956325e868d2235d2",
+        "generatedAt": "2026-12-15T11:40:46.073Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -514,21 +514,21 @@
       "id": "domain-social-0",
       "source": "domain",
       "domain": "Sociaal",
-      "question": "Wat besliste het Verenigd College over de 285 opvangplaatsen voor dakloze gezinnen die de vorige winter werden geopend, volgens het verslag van de plenaire vergadering van 20 november 2026 van de Verenigde Vergadering van de Gemeenschappelijke Gemeenschapscommissie (GGC)?",
+      "question": "Hoeveel personen kan het toekomstige gewestelijke opvangcentrum « La Porte d'Ulysse » in Haren maximaal opvangen, volgens het persbericht van citydev.brussels van 15 december 2026?",
       "options": [
-        "Ze het hele jaar open houden",
-        "Ze eind maart weer sluiten",
-        "Ze voorbehouden aan alleenstaande mannen",
-        "Ze vanaf januari 2027 aan Fedasil toevertrouwen"
+        "150",
+        "240",
+        "350",
+        "500"
       ],
-      "correct": 0,
-      "explanation": "Een lid van het Verenigd College zei dat die 285 plaatsen het hele jaar open blijven, maar noemde de beschikbare capaciteit ontoereikend. Eind oktober 2026 beschikte Bruss'help over 2.865 plaatsen voor noodopvang en transit.",
+      "correct": 2,
+      "explanation": "Het centrum komt in twee leegstaande kantoorgebouwen aan de Bourgetlaan. De werf kan in februari 2027 starten en kost 5,15 miljoen euro exclusief btw.",
       "sourceSlug": "/nl/domeinen/social",
       "sourceTitle": "Sociaal: opvangsysteem ingekrompen, Samusocial verzadigd, OCMW's onder druk",
       "provenance": {
-        "sourceLastModified": "2026-12-10",
-        "sourceContentHash": "sha256:0d3ec203a2b63921815d9ca17cb79e42",
-        "generatedAt": "2026-12-10T15:53:56.676Z",
+        "sourceLastModified": "2026-12-15",
+        "sourceContentHash": "sha256:c5e3620f78f66bc672d5d987363771fc",
+        "generatedAt": "2026-12-15T11:40:46.073Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -537,21 +537,21 @@
       "id": "domain-social-1",
       "source": "domain",
       "domain": "Sociaal",
-      "question": "Tegen wanneer moet het ene gewestelijke plan voor gelijke kansen klaar zijn, volgens de Brusselse minister van Gelijke Kansen in de commissie van het Brussels Parlement op 17 november 2026?",
+      "question": "Welke vereniging zal het toekomstige opvangcentrum « La Porte d'Ulysse » in Haren uitbaten voor rekening van het Brussels Hoofdstedelijk Gewest?",
       "options": [
-        "Eind 2026",
-        "Midden 2027",
-        "Eind 2027",
-        "Eind 2029"
+        "Samusocial",
+        "BelRefugees",
+        "Het Rode Kruis",
+        "Fedasil"
       ],
-      "correct": 2,
-      "explanation": "De verenigingen worden geraadpleegd en werkgroepen moeten de schriftelijke raadpleging van het middenveld aanvullen. De LGBTQIA+-maatregelen uit dat plan kunnen worden opgenomen in het interfederale actieplan 2026-2030.",
+      "correct": 1,
+      "explanation": "citydev.brussels gunde de opdracht voor de werken op 15 december 2026. De werken worden deels door het Gewest en deels door de vereniging betaald.",
       "sourceSlug": "/nl/domeinen/social",
       "sourceTitle": "Sociaal: opvangsysteem ingekrompen, Samusocial verzadigd, OCMW's onder druk",
       "provenance": {
-        "sourceLastModified": "2026-12-10",
-        "sourceContentHash": "sha256:0d3ec203a2b63921815d9ca17cb79e42",
-        "generatedAt": "2026-12-10T15:53:56.676Z",
+        "sourceLastModified": "2026-12-15",
+        "sourceContentHash": "sha256:c5e3620f78f66bc672d5d987363771fc",
+        "generatedAt": "2026-12-15T11:40:46.073Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -606,21 +606,21 @@
       "id": "dossier-accessibilite-pmr-0",
       "source": "dossier",
       "domain": "Sociaal",
-      "question": "Welke uren moet de dienst Taxibus geleidelijk bieden aan reizigers in een rolstoel van groot formaat, volgens het persbericht van de MIVB van 3 december 2026, overgenomen in een Belga-bericht?",
+      "question": "Tot welke hoogte wil de NMBS de perrons van de halte Vorst-Oost verhogen om de toegang tot de treinen te vergemakkelijken, volgens La DH van 15 december 2026?",
       "options": [
-        "Van maandag tot vrijdag, van 6 tot 20 uur",
-        "Van maandag tot zaterdag, van 6 tot 22 uur",
-        "Zeven dagen op zeven, van 5 tot 1 uur",
-        "Zeven dagen op zeven, van 7 tot 23 uur"
+        "28 centimeter",
+        "55 centimeter",
+        "78 centimeter",
+        "110 centimeter"
       ],
       "correct": 2,
-      "explanation": "Volgens de MIVB konden die reizigers alleen met haar minibussen reizen, van maandag tot vrijdag van 6 tot 20 uur. De geleidelijke vervanging van de minibussen door aangepaste taxi's van groot formaat moet hun dezelfde uren bieden als de andere klanten van Taxibus.",
+      "explanation": "Het project voorziet ook een lift en twee hellingen voor personen met beperkte mobiliteit. Het ligt tot 22 december 2026 in openbaar onderzoek; de informatie komt van één redactie.",
       "sourceSlug": "/nl/dossiers/accessibilite-pmr",
       "sourceTitle": "Toegankelijkheid PBM",
       "provenance": {
-        "sourceLastModified": "2026-12-10",
-        "sourceContentHash": "sha256:3e579557cbb1ac4ecbe6fa645bb6fd28",
-        "generatedAt": "2026-12-10T15:53:56.676Z",
+        "sourceLastModified": "2026-12-15",
+        "sourceContentHash": "sha256:6f72c6368a2572b46af3db7685aae828",
+        "generatedAt": "2026-12-15T11:40:46.073Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1661,5 +1661,5 @@
       }
     }
   ],
-  "reviewedCount": 43
+  "reviewedCount": 41
 }

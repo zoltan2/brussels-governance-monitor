@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T09:41:38.499Z",
+  "generatedAt": "2026-12-15T11:40:24.184Z",
   "locale": "fr",
   "poolSize": 72,
   "questionsPerSession": 10,
@@ -54,21 +54,21 @@
       "id": "domain-cleanliness-0",
       "source": "domain",
       "domain": "Propreté",
-      "question": "Selon La DH du 14 décembre 2026, quelle prime le gouvernement bruxellois verse-t-il aux acteurs de l'économie sociale qui collectent les textiles usagés, comme Terre, Oxfam et Les Petits Riens ?",
+      "question": "Selon une dépêche Belga du 14 décembre 2026, à combien s'élève en 2026 l'aide du gouvernement bruxellois aux entreprises d'économie sociale qui collectent les textiles usagés, contre environ 676 000 euros en 2025 ?",
       "options": [
-        "150 euros la tonne",
-        "100 euros la tonne",
-        "250 euros la tonne",
-        "300 euros la tonne"
+        "Environ 500 000 euros",
+        "Environ 700 000 euros",
+        "Plus de 817 000 euros",
+        "Plus de 1,2 million d'euros"
       ],
-      "correct": 0,
-      "explanation": "Cette aide représente 817 616 euros en 2026, selon le journal. Les opérateurs chiffrent leurs frais de collecte à 200 euros la tonne et demandent au minimum son maintien.",
+      "correct": 2,
+      "explanation": "La subvention, dite exceptionnelle, est calculée sur les quantités de textiles effectivement collectées. Le directeur des Petits Riens la juge « largement insuffisante », selon la RTBF du 15 décembre 2026.",
       "sourceSlug": "/fr/domaines/cleanliness",
       "sourceTitle": "Propreté : brigades régionales et perception immédiate des amendes",
       "provenance": {
         "sourceLastModified": "2026-12-15",
-        "sourceContentHash": "sha256:8ea7f2561e51d8192a6954db12f2b80f",
-        "generatedAt": "2026-12-15T09:41:38.499Z",
+        "sourceContentHash": "sha256:4db14380f2555b526c6febb8daa9d755",
+        "generatedAt": "2026-12-15T11:40:24.184Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -77,21 +77,21 @@
       "id": "domain-cleanliness-1",
       "source": "domain",
       "domain": "Propreté",
-      "question": "Selon BRUZZ du 12 décembre 2026, sur quoi porte la facture d'environ 5 millions d'euros du Port de Bruxelles que Bruxelles-Propreté refuse de payer ?",
+      "question": "Depuis quelle date est-il interdit, en Région bruxelloise, de jeter les textiles usagés dans les sacs blancs ?",
       "options": [
-        "Le transport de déchets par péniche sur le canal",
-        "L'occupation de quais par des dépôts de conteneurs",
-        "Le dragage du canal devant l'incinérateur régional",
-        "L'eau du canal qui refroidit l'incinérateur régional"
+        "Le 1er janvier 2023",
+        "Le 1er janvier 2025",
+        "Le 1er juillet 2026",
+        "Le 1er janvier 2028"
       ],
-      "correct": 3,
-      "explanation": "Selon BRUZZ, un tribunal a donné raison à Bruxelles-Propreté, faute de base juridique dans la législation régionale, et le Port a fait appel.",
+      "correct": 1,
+      "explanation": "La collecte est assurée par des acteurs de l'économie sociale comme Terre, Oxfam et Les Petits Riens. Une responsabilité élargie des producteurs pour le textile est attendue en 2028.",
       "sourceSlug": "/fr/domaines/cleanliness",
       "sourceTitle": "Propreté : brigades régionales et perception immédiate des amendes",
       "provenance": {
         "sourceLastModified": "2026-12-15",
-        "sourceContentHash": "sha256:8ea7f2561e51d8192a6954db12f2b80f",
-        "generatedAt": "2026-12-15T09:41:38.499Z",
+        "sourceContentHash": "sha256:4db14380f2555b526c6febb8daa9d755",
+        "generatedAt": "2026-12-15T11:40:24.184Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -468,21 +468,21 @@
       "id": "domain-security-0",
       "source": "domain",
       "domain": "Sécurité",
-      "question": "Selon une dépêche Belga publiée par BRUZZ, quelle est la première priorité du Plan global de sécurité et de prévention 2027-2029, dont le gouvernement bruxellois a approuvé les objectifs stratégiques le 11 décembre 2026 ?",
+      "question": "Selon le ministre-président bruxellois, en commission des Affaires intérieures le 8 décembre 2026, combien de communes bruxelloises ont signé un protocole d'accord pour appliquer la loi sur l'approche administrative ?",
       "options": [
-        "La sécurité routière",
-        "La criminalité liée à la drogue",
-        "Les vols dans les transports",
-        "La cybercriminalité"
+        "Trois",
+        "Dix",
+        "Quatorze",
+        "Dix-neuf"
       ],
       "correct": 1,
-      "explanation": "Les autres priorités sont la tolérance zéro envers les violences psychiques, physiques et sexuelles, la délinquance juvénile, et le radicalisme et l'extrémisme violent.",
+      "explanation": "Trois communes ont en outre adopté le règlement de police nécessaire aux enquêtes d'intégrité. Le ministre-président reconnaît que la mise en place de ces outils contre le crime organisé est trop lente.",
       "sourceSlug": "/fr/domaines/security",
       "sourceTitle": "Sécurité : commissaire anti-drogues, Plan Gares, criminalité stable",
       "provenance": {
-        "sourceLastModified": "2026-12-12",
-        "sourceContentHash": "sha256:83b9dd3b518ffc03c5c7028562840430",
-        "generatedAt": "2026-12-15T09:41:38.499Z",
+        "sourceLastModified": "2026-12-15",
+        "sourceContentHash": "sha256:bc66dbf2e0e2a5e967fe00003d65415c",
+        "generatedAt": "2026-12-15T11:40:24.184Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -491,21 +491,21 @@
       "id": "domain-security-1",
       "source": "domain",
       "domain": "Sécurité",
-      "question": "Selon le rapport annuel de l'Observatoire de safe.brussels publié le 4 décembre 2026, combien d'infractions judiciaires la police a-t-elle enregistrées en Région bruxelloise en 2025 ?",
+      "question": "Quel montant annuel représente le fonds fédéral que le ministre-président bruxellois a dit vouloir recentrer sur la sécurité, en commission du Parlement bruxellois le 8 décembre 2026 ?",
       "options": [
-        "98 500 infractions",
-        "135 600 infractions",
-        "152 042 infractions",
-        "210 300 infractions"
+        "35 millions d'euros",
+        "55 millions d'euros",
+        "68,9 millions d'euros",
+        "120 millions d'euros"
       ],
-      "correct": 2,
-      "explanation": "C'est 11 % de moins qu'en 2024 et 7 % de plus qu'en 2016, soit en moyenne 121 faits pour 1 000 habitants.",
+      "correct": 1,
+      "explanation": "Il veut que chaque euro du fonds ait un objectif de sécurité clairement identifiable. Il n'a annoncé ni décision ni calendrier sur la transmission des rapports de l'Inspection des finances au Parlement.",
       "sourceSlug": "/fr/domaines/security",
       "sourceTitle": "Sécurité : commissaire anti-drogues, Plan Gares, criminalité stable",
       "provenance": {
-        "sourceLastModified": "2026-12-12",
-        "sourceContentHash": "sha256:83b9dd3b518ffc03c5c7028562840430",
-        "generatedAt": "2026-12-15T09:41:38.499Z",
+        "sourceLastModified": "2026-12-15",
+        "sourceContentHash": "sha256:bc66dbf2e0e2a5e967fe00003d65415c",
+        "generatedAt": "2026-12-15T11:40:24.184Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -514,21 +514,21 @@
       "id": "domain-social-0",
       "source": "domain",
       "domain": "Social",
-      "question": "Selon le compte rendu de la séance plénière du 20 novembre 2026 de l'Assemblée réunie de la Commission communautaire commune (Cocom), qu'a décidé le Collège réuni pour les 285 places d'hébergement pour familles sans abri ouvertes l'hiver précédent ?",
+      "question": "Combien de personnes au maximum le futur centre régional d'accueil « La Porte d'Ulysse », à Haren, pourra-t-il héberger, selon le communiqué de citydev.brussels du 15 décembre 2026 ?",
       "options": [
-        "Les maintenir ouvertes toute l'année",
-        "Les fermer à la fin du mois de mars",
-        "Les réserver aux hommes seuls sans abri",
-        "Les confier à Fedasil dès janvier 2027"
+        "150",
+        "240",
+        "350",
+        "500"
       ],
-      "correct": 0,
-      "explanation": "Un membre du Collège réuni a indiqué que ces 285 places restent ouvertes toute l'année, tout en jugeant la capacité disponible insuffisante. Fin octobre 2026, Bruss'help disposait de 2 865 places d'urgence et de transit.",
+      "correct": 2,
+      "explanation": "Le centre occupera deux immeubles de bureaux inoccupés de l'avenue du Bourget. Le chantier peut démarrer en février 2027 et coûte 5,15 millions d'euros hors TVA.",
       "sourceSlug": "/fr/domaines/social",
       "sourceTitle": "Social : dispositif d'accueil réduit, Samusocial saturé, CPAS sous pression",
       "provenance": {
-        "sourceLastModified": "2026-12-10",
-        "sourceContentHash": "sha256:0429d7f2b05d86fc0e44165404bd54c0",
-        "generatedAt": "2026-12-10T15:53:55.792Z",
+        "sourceLastModified": "2026-12-15",
+        "sourceContentHash": "sha256:3359e468db4ca8f99333212fdf5538d3",
+        "generatedAt": "2026-12-15T11:40:24.184Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -537,21 +537,21 @@
       "id": "domain-social-1",
       "source": "domain",
       "domain": "Social",
-      "question": "Selon le ministre bruxellois de l'Égalité des chances, entendu en commission du Parlement bruxellois le 17 novembre 2026, pour quand la finalisation du plan régional unique d'égalité des chances est-elle prévue ?",
+      "question": "Quelle association exploitera le futur centre d'accueil « La Porte d'Ulysse », à Haren, pour le compte de la Région de Bruxelles-Capitale ?",
       "options": [
-        "Fin 2026",
-        "Mi-2027",
-        "Fin 2027",
-        "Fin 2029"
+        "Le Samusocial",
+        "BelRefugees",
+        "La Croix-Rouge",
+        "Fedasil"
       ],
-      "correct": 2,
-      "explanation": "Les associations sont consultées et des groupes de travail doivent compléter la consultation écrite de la société civile. Les mesures LGBTQIA+ de ce plan pourront être intégrées au plan d'action interfédéral 2026-2030.",
+      "correct": 1,
+      "explanation": "citydev.brussels a attribué le marché de travaux le 15 décembre 2026. Les travaux sont financés en partie par la Région et en partie par l'association.",
       "sourceSlug": "/fr/domaines/social",
       "sourceTitle": "Social : dispositif d'accueil réduit, Samusocial saturé, CPAS sous pression",
       "provenance": {
-        "sourceLastModified": "2026-12-10",
-        "sourceContentHash": "sha256:0429d7f2b05d86fc0e44165404bd54c0",
-        "generatedAt": "2026-12-10T15:53:55.792Z",
+        "sourceLastModified": "2026-12-15",
+        "sourceContentHash": "sha256:3359e468db4ca8f99333212fdf5538d3",
+        "generatedAt": "2026-12-15T11:40:24.184Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -606,21 +606,21 @@
       "id": "dossier-accessibilite-pmr-0",
       "source": "dossier",
       "domain": "Social",
-      "question": "Selon le communiqué de la STIB du 3 décembre 2026, repris par une dépêche Belga, quels horaires le service Taxibus doit-il progressivement offrir aux voyageurs en fauteuil roulant de grand gabarit ?",
+      "question": "Selon La DH du 15 décembre 2026, à quelle hauteur la SNCB prévoit-elle de rehausser les quais de la halte de Forest-Est pour faciliter l'accès aux trains ?",
       "options": [
-        "Du lundi au vendredi, de 6 h à 20 h",
-        "Du lundi au samedi, de 6 h à 22 h",
-        "Sept jours sur sept, de 5 h à 1 h",
-        "Sept jours sur sept, de 7 h à 23 h"
+        "28 centimètres",
+        "55 centimètres",
+        "78 centimètres",
+        "110 centimètres"
       ],
       "correct": 2,
-      "explanation": "Selon la STIB, ces voyageurs ne pouvaient voyager qu'à bord de ses minibus, du lundi au vendredi de 6 h à 20 h. Le remplacement progressif des minibus par des taxis de grand gabarit adaptés doit leur ouvrir les mêmes horaires que les autres clients du Taxibus.",
+      "explanation": "Le projet prévoit aussi un ascenseur et deux rampes pour les personnes à mobilité réduite. Il est à l'enquête publique jusqu'au 22 décembre 2026 ; l'information vient d'une seule rédaction.",
       "sourceSlug": "/fr/dossiers/accessibilite-pmr",
       "sourceTitle": "Accessibilité PMR",
       "provenance": {
-        "sourceLastModified": "2026-12-10",
-        "sourceContentHash": "sha256:c50cae7e5a53112a4b861d038f5e36af",
-        "generatedAt": "2026-12-10T15:53:55.792Z",
+        "sourceLastModified": "2026-12-15",
+        "sourceContentHash": "sha256:0f65bd98c3448ddc1cc964d6798027ed",
+        "generatedAt": "2026-12-15T11:40:24.184Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1661,5 +1661,5 @@
       }
     }
   ],
-  "reviewedCount": 43
+  "reviewedCount": 41
 }

@@ -294,6 +294,7 @@ export const routing = defineRouting({
       de: '/unterstuetzen',
     },
     '/quiz': '/quiz',
+    '/espresso': '/espresso',
     '/signal': '/signal',
     // `/subscribe` manquait a cette table. `buildMetadata` resout le chemin via
     // `getPathname` : sans entree, l'appel sans `path` retombait sur `/${locale}`

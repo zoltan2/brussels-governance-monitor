@@ -30,6 +30,7 @@ import type { Locale } from '@/i18n/routing';
 import { getRadarLastModifiedDate } from '@/lib/radar';
 import { getLatestChangelogDate } from '@/lib/changelog';
 import { entreesPubliees } from '@/lib/nouveautes';
+import { espressoActif } from '@/lib/espresso';
 import { SITE_LAUNCH_DATE, getExplainerLastModified } from '@/lib/explainer-dates';
 
 type Href = Parameters<typeof getPathname>[0]['href'];
@@ -324,6 +325,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { href: '/quiz' },
     { href: '/signal' },
     { href: '/subscribe' },
+    // Absente tant que le podcast n'est pas branché (la page répond alors 404).
+    ...(espressoActif() ? [{ href: '/espresso' as const }] : []),
   ];
 
   const EXPLAINERS_PREFIX = '/explainers/';

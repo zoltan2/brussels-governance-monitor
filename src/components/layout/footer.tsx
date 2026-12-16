@@ -84,8 +84,10 @@ export function Footer() {
               <NavLink zone="pied-de-page" href="/radar" className="hover:text-neutral-700">
                 {t('radar')}
               </NavLink>
-              {/* PROTOTYPE : le podcast est en pause, le jeu du jour prend sa place.
-                  Le Stuut n'existe qu'en FR, Amai ! prend le relais dans les autres langues. */}
+              <NavLink zone="pied-de-page" href="/espresso" className="hover:text-neutral-700">
+                Bruxelles Espresso
+              </NavLink>
+              {/* Le jeu du jour. Le Stuut n'existe qu'en FR, Amai ! prend le relais dans les autres langues. */}
               <a
                 href={game.url}
                 // Nouvel onglet : le traceur n'empêche pas la navigation, l'attribut suffit.

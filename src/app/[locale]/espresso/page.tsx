@@ -13,7 +13,10 @@ import { routing, type Locale } from '@/i18n/routing';
 import { Breadcrumb } from '@/components/breadcrumb';
 import { buildMetadata } from '@/lib/metadata';
 import { TrackedAnchor } from '@/components/tracked-link';
-import { chargerEpisodes, CONTACT, espressoActif, PLATEFORMES, TEXTES, type EpisodeEspresso } from '@/lib/espresso';
+import { LecteurTasse } from '@/components/espresso/lecteur-tasse';
+import scene from '@/components/espresso/espresso.module.css';
+import { BANDE_ANNONCE, TRADUCTIONS_BANDE_ANNONCE } from '@/lib/espresso-bande-annonce';
+import { chargerEpisodes, CONTACT, espressoActif, lancementAVenir, PLATEFORMES, TEXTES, type EpisodeEspresso } from '@/lib/espresso';
 
 type Params = { params: Promise<{ locale: string }> };
 
@@ -36,30 +39,60 @@ export default async function PageEspresso({ params }: Params) {
   const t = TEXTES[langue];
   const tb = await getTranslations({ locale, namespace: 'breadcrumb' });
   const episodes = await chargerEpisodes(langue);
+  const traductions = langue === 'fr' ? undefined : TRADUCTIONS_BANDE_ANNONCE[langue];
 
   return (
-    <section className="py-12">
-      <div className="mx-auto max-w-3xl px-4">
-        <Breadcrumb items={[{ label: tb('home'), href: '/' }, { label: t.titre }]} />
-        <h1 className="mb-2 text-2xl font-bold text-neutral-900">{t.titre}</h1>
-        <p className="text-base text-neutral-700">{t.chapeau}</p>
-        <ul aria-label={t.abonner} className="mb-10 mt-5 flex flex-wrap gap-2">
-          {PLATEFORMES.filter((p) => p.url).map((p) => (
-            <li key={p.nom}>
-              <TrackedAnchor
-                href={p.url}
-                rel="noopener"
-                event="espresso-abonnement"
-                eventData={{ plateforme: p.nom }}
-                className="inline-flex min-h-[44px] items-center rounded-md border border-neutral-300 bg-white px-4 text-sm font-semibold text-brand-700 hover:border-brand-700"
-              >
-                {p.nom}
-              </TrackedAnchor>
-            </li>
-          ))}
-        </ul>
+    <>
+      <section className={scene.scene} aria-labelledby="espresso-titre">
+        <div className={scene.cadre}>
+          <Breadcrumb items={[{ label: tb('home'), href: '/' }, { label: t.titre }]} />
+          <LecteurTasse
+            textes={t.lecteur}
+            traductions={traductions}
+            entete={
+              <>
+                <h1 id="espresso-titre" className={scene.titre}>
+                  {t.titre}
+                </h1>
+                <p className={scene.chapeau}>{t.chapeau}</p>
+                {!episodes?.length && (
+                  <p className={scene.date}>{lancementAVenir(new Date()) ? t.lancement : t.vide}</p>
+                )}
+              </>
+            }
+          >
+            <noscript>
+              <audio controls preload="none" src={BANDE_ANNONCE.url} aria-label={t.lecteur.ecouter} className="w-full" />
+            </noscript>
+            <div className={scene.abonnement}>
+              <h2 className={scene.abonnementTitre}>{t.abonner}</h2>
+              <ul className={scene.plateformes}>
+                {PLATEFORMES.filter((p) => p.url).map((p) => (
+                  <li key={p.nom}>
+                    <TrackedAnchor
+                      href={p.url}
+                      rel="noopener"
+                      event="espresso-abonnement"
+                      eventData={{ plateforme: p.nom }}
+                      className={p.nom === 'RSS' ? scene.rss : scene.plateforme}
+                    >
+                      {p.nom}
+                    </TrackedAnchor>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <details className={scene.transcription}>
+              <summary>{t.lecteur.transcription}</summary>
+              <p lang="fr">{BANDE_ANNONCE.phrases.map((p) => p.texte).join(' ')}</p>
+              {traductions && <p>{traductions.join(' ')}</p>}
+            </details>
+          </LecteurTasse>
+        </div>
+      </section>
+      <section className="py-12">
+        <div className="mx-auto max-w-3xl px-4">
         {episodes === null && <p className="text-sm text-neutral-600">{t.panne}</p>}
-        {episodes?.length === 0 && <p className="text-sm text-neutral-600">{t.vide}</p>}
         <ul className="space-y-12">
           {episodes?.map((e) => (
             <li key={e.id}>
@@ -87,8 +120,9 @@ export default async function PageEspresso({ params }: Params) {
             </TrackedAnchor>
           </p>
         </div>
-      </div>
-    </section>
+        </div>
+      </section>
+    </>
   );
 }
 

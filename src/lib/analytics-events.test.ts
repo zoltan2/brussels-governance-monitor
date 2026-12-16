@@ -118,10 +118,17 @@ const EVENEMENTS_LIENS = [
   'soutien-clic',
   // En-tête, menu et pied de page, avec `zone` et `cible` (28/09/2026).
   'navigation-clic',
+  // Page Bruxelles Espresso : boutons d'abonnement (plateforme en propriété) et
+  // courriel « Proposer un sujet ».
+  'espresso-abonnement',
+  'espresso-sujet',
 ];
 
 /** Les actions sans navigation, mesurées par appel explicite. */
 const EVENEMENTS_ACTIONS = [
+  // Bruxelles Espresso : début et fin d'écoute.
+  'espresso-ecoute-debut',
+  'espresso-ecoute-fin',
   'jeux-ouvert',
   'jeux-onglet',
   'jeux-question-repondue',

@@ -5,7 +5,8 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { routing } from '@/i18n/routing';
-import { chargerEpisodes, espressoActif, lireEpisodes, ORIGINE_AUDIO, PLATEFORMES, TEXTES } from './espresso';
+import { BANDE_ANNONCE, minutes, rangPhrase, TRADUCTIONS_BANDE_ANNONCE } from './espresso-bande-annonce';
+import { chargerEpisodes, espressoActif, lancementAVenir, lireEpisodes, ORIGINE_AUDIO, PLATEFORMES, TEXTES } from './espresso';
 
 const bon = {
   id: 'a', slug: '2026-12-16-sujet', day: '2026-12-16', title: 'Sujet', description: 'Texte', transcript: 'Un.\n\nDeux.', origin: 'speech', audioLang: 'fr',
@@ -40,5 +41,34 @@ describe('Bruxelles Espresso', () => {
   it('la CSP autorise la lecture de l’audio', () => {
     const config = readFileSync(join(process.cwd(), 'next.config.ts'), 'utf-8');
     expect(config.match(/"media-src[^"]*"/)?.[0] ?? '').toContain(ORIGINE_AUDIO);
+  });
+  it('la date du premier épisode disparaît après le 11 janvier 2027, heure de Bruxelles', () => {
+    expect(lancementAVenir(new Date('2026-12-16T12:00:00Z'))).toBe(true);
+    expect(lancementAVenir(new Date('2027-01-11T22:59:00Z'))).toBe(true);
+    expect(lancementAVenir(new Date('2027-01-11T23:00:00Z'))).toBe(false);
+  });
+});
+
+describe('paroles de la bande-annonce', () => {
+  const { phrases, duree } = BANDE_ANNONCE;
+  const a = (t: number) => phrases[rangPhrase(phrases, t)].texte;
+  it('la bonne phrase au bon moment', () => {
+    expect(a(0)).toContain('Qui décide quoi');
+    expect(a(5.07)).toContain('Qui décide quoi'); // silence : la dernière dite reste
+    expect(a(5.08)).toContain('Région');
+    expect(a(5.88)).toContain('Commune');
+    expect(a(20)).toContain('90');
+    expect(a(duree)).toContain('Abonnez-vous');
+  });
+  it('des temps qui se suivent, dans la durée du son, et une traduction par phrase', () => {
+    phrases.forEach((p, i) => {
+      expect(p.b).toBeGreaterThan(p.a);
+      if (i) expect(p.a).toBeGreaterThanOrEqual(phrases[i - 1].b);
+    });
+    expect(phrases.at(-1)!.b).toBeLessThanOrEqual(duree);
+    for (const t of Object.values(TRADUCTIONS_BANDE_ANNONCE)) expect(t).toHaveLength(phrases.length);
+  });
+  it('le temps restant se lit en minutes', () => {
+    expect([minutes(37.8), minutes(60), minutes(0.2), minutes(-1)]).toEqual(['0:38', '1:00', '0:01', '0:00']);
   });
 });

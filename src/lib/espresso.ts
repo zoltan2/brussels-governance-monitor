@@ -18,7 +18,7 @@ export const ORIGINE_AUDIO = 'https://podcast.governance.brussels';
 export const PLATEFORMES: { nom: string; url: string }[] = [
   { nom: 'Apple Podcasts', url: 'https://podcasts.apple.com/be/podcast/bruxelles-espresso/id6848155162' },
   { nom: 'Spotify', url: '' },
-  { nom: 'Deezer', url: '' },
+  { nom: 'Deezer', url: 'https://www.deezer.com/show/1003895042' },
   { nom: 'YouTube', url: '' },
   { nom: 'RSS', url: `${ORIGINE_AUDIO}/@bxlespresso/feed.xml` },
 ];

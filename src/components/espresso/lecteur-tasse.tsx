@@ -4,34 +4,40 @@
 'use client';
 
 /**
- * La tasse géante : elle EST le lecteur. Le café et l'anneau suivent le vrai
- * temps de lecture, les paroles s'affichent au rythme de la voix.
+ * Les trois visages du lecteur : la tasse géante, les petites tasses du
+ * comptoir et le petit lecteur du bas. Le son lui-même vit dans
+ * src/lib/espresso-ecoute.ts.
  *
- * Aucun son ne se charge avant le clic (`preload="none"`) : l'hébergeur répond
- * 429 aux visites rapprochées. Les paroles sont masquées aux lecteurs d'écran
- * dès que la lecture commence ; la transcription complète est juste à côté.
+ * Les paroles sont masquées aux lecteurs d'écran dès que la lecture commence ;
+ * la transcription complète est juste à côté.
  */
-import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
+import { useEffect, useRef, type RefObject } from 'react';
 import { Pause, Play, RotateCcw } from 'lucide-react';
-import { track } from '@/lib/analytics';
-import { BANDE_ANNONCE, minutes, rangPhrase } from '@/lib/espresso-bande-annonce';
-import type { TextesLecteur } from '@/lib/espresso';
+import { BANDE_ANNONCE, minutes, rangPhrase, type Piste } from '@/lib/espresso-bande-annonce';
+import {
+  arreter, basculer, reculer, remplissage, signalerVisible, useCourant, useInstant, useMouvementReduit,
+  type Etat,
+} from '@/lib/espresso-ecoute';
+import type { TextesLecteur } from '@/lib/espresso-textes';
 import { Tasse } from './tasse';
 import s from './espresso.module.css';
 
-type Etat = 'repos' | 'attente' | 'lecture' | 'pause' | 'fini' | 'erreur';
+const actif = (e: Etat) => e === 'lecture' || e === 'attente';
 
-const REQUETE = '(prefers-reduced-motion: reduce)';
-function useMouvementReduit(): boolean {
-  return useSyncExternalStore(
-    (f) => {
-      const m = window.matchMedia(REQUETE);
-      m.addEventListener('change', f);
-      return () => m.removeEventListener('change', f);
-    },
-    () => window.matchMedia(REQUETE).matches,
-    () => false,
-  );
+/** Ce que fait le bouton maintenant, en toutes lettres. */
+function libelle(etat: Etat, t: TextesLecteur, ecouter: string): string {
+  return { repos: ecouter, erreur: ecouter, attente: t.attente, lecture: t.pause, pause: t.reprendre, fini: t.reecouter }[etat];
+}
+
+/** Tant que cette piste est la piste en cours, dit si son bouton est à l'écran. */
+function useVisible(bouton: RefObject<HTMLButtonElement | null>, id: string) {
+  const estCourante = useCourant()?.piste.id === id;
+  useEffect(() => {
+    if (!bouton.current || !estCourante) return;
+    const o = new IntersectionObserver(([e]) => signalerVisible(id, e.isIntersecting));
+    o.observe(bouton.current);
+    return () => o.disconnect();
+  }, [bouton, id, estCourante]);
 }
 
 /** Une phrase courte s'affiche plus grand : « Région ? » remplit l'écran. */
@@ -40,129 +46,66 @@ function taille(texte: string): string {
 }
 
 export function LecteurTasse({
+  piste,
+  ecouter,
   textes: t,
-  traductions,
+  paroles,
   entete,
   children,
 }: {
+  piste: Piste;
+  /** Libellé du bouton avant l'écoute. */
+  ecouter: string;
   textes: TextesLecteur;
-  /** Une par phrase, si la page n'est pas en français. */
-  traductions?: string[];
+  /**
+   * Bande-annonce : paroles synchronisées, avec une traduction par phrase hors du
+   * français. Épisode : son titre et sa description, car le flux n'a pas de temps.
+   */
+  paroles: { traductions?: string[] } | { titre: string; description: string | null };
   /** Titre, sous-titre et date, rendus par le serveur. */
   entete: React.ReactNode;
   /** Transcription et abonnement, rendus par le serveur. */
   children: React.ReactNode;
 }) {
-  const { url, duree, phrases } = BANDE_ANNONCE;
-  const audio = useRef<HTMLAudioElement>(null);
   const bouton = useRef<HTMLButtonElement>(null);
-  const paroles = useRef<HTMLDivElement>(null);
-  const debutCompte = useRef(false);
-  const [etat, setEtat] = useState<Etat>('repos');
-  const [temps, setTemps] = useState(0);
-  const [horsEcran, setHorsEcran] = useState(false);
+  const texte = useRef<HTMLDivElement>(null);
   const reduit = useMouvementReduit();
-
-  // Pendant la lecture, le temps est relu à chaque image : `timeupdate` (4 fois
-  // par seconde) ferait avancer le café par à-coups.
-  useEffect(() => {
-    if (etat !== 'lecture') return;
-    let image = requestAnimationFrame(function suivre() {
-      if (audio.current) setTemps(audio.current.currentTime);
-      image = requestAnimationFrame(suivre);
-    });
-    return () => cancelAnimationFrame(image);
-  }, [etat]);
-
-  useEffect(() => {
-    if (!bouton.current) return;
-    const o = new IntersectionObserver(([e]) => setHorsEcran(!e.isIntersecting));
-    o.observe(bouton.current);
-    return () => o.disconnect();
-  }, []);
-
-  const enCours = etat === 'lecture' || etat === 'attente';
-
-  function basculer() {
-    const a = audio.current;
-    if (!a) return;
-    if (enCours) {
-      a.pause();
-      setEtat('pause');
-      return;
-    }
-    if (etat === 'erreur') a.load();
-    setEtat('attente');
-    // Sur téléphone, les paroles peuvent être sous le bord de l'écran : on les
-    // amène juste en vue. `nearest` ne bouge rien si elles y sont déjà.
-    if (etat === 'repos') paroles.current?.scrollIntoView({ block: 'nearest', behavior: reduit ? 'auto' : 'smooth' });
-    // Un refus du navigateur ou un clic sur pause pendant le chargement rejette
-    // la promesse : seule une vraie erreur du fichier (onError) est annoncée.
-    a.play().catch(() => setEtat((e) => (e === 'attente' ? 'pause' : e)));
-  }
-
-  function reculer() {
-    const a = audio.current;
-    if (!a) return;
-    a.currentTime = Math.max(0, a.currentTime - 10);
-    setTemps(a.currentTime);
-    if (etat === 'fini') setEtat('pause');
-  }
+  const instant = useInstant(piste);
+  const { etat, temps, duree } = instant;
+  useVisible(bouton, piste.id);
+  useEffect(() => arreter, []);
 
   const commence = etat !== 'repos' && etat !== 'erreur';
-  const rang = rangPhrase(phrases, temps);
-  // Mouvement réduit : le café monte d'un cran par seconde, sans glisser.
-  const f = etat === 'fini' ? 1 : (reduit ? Math.floor(temps) : temps) / duree;
-  const reste = t.reste.replace('{t}', minutes(etat === 'fini' ? 0 : duree - temps));
-  const action = {
-    repos: t.ecouter, erreur: t.ecouter, attente: t.attente, lecture: t.pause, pause: t.reprendre, fini: t.reecouter,
-  }[etat];
-  const Icone = enCours ? Pause : Play;
-  const question = !commence || (rang === 0 && temps < phrases[0].a);
-  const texte = question ? t.question : phrases[rang].texte;
+  const Icone = actif(etat) ? Pause : Play;
+
+  function clic() {
+    basculer(piste);
+    // Sur téléphone, les paroles peuvent être sous le bord de l'écran : on les
+    // amène juste en vue. `nearest` ne bouge rien si elles y sont déjà.
+    if (!commence) texte.current?.scrollIntoView({ block: 'nearest', behavior: reduit ? 'auto' : 'smooth' });
+  }
 
   return (
     <div className={s.lecteur}>
-      <audio
-        ref={audio}
-        src={url}
-        preload="none"
-        onPlaying={() => {
-          setEtat('lecture');
-          if (!debutCompte.current) track('espresso-ecoute-debut', { episode: 'bande-annonce' });
-          debutCompte.current = true;
-        }}
-        onWaiting={() => setEtat('attente')}
-        onPause={(e) => {
-          if (!e.currentTarget.ended) setEtat((x) => (x === 'erreur' ? x : 'pause'));
-        }}
-        onEnded={() => {
-          setEtat('fini');
-          track('espresso-ecoute-fin', { episode: 'bande-annonce' });
-          debutCompte.current = false;
-        }}
-        onError={() => setEtat('erreur')}
-      />
-
       <div className={s.entete}>{entete}</div>
 
       <div className={s.colonneTasse}>
-        <button ref={bouton} type="button" onClick={basculer} aria-describedby="espresso-temps" className={s.tasse}>
+        <button ref={bouton} type="button" onClick={clic} aria-describedby="espresso-temps" className={s.tasse}>
           <span className={s.dessin}>
-            <Tasse f={f} />
-            <Icone className={`${s.icone} ${enCours ? s.iconeDiscrete : ''}`} aria-hidden="true" fill="currentColor" strokeWidth={1} />
+            <Tasse f={remplissage(instant, reduit)} />
+            <Icone className={`${s.icone} ${actif(etat) ? s.iconeDiscrete : ''}`} aria-hidden="true" fill="currentColor" strokeWidth={1} />
           </span>
-          <span className={s.action}>{action}</span>
+          <span className={s.action}>{libelle(etat, t, ecouter)}</span>
         </button>
         <div className={s.commandes}>
           {commence && (
-            <button type="button" onClick={reculer} aria-label={t.reculer} className={s.reculer}>
+            <button type="button" onClick={() => reculer()} aria-label={t.reculer} className={s.reculer}>
               <RotateCcw size={20} aria-hidden="true" />
               <span aria-hidden="true">10</span>
             </button>
           )}
           <span id="espresso-temps" className={s.temps}>
-            {commence ? reste : t.duree.replace('{s}', String(Math.round(duree)))}
+            {commence ? t.reste.replace('{t}', minutes(duree - temps)) : t.duree.replace('{s}', String(Math.round(piste.duree)))}
             {!commence && t.langue && ` · ${t.langue}`}
           </span>
         </div>
@@ -170,27 +113,104 @@ export function LecteurTasse({
       </div>
 
       <div className={s.colonneTexte}>
-        <div ref={paroles} className={`${s.paroles} ${traductions ? s.bilingue : ''}`} aria-hidden={commence || undefined}>
-          <p key={texte + rang} lang={question ? undefined : 'fr'} className={`${s.phrase} ${taille(texte)}`}>
-            {texte}
-          </p>
-          {!question && traductions && phrases[rang].texte !== traductions[rang] && (
-            <p className={s.traduction}>{traductions[rang]}</p>
-          )}
-        </div>
+        {'titre' in paroles ? (
+          <div ref={texte} className={s.paroles}>
+            <h2 className={`${s.phrase} ${s.longue}`}>{paroles.titre}</h2>
+            {paroles.description && <p className={s.traduction}>{paroles.description}</p>}
+          </div>
+        ) : (
+          <div ref={texte} className={`${s.paroles} ${paroles.traductions ? s.bilingue : ''}`} aria-hidden={commence || undefined}>
+            <Paroles question={t.question} commence={commence} temps={temps} traductions={paroles.traductions} />
+          </div>
+        )}
         {children}
       </div>
-
-      {enCours && horsEcran && (
-        <div className={s.mini}>
-          <button type="button" onClick={basculer} aria-label={t.pause} className={s.miniBouton}>
-            <Tasse f={f} className={s.miniTasse} />
-            <Pause size={14} className={s.miniIcone} aria-hidden="true" fill="currentColor" strokeWidth={1} />
-          </button>
-          <span className={s.miniTitre}>Bruxelles Espresso</span>
-          <span className={s.temps}>{reste}</span>
-        </div>
-      )}
     </div>
   );
+}
+
+function Paroles({ question, commence, temps, traductions }: { question: string; commence: boolean; temps: number; traductions?: string[] }) {
+  const { phrases } = BANDE_ANNONCE;
+  const rang = rangPhrase(phrases, temps);
+  const avant = !commence || temps < phrases[0].a;
+  const texte = avant ? question : phrases[rang].texte;
+  return (
+    <>
+      <p key={texte + rang} lang={avant ? undefined : 'fr'} className={`${s.phrase} ${taille(texte)}`}>
+        {texte}
+      </p>
+      {!avant && traductions && phrases[rang].texte !== traductions[rang] && <p className={s.traduction}>{traductions[rang]}</p>}
+    </>
+  );
+}
+
+/** Une tasse du comptoir : le bouton, puis l'état en toutes lettres. */
+export function PetiteTasse({ piste, textes: t }: { piste: Piste; textes: TextesLecteur }) {
+  const bouton = useRef<HTMLButtonElement>(null);
+  const reduit = useMouvementReduit();
+  const instant = useInstant(piste);
+  const { etat, temps, duree } = instant;
+  useVisible(bouton, piste.id);
+  const Icone = actif(etat) ? Pause : Play;
+  const statut = actif(etat)
+    ? t.reste.replace('{t}', minutes(duree - temps))
+    : { repos: t.aEcouter, pause: t.enCours, fini: t.ecoute, erreur: t.erreur }[etat as 'repos' | 'pause' | 'fini' | 'erreur'];
+  return (
+    <>
+      <button
+        ref={bouton}
+        type="button"
+        onClick={() => basculer(piste)}
+        aria-label={`${libelle(etat, t, t.ecouterCourt)} : ${piste.titre}`}
+        className={s.petiteTasse}
+      >
+        <Tasse f={remplissage(instant, reduit)} />
+        <Icone className={s.icone} aria-hidden="true" fill="currentColor" strokeWidth={1} />
+      </button>
+      <span role={etat === 'erreur' ? 'status' : undefined} className={s.statut}>{statut}</span>
+    </>
+  );
+}
+
+/** Reste en bas de l'écran quand la tasse qui joue n'est plus visible. */
+export function MiniLecteur({ textes: t }: { textes: TextesLecteur }) {
+  const c = useCourant();
+  const reduit = useMouvementReduit();
+  if (!c || c.visible || !(actif(c.instant.etat) || c.instant.etat === 'pause')) return null;
+  const { instant, piste } = c;
+  const Icone = actif(instant.etat) ? Pause : Play;
+  return (
+    <div className={s.mini} data-hide-print="">
+      <button type="button" onClick={() => basculer(piste)} aria-label={`${libelle(instant.etat, t, t.ecouterCourt)} : ${piste.titre}`} className={s.miniBouton}>
+        <Tasse f={remplissage(instant, reduit)} className={s.miniTasse} />
+        <Icone size={14} className={s.miniIcone} aria-hidden="true" fill="currentColor" strokeWidth={1} />
+      </button>
+      <span className={s.miniTitre}>{piste.titre}</span>
+      <span className={s.temps}>{t.reste.replace('{t}', minutes(instant.duree - instant.temps))}</span>
+    </div>
+  );
+}
+
+/** Une adresse directe (`#slug`) ouvre les volets de l'épisode visé, et ceux qui le contiennent. */
+export function OuvreAncre() {
+  useEffect(() => {
+    const ouvrir = () => {
+      let id = '';
+      try {
+        id = decodeURIComponent(window.location.hash.slice(1));
+      } catch {
+        return;
+      }
+      const cible = id ? document.getElementById(id) : null;
+      if (!cible?.hasAttribute('data-episode')) return;
+      const volet = cible.querySelector('details');
+      if (volet) volet.open = true;
+      for (let p = cible.closest('details'); p; p = p.parentElement?.closest('details') ?? null) p.open = true;
+      cible.scrollIntoView();
+    };
+    ouvrir();
+    window.addEventListener('hashchange', ouvrir);
+    return () => window.removeEventListener('hashchange', ouvrir);
+  }, []);
+  return null;
 }

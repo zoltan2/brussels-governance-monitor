@@ -3,7 +3,8 @@
 
 /**
  * Bruxelles Espresso : /fr/espresso, /nl/espresso, /en/espresso, /de/espresso.
- * Données et activation : src/lib/espresso.ts.
+ * Données, activation et état de la page : src/lib/espresso.ts.
+ * Textes : src/lib/espresso-textes.ts. Lecture : src/lib/espresso-ecoute.ts.
  */
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
@@ -11,20 +12,35 @@ import { connection } from 'next/server';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { routing, type Locale } from '@/i18n/routing';
 import { Breadcrumb } from '@/components/breadcrumb';
-import { buildMetadata } from '@/lib/metadata';
+import { FicheEpisode, VoletEpisode } from '@/components/espresso/episode';
+import { LecteurTasse, MiniLecteur, OuvreAncre, PetiteTasse } from '@/components/espresso/lecteur-tasse';
+import { Tasse } from '@/components/espresso/tasse';
+import s from '@/components/espresso/espresso.module.css';
 import { TrackedAnchor } from '@/components/tracked-link';
-import { LecteurTasse } from '@/components/espresso/lecteur-tasse';
-import scene from '@/components/espresso/espresso.module.css';
-import { BANDE_ANNONCE, TRADUCTIONS_BANDE_ANNONCE } from '@/lib/espresso-bande-annonce';
-import { chargerEpisodes, CONTACT, espressoActif, lancementAVenir, PLATEFORMES, TEXTES, type EpisodeEspresso } from '@/lib/espresso';
+import { BANDE_ANNONCE, ID_BANDE_ANNONCE, type Piste, TRADUCTIONS_BANDE_ANNONCE } from '@/lib/espresso-bande-annonce';
+import { chargerEpisodes, CONTACT, dresser, espressoActif, FLUX_RSS, jourABruxelles, lancementAVenir, PLATEFORMES } from '@/lib/espresso';
+import { donneesStructurees } from '@/lib/espresso-jsonld';
+import { TEXTES } from '@/lib/espresso-textes';
+import { buildMetadata } from '@/lib/metadata';
 
 type Params = { params: Promise<{ locale: string }> };
+
+/** Au-delà, les épisodes plus anciens se rangent dans un volet. */
+const AU_COMPTOIR = 7;
+/** Pleine, à moitié, presque vide : les trois gorgées d'un épisode. */
+const NIVEAUX = [1, 0.5, 0.1];
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { locale } = await params;
   if (!routing.locales.includes(locale as Locale)) return {};
   const t = TEXTES[locale as Locale];
-  return buildMetadata({ locale, title: t.titre, description: t.description, path: '/espresso' });
+  const base = buildMetadata({
+    locale, title: t.titreSeo, description: t.description, path: '/espresso', absoluteTitle: true, ogParams: 'type=espresso',
+  });
+  return {
+    ...base,
+    alternates: { ...base.alternates, types: { 'application/rss+xml': [{ url: FLUX_RSS, title: t.titre }] } },
+  };
 }
 
 export default async function PageEspresso({ params }: Params) {
@@ -39,34 +55,67 @@ export default async function PageEspresso({ params }: Params) {
   const t = TEXTES[langue];
   const tb = await getTranslations({ locale, namespace: 'breadcrumb' });
   const episodes = await chargerEpisodes(langue);
+  const { etat, vedette, comptoir } = dresser(episodes);
+  const maintenant = new Date();
+
   const traductions = langue === 'fr' ? undefined : TRADUCTIONS_BANDE_ANNONCE[langue];
+  const bande: Piste = { id: ID_BANDE_ANNONCE, url: BANDE_ANNONCE.url, duree: BANDE_ANNONCE.duree, titre: t.bandeAnnonce };
+  const piste: Piste = vedette?.audioUrl
+    ? { id: vedette.id, url: vedette.audioUrl, duree: vedette.seconds, titre: vedette.title }
+    : bande;
+  const ecouter = !vedette
+    ? t.ecouterBande
+    : vedette.day === jourABruxelles(maintenant) ? t.ecouterJour : t.ecouterDernier;
+  const langueVoix = vedette && vedette.audioLang === langue ? '' : vedette ? (t.langueAudio[vedette.audioLang] ?? '') : t.lecteur.langue;
+  const annonce = { avant: lancementAVenir(maintenant) ? t.lancement : t.bientot, panne: t.panne, service: null }[etat];
+
+  const transcriptionBande = (
+    <details className={s.volet}>
+      <summary>{t.transcription}</summary>
+      <p lang="fr">{BANDE_ANNONCE.phrases.map((p) => p.texte).join(' ')}</p>
+      {traductions && <p>{traductions.join(' ')}</p>}
+    </details>
+  );
 
   return (
     <>
-      <section className={scene.scene} aria-labelledby="espresso-titre">
-        <div className={scene.cadre}>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(donneesStructurees(langue, t, episodes ?? [])).replace(/</g, '\\u003c') }}
+      />
+      <section
+        className={s.scene}
+        aria-labelledby="espresso-titre"
+        {...(vedette ? { id: vedette.slug, 'data-episode': '' } : {})}
+      >
+        <div className={s.cadre}>
           <Breadcrumb items={[{ label: tb('home'), href: '/' }, { label: t.titre }]} />
           <LecteurTasse
-            textes={t.lecteur}
-            traductions={traductions}
+            piste={piste}
+            ecouter={ecouter}
+            textes={{ ...t.lecteur, langue: langueVoix }}
+            paroles={vedette ? { titre: vedette.title, description: vedette.description } : { traductions }}
             entete={
               <>
-                <h1 id="espresso-titre" className={scene.titre}>
+                <h1 id="espresso-titre" className={s.titre}>
                   {t.titre}
                 </h1>
-                <p className={scene.chapeau}>{t.chapeau}</p>
-                {!episodes?.length && (
-                  <p className={scene.date}>{lancementAVenir(new Date()) ? t.lancement : t.vide}</p>
+                <p className={s.chapeau}>{t.chapeau}</p>
+                {annonce && <p className={s.date}>{annonce}</p>}
+                {vedette && (
+                  <p className={s.date}>
+                    <time dateTime={vedette.day}>{dateLongue(vedette.day, langue)}</time>
+                  </p>
                 )}
               </>
             }
           >
             <noscript>
-              <audio controls preload="none" src={BANDE_ANNONCE.url} aria-label={t.lecteur.ecouter} className="w-full" />
+              <audio controls preload="none" src={piste.url} aria-label={ecouter} className="w-full" />
             </noscript>
-            <div className={scene.abonnement}>
-              <h2 className={scene.abonnementTitre}>{t.abonner}</h2>
-              <ul className={scene.plateformes}>
+            <div className={s.abonnement}>
+              <h2 className={s.abonnementTitre}>{t.abonner}</h2>
+              <ul className={s.plateformes}>
                 {PLATEFORMES.filter((p) => p.url).map((p) => (
                   <li key={p.nom}>
                     <TrackedAnchor
@@ -74,7 +123,7 @@ export default async function PageEspresso({ params }: Params) {
                       rel="noopener"
                       event="espresso-abonnement"
                       eventData={{ plateforme: p.nom }}
-                      className={p.nom === 'RSS' ? scene.rss : scene.plateforme}
+                      className={p.nom === 'RSS' ? s.rss : s.plateforme}
                     >
                       {p.nom}
                     </TrackedAnchor>
@@ -82,107 +131,132 @@ export default async function PageEspresso({ params }: Params) {
                 ))}
               </ul>
             </div>
-            <details className={scene.transcription}>
-              <summary>{t.lecteur.transcription}</summary>
-              <p lang="fr">{BANDE_ANNONCE.phrases.map((p) => p.texte).join(' ')}</p>
-              {traductions && <p>{traductions.join(' ')}</p>}
-            </details>
+            {vedette ? <VoletEpisode episode={vedette} langue={langue} /> : transcriptionBande}
           </LecteurTasse>
         </div>
       </section>
-      <section className="py-12">
-        <div className="mx-auto max-w-3xl px-4">
-        {episodes === null && <p className="text-sm text-neutral-600">{t.panne}</p>}
-        <ul className="space-y-12">
-          {episodes?.map((e) => (
-            <li key={e.id}>
-              <Episode episode={e} langue={langue} />
-            </li>
-          ))}
-        </ul>
-        <div className="mt-14 space-y-8 border-t border-neutral-200 pt-10 text-base text-neutral-700">
+
+      <section className={s.clair} aria-labelledby="gorgees">
+        <div className={s.cadreSection}>
+          <h2 id="gorgees" className={s.titreSection}>{t.gorgeesTitre}</h2>
+          <ol className={s.gorgees}>
+            {t.gorgees.map((g, i) => (
+              <li key={g.titre} className={s.gorgee}>
+                <Tasse f={NIVEAUX[i]} fond className={s.gorgeeTasse} />
+                <div>
+                  <h3 className={s.gorgeeTitre}>{g.titre}</h3>
+                  <p className={s.gorgeeTexte}>{g.texte}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {etat === 'service' && (
+        <section className={s.scene} aria-labelledby="comptoir">
+          <div className={s.cadreSection}>
+            <h2 id="comptoir" className={s.titreSection}>{t.comptoirTitre}</h2>
+            <p className={s.intro}>{t.comptoirIntro}</p>
+            <ul className={s.comptoir}>
+              {comptoir.slice(0, AU_COMPTOIR).map((e) => (
+                <FicheEpisode key={e.id} episode={e} langue={langue} date={dateLongue(e.day, langue)} />
+              ))}
+              {vedette && (
+                <li className={s.fiche}>
+                  <div className={s.poste}>
+                    <PetiteTasse piste={bande} textes={t.lecteur} />
+                  </div>
+                  <h3 className={s.ficheTitre}>{t.bandeAnnonce}</h3>
+                  <noscript>
+                    <audio controls preload="none" src={bande.url} aria-label={t.ecouterBande} className="w-full" />
+                  </noscript>
+                  {transcriptionBande}
+                </li>
+              )}
+            </ul>
+            {comptoir.length > AU_COMPTOIR && (
+              <details className={s.volet}>
+                <summary>{t.plusAnciens}</summary>
+                <ul className={s.comptoir}>
+                  {comptoir.slice(AU_COMPTOIR).map((e) => (
+                    <FicheEpisode key={e.id} episode={e} langue={langue} date={dateLongue(e.day, langue)} />
+                  ))}
+                </ul>
+              </details>
+            )}
+          </div>
+        </section>
+      )}
+
+      <section className={s.page}>
+        <div className={`${s.cadreSection} ${s.coulisses}`}>
           <div>
-            <h2 className="mb-2 text-xl font-semibold text-neutral-900">{t.quiTitre}</h2>
-            <p>{t.qui}</p>
+            <h2 className={s.titreSection}>{t.quiTitre}</h2>
+            <p className={s.qui}>{t.qui}</p>
           </div>
           <div>
-            <h2 className="mb-2 text-xl font-semibold text-neutral-900">{t.methodeTitre}</h2>
-            <p>{t.methode}</p>
+            <h2 className={s.titreSection}>{t.recetteTitre}</h2>
+            <ol className={s.recette}>
+              {t.recette.map((etape) => (
+                <li key={etape}>{etape}</li>
+              ))}
+            </ol>
           </div>
-          <p>
-            {t.question}{' '}
+        </div>
+      </section>
+
+      <section className={s.scene} aria-labelledby="commande">
+        <div className={`${s.cadreSection} ${s.commande}`}>
+          <h2 id="commande" className={s.commandeTitre}>{t.commandeTitre}</h2>
+          <div>
+            <p className={s.commandeTexte}>{t.commande}</p>
             <TrackedAnchor
               href={`mailto:${CONTACT}?subject=${encodeURIComponent(t.titre)}`}
               event="espresso-sujet"
-              className="text-brand-700 underline underline-offset-2 hover:text-brand-800"
+              className={s.action}
             >
               {t.proposer}
             </TrackedAnchor>
-          </p>
-        </div>
+          </div>
         </div>
       </section>
+
+      <section className={s.page} aria-labelledby="faq">
+        <div className={`${s.cadreSection} ${s.faq}`}>
+          <h2 id="faq" className={s.titreSection}>{t.faqTitre}</h2>
+          <div>
+            {t.faq.map(({ q, r }) => (
+              <details key={q} className={s.question}>
+                <summary>{q}</summary>
+                <p>
+                  <AvecCourriel texte={r} />
+                </p>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <MiniLecteur textes={t.lecteur} />
+      <OuvreAncre />
     </>
   );
 }
 
-function Episode({ episode: e, langue }: { episode: EpisodeEspresso; langue: Locale }) {
-  const t = TEXTES[langue];
-  const jour = new Intl.DateTimeFormat(`${langue}-BE`, { dateStyle: 'long', timeZone: 'UTC' }).format(
-    new Date(`${e.day}T12:00:00Z`),
-  );
-  const classeLien = 'text-brand-700 underline underline-offset-2 hover:text-brand-800';
-  return (
-    <article id={e.slug} aria-labelledby={`titre-${e.id}`} className="scroll-mt-24">
-      <h2 id={`titre-${e.id}`} className="text-xl font-semibold text-neutral-900">
-        {e.title}
-      </h2>
-      <p className="mt-1 text-sm text-neutral-600">
-        <time dateTime={e.day}>{jour}</time>
-        {e.audioLang !== langue && t.langueAudio[e.audioLang] && ` · ${t.langueAudio[e.audioLang]}`}
-      </p>
-      {e.description && <p className="mt-3 text-base text-neutral-700">{e.description}</p>}
-      {e.audioUrl && (
-        <audio controls preload="none" src={e.audioUrl} aria-label={e.title} className="mt-4 w-full" />
-      )}
-      <details className="mt-3">
-        <summary className="inline-flex min-h-[44px] cursor-pointer items-center text-sm font-semibold text-brand-700">
-          {t.transcription}
-        </summary>
-        {e.origin === 'translation' && <p className="mb-2 text-sm text-neutral-600">{t.automatique}</p>}
-        <div className="space-y-3 text-base text-neutral-800">
-          {e.transcript.split(/\n\s*\n/).map((paragraphe, i) => (
-            <p key={i}>{paragraphe}</p>
-          ))}
-        </div>
-      </details>
-      <ListeDeLiens titre={t.sources} liens={e.sources} classe={classeLien} />
-      <ListeDeLiens titre={t.savoirPlus} liens={e.links} classe={classeLien} />
-      {e.episodeUrl && (
-        <p className="mt-3 text-sm">
-          <a href={e.episodeUrl} className={classeLien}>
-            {t.ecouter}
-          </a>
-        </p>
-      )}
-    </article>
-  );
+function dateLongue(jour: string, langue: Locale): string {
+  return new Intl.DateTimeFormat(`${langue}-BE`, { dateStyle: 'full', timeZone: 'UTC' }).format(new Date(`${jour}T12:00:00Z`));
 }
 
-function ListeDeLiens({ titre, liens, classe }: { titre: string; liens: { label: string; url: string }[]; classe: string }) {
-  if (liens.length === 0) return null;
+/** L'adresse de contact, écrite dans une réponse, devient un lien. */
+function AvecCourriel({ texte }: { texte: string }) {
+  const [avant, apres] = texte.split(CONTACT);
+  if (apres === undefined) return texte;
   return (
-    <div className="mt-3 text-sm">
-      <h3 className="font-semibold text-neutral-900">{titre}</h3>
-      <ul className="mt-1 space-y-1">
-        {liens.map((l) => (
-          <li key={l.url}>
-            <a href={l.url} rel="noopener" className={classe}>
-              {l.label}
-            </a>
-          </li>
-        ))}
-      </ul>
-    </div>
+    <>
+      {avant}
+      <a href={`mailto:${CONTACT}`}>{CONTACT}</a>
+      {apres}
+    </>
   );
 }

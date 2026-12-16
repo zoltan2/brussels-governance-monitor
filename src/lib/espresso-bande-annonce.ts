@@ -13,6 +13,11 @@ import type { Locale } from '@/i18n/routing';
 /** Origine des fichiers audio, à garder dans `media-src` (next.config.ts). */
 export const ORIGINE_AUDIO = 'https://podcast.governance.brussels';
 
+/** Ce qu'une tasse sait jouer. */
+export type Piste = { id: string; url: string; duree: number; titre: string };
+/** La bande-annonce n'est pas mémorisée : la question d'ouverture doit revenir à chaque visite. */
+export const ID_BANDE_ANNONCE = 'bande-annonce';
+
 /** Phrase dite entre `a` et `b`, en secondes. */
 export type Phrase = { a: number; b: number; texte: string };
 

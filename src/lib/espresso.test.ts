@@ -6,7 +6,11 @@ import { join } from 'node:path';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { routing } from '@/i18n/routing';
 import { BANDE_ANNONCE, minutes, rangPhrase, TRADUCTIONS_BANDE_ANNONCE } from './espresso-bande-annonce';
-import { chargerEpisodes, espressoActif, lancementAVenir, lireEpisodes, ORIGINE_AUDIO, PLATEFORMES, TEXTES } from './espresso';
+import { chargerEpisodes, espressoActif, dresser, lancementAVenir, lireEpisodes, ORIGINE_AUDIO, PLATEFORMES } from './espresso';
+import { donneesStructurees } from './espresso-jsonld';
+import { TEXTES } from './espresso-textes';
+
+vi.mock('@/i18n/navigation', () => ({ getPathname: ({ locale, href }: { locale: string; href: string }) => `/${locale}${href}` }));
 
 const bon = {
   id: 'a', slug: '2026-12-16-sujet', day: '2026-12-16', title: 'Sujet', description: 'Texte', transcript: 'Un.\n\nDeux.', origin: 'speech', audioLang: 'fr',
@@ -35,7 +39,7 @@ describe('Bruxelles Espresso', () => {
     for (const l of routing.locales) expect(TEXTES[l].titre).toBe('Bruxelles Espresso');
   });
   it('chaque langue dit qui parle et la part de l’IA ; les plateformes sont en https ou absentes', () => {
-    for (const l of routing.locales) { expect(TEXTES[l].qui).toContain('Zoltán Jánosi'); expect(TEXTES[l].methode).toMatch(/\b(IA|AI|KI)\b/); }
+    for (const l of routing.locales) { expect(TEXTES[l].qui).toContain('Zoltán Jánosi'); expect(TEXTES[l].recette.join(' ')).toMatch(/\b(IA|AI|KI)\b/); }
     for (const p of PLATEFORMES) expect(p.url).toMatch(/^(https:\/\/.+)?$/);
   });
   it('la CSP autorise la lecture de l’audio', () => {
@@ -46,6 +50,31 @@ describe('Bruxelles Espresso', () => {
     expect(lancementAVenir(new Date('2026-12-16T12:00:00Z'))).toBe(true);
     expect(lancementAVenir(new Date('2027-01-11T22:59:00Z'))).toBe(true);
     expect(lancementAVenir(new Date('2027-01-11T23:00:00Z'))).toBe(false);
+  });
+});
+
+describe('état de la page', () => {
+  const ep = (id: string, day: string, x = {}) => lireEpisodes({ episodes: [{ ...bon, id, slug: id, day, ...x }] })[0];
+  it('flux muet : panne ; flux vide : avant le lancement', () => {
+    expect(dresser(null)).toEqual({ etat: 'panne', vedette: null, comptoir: [] });
+    expect(dresser([])).toEqual({ etat: 'avant', vedette: null, comptoir: [] });
+  });
+  it('le plus récent dans la tasse, les autres au comptoir, quel que soit l’ordre du flux', () => {
+    const r = dresser([ep('lundi', '2027-01-11'), ep('mercredi', '2027-01-13'), ep('mardi', '2027-01-12')]);
+    expect(r.etat).toBe('service');
+    expect(r.vedette?.id).toBe('mercredi');
+    expect(r.comptoir.map((e) => e.id)).toEqual(['mardi', 'lundi']);
+  });
+  it('un épisode sans son ne prend pas la tasse, mais reste lisible au comptoir', () => {
+    const r = dresser([ep('a', '2027-01-11'), ep('b', '2027-01-12', { audioUrl: null })]);
+    expect(r.vedette?.id).toBe('a');
+    expect(r.comptoir.map((e) => e.id)).toEqual(['b']);
+  });
+  it('données structurées : une série, un épisode rattaché, son adresse directe', () => {
+    const [serie, e] = donneesStructurees('fr', TEXTES.fr, [ep('a', '2027-01-11')])['@graph'] as Record<string, unknown>[];
+    expect(serie['@type']).toBe('PodcastSeries');
+    expect(e).toMatchObject({ '@type': 'PodcastEpisode', partOfSeries: { '@id': serie['@id'] }, associatedMedia: { duration: 'PT88S' } });
+    expect(e.url).toMatch(/\/fr\/espresso#a$/);
   });
 });
 

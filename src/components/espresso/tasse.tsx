@@ -1,12 +1,19 @@
 // SPDX-License-Identifier: LicenseRef-SOURCE-AVAILABLE
 // Copyright (c) 2024-2026 Advice That SRL. All rights reserved.
 
-/** Le signe de Bruxelles Espresso : une tasse vue d'en haut, remplie de `f` (0 à 1). Décorative. */
-export function Tasse({ f, className }: { f: number; className?: string }) {
+const TOUR = 2 * Math.PI * 92;
+
+/**
+ * Le signe de Bruxelles Espresso : une tasse vue d'en haut, remplie de `f` (0 à 1).
+ * Décorative. `fond` pose un disque nuit dessous, pour les fonds clairs.
+ * Sert aussi à l'image de partage : attributs SVG simples, sans `pathLength`.
+ */
+export function Tasse({ f, fond = false, className, taille }: { f: number; fond?: boolean; className?: string; taille?: number }) {
   const plein = Math.min(1, Math.max(0, f));
   const crema = 44 * Math.sqrt(plein);
   return (
-    <svg viewBox="-100 -100 200 200" className={className} aria-hidden="true" focusable="false">
+    <svg viewBox="-100 -100 200 200" width={taille} height={taille} className={className} aria-hidden="true" focusable="false">
+      {fond && <circle r="100" fill="#0d2234" />}
       <circle r="92" fill="none" stroke="#fff" strokeWidth="7" opacity="0.28" />
       {plein > 0 && (
         <circle
@@ -15,8 +22,7 @@ export function Tasse({ f, className }: { f: number; className?: string }) {
           stroke="#f2a93b"
           strokeWidth="7"
           strokeLinecap="round"
-          pathLength="1"
-          strokeDasharray={`${plein} 1`}
+          strokeDasharray={`${plein * TOUR} ${TOUR}`}
           transform="rotate(-90)"
         />
       )}

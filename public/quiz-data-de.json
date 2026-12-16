@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:40:47.356Z",
+  "generatedAt": "2026-12-16T12:46:53.620Z",
   "locale": "de",
   "poolSize": 72,
   "questionsPerSession": 10,
@@ -54,21 +54,21 @@
       "id": "domain-cleanliness-0",
       "source": "domain",
       "domain": "Sauberkeit",
-      "question": "Wie hoch ist laut einer Belga-Meldung vom 14. Dezember 2026 die Hilfe der Brüsseler Regierung im Jahr 2026 für die Unternehmen der Sozialwirtschaft, die Alttextilien sammeln, nach rund 676.000 Euro im Jahr 2025?",
+      "question": "Was sieht das Kooperationsabkommen vom 20.10.2026 zwischen den drei belgischen Regionen über Verpackungsabfälle zum Pfand vor?",
       "options": [
-        "Rund 500.000 Euro",
-        "Rund 700.000 Euro",
-        "Mehr als 817.000 Euro",
-        "Mehr als 1,2 Millionen Euro"
+        "Es ist ab 2027 Pflicht",
+        "Es gilt nur für Dosen",
+        "Es erfordert die Einigung der drei Regionen",
+        "Es ist bis 2040 verboten"
       ],
       "correct": 2,
-      "explanation": "Die als außerordentlich bezeichnete Subvention wird nach den tatsächlich gesammelten Textilmengen berechnet. Der Direktor von Les Petits Riens nennt sie laut RTBF vom 15. Dezember 2026 bei Weitem unzureichend.",
+      "explanation": "Das Abkommen legt einen Mindestrahmen fest: Ein Pfand würde ein ausführendes Kooperationsabkommen erfordern. Der Umweltausschuss des Brüsseler Parlaments nahm den Zustimmungstext mit 11 Stimmen bei 3 Enthaltungen an, laut seinem Bericht vom 09.12.2026.",
       "sourceSlug": "/de/bereiche/cleanliness",
       "sourceTitle": "Sauberkeit: Regionalbrigaden und sofortige Bußgelderhebung",
       "provenance": {
-        "sourceLastModified": "2026-12-15",
-        "sourceContentHash": "sha256:778e48a9655f8df85257eab20cfd8edc",
-        "generatedAt": "2026-12-15T11:40:47.356Z",
+        "sourceLastModified": "2026-12-16",
+        "sourceContentHash": "sha256:e4ac8fd52fc33978224c3cd423b690fc",
+        "generatedAt": "2026-12-16T12:46:53.620Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -77,21 +77,21 @@
       "id": "domain-cleanliness-1",
       "source": "domain",
       "domain": "Sauberkeit",
-      "question": "Seit welchem Datum dürfen Alttextilien in der Region Brüssel nicht mehr in die weißen Säcke geworfen werden?",
+      "question": "Um wie viel müssen die Verpackungsabfälle pro Einwohner bis 2040 laut der EU-Verordnung 2025/40 über Verpackungen sinken?",
       "options": [
-        "1. Januar 2023",
-        "1. Januar 2025",
-        "1. Juli 2026",
-        "1. Januar 2028"
+        "Um 5 %",
+        "Um 10 %",
+        "Um 25 %",
+        "Um 15 %"
       ],
-      "correct": 1,
-      "explanation": "Die Sammlung übernehmen Akteure der Sozialwirtschaft wie Terre, Oxfam und Les Petits Riens. Eine erweiterte Herstellerverantwortung für Textilien wird 2028 erwartet.",
+      "correct": 3,
+      "explanation": "Die Zwischenschritte sind 5 % bis 2030 und 10 % bis 2035, gegenüber 2018. Für Belgien ist 2022 das Bezugsjahr, laut dem Bericht des Brüsseler Parlaments vom 09.12.2026.",
       "sourceSlug": "/de/bereiche/cleanliness",
       "sourceTitle": "Sauberkeit: Regionalbrigaden und sofortige Bußgelderhebung",
       "provenance": {
-        "sourceLastModified": "2026-12-15",
-        "sourceContentHash": "sha256:778e48a9655f8df85257eab20cfd8edc",
-        "generatedAt": "2026-12-15T11:40:47.356Z",
+        "sourceLastModified": "2026-12-16",
+        "sourceContentHash": "sha256:e4ac8fd52fc33978224c3cd423b690fc",
+        "generatedAt": "2026-12-16T12:46:53.620Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -192,21 +192,21 @@
       "id": "domain-economy-0",
       "source": "domain",
       "domain": "Wirtschaft",
-      "question": "Welche nicht eingehaltene Verpflichtung führte laut BRUZZ vom 09.12.2026 mit dazu, dass Audi Brussels nach der Schließung seines Werks in Forest Ende Februar 2025 der Region Brüssel 4,9 Millionen Euro Innovationsförderung zurückzahlte?",
+      "question": "Seit welchem Jahr zahlt die Gesellschaft Centre de Tri, eine Tochter von Bruxelles-Propreté, dem Hafen Brüssel keine Gebühr mehr für das Kanalwasser, laut dem Parlamentsbericht vom 09.12.2026?",
       "options": [
-        "Zehn Jahre in Brüssel tätig zu bleiben",
-        "Hundert Stellen für Forscher zu schaffen",
-        "Die Ergebnisse der Projekte zu veröffentlichen",
-        "Die Hälfte der Projekte selbst zu finanzieren"
+        "Seit 2018",
+        "Seit 2022",
+        "Seit 2024",
+        "Seit 2026"
       ],
-      "correct": 0,
-      "explanation": "Die von Innoviris, der regionalen Einrichtung, die die Förderung gewährt hatte, veranlasste Prüfung ergab, dass mehrere Bedingungen nicht erfüllt waren. Audi zahlte laut BRUZZ ohne Gerichtsverfahren zurück.",
+      "correct": 1,
+      "explanation": "Laut dem Wirtschaftsminister bestreitet die Gesellschaft das Recht des Hafens, diese Gebühr zu verlangen. Das Gericht erster Instanz Brüssel gab dem Hafen am 24.04.2026 unrecht.",
       "sourceSlug": "/de/bereiche/economy",
       "sourceTitle": "Wirtschaft: Städtische Freizone (Hafen + Audi Forest), KI-Hauptstadt",
       "provenance": {
-        "sourceLastModified": "2026-12-12",
-        "sourceContentHash": "sha256:e42cfcadb8125271ea175f570b108380",
-        "generatedAt": "2026-12-15T09:47:32.061Z",
+        "sourceLastModified": "2026-12-16",
+        "sourceContentHash": "sha256:a225b9f7652122f0f2366936937fd527",
+        "generatedAt": "2026-12-16T12:46:53.620Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -215,21 +215,21 @@
       "id": "domain-economy-1",
       "source": "domain",
       "domain": "Wirtschaft",
-      "question": "Welche ist laut BRUZZ vom 09.12.2026 die einzige belgische Instanz, deren Zustimmung fehlt, um die belgische Ratifizierung von CETA, dem Freihandelsabkommen zwischen der Europäischen Union und Kanada, abzuschließen?",
+      "question": "Wozu dient das Kanalwasser für die Müllverbrennungsanlage in Neder-Over-Heembeek, um das laut BRUZZ vom 12.12.2026 mit dem Hafen Brüssel gestritten wird?",
       "options": [
-        "Die Wallonische Region",
-        "Die Deutschsprachige Gemeinschaft",
-        "Die Föderation Wallonie-Brüssel",
-        "Die Region Brüssel-Hauptstadt"
+        "Zur Kühlung des Dampfs der Turbinen",
+        "Zum Waschen der Müllwagen",
+        "Zum Sortieren von Wertstoffen",
+        "Zum Bewässern der Parks der Region"
       ],
-      "correct": 3,
-      "explanation": "BRUZZ zitiert eine schriftliche Antwort des Brüsseler Ministerpräsidenten auf die Frage eines Abgeordneten. Laut BRUZZ bestätigte dies auch der föderale Außenminister.",
+      "correct": 0,
+      "explanation": "Laut BRUZZ beläuft sich die von Bruxelles-Propreté bestrittene Rechnung auf rund 5 Millionen Euro. Ein Ordonnanzentwurf soll dem Hafen das Recht geben, diese Gebühren zu erheben.",
       "sourceSlug": "/de/bereiche/economy",
       "sourceTitle": "Wirtschaft: Städtische Freizone (Hafen + Audi Forest), KI-Hauptstadt",
       "provenance": {
-        "sourceLastModified": "2026-12-12",
-        "sourceContentHash": "sha256:e42cfcadb8125271ea175f570b108380",
-        "generatedAt": "2026-12-15T09:47:32.061Z",
+        "sourceLastModified": "2026-12-16",
+        "sourceContentHash": "sha256:a225b9f7652122f0f2366936937fd527",
+        "generatedAt": "2026-12-16T12:46:53.620Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -238,21 +238,21 @@
       "id": "domain-education-0",
       "source": "domain",
       "domain": "Bildung",
-      "question": "Welcher Anteil der Schüler, die von den niederländischsprachigen Sekundarschulen in Brüssel endgültig verwiesen wurden, findet keine neue Schule, laut dem Lokaal Overlegplatform (LOP) Brussel Secundair Onderwijs, zitiert von BRUZZ am 19.11.2026?",
+      "question": "Wie alt sind die Jugendlichen, an die sich Parcours+ richtet, das Programm der COCOF gegen Schulabbruch, für das am 16.12.2026 35 Projekte angekündigt wurden?",
       "options": [
-        "45 %",
-        "55 %",
-        "65 %",
-        "75 %"
+        "3 bis 12 Jahre",
+        "5 bis 18 Jahre",
+        "18 bis 30 Jahre",
+        "11 bis 25 Jahre"
       ],
-      "correct": 2,
-      "explanation": "Laut LOP finden 65 % der endgültig verwiesenen Schüler, also 105 Schüler, keine neue Schule. Die niederländischsprachigen Sekundarschulen in Brüssel haben im Schuljahr 2025-2026 161 Schüler endgültig verwiesen, gegenüber 179 im Schuljahr 2024-2025.",
+      "correct": 3,
+      "explanation": "Parcours+ richtet sich an Jugendliche, die die Schule ganz verlassen haben oder in einer sehr schwierigen Lage sind. Es ist mit 2.994.000 Euro für drei akademische Jahre ausgestattet, von Dezember 2026 bis August 2029.",
       "sourceSlug": "/de/bereiche/education",
       "sourceTitle": "Bildung: Krippenplätze, Schulabbruch und Spannungen Cocof/VGC",
       "provenance": {
-        "sourceLastModified": "2026-12-02",
-        "sourceContentHash": "sha256:c9a16264c5dc021d77c19d2cfb4212ea",
-        "generatedAt": "2026-12-06T08:22:34.147Z",
+        "sourceLastModified": "2026-12-16",
+        "sourceContentHash": "sha256:e019c0258447adb62e30b4a1bfee47d2",
+        "generatedAt": "2026-12-16T12:46:53.620Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -261,21 +261,21 @@
       "id": "domain-education-1",
       "source": "domain",
       "domain": "Bildung",
-      "question": "Welche Altersgrenze gilt seit dem Studienjahr 2026-2027 für den Zugang zur Studienbeihilfe der niederländischsprachigen Studierenden, die in die Zuständigkeit der Flämischen Gemeinschaft fällt?",
+      "question": "Welchen Betrag gewährt die Region Brüssel laut einer Belga-Meldung vom 16.12.2026 der VoG Kozac gegen Schulabbruch im niederländischsprachigen Unterricht?",
       "options": [
-        "Jünger als 24 Jahre sein",
-        "Jünger als 26 Jahre sein",
-        "Jünger als 28 Jahre sein",
-        "Jünger als 30 Jahre sein"
+        "0,4 Millionen Euro",
+        "1,2 Millionen Euro",
+        "5,6 Millionen Euro",
+        "10,8 Millionen Euro"
       ],
-      "correct": 3,
-      "explanation": "Die Studienbeihilfe steht nur noch Studierenden unter 30 Jahren offen, die mindestens 54 Studienpunkte belegen müssen, mit Ausnahmen. Die niederländischsprachigen Studierenden wandten sich bei der Demonstration vom 17.11.2026 in Brüssel gegen diese Sparmaßnahmen der flämischen Regierung.",
+      "correct": 1,
+      "explanation": "Eine im September 2026 im Rat der VGC eingereichte Anfrage nannte 1,02 Millionen Euro und fragte, warum dieser Anteil ohne Projektaufruf vergeben wird.",
       "sourceSlug": "/de/bereiche/education",
       "sourceTitle": "Bildung: Krippenplätze, Schulabbruch und Spannungen Cocof/VGC",
       "provenance": {
-        "sourceLastModified": "2026-12-02",
-        "sourceContentHash": "sha256:c9a16264c5dc021d77c19d2cfb4212ea",
-        "generatedAt": "2026-12-06T08:22:34.147Z",
+        "sourceLastModified": "2026-12-16",
+        "sourceContentHash": "sha256:e019c0258447adb62e30b4a1bfee47d2",
+        "generatedAt": "2026-12-16T12:46:53.620Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -422,21 +422,21 @@
       "id": "domain-mobility-0",
       "source": "domain",
       "domain": "Mobilität",
-      "question": "Welchen Betrag sieht die Beliris-Zusatzvereinbarung für 2025 und 2026 zwischen der föderalen und der Brüsseler Regierung laut La Libre vom 14.12.2026 für den Tunnel Loi-Belliard in Brüssel vor?",
+      "question": "Wie viele mobile Lidar-Blitzer will die Region Brüssel laut einer Belga-Meldung vom 15.12.2026 im Jahr 2027 mieten, um die Geschwindigkeit zu kontrollieren?",
       "options": [
-        "Bis zu 100 Millionen Euro",
-        "Bis zu 29,5 Millionen Euro",
-        "Bis zu 50 Millionen Euro",
-        "Bis zu 286 Millionen Euro"
+        "Drei",
+        "Sieben",
+        "Neunzehn",
+        "Dreißig"
       ],
-      "correct": 0,
-      "explanation": "Die Einigung betrifft 286 Millionen Euro, davon 157,75 Millionen für Tunnel, Brücken und Viadukte. Laut der Zeitung musste der föderale Ministerrat die Zusatzvereinbarung noch billigen.",
+      "correct": 1,
+      "explanation": "Die Miete kostet fast 2 Millionen Euro. Ein Lidar misst die Geschwindigkeit per Laser, läuft mit Batterie und blitzt ohne Beamten, auch in Tunneln.",
       "sourceSlug": "/de/bereiche/mobility",
       "sourceTitle": "Mobilität: neuer Regionalplan, Metro 3 eingefroren, LEZ beibehalten",
       "provenance": {
-        "sourceLastModified": "2026-12-15",
-        "sourceContentHash": "sha256:f5bc06d87ba6e5a8af4eabadcaf496fa",
-        "generatedAt": "2026-12-15T09:47:32.061Z",
+        "sourceLastModified": "2026-12-16",
+        "sourceContentHash": "sha256:f5ee009d8147c7fb8b94ef6d7c27b789",
+        "generatedAt": "2026-12-16T12:46:53.620Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -445,21 +445,21 @@
       "id": "domain-mobility-1",
       "source": "domain",
       "domain": "Mobilität",
-      "question": "Der am 25.11.2026 in der Kammer eingebrachte Entwurf des föderalen Finanzgesetzes für 2027 legt für Beliris eine Obergrenze von 29,5 Millionen Euro fest. Was stellt dieser Betrag dar?",
+      "question": "Welcher Anteil der Transportfahrzeuge, die der regionale Kontrolldienst für den Straßentransport 2026 in Brüssel kontrollierte, verstieß laut einer Belga-Meldung vom 15.12.2026 gegen die Regeln?",
       "options": [
-        "Den Beliris-Rahmen für das ganze Jahr 2027",
-        "Die Zahlungen an die Region für das Jahr 2026",
-        "Das Budget des Tunnels Loi-Belliard bis 2029",
-        "Neue Verpflichtungen von Januar bis März 2027"
+        "15 %",
+        "35 %",
+        "55 %",
+        "75 %"
       ],
-      "correct": 3,
-      "explanation": "Es ist das Maximum, das die vorläufigen Haushaltsmittel zulassen. Es ist weder ein ausgezahlter Betrag noch der jährliche Beliris-Rahmen, der nicht veröffentlicht ist.",
+      "correct": 2,
+      "explanation": "Fast 6.500 Transportfahrzeuge wurden kontrolliert. Ein System zum Wiegen fahrender Lkw soll 2027 am Ring auf der Höhe von Anderlecht in Betrieb gehen.",
       "sourceSlug": "/de/bereiche/mobility",
       "sourceTitle": "Mobilität: neuer Regionalplan, Metro 3 eingefroren, LEZ beibehalten",
       "provenance": {
-        "sourceLastModified": "2026-12-15",
-        "sourceContentHash": "sha256:f5bc06d87ba6e5a8af4eabadcaf496fa",
-        "generatedAt": "2026-12-15T09:47:32.061Z",
+        "sourceLastModified": "2026-12-16",
+        "sourceContentHash": "sha256:f5ee009d8147c7fb8b94ef6d7c27b789",
+        "generatedAt": "2026-12-16T12:46:53.620Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -514,21 +514,21 @@
       "id": "domain-social-0",
       "source": "domain",
       "domain": "Soziales",
-      "question": "Wie viele Personen kann das künftige regionale Aufnahmezentrum « La Porte d'Ulysse » in Haren laut der Pressemitteilung von citydev.brussels vom 15. Dezember 2026 höchstens aufnehmen?",
+      "question": "Wie viele Personen beziehen laut dem Dashboard des ÖPD Sozialeingliederung im August 2026 das Eingliederungseinkommen in der Region Brüssel?",
       "options": [
-        "150",
-        "240",
-        "350",
-        "500"
+        "Rund 31.300",
+        "Rund 45.800",
+        "Rund 103.100",
+        "Rund 58.800"
       ],
-      "correct": 2,
-      "explanation": "Das Zentrum entsteht in zwei leerstehenden Bürogebäuden an der Avenue du Bourget. Die Arbeiten können im Februar 2027 beginnen und kosten 5,15 Millionen Euro ohne Mehrwertsteuer.",
+      "correct": 3,
+      "explanation": "Das sind 28,5 % mehr als im August 2025. Ganz Flandern zählt im selben Monat 55.307. Das Eingliederungseinkommen ist durch ein föderales Gesetz geregelt und wird von den ÖSHZ ausgezahlt.",
       "sourceSlug": "/de/bereiche/social",
       "sourceTitle": "Soziales: Aufnahmesystem gekürzt, Samusocial überlastet, ÖSHZ unter Druck",
       "provenance": {
-        "sourceLastModified": "2026-12-15",
-        "sourceContentHash": "sha256:d814eac7e00e19529feef581f7dd896e",
-        "generatedAt": "2026-12-15T11:40:47.356Z",
+        "sourceLastModified": "2026-12-16",
+        "sourceContentHash": "sha256:de1799f0e34f620604c42139c1ddbeb5",
+        "generatedAt": "2026-12-16T12:46:53.620Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -537,21 +537,21 @@
       "id": "domain-social-1",
       "source": "domain",
       "domain": "Soziales",
-      "question": "Welche Vereinigung wird das künftige Aufnahmezentrum « La Porte d'Ulysse » in Haren im Auftrag der Region Brüssel-Hauptstadt betreiben?",
+      "question": "Welcher Anteil der bei LINKup, dem Drogenkonsumraum in Molenbeek-Saint-Jean, registrierten Personen lebt auf der Straße, laut der am 16.12.2026 von Iriscare veröffentlichten Bilanz?",
       "options": [
-        "Samusocial",
-        "BelRefugees",
-        "Das Rote Kreuz",
-        "Fedasil"
+        "39,3 %",
+        "12,5 %",
+        "61,7 %",
+        "84,2 %"
       ],
-      "correct": 1,
-      "explanation": "citydev.brussels hat den Bauauftrag am 15. Dezember 2026 vergeben. Die Arbeiten werden teils von der Region, teils von der Vereinigung finanziert.",
+      "correct": 0,
+      "explanation": "LINKup wurde am 15.12.2025 eröffnet. In einem Jahr registrierten sich 429 Personen, und 6.395 Konsumvorgänge wurden überwacht, laut Iriscare.",
       "sourceSlug": "/de/bereiche/social",
       "sourceTitle": "Soziales: Aufnahmesystem gekürzt, Samusocial überlastet, ÖSHZ unter Druck",
       "provenance": {
-        "sourceLastModified": "2026-12-15",
-        "sourceContentHash": "sha256:d814eac7e00e19529feef581f7dd896e",
-        "generatedAt": "2026-12-15T11:40:47.356Z",
+        "sourceLastModified": "2026-12-16",
+        "sourceContentHash": "sha256:de1799f0e34f620604c42139c1ddbeb5",
+        "generatedAt": "2026-12-16T12:46:53.620Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -560,21 +560,21 @@
       "id": "domain-urban-planning-0",
       "source": "domain",
       "domain": "Stadtplanung",
-      "question": "Was ist laut dem Büroobservatorium Nr. 41 von perspective.brussels, veröffentlicht am 07.12.2026, die wichtigste neue Nutzung der Brüsseler Büros, deren Umnutzung genehmigt wurde, mit 70 % der betroffenen Flächen?",
+      "question": "Binnen welcher Frist muss die Brüsseler Verwaltung seit dem 20.08.2026 ihre Entscheidung über eine Städtebaugenehmigung für Solaranlagen bis 100 kW mitteilen, gerechnet ab dem Versand der Empfangsbestätigung?",
       "options": [
-        "Hotels",
-        "Geschäfte",
-        "Schulen",
-        "Wohnungen"
+        "Fünfzehn Tage",
+        "Sechzig Tage",
+        "Dreißig Tage",
+        "Neunzig Tage"
       ],
-      "correct": 3,
-      "explanation": "In den 2023 und 2024 genehmigten Projekten sind knapp 2.000 Wohnungen vorgesehen. Mit knapp 250.000 m² Bürofläche, deren Umnutzung genehmigt wurde, ist 2024 ein Rekord seit 1997.",
+      "correct": 2,
+      "explanation": "Die Entscheidung kann eine Erteilung oder eine Verweigerung sein. Ohne Entscheidung in dieser Frist gilt die Genehmigung als erteilt, wenn die Leistung die bestehende Anschlusskapazität an das Netz nicht übersteigt.",
       "sourceSlug": "/de/bereiche/urban-planning",
       "sourceTitle": "Städtebau: schnellere Genehmigungen und städtebauliche Amnestie",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:ce65de3f4f6db2752aaf8bc6114a1008",
-        "generatedAt": "2026-12-08T12:51:54.416Z",
+        "sourceLastModified": "2026-12-16",
+        "sourceContentHash": "sha256:45177ce3780c0168d949dd03393eac89",
+        "generatedAt": "2026-12-16T12:46:53.620Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -583,21 +583,21 @@
       "id": "domain-urban-planning-1",
       "source": "domain",
       "domain": "Stadtplanung",
-      "question": "Laut BRUZZ hat das Brüsseler Parlament am 04.12.2026 im Plenum eine Entschließung zur 3-30-300-Regel angenommen. Wofür steht die Zahl 300 in dieser Regel?",
+      "question": "Bis wann will ein Brüsseler Ordonnanzvorschlag die Nutzung des ehemaligen NATO-Hauptquartiers durch die Justiz von Genehmigungen befreien, laut einem Mitautor, zitiert im Parlamentsbericht vom 14.12.2026?",
       "options": [
-        "300 gepflanzte Bäume je Gemeinde und Jahr",
-        "Ein öffentlicher Park für höchstens 300 Wohnungen",
-        "Eine Grünfläche in weniger als 300 Metern",
-        "300 Quadratmeter Grün je Viertel"
+        "Bis Dezember 2027",
+        "Bis Dezember 2030",
+        "Bis Dezember 2035",
+        "Bis Dezember 2040"
       ],
-      "correct": 2,
-      "explanation": "Die 3-30-300-Regel sieht drei Bäume in Sichtweite jeder Wohnung, 30 % Baumkronenbedeckung je Viertel und eine Grünfläche in weniger als 300 Metern vor; die Entschließung fordert die Regierung auf, mehrere Maßnahmen zu prüfen, darunter einen Brüsseler Baumfonds.",
+      "correct": 1,
+      "explanation": "Der Standort, heute Justitia genannt, dient Gerichtszwecken. Der Ausschuss für Raumordnung des Brüsseler Parlaments nahm den Text mit 11 Stimmen bei 4 Enthaltungen an.",
       "sourceSlug": "/de/bereiche/urban-planning",
       "sourceTitle": "Städtebau: schnellere Genehmigungen und städtebauliche Amnestie",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:ce65de3f4f6db2752aaf8bc6114a1008",
-        "generatedAt": "2026-12-08T12:51:54.416Z",
+        "sourceLastModified": "2026-12-16",
+        "sourceContentHash": "sha256:45177ce3780c0168d949dd03393eac89",
+        "generatedAt": "2026-12-16T12:46:53.620Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -848,9 +848,9 @@
       "sourceSlug": "/de/dossiers/cpas-bruxellois",
       "sourceTitle": "Brüsseler ÖSHZ",
       "provenance": {
-        "sourceLastModified": "2026-12-12",
-        "sourceContentHash": "sha256:7b3c4e15a4fbf6eb67cdfe7b2c6b8478",
-        "generatedAt": "2026-12-15T09:47:32.061Z",
+        "sourceLastModified": "2026-12-16",
+        "sourceContentHash": "sha256:6d9f03af7a82252a48cd652e85871c47",
+        "generatedAt": "2026-12-16T12:46:53.620Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1066,21 +1066,21 @@
       "id": "dossier-good-move-0",
       "source": "dossier",
       "domain": "Mobilität",
-      "question": "Wie oft wurde die Bewertung von Good Move auf der Tagesordnung der Brüsseler Regierung verschoben, Stand 10. September 2026?",
+      "question": "Wann werden die Ergebnisse der Bewertung des Plans Good Move dem Brüsseler Parlament mitgeteilt, laut der Brüsseler Mobilitätsministerin, zitiert von BRUZZ am 15.12.2026?",
       "options": [
-        "Viermal seit Anfang Juli 2026",
-        "Zweimal seit Anfang Juli 2026",
-        "Sechsmal seit Anfang April 2026",
-        "Dreimal seit Anfang Januar 2026"
+        "Im Laufe des Jahres 2027",
+        "Vor Ende 2026",
+        "Anfang 2029",
+        "Ab 2030"
       ],
       "correct": 0,
-      "explanation": "Die Verschiebung geht auf eine Uneinigkeit über die Methode zurück. Good Move bleibt in Kraft, bis der nächste Plan angenommen ist. Die Tagesordnungen der Regierung sind nicht öffentlich, und die Information stammt von einer einzigen Redaktion.",
+      "explanation": "Die 19 Gemeinden und Brupartners, der Wirtschafts- und Sozialrat, sollen vor dem Abschluss der Bewertung Stellung nehmen. Der Zeitplan vom April 2026 zielte auf Ende 2026.",
       "sourceSlug": "/de/dossiers/good-move",
       "sourceTitle": "Good Move",
       "provenance": {
-        "sourceLastModified": "2026-09-13",
-        "sourceContentHash": "sha256:f9eeb484d6715756d232e288afee0cd7",
-        "generatedAt": "2026-09-18T14:23:31.855Z",
+        "sourceLastModified": "2026-12-16",
+        "sourceContentHash": "sha256:efd9f55e39e6cdda96fc9c409641b592",
+        "generatedAt": "2026-12-16T12:46:53.620Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1101,9 +1101,9 @@
       "sourceSlug": "/de/dossiers/good-move",
       "sourceTitle": "Good Move",
       "provenance": {
-        "sourceLastModified": "2026-09-13",
-        "sourceContentHash": "sha256:f9eeb484d6715756d232e288afee0cd7",
-        "generatedAt": "2026-09-18T14:23:31.855Z",
+        "sourceLastModified": "2026-12-16",
+        "sourceContentHash": "sha256:efd9f55e39e6cdda96fc9c409641b592",
+        "generatedAt": "2026-12-16T12:46:53.620Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1204,6 +1204,29 @@
       "id": "dossier-mobilite-partagee-0",
       "source": "dossier",
       "domain": "Mobilität",
+      "question": "Ab welchem Datum zieht der Betreiber Dott laut BRUZZ vom 15.12.2026 alle seine geteilten E-Scooter aus Brüssel ab?",
+      "options": [
+        "1. März 2027",
+        "30. Juni 2027",
+        "30. Dezember 2026",
+        "1. Mai 2028"
+      ],
+      "correct": 2,
+      "explanation": "Das regionale Verbot geteilter E-Scooter gilt ab dem 01.01.2027. Die geteilten Elektrofahrräder von Dott bleiben laut dem Betreiber verfügbar.",
+      "sourceSlug": "/de/dossiers/mobilite-partagee",
+      "sourceTitle": "Geteilte Mobilität",
+      "provenance": {
+        "sourceLastModified": "2026-12-16",
+        "sourceContentHash": "sha256:8ddeed3cfb2508041669ee2dde9f90e1",
+        "generatedAt": "2026-12-16T12:46:53.620Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "dossier-mobilite-partagee-1",
+      "source": "dossier",
+      "domain": "Mobilität",
       "question": "Für welche E-Scooter gilt seit dem 01.09.2026 die Helmpflicht, laut der schriftlichen Antwort des Brüsseler Ministerpräsidenten, die am 03.12.2026 veröffentlicht wurde?",
       "options": [
         "Für solche mit mehr als 20 kg Leergewicht",
@@ -1216,32 +1239,9 @@
       "sourceSlug": "/de/dossiers/mobilite-partagee",
       "sourceTitle": "Geteilte Mobilität",
       "provenance": {
-        "sourceLastModified": "2026-12-11",
-        "sourceContentHash": "sha256:1cc781f2b89697e072aba3c0fb20982b",
-        "generatedAt": "2026-12-15T09:47:32.061Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "dossier-mobilite-partagee-1",
-      "source": "dossier",
-      "domain": "Mobilität",
-      "question": "Wie viele Fahrräder darf jede Genehmigung der endgültigen Regelung nach der Brüsseler Ordonnanz über Bikesharing, angenommen am 20.11.2026, umfassen?",
-      "options": [
-        "Zwischen 4 000 und 8 000 Fahrräder",
-        "Zwischen 250 und 2 000 Fahrräder",
-        "Höchstens 2 500 Fahrräder",
-        "Zwischen 8 000 und 24 000 Fahrräder"
-      ],
-      "correct": 0,
-      "explanation": "Die Regierung vergibt zwei oder drei Genehmigungen, jeweils fünf Jahre gültig. Die 2 500 Fahrräder pro Betreiber sind die Obergrenze der Übergangsregelung bis zum 1.5.2028.",
-      "sourceSlug": "/de/dossiers/mobilite-partagee",
-      "sourceTitle": "Geteilte Mobilität",
-      "provenance": {
-        "sourceLastModified": "2026-12-11",
-        "sourceContentHash": "sha256:1cc781f2b89697e072aba3c0fb20982b",
-        "generatedAt": "2026-12-15T09:47:32.061Z",
+        "sourceLastModified": "2026-12-16",
+        "sourceContentHash": "sha256:8ddeed3cfb2508041669ee2dde9f90e1",
+        "generatedAt": "2026-12-16T12:46:53.620Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1661,5 +1661,5 @@
       }
     }
   ],
-  "reviewedCount": 41
+  "reviewedCount": 36
 }

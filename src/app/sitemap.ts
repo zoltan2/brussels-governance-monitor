@@ -30,7 +30,15 @@ import type { Locale } from '@/i18n/routing';
 import { getRadarLastModifiedDate } from '@/lib/radar';
 import { getLatestChangelogDate } from '@/lib/changelog';
 import { entreesPubliees } from '@/lib/nouveautes';
+import { espressoActif } from '@/lib/espresso';
 import { SITE_LAUNCH_DATE, getExplainerLastModified } from '@/lib/explainer-dates';
+
+/**
+ * Relu au plus toutes les heures sur le serveur. Figé au build, il ignorait
+ * `ESPRESSO_FEED_URL`, qui n'existe qu'à l'exécution : la page du podcast,
+ * allumée, n'y entrait jamais (constaté le 17/12/2026).
+ */
+export const revalidate = 3600;
 
 type Href = Parameters<typeof getPathname>[0]['href'];
 
@@ -324,6 +332,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { href: '/quiz' },
     { href: '/signal' },
     { href: '/subscribe' },
+    // Absente tant que le podcast n'est pas branché (la page répond alors 404).
+    ...(espressoActif() ? [{ href: '/espresso' as const }] : []),
   ];
 
   const EXPLAINERS_PREFIX = '/explainers/';

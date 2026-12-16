@@ -7,6 +7,7 @@ import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { getDomainCard, getDossierCard } from '@/lib/content';
 import { routing, type Locale } from '@/i18n/routing';
+import { imageEspresso } from '@/lib/espresso-image';
 import { isOgCardType, ogCardContent, type OgCardContent } from '@/lib/og-card';
 
 export const runtime = 'nodejs';
@@ -60,6 +61,18 @@ export async function GET(
   const { searchParams } = new URL(request.url);
 
   const type = searchParams.get('type') || 'default';
+
+  if (type === 'espresso' && (routing.locales as readonly string[]).includes(locale)) {
+    const f = await loadFonts();
+    return new ImageResponse(imageEspresso(locale as Locale), {
+      width: 1200,
+      height: 630,
+      fonts: [
+        { name: 'Inter', data: f.interSemiBoldData!, weight: 600, style: 'normal' },
+        { name: 'Inter', data: f.interBoldData!, weight: 700, style: 'normal' },
+      ],
+    });
+  }
 
   // Fiche domaine ou dossier désignée par son slug : la route relit la fiche, et
   // l'URL de l'image ne change plus à chaque mise à jour (voir lib/og-card.ts).

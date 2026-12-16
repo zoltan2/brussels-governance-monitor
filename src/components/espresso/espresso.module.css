@@ -1,0 +1,657 @@
+/* SPDX-License-Identifier: LicenseRef-SOURCE-AVAILABLE
+   Copyright (c) 2024-2026 Advice That SRL. All rights reserved. */
+
+/* Page Bruxelles Espresso. `.scene` : fond nuit FIGÉ dans tous les modes
+   d'affichage : c'est l'identité du podcast. Contrastes sur nuit (#0d2234) :
+   blanc 16:1, brume 11:1, crema 8:1. Tailles en rem ou en cqi, jamais sous 12 px. */
+.scene {
+  --nuit: #0d2234;
+  --brume: #c5d9eb;
+  --crema: #f2a93b;
+  /* Ramène les composants communs (fil d'Ariane) sur la palette de la scène. */
+  --color-neutral-300: #7f9bb5;
+  --color-neutral-500: var(--brume);
+  --color-neutral-700: #fff;
+  --trait: #7f9bb5;
+  background: var(--nuit);
+  color: #fff;
+}
+.cadre {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 1rem 1.25rem 2.5rem;
+}
+.cadre :global(.breadcrumb) {
+  margin: -0.625rem 0 0;
+}
+.cadre :global(.breadcrumb) a {
+  display: inline-flex;
+  align-items: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+}
+.titre {
+  font-size: clamp(1.75rem, 1.2rem + 2vw, 2.75rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+.chapeau {
+  margin-top: 0.375rem;
+  max-width: 34rem;
+  color: var(--brume);
+  font-size: 1.0625rem;
+  line-height: 1.45;
+}
+.date {
+  margin-top: 0.25rem;
+  color: var(--crema);
+  font-weight: 600;
+}
+
+.lecteur {
+  display: grid;
+  gap: 1rem;
+}
+.colonneTasse {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.tasse {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  border-radius: 1.5rem;
+  touch-action: manipulation;
+}
+.dessin {
+  position: relative;
+  display: block;
+  width: min(56vw, 13rem);
+}
+.dessin svg:first-child {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.icone {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 17%;
+  height: 17%;
+  color: #fff;
+  transition: opacity 200ms;
+}
+/* En lecture, on regarde le café : l'icône revient au survol et au clavier.
+   L'action reste écrite en toutes lettres sous la tasse. */
+.iconeDiscrete {
+  opacity: 0;
+}
+.tasse:hover .iconeDiscrete,
+.tasse:focus-visible .iconeDiscrete {
+  opacity: 1;
+}
+.action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  padding: 0.5rem 1.5rem;
+  border-radius: 999px;
+  background: var(--crema);
+  color: var(--nuit);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  text-align: center;
+}
+.tasse:hover .action {
+  background: #ffc163;
+}
+.commandes {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  min-height: 2.75rem;
+  margin-top: 0.5rem;
+}
+.reculer {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  min-width: 3.5rem;
+  min-height: 2.75rem;
+  cursor: pointer;
+  border: 1px solid var(--trait);
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.reculer:hover {
+  border-color: #fff;
+}
+.temps {
+  color: var(--brume);
+  font-size: 0.9375rem;
+  font-variant-numeric: tabular-nums;
+}
+.erreur {
+  max-width: 24rem;
+  text-align: center;
+  color: #fff;
+}
+
+.colonneTexte {
+  container-type: inline-size;
+  min-width: 0;
+}
+/* Hauteur réservée : les boutons dessous ne bougent pas d'une phrase à l'autre. */
+.paroles {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 10rem;
+}
+.phrase {
+  --echelle: 1;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1.04;
+  text-wrap: balance;
+  animation: monter 260ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.courte {
+  font-size: calc(min(17cqi, 9rem) * var(--echelle));
+}
+.moyenne {
+  font-size: calc(min(13cqi, 5.75rem) * var(--echelle));
+}
+.longue {
+  font-size: calc(min(9.6cqi, 4rem) * var(--echelle));
+}
+/* OpenDyslexic est bien plus large qu'Inter. */
+:global(.dyslexic-font) .phrase {
+  --echelle: 0.72;
+  letter-spacing: 0;
+  line-height: 1.2;
+}
+/* Deux langues à l'écran : la hauteur réservée suit. */
+.bilingue {
+  min-height: 13rem;
+}
+:global(.dyslexic-font) .courte {
+  --echelle: 0.58;
+}
+:global(.dyslexic-font) .bilingue {
+  min-height: 14.5rem;
+}
+.traduction {
+  margin-top: 0.75rem;
+  color: var(--brume);
+  font-size: clamp(1.125rem, 4cqi, 1.5rem);
+  line-height: 1.35;
+}
+@keyframes monter {
+  from {
+    opacity: 0;
+    transform: translateY(0.22em);
+  }
+}
+
+.abonnement {
+  margin-top: 1.5rem;
+}
+.abonnementTitre {
+  font-weight: 700;
+}
+.plateformes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.625rem;
+  margin-top: 0.75rem;
+}
+.plateforme {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.375rem 1.25rem;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--nuit);
+  font-weight: 700;
+}
+.plateforme:hover {
+  background: var(--brume);
+}
+.rss {
+  display: inline-flex;
+  align-items: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0 0.5rem;
+  color: var(--brume);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.rss:hover {
+  color: #fff;
+}
+
+/* Volet dépliable : transcription, sources, épisodes plus anciens. */
+.volet {
+  margin-top: 0.5rem;
+  color: var(--brume, inherit);
+}
+.volet > summary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.volet p {
+  max-width: 38rem;
+  line-height: 1.6;
+}
+.volet p + p {
+  margin-top: 0.75rem;
+}
+.volet a {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+.voletCorps {
+  display: grid;
+  gap: 1.5rem;
+  padding: 0.5rem 0 1rem;
+}
+.liensTitre {
+  color: #fff;
+  font-weight: 700;
+}
+.liens {
+  margin: 0.25rem 0 1rem;
+}
+/* Cibles d'au moins 44 px, comme les boutons. */
+.voletCorps a {
+  display: inline-flex;
+  align-items: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  line-height: 1.4;
+}
+
+/* --- Sections --- */
+.clair {
+  /* Papier (#f2f6fb) en mode clair ; suit les autres modes du site. */
+  background: var(--color-brand-50);
+}
+.page {
+  background: var(--color-neutral-50);
+}
+.cadreSection {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: clamp(3.5rem, 8vw, 7rem) 1.25rem;
+}
+.titreSection {
+  font-size: clamp(1.625rem, 1.2rem + 1.6vw, 2.5rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+:global(.dyslexic-font) :is(.titre, .titreSection, .gorgeeTitre, .commandeTitre) {
+  letter-spacing: 0;
+  line-height: 1.25;
+}
+.intro {
+  margin-top: 0.75rem;
+  color: var(--brume);
+  font-size: 1.125rem;
+}
+
+.gorgees {
+  display: grid;
+  gap: clamp(2.5rem, 6vw, 5rem);
+  margin-top: clamp(2rem, 5vw, 4rem);
+}
+.gorgee {
+  display: grid;
+  grid-template-columns: clamp(4.5rem, 16vw, 12rem) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.125rem, 5vw, 4rem);
+}
+.gorgeeTasse {
+  width: 100%;
+  height: auto;
+}
+.gorgeeTitre {
+  font-size: clamp(1.875rem, 6.4vw, 5.25rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.02;
+  text-wrap: balance;
+}
+:global(.dyslexic-font) .gorgeeTitre {
+  font-size: clamp(1.25rem, 4.2vw, 3.5rem);
+}
+.gorgeeTexte {
+  max-width: 40rem;
+  margin-top: 0.75rem;
+  color: var(--color-neutral-700);
+  font-size: clamp(1.0625rem, 1rem + 0.5vw, 1.375rem);
+  line-height: 1.5;
+}
+
+/* Le comptoir : les tasses posées sur un même trait, rangée après rangée. */
+.comptoir {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15.5rem), 1fr));
+  gap: 3rem 0;
+  margin-top: 2.5rem;
+}
+.fiche {
+  min-width: 0;
+  padding-right: 2rem;
+}
+/* Une fiche ouverte prend toute la rangée : la transcription se lit confortablement. */
+.fiche:has(> details[open]) {
+  grid-column: 1 / -1;
+}
+.poste {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.875rem;
+  min-height: 7rem;
+  margin-right: -2rem;
+  padding-bottom: 0.875rem;
+  border-bottom: 2px solid var(--trait);
+}
+.petiteTasse {
+  position: relative;
+  flex: none;
+  width: 6rem;
+  cursor: pointer;
+  border-radius: 999px;
+}
+.petiteTasse svg:first-child {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.petiteTasse:hover {
+  background: #132f48;
+}
+.statut {
+  padding: 0 1rem 0.25rem 0;
+  color: var(--brume);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+.ficheDate {
+  margin-top: 1rem;
+  color: var(--crema);
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+.ficheTitre {
+  margin-top: 0.25rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+.poste + .ficheTitre {
+  margin-top: 1rem;
+}
+.ficheLangue {
+  margin-top: 0.25rem;
+  color: var(--brume);
+  font-size: 0.875rem;
+}
+.ficheTexte {
+  max-width: 38rem;
+  margin-top: 0.5rem;
+  color: var(--brume);
+  line-height: 1.55;
+}
+
+.coulisses {
+  display: grid;
+  gap: 3.5rem;
+}
+.qui {
+  margin-top: 1.25rem;
+  color: var(--color-neutral-800);
+  font-size: clamp(1.1875rem, 1rem + 0.8vw, 1.5rem);
+  line-height: 1.5;
+}
+.recette {
+  margin-top: 0.75rem;
+  counter-reset: etape;
+}
+.recette li {
+  display: grid;
+  grid-template-columns: 2.5rem minmax(0, 1fr);
+  align-items: baseline;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--color-neutral-300);
+  color: var(--color-neutral-800);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  counter-increment: etape;
+}
+.recette li:last-child {
+  border-bottom: 0;
+}
+.recette li::before {
+  content: counter(etape) '.';
+  color: var(--color-brand-700);
+  font-size: 1.375rem;
+  font-weight: 800;
+}
+
+.commande {
+  display: grid;
+  gap: 1.75rem;
+}
+.commandeTitre {
+  font-size: clamp(2.25rem, 7vw, 5.25rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.02;
+  text-wrap: balance;
+}
+:global(.dyslexic-font) .commandeTitre {
+  font-size: clamp(1.5rem, 4.6vw, 3.5rem);
+}
+.commandeTexte {
+  max-width: 32rem;
+  margin-bottom: 1.5rem;
+  color: var(--brume);
+  font-size: 1.1875rem;
+  line-height: 1.5;
+}
+a.action:hover {
+  background: #ffc163;
+}
+
+.faq {
+  display: grid;
+  gap: 1.5rem;
+}
+.question {
+  border-bottom: 1px solid var(--color-neutral-300);
+}
+.question summary {
+  padding: 1.125rem 0;
+  cursor: pointer;
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+.question p {
+  max-width: 40rem;
+  padding: 0 0 1.375rem;
+  color: var(--color-neutral-700);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+.question a {
+  /* Zone de clic agrandie sans écarter les lignes. */
+  padding: 0.75rem 0;
+  color: var(--color-brand-700);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+/* Petit lecteur : posé entre les deux boutons flottants du site (56 px + 16 px). */
+.mini {
+  --nuit: #0d2234;
+  --brume: #c5d9eb;
+  position: fixed;
+  z-index: 40;
+  bottom: 1rem;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  max-width: calc(100vw - 10.5rem);
+  min-height: 3.5rem;
+  padding: 0.25rem 1.125rem 0.25rem 0.375rem;
+  transform: translateX(-50%);
+  border: 1px solid #7f9bb5;
+  border-radius: 999px;
+  background: var(--nuit);
+  color: #fff;
+  white-space: nowrap;
+}
+.miniBouton {
+  position: relative;
+  flex: none;
+  width: 3rem;
+  height: 3rem;
+  cursor: pointer;
+  border-radius: 999px;
+}
+.miniTasse {
+  width: 100%;
+  height: 100%;
+}
+.miniIcone {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  color: #fff;
+}
+.miniTitre {
+  display: none;
+  overflow: hidden;
+  max-width: 20rem;
+  text-overflow: ellipsis;
+  font-weight: 700;
+}
+
+.mini .miniBouton.miniBouton:focus-visible,
+.scene.scene :is(a, button, summary):focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 4px;
+  border-radius: 1rem;
+}
+
+@media (min-width: 40rem) {
+  .miniTitre {
+    display: inline;
+  }
+  .voletCorps {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    gap: 3rem;
+  }
+  .colonneTexte .voletCorps {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+  .paroles {
+    min-height: 16rem;
+  }
+  .paroles.bilingue {
+    min-height: 21rem;
+  }
+}
+@media (min-width: 60rem) {
+  .cadre {
+    padding: 1.5rem 2.5rem 3.5rem;
+  }
+  .cadreSection {
+    padding-right: 2.5rem;
+    padding-left: 2.5rem;
+  }
+  .coulisses,
+  .faq {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: clamp(2rem, 5vw, 5rem);
+  }
+  .commande {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    align-items: end;
+    gap: clamp(2rem, 5vw, 5rem);
+  }
+  .lecteur {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    grid-template-areas: 'tasse entete' 'tasse texte';
+    grid-template-rows: auto 1fr;
+    gap: 0 clamp(2rem, 5vw, 5rem);
+  }
+  .entete {
+    grid-area: entete;
+  }
+  .colonneTasse {
+    grid-area: tasse;
+    justify-content: center;
+  }
+  .colonneTexte {
+    grid-area: texte;
+  }
+  .dessin {
+    width: min(100%, 62vh, 34rem);
+  }
+  .paroles {
+    min-height: 19.5rem;
+  }
+  .paroles.bilingue {
+    min-height: 23.5rem;
+  }
+  :global(.dyslexic-font) .paroles.bilingue {
+    min-height: 23.5rem;
+  }
+}
+
+/* Sans JavaScript, la tasse ne peut rien lancer : le lecteur du navigateur
+   (dans <noscript>, page.tsx) prend sa place. */
+@media (scripting: none) {
+  .colonneTasse,
+  .poste {
+    display: none;
+  }
+}
+@media print {
+  .scene,
+  .scene * {
+    background: none;
+    color: #000;
+  }
+  .paroles {
+    min-height: 0;
+  }
+}

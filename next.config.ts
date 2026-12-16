@@ -87,6 +87,8 @@ const nextConfig: NextConfig = {
               "style-src 'self' 'unsafe-inline'",
               "img-src 'self' data: https:",
               "font-src 'self'",
+              // BXL Espresso : l'audio vient du serveur podcast (src/lib/espresso.test.ts).
+              "media-src 'self' https://podcast.governance.brussels",
               // Les deux jeux quotidiens sont joués NATIVEMENT dans le panneau de jeux
               // (src/components/stuut-game.tsx, amai-game.tsx) et lisent l'API de chaque
               // jeu. `'self'` est une correspondance EXACTE de schéma, hôte et port : un

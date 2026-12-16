@@ -2,7 +2,7 @@
 // Copyright (c) 2024-2026 Advice That SRL. All rights reserved.
 
 /**
- * BXL Espresso : /fr/espresso, /nl/espresso, /en/espresso, /de/espresso.
+ * Bruxelles Espresso : /fr/espresso, /nl/espresso, /en/espresso, /de/espresso.
  * Données et activation : src/lib/espresso.ts.
  */
 import type { Metadata } from 'next';

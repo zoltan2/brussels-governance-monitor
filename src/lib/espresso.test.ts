@@ -13,7 +13,7 @@ const bon = {
 };
 afterEach(() => { vi.unstubAllEnvs(); vi.unstubAllGlobals(); });
 
-describe('BXL Espresso', () => {
+describe('Bruxelles Espresso', () => {
   it('reste éteint sans adresse https', () => {
     vi.stubEnv('ESPRESSO_FEED_URL', '');
     expect(espressoActif()).toBe(false);
@@ -31,7 +31,7 @@ describe('BXL Espresso', () => {
     expect(await chargerEpisodes('fr')).toBeNull();
   });
   it('existe dans toutes les langues du site', () => {
-    for (const l of routing.locales) expect(TEXTES[l].titre).toBe('BXL Espresso');
+    for (const l of routing.locales) expect(TEXTES[l].titre).toBe('Bruxelles Espresso');
   });
   it('la CSP autorise la lecture de l’audio', () => {
     const config = readFileSync(join(process.cwd(), 'next.config.ts'), 'utf-8');

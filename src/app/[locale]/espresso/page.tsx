@@ -12,7 +12,8 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { routing, type Locale } from '@/i18n/routing';
 import { Breadcrumb } from '@/components/breadcrumb';
 import { buildMetadata } from '@/lib/metadata';
-import { chargerEpisodes, espressoActif, TEXTES, type EpisodeEspresso } from '@/lib/espresso';
+import { TrackedAnchor } from '@/components/tracked-link';
+import { chargerEpisodes, CONTACT, espressoActif, PLATEFORMES, TEXTES, type EpisodeEspresso } from '@/lib/espresso';
 
 type Params = { params: Promise<{ locale: string }> };
 
@@ -41,7 +42,22 @@ export default async function PageEspresso({ params }: Params) {
       <div className="mx-auto max-w-3xl px-4">
         <Breadcrumb items={[{ label: tb('home'), href: '/' }, { label: t.titre }]} />
         <h1 className="mb-2 text-2xl font-bold text-neutral-900">{t.titre}</h1>
-        <p className="mb-10 text-base text-neutral-700">{t.chapeau}</p>
+        <p className="text-base text-neutral-700">{t.chapeau}</p>
+        <ul aria-label={t.abonner} className="mb-10 mt-5 flex flex-wrap gap-2">
+          {PLATEFORMES.filter((p) => p.url).map((p) => (
+            <li key={p.nom}>
+              <TrackedAnchor
+                href={p.url}
+                rel="noopener"
+                event="espresso-abonnement"
+                eventData={{ plateforme: p.nom }}
+                className="inline-flex min-h-[44px] items-center rounded-md border border-neutral-300 bg-white px-4 text-sm font-semibold text-brand-700 hover:border-brand-700"
+              >
+                {p.nom}
+              </TrackedAnchor>
+            </li>
+          ))}
+        </ul>
         {episodes === null && <p className="text-sm text-neutral-600">{t.panne}</p>}
         {episodes?.length === 0 && <p className="text-sm text-neutral-600">{t.vide}</p>}
         <ul className="space-y-12">
@@ -51,6 +67,26 @@ export default async function PageEspresso({ params }: Params) {
             </li>
           ))}
         </ul>
+        <div className="mt-14 space-y-8 border-t border-neutral-200 pt-10 text-base text-neutral-700">
+          <div>
+            <h2 className="mb-2 text-xl font-semibold text-neutral-900">{t.quiTitre}</h2>
+            <p>{t.qui}</p>
+          </div>
+          <div>
+            <h2 className="mb-2 text-xl font-semibold text-neutral-900">{t.methodeTitre}</h2>
+            <p>{t.methode}</p>
+          </div>
+          <p>
+            {t.question}{' '}
+            <TrackedAnchor
+              href={`mailto:${CONTACT}?subject=${encodeURIComponent(t.titre)}`}
+              event="espresso-sujet"
+              className="text-brand-700 underline underline-offset-2 hover:text-brand-800"
+            >
+              {t.proposer}
+            </TrackedAnchor>
+          </p>
+        </div>
       </div>
     </section>
   );

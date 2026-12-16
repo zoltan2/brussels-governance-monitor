@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { routing } from '@/i18n/routing';
-import { chargerEpisodes, espressoActif, lireEpisodes, ORIGINE_AUDIO, TEXTES } from './espresso';
+import { chargerEpisodes, espressoActif, lireEpisodes, ORIGINE_AUDIO, PLATEFORMES, TEXTES } from './espresso';
 
 const bon = {
   id: 'a', slug: '2026-12-16-sujet', day: '2026-12-16', title: 'Sujet', description: 'Texte', transcript: 'Un.\n\nDeux.', origin: 'speech', audioLang: 'fr',
@@ -32,6 +32,10 @@ describe('Bruxelles Espresso', () => {
   });
   it('existe dans toutes les langues du site', () => {
     for (const l of routing.locales) expect(TEXTES[l].titre).toBe('Bruxelles Espresso');
+  });
+  it('chaque langue dit qui parle et la part de l’IA ; les plateformes sont en https ou absentes', () => {
+    for (const l of routing.locales) { expect(TEXTES[l].qui).toContain('Zoltán Jánosi'); expect(TEXTES[l].methode).toMatch(/\b(IA|AI|KI)\b/); }
+    for (const p of PLATEFORMES) expect(p.url).toMatch(/^(https:\/\/.+)?$/);
   });
   it('la CSP autorise la lecture de l’audio', () => {
     const config = readFileSync(join(process.cwd(), 'next.config.ts'), 'utf-8');

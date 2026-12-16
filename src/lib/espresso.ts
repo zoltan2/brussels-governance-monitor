@@ -16,7 +16,7 @@ export const ORIGINE_AUDIO = 'https://podcast.governance.brussels';
 
 /** Adresses du podcast chez chaque diffuseur. Vide : le bouton n'est pas affiché. À remplir à mesure que les annuaires acceptent le podcast. */
 export const PLATEFORMES: { nom: string; url: string }[] = [
-  { nom: 'Apple Podcasts', url: '' },
+  { nom: 'Apple Podcasts', url: 'https://podcasts.apple.com/be/podcast/bruxelles-espresso/id6848155162' },
   { nom: 'Spotify', url: '' },
   { nom: 'Deezer', url: '' },
   { nom: 'YouTube', url: '' },

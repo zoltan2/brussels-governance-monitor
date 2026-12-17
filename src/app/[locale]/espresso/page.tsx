@@ -101,6 +101,7 @@ export default async function PageEspresso({ params }: Params) {
                   {t.titre}
                 </h1>
                 <p className={s.chapeau}>{t.chapeau}</p>
+                {t.avisLangue && vedette?.audioLang !== langue && <p className={s.avis}>{t.avisLangue}</p>}
                 {annonce && <p className={s.date}>{annonce}</p>}
                 {vedette && (
                   <p className={s.date}>

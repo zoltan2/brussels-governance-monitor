@@ -42,6 +42,12 @@ describe('Bruxelles Espresso', () => {
     for (const l of routing.locales) { expect(TEXTES[l].qui).toContain('Zoltán Jánosi'); expect(TEXTES[l].recette.join(' ')).toMatch(/\b(IA|AI|KI)\b/); }
     for (const p of PLATEFORMES) expect(p.url).toMatch(/^(https:\/\/.+)?$/);
   });
+  it('hors du français, la page dit d’emblée que le podcast est en français', () => {
+    expect(TEXTES.fr.avisLangue).toBe('');
+    expect(TEXTES.nl.avisLangue).toContain('Frans');
+    expect(TEXTES.en.avisLangue).toContain('French');
+    expect(TEXTES.de.avisLangue).toContain('Französisch');
+  });
   it('la CSP autorise la lecture de l’audio', () => {
     const config = readFileSync(join(process.cwd(), 'next.config.ts'), 'utf-8');
     expect(config.match(/"media-src[^"]*"/)?.[0] ?? '').toContain(ORIGINE_AUDIO);

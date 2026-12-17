@@ -47,7 +47,7 @@ export const EXPLAINER_LAST_MODIFIED: Record<string, string> = {
   // Page créée après le lancement (commit f5412fbb, architecture multi-entités).
   'brussels-cosmopolitan': '2026-11-13',
   // Budget régional : 17,3 % du PIB belge en 2023, IBSA (commit eb552ae4, PR #510).
-  'brussels-region': '2026-09-19',
+  'brussels-region': '2026-12-17',
   // Lien « Voir aussi : la VGC » ajouté (commit 300e03d5).
   cocom: '2026-03-01',
   // Page créée après le lancement (commit f5412fbb, architecture multi-entités).

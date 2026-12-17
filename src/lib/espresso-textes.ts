@@ -60,7 +60,7 @@ export const TEXTES: Record<Locale, Textes> = {
     recetteTitre: 'La recette',
     recette: [
       'Chaque matin, une IA parcourt des sources publiques et les contenus de BGM, puis propose trois sujets.',
-      'J’en choisis un et je relis le texte.',
+      'J’en choisis un et je relis, adapte et corrige le texte.',
       'J’enregistre. C’est ma voix, jamais une voix de synthèse.',
       'Rien n’est publié sans ma validation. Les sources accompagnent chaque épisode.',
     ],
@@ -111,7 +111,7 @@ export const TEXTES: Record<Locale, Textes> = {
     recetteTitre: 'Het recept',
     recette: [
       'Elke ochtend doorzoekt een AI openbare bronnen en de inhoud van BGM, en stelt dan drie onderwerpen voor.',
-      'Ik kies er één en lees de tekst na.',
+      'Ik kies er één, lees de tekst na, pas hem aan en verbeter hem.',
       'Ik neem op. Het is mijn stem, nooit een synthetische stem.',
       'Niets wordt gepubliceerd zonder mijn goedkeuring. Bij elke aflevering staan de bronnen.',
     ],
@@ -162,7 +162,7 @@ export const TEXTES: Record<Locale, Textes> = {
     recetteTitre: 'The recipe',
     recette: [
       'Every morning, an AI goes through public sources and BGM content, then suggests three topics.',
-      'I choose one and review the text.',
+      'I choose one, then review, adapt and correct the text.',
       'I record it. It is my voice, never a synthetic one.',
       'Nothing is published without my approval. Every episode comes with its sources.',
     ],
@@ -213,7 +213,7 @@ export const TEXTES: Record<Locale, Textes> = {
     recetteTitre: 'Das Rezept',
     recette: [
       'Jeden Morgen durchsucht eine KI öffentliche Quellen und die Inhalte von BGM und schlägt dann drei Themen vor.',
-      'Ich wähle eines aus und prüfe den Text.',
+      'Ich wähle eines aus und prüfe, überarbeite und korrigiere den Text.',
       'Ich nehme auf. Es ist meine Stimme, nie eine synthetische.',
       'Nichts wird ohne meine Freigabe veröffentlicht. Zu jeder Folge gehören die Quellen.',
     ],

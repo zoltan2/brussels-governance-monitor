@@ -46,6 +46,7 @@ import { GovernmentDayCounter } from '@/components/government-day-counter';
 import governmentData from '../../../data/government.json';
 import { CommitmentsBarometer } from '@/components/commitments-barometer';
 import commitmentsData from '../../../data/commitments.json';
+import espressoData from '../../../data/espresso.json';
 import {
   ArrowRight,
   ChevronRight,
@@ -1179,25 +1180,29 @@ function FormatsSection({
 
         {/* Podcast : fond nuit figé, comme sur sa page, pour que la tasse reste lisible
             dans tous les modes d'affichage. Contrastes sur #0d2234 : blanc 16:1,
-            brume 11:1, crema 8:1. */}
-        <RowLabel>
-          <span className="mt-6 block">{t('protoEspressoRythme')}</span>
-        </RowLabel>
-        <div className="relative flex items-center gap-4 rounded-lg bg-[#0d2234] p-4 text-white focus-within:ring-2 focus-within:ring-brand-700 focus-within:ring-offset-2 focus-within:ring-offset-neutral-50 sm:gap-6 print:hidden">
-          <Tasse f={0.6} className="h-20 w-20 shrink-0 sm:h-24 sm:w-24" />
-          <div className="min-w-0">
-            <h4 className="text-lg font-bold leading-tight sm:text-xl">Bruxelles Espresso</h4>
-            <p className="mt-1 text-sm leading-snug text-[#c5d9eb]">{t('protoEspressoTeaser')}</p>
-            <TrackedLink
-              href="/espresso"
-              event="accueil-espresso"
-              className="mt-1 inline-flex min-h-6 items-center gap-1 text-sm font-semibold text-[#f2a93b] after:absolute after:inset-0 after:content-[''] hover:underline focus-visible:outline-none"
-            >
-              {t('protoEspressoCta')}
-              <ArrowRight size={14} aria-hidden={true} />
-            </TrackedLink>
-          </div>
-        </div>
+            brume 11:1, crema 8:1. Interrupteur : data/espresso.json. */}
+        {espressoData.carteAccueil && (
+          <>
+            <RowLabel>
+              <span className="mt-6 block">{t('protoEspressoRythme')}</span>
+            </RowLabel>
+            <div className="relative flex items-center gap-4 rounded-lg bg-[#0d2234] p-4 text-white focus-within:ring-2 focus-within:ring-brand-700 focus-within:ring-offset-2 focus-within:ring-offset-neutral-50 sm:gap-6 print:hidden">
+              <Tasse f={0.6} className="h-20 w-20 shrink-0 sm:h-24 sm:w-24" />
+              <div className="min-w-0">
+                <h4 className="text-lg font-bold leading-tight sm:text-xl">Bruxelles Espresso</h4>
+                <p className="mt-1 text-sm leading-snug text-[#c5d9eb]">{t('protoEspressoTeaser')}</p>
+                <TrackedLink
+                  href="/espresso"
+                  event="accueil-espresso"
+                  className="mt-1 inline-flex min-h-6 items-center gap-1 text-sm font-semibold text-[#f2a93b] after:absolute after:inset-0 after:content-[''] hover:underline focus-visible:outline-none"
+                >
+                  {t('protoEspressoCta')}
+                  <ArrowRight size={14} aria-hidden={true} />
+                </TrackedLink>
+              </div>
+            </div>
+          </>
+        )}
       </div>
     </section>
   );

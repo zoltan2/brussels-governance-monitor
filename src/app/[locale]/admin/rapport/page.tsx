@@ -1061,7 +1061,7 @@ function accorderPreuve(preuve: string): string {
 /** Ce qu'une règle de la collecte veut dire, en clair. Une règle que la
  * page ne connaît pas encore garde son nom : mieux qu'une étiquette inventée. */
 const NATURES_ACTIONS: Record<string, string> = {
-  'demande-a-servir': 'Une recherche sans réponse sur le site',
+  'demande-a-servir': 'Une recherche en hausse, page mal placée',
   'chute-clics-be': 'Une page qui perd des clics',
   'position-glisse': 'Une page qui recule dans Google',
   'opportunite-titre': 'Un titre peu cliqué',
@@ -1279,7 +1279,11 @@ function ListeActions({ bloc }: { bloc: Bloc<GscDonnees> }) {
                 <p className="mt-2 text-sm text-neutral-700">{accorderPreuve(action.preuve)}</p>
                 {action.raison && (
                   <p className="mt-2 text-sm text-neutral-900">
-                    <span className="font-semibold">Pourquoi : </span>
+                    {/* Pour une recherche en hausse, la raison dit ce que la page
+                        écrit déjà, pas la cause de son rang. */}
+                    <span className="font-semibold">
+                      {action.regle === 'demande-a-servir' ? 'Sur la page : ' : 'Pourquoi : '}
+                    </span>
                     {action.raison}
                   </p>
                 )}
@@ -1786,6 +1790,7 @@ function SectionMouvements({ gsc }: { gsc: Bloc<GscDonnees> }) {
                     {r.impressionsPrecedentes !== null
                       ? ` (contre ${formatNombre(r.impressionsPrecedentes)} avant)`
                       : ''}
+                    {r.clics !== null ? ` · Clics : ${formatNombre(r.clics)}` : ''}
                     {' · '}Position : {formatDecimal(r.position)}
                   </p>
                   <p className="mt-1 text-xs">

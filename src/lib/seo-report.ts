@@ -111,6 +111,8 @@ export interface PublieRecemment {
  * lu. */
 export interface RequeteEmergente {
   requete: string;
+  /** null pour les relevés d'avant le 17/12/2026, qui ne transmettaient pas les clics. */
+  clics: number | null;
   impressions: number | null;
   impressionsPrecedentes: number | null;
   position: number | null;
@@ -578,6 +580,7 @@ function asRequetesEmergentes(value: unknown): RequeteEmergente[] {
     if (requete === null) continue;
     requetes.push({
       requete,
+      clics: asCompte(record.clics),
       impressions: asCompte(record.impressions),
       impressionsPrecedentes: asCompte(record.impressionsPrecedentes),
       position: asPosition(record.position),

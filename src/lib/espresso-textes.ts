@@ -13,7 +13,10 @@ export type TextesLecteur = {
 };
 
 type Textes = {
-  titre: string; titreSeo: string; description: string; chapeau: string; lancement: string; bientot: string; panne: string;
+  titre: string; titreSeo: string; description: string; chapeau: string;
+  /** Langue du podcast, dite d'emblée hors du français. L'allemand ne laisse attendre aucune version allemande (Zoltán, 17/12/2026). */
+  avisLangue: string;
+  lancement: string; bientot: string; panne: string;
   ecouterBande: string; ecouterJour: string; ecouterDernier: string; bandeAnnonce: string; abonner: string; lecteur: TextesLecteur;
   gorgeesTitre: string; gorgees: { titre: string; texte: string }[];
   comptoirTitre: string; comptoirIntro: string; plusAnciens: string; details: string;
@@ -29,6 +32,7 @@ export const TEXTES: Record<Locale, Textes> = {
     titreSeo: 'Bruxelles Espresso, le podcast de 90\u00a0secondes sur Bruxelles',
     description: 'Du lundi au vendredi, un sujet bruxellois expliqué en 90\u00a0secondes\u00a0: un fait, ce qu’il change pour vous, et ce qu’il faut surveiller. Avec ses sources.',
     chapeau: '90\u00a0secondes pour comprendre Bruxelles. Du lundi au vendredi.',
+    avisLangue: '',
     lancement: 'Premier épisode le lundi 11\u00a0janvier 2027',
     bientot: 'Le premier épisode arrive bientôt.',
     panne: 'Les épisodes ne peuvent pas s’afficher pour le moment.',
@@ -80,6 +84,7 @@ export const TEXTES: Record<Locale, Textes> = {
     titreSeo: 'Bruxelles Espresso, de podcast van 90\u00a0seconden over Brussel',
     description: 'Van maandag tot vrijdag een Brussels onderwerp in 90\u00a0seconden: een feit, wat het voor u verandert en wat u in het oog moet houden. Met bronnen.',
     chapeau: '90\u00a0seconden om Brussel te begrijpen. Van maandag tot vrijdag.',
+    avisLangue: 'De podcast start in het Frans.',
     lancement: 'Eerste aflevering op maandag 11\u00a0januari 2027',
     bientot: 'De eerste aflevering komt eraan.',
     panne: 'De afleveringen kunnen momenteel niet worden getoond.',
@@ -121,7 +126,7 @@ export const TEXTES: Record<Locale, Textes> = {
     faqTitre: 'Veelgestelde vragen',
     faq: [
       { q: 'Duurt het echt 90\u00a0seconden?', r: 'Ongeveer. Reken op één tot twee minuten, begin- en eindtune inbegrepen.' },
-      { q: 'In welke taal?', r: 'De podcast is in het Frans. Een automatisch vertaalde transcriptie is er in het Nederlands, het Engels en het Duits wanneer ze beschikbaar is.' },
+      { q: 'In welke taal?', r: 'De podcast start in het Frans. Een automatisch vertaalde transcriptie is er in het Nederlands, het Engels en het Duits wanneer ze beschikbaar is.' },
       { q: 'Ik kan het geluid niet beluisteren.', r: 'Elke aflevering heeft haar volledige transcriptie op deze pagina.' },
       { q: 'Ik heb een fout gezien.', r: 'Schrijf naar contact@brusselsgovernance.be. Het geluid van een gepubliceerde aflevering verandert niet meer.' },
     ],
@@ -131,6 +136,7 @@ export const TEXTES: Record<Locale, Textes> = {
     titreSeo: 'Bruxelles Espresso, the 90-second podcast about Brussels',
     description: 'Monday to Friday, one Brussels issue explained in 90\u00a0seconds: a fact, what it changes for you, and what to watch. With its sources.',
     chapeau: '90\u00a0seconds to understand Brussels. Monday to Friday.',
+    avisLangue: 'The podcast is launching in French.',
     lancement: 'First episode on Monday 11\u00a0January 2027',
     bientot: 'The first episode is coming soon.',
     panne: 'Episodes cannot be displayed right now.',
@@ -172,7 +178,7 @@ export const TEXTES: Record<Locale, Textes> = {
     faqTitre: 'Frequently asked questions',
     faq: [
       { q: 'Is it really 90\u00a0seconds?', r: 'More or less. Allow one to two minutes, including the intro and outro.' },
-      { q: 'In which language?', r: 'The podcast is in French. An automatically translated transcript is offered in Dutch, English and German when it is available.' },
+      { q: 'In which language?', r: 'The podcast is launching in French. An automatically translated transcript is offered in Dutch, English and German when it is available.' },
       { q: 'I cannot listen to the audio.', r: 'Every episode has its full transcript on this page.' },
       { q: 'I have spotted an error.', r: 'Write to contact@brusselsgovernance.be. The audio of a published episode no longer changes.' },
     ],
@@ -182,6 +188,7 @@ export const TEXTES: Record<Locale, Textes> = {
     titreSeo: 'Bruxelles Espresso, der 90-Sekunden-Podcast über Brüssel',
     description: 'Von Montag bis Freitag ein Brüsseler Thema in 90\u00a0Sekunden: eine Tatsache, was sie für Sie ändert und was zu beobachten ist. Mit Quellen.',
     chapeau: '90\u00a0Sekunden, um Brüssel zu verstehen. Von Montag bis Freitag.',
+    avisLangue: 'Der Podcast ist auf Französisch.',
     lancement: 'Erste Folge am Montag, dem 11.\u00a0Januar 2027',
     bientot: 'Die erste Folge erscheint in Kürze.',
     panne: 'Die Folgen können derzeit nicht angezeigt werden.',

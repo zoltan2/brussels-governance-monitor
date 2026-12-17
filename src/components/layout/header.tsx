@@ -238,6 +238,15 @@ export function Header() {
                 <NavLink
                   zone="entete-menu"
                   role="menuitem"
+                  href="/espresso"
+                  onClick={() => setDropdownOpen(false)}
+                  className="block px-4 py-1.5 text-sm text-neutral-600 hover:bg-neutral-50 hover:text-neutral-900 focus-visible:bg-neutral-50 focus-visible:text-neutral-900"
+                >
+                  Bruxelles Espresso
+                </NavLink>
+                <NavLink
+                  zone="entete-menu"
+                  role="menuitem"
                   href="/press"
                   onClick={() => setDropdownOpen(false)}
                   className="block px-4 py-1.5 text-sm text-neutral-600 hover:bg-neutral-50 hover:text-neutral-900 focus-visible:bg-neutral-50 focus-visible:text-neutral-900"
@@ -355,6 +364,9 @@ export function Header() {
                   {t('glossary')}
                 </NavLink>
                 <hr aria-hidden="true" className="my-1 border-neutral-100" />
+                <NavLink zone="entete-mobile" href="/espresso" onClick={() => setMenuOpen(false)} className="py-2.5 pl-4 text-sm text-neutral-600 hover:text-neutral-900">
+                  Bruxelles Espresso
+                </NavLink>
                 <NavLink zone="entete-mobile" href="/press" onClick={() => setMenuOpen(false)} className="py-2.5 pl-4 text-sm text-neutral-600 hover:text-neutral-900">
                   {t('press')}
                 </NavLink>

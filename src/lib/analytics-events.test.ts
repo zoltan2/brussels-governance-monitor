@@ -93,6 +93,7 @@ const EVENEMENTS_LIENS = [
   'accueil-digest-abonnement',
   'accueil-magazine',
   'accueil-signal',
+  'accueil-espresso',
   'accueil-inventaire',
   'accueil-fiche',
   'accueil-quiz',

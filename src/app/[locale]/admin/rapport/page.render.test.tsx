@@ -1688,6 +1688,7 @@ describe('AdminRapportPage', () => {
           requetesEmergentes: [
             {
               requete: 'permis environnement bruxelles',
+              clics: 2,
               impressions: 30,
               impressionsPrecedentes: 0,
               position: 14.2,
@@ -1695,6 +1696,7 @@ describe('AdminRapportPage', () => {
             },
             {
               requete: 'sans page connue',
+              clics: null,
               impressions: 20,
               impressionsPrecedentes: 0,
               position: 12,
@@ -1717,6 +1719,10 @@ describe('AdminRapportPage', () => {
       'https://governance.brussels/fr/domaines/urban-planning',
     );
     expect(screen.getByText('Page montrée : indisponible')).toBeDefined();
+    // Les clics quand le relevé les donne ; rien plutôt qu'un zéro inventé sinon.
+    expect(screen.getAllByText(/ · Clics : /).map((e) => e.textContent)).toEqual([
+      'Impressions : 30 (contre 0 avant) · Clics : 2 · Position : 14,2',
+    ]);
   });
 
   // --- Vérité de l'affichage (revue du 09/11/2026) -------------------------
@@ -2437,7 +2443,7 @@ describe('AdminRapportPage', () => {
         gsc: blocOk({
           ...GSC_V4,
           actions: [
-            { regle: 'demande-a-servir', priorite: 7, titre: 'Demande à servir : « crèche bruxelles 2026 »', preuve: '137 impressions belges contre 0, position 10,4', raison: null, geste: 'Ajouter un intertitre.', url: 'https://governance.brussels/fr/dossiers/petite-enfance', fenetre: null },
+            { regle: 'demande-a-servir', priorite: 7, titre: 'Recherche en hausse : « crèche bruxelles 2026 »', preuve: '137 impressions belges contre 0, 1 clic, position 10,4', raison: 'mots absents : « 2026 ».', geste: 'Ajouter un intertitre.', url: 'https://governance.brussels/fr/dossiers/petite-enfance', fenetre: null },
             { regle: 'regle-future', priorite: 2, titre: 'Autre', preuve: 'x', raison: null, geste: null, url: 'https://governance.brussels/fr', fenetre: null },
           ],
         }),
@@ -2446,7 +2452,10 @@ describe('AdminRapportPage', () => {
     await rendrePage();
     const texte = screen.getByTestId('actions-suggerees').textContent ?? '';
     expect(texte).not.toMatch(/Règle :|priorité|demande-a-servir/);
-    expect(texte).toContain('Une recherche sans réponse sur le site');
+    expect(texte).toContain('Une recherche en hausse, page mal placée');
+    // Ce que la page écrit déjà n'est pas la cause de son rang.
+    expect(texte).toContain('Sur la page : mots absents');
+    expect(texte).not.toContain('Pourquoi :');
     // Une règle que la page ne connaît pas encore garde son nom : mieux
     // qu'une étiquette inventée.
     expect(texte).toContain('regle-future');

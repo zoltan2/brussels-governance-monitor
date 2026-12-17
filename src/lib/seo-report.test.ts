@@ -1337,6 +1337,7 @@ describe('readSeoReport', () => {
       expect(rapport.blocs.gsc.donnees?.requetesEmergentes).toEqual([
         {
           requete: 'permis environnement bruxelles',
+          clics: null,
           impressions: 30,
           impressionsPrecedentes: 0,
           position: 14.2,
@@ -1351,6 +1352,7 @@ describe('readSeoReport', () => {
           requetesEmergentes: [
             {
               requete: 'staking onderwijs 2026',
+              clics: 3,
               impressions: 41,
               impressionsPrecedentes: 0,
               position: 10.3,
@@ -1365,6 +1367,7 @@ describe('readSeoReport', () => {
         'https://governance.brussels/nl/sectoren/education',
         null,
       ]);
+      expect(rapport.blocs.gsc.donnees?.requetesEmergentes.map((r) => r.clics)).toEqual([3, null]);
     });
 
     it('écarte une requête émergente sans texte de requête', async () => {

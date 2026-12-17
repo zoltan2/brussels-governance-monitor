@@ -3,11 +3,14 @@
 
 /** Données structurées du podcast (schema.org PodcastSeries et PodcastEpisode). */
 import type { Locale } from '@/i18n/routing';
-import { FLUX_RSS, PLATEFORMES, type EpisodeEspresso } from './espresso';
+import { aSaPage, FLUX_RSS, PLATEFORMES, type EpisodeEspresso } from './espresso';
 import type { TEXTES } from './espresso-textes';
 import { canonicalUrl } from './metadata';
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
+
+/** La page de l'épisode, la même dans toutes les langues ; sinon sa place sur la page du podcast. */
+const adresseEpisode = (page: string, e: EpisodeEspresso) => (aSaPage(e) ? canonicalUrl('fr', `/espresso/${e.slug}`) : `${page}#${e.slug}`);
 
 export function donneesStructurees(langue: Locale, t: (typeof TEXTES)[Locale], episodes: EpisodeEspresso[]) {
   const page = canonicalUrl(langue, '/espresso');
@@ -29,8 +32,8 @@ export function donneesStructurees(langue: Locale, t: (typeof TEXTES)[Locale], e
       },
       ...episodes.map((e) => ({
         '@type': 'PodcastEpisode',
-        '@id': `${page}#${e.slug}`,
-        url: `${page}#${e.slug}`,
+        '@id': adresseEpisode(page, e),
+        url: adresseEpisode(page, e),
         name: e.title,
         ...(e.description ? { description: e.description } : {}),
         datePublished: e.publishedAt,

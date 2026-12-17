@@ -7,6 +7,7 @@ import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { getDomainCard, getDossierCard } from '@/lib/content';
 import { routing, type Locale } from '@/i18n/routing';
+import { chargerEpisode, espressoActif } from '@/lib/espresso';
 import { imageEspresso } from '@/lib/espresso-image';
 import { isOgCardType, ogCardContent, type OgCardContent } from '@/lib/og-card';
 
@@ -64,7 +65,10 @@ export async function GET(
 
   if (type === 'espresso' && (routing.locales as readonly string[]).includes(locale)) {
     const f = await loadFonts();
-    return new ImageResponse(imageEspresso(locale as Locale), {
+    // Le titre vient du studio, jamais de l'adresse. Inconnu ou panne : l'image du podcast.
+    const demande = searchParams.get('slug');
+    const episode = demande && espressoActif() ? await chargerEpisode(demande) : null;
+    return new ImageResponse(imageEspresso(locale as Locale, episode && episode !== 'panne' ? episode.title : undefined), {
       width: 1200,
       height: 630,
       fonts: [

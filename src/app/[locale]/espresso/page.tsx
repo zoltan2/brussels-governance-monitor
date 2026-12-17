@@ -12,13 +12,14 @@ import { connection } from 'next/server';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { routing, type Locale } from '@/i18n/routing';
 import { Breadcrumb } from '@/components/breadcrumb';
-import { FicheEpisode, VoletEpisode } from '@/components/espresso/episode';
+import { Abonnement } from '@/components/espresso/abonnement';
+import { FicheEpisode, LienEpisode, VoletEpisode } from '@/components/espresso/episode';
 import { LecteurTasse, MiniLecteur, OuvreAncre, PetiteTasse } from '@/components/espresso/lecteur-tasse';
 import { Tasse } from '@/components/espresso/tasse';
 import s from '@/components/espresso/espresso.module.css';
 import { TrackedAnchor } from '@/components/tracked-link';
 import { BANDE_ANNONCE, ID_BANDE_ANNONCE, type Piste, TRADUCTIONS_BANDE_ANNONCE } from '@/lib/espresso-bande-annonce';
-import { chargerEpisodes, CONTACT, dresser, espressoActif, FLUX_RSS, jourABruxelles, lancementAVenir, PLATEFORMES } from '@/lib/espresso';
+import { aSaPage, chargerEpisodes, chargerIndex, CONTACT, dateLongue, dresser, espressoActif, FLUX_RSS, jourABruxelles, lancementAVenir } from '@/lib/espresso';
 import { donneesStructurees } from '@/lib/espresso-jsonld';
 import { TEXTES } from '@/lib/espresso-textes';
 import { buildMetadata } from '@/lib/metadata';
@@ -54,7 +55,11 @@ export default async function PageEspresso({ params }: Params) {
   const langue = locale as Locale;
   const t = TEXTES[langue];
   const tb = await getTranslations({ locale, namespace: 'breadcrumb' });
-  const episodes = await chargerEpisodes(langue);
+  const [episodes, index] = await Promise.all([chargerEpisodes(langue), chargerIndex(langue)]);
+  const avecPage = (index ?? []).filter(aSaPage);
+  const pages = new Set(avecPage.map((e) => e.slug));
+  // Le studio n'envoie les textes que des 60 derniers ; les autres gardent leur page.
+  const archives = episodes ? avecPage.filter((a) => !episodes.some((e) => e.slug === a.slug)) : [];
   const { etat, vedette, comptoir } = dresser(episodes);
   const maintenant = new Date();
 
@@ -114,25 +119,8 @@ export default async function PageEspresso({ params }: Params) {
             <noscript>
               <audio controls preload="none" src={piste.url} aria-label={ecouter} className="w-full" />
             </noscript>
-            <div className={s.abonnement}>
-              <h2 className={s.abonnementTitre}>{t.abonner}</h2>
-              <ul className={s.plateformes}>
-                {PLATEFORMES.filter((p) => p.url).map((p) => (
-                  <li key={p.nom}>
-                    <TrackedAnchor
-                      href={p.url}
-                      rel="noopener"
-                      event="espresso-abonnement"
-                      eventData={{ plateforme: p.nom }}
-                      className={p.nom === 'RSS' ? s.rss : s.plateforme}
-                    >
-                      {p.nom}
-                    </TrackedAnchor>
-                  </li>
-                ))}
-              </ul>
-            </div>
-            {vedette ? <VoletEpisode episode={vedette} langue={langue} /> : transcriptionBande}
+            <Abonnement langue={langue} />
+            {vedette ? <VoletEpisode episode={vedette} langue={langue} page={pages.has(vedette.slug)} /> : transcriptionBande}
           </LecteurTasse>
         </div>
       </section>
@@ -161,7 +149,7 @@ export default async function PageEspresso({ params }: Params) {
             <p className={s.intro}>{t.comptoirIntro}</p>
             <ul className={s.comptoir}>
               {comptoir.slice(0, AU_COMPTOIR).map((e) => (
-                <FicheEpisode key={e.id} episode={e} langue={langue} date={dateLongue(e.day, langue)} />
+                <FicheEpisode key={e.id} episode={e} langue={langue} date={dateLongue(e.day, langue)} page={pages.has(e.slug)} />
               ))}
               {vedette && (
                 <li className={s.fiche}>
@@ -176,14 +164,24 @@ export default async function PageEspresso({ params }: Params) {
                 </li>
               )}
             </ul>
-            {comptoir.length > AU_COMPTOIR && (
+            {(comptoir.length > AU_COMPTOIR || archives.length > 0) && (
               <details className={s.volet}>
                 <summary>{t.plusAnciens}</summary>
                 <ul className={s.comptoir}>
                   {comptoir.slice(AU_COMPTOIR).map((e) => (
-                    <FicheEpisode key={e.id} episode={e} langue={langue} date={dateLongue(e.day, langue)} />
+                    <FicheEpisode key={e.id} episode={e} langue={langue} date={dateLongue(e.day, langue)} page={pages.has(e.slug)} />
                   ))}
                 </ul>
+                {archives.length > 0 && (
+                  <ul className={s.archives}>
+                    {archives.map((e) => (
+                      <li key={e.slug}>
+                        <time dateTime={e.day}>{dateLongue(e.day, langue)}</time>
+                        <LienEpisode slug={e.slug} langue={langue}>{e.title}</LienEpisode>
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </details>
             )}
           </div>
@@ -243,10 +241,6 @@ export default async function PageEspresso({ params }: Params) {
       <OuvreAncre />
     </>
   );
-}
-
-function dateLongue(jour: string, langue: Locale): string {
-  return new Intl.DateTimeFormat(`${langue}-BE`, { dateStyle: 'full', timeZone: 'UTC' }).format(new Date(`${jour}T12:00:00Z`));
 }
 
 /** L'adresse de contact, écrite dans une réponse, devient un lien. */

@@ -26,10 +26,10 @@ export async function generateMetadata({
     de: 'Die Region Brüssel-Hauptstadt',
   };
   const descriptions: Record<string, string> = {
-    fr: 'Gouvernement, Parlement, compétences et budget de la Région de Bruxelles-Capitale.',
-    nl: 'Regering, Parlement, bevoegdheden en begroting van het Brussels Hoofdstedelijk Gewest.',
-    en: 'Government, Parliament, competences and budget of the Brussels-Capital Region.',
-    de: 'Regierung, Parlament, Zuständigkeiten und Haushalt der Region Brüssel-Hauptstadt.',
+    fr: 'Composition du gouvernement de la Région de Bruxelles-Capitale, Parlement, compétences et budget.',
+    nl: 'Samenstelling van de Brusselse Hoofdstedelijke Regering, Parlement, bevoegdheden en begroting van het Gewest.',
+    en: 'Who makes up the Government of the Brussels-Capital Region, plus its Parliament, competences and budget.',
+    de: 'Zusammensetzung der Regierung der Region Brüssel-Hauptstadt, Parlament, Zuständigkeiten und Haushalt.',
   };
   return buildMetadata({ locale, title: titles[locale] || titles.en, description: descriptions[locale] || descriptions.en, path: '/explainers/brussels-region' });
 }
@@ -42,10 +42,18 @@ export default async function BrusselsRegionPage({
   const { locale } = await params;
   setRequestLocale(locale);
 
-  return <BrusselsRegionView />;
+  return <BrusselsRegionView locale={locale} />;
 }
 
-function BrusselsRegionView() {
+/** Composition officielle : la page liste les noms, qui changent ; nous ne les recopions pas. */
+const GOVERNMENT_URL: Record<string, string> = {
+  fr: 'https://be.brussels/fr/propos-de-la-region/structure-et-organisation/parlement-ministres/le-gouvernement-regional',
+  nl: 'https://be.brussels/nl/over-het-gewest/structuur-en-organisatie/parlement-ministers/de-gewestregering',
+  en: 'https://be.brussels/en/about-region/structure-and-organisations/parliament-ministers/government-region',
+};
+const OATH_URL = 'https://www.brusselstimes.com/1972293/brussels-ministers-elected-by-new-parliament';
+
+function BrusselsRegionView({ locale }: { locale: string }) {
   const t = useTranslations('explainers.brusselsRegion');
   const tb = useTranslations('breadcrumb');
 
@@ -66,6 +74,25 @@ function BrusselsRegionView() {
 
           <h2 className="text-lg font-semibold text-neutral-900">{t('government.title')}</h2>
           <p>{t('government.description')}</p>
+          <p>{t('government.secretaries')}</p>
+          <p>{t('government.role')}</p>
+          <p className="text-xs text-neutral-500">
+            {t('government.sourceLabel')}{' '}
+            <a
+              href={GOVERNMENT_URL[locale] ?? GOVERNMENT_URL.en}
+              className="text-brand-700 underline underline-offset-2 hover:text-brand-900"
+            >
+              {t('government.official')}
+            </a>
+            {' · '}
+            <a
+              href={OATH_URL}
+              className="text-brand-700 underline underline-offset-2 hover:text-brand-900"
+            >
+              {t('government.oath')}
+            </a>{' '}
+            {t('government.consulted')}
+          </p>
 
           <h2 className="text-lg font-semibold text-neutral-900">{t('parliament.title')}</h2>
           <p>{t('parliament.description')}</p>

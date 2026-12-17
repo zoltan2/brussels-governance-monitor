@@ -656,17 +656,21 @@ describe('le modèle suit les routes réelles', () => {
   const pageSrc = (type: PageType) => norm(fs.readFileSync(path.join(APP, PAGE_TYPES[type].route, 'page.tsx'), 'utf8'));
   const contentSrc = norm(fs.readFileSync(path.join(ROOT, 'src/lib/content.ts'), 'utf8'));
 
+  /** Servies par le studio du podcast, pas par un dossier de content/ : rien à comparer entre deux révisions. */
+  const HORS_CONTENU = ['/espresso/[slug]'];
+
   it('PAGE_TYPES couvre exactement les routes src/app/[locale]/*/[slug]', () => {
     const dirs = fs
       .readdirSync(APP, { withFileTypes: true })
       .filter((d) => d.isDirectory() && fs.existsSync(path.join(APP, d.name, '[slug]', 'page.tsx')))
       .map((d) => `/${d.name}/[slug]`)
+      .filter((route) => !HORS_CONTENU.includes(route))
       .sort();
     expect(PAGE_TYPE_NAMES.map((t) => PAGE_TYPES[t].route).sort()).toEqual(dirs);
   });
 
   it('PAGE_TYPES couvre exactement les entrées [slug] de routing.ts', () => {
-    const keys = Object.keys(routing.pathnames).filter((k) => k.includes('[slug]')).sort();
+    const keys = Object.keys(routing.pathnames).filter((k) => k.includes('[slug]') && !HORS_CONTENU.includes(k)).sort();
     expect(PAGE_TYPE_NAMES.map((t) => PAGE_TYPES[t].route).sort()).toEqual(keys);
   });
 

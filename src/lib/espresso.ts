@@ -60,17 +60,75 @@ export function lireEpisodes(donnees: unknown): EpisodeEspresso[] {
   });
 }
 
-/** `null` : studio injoignable. Tableau vide : aucun épisode publié. */
-export async function chargerEpisodes(langue: Locale): Promise<EpisodeEspresso[] | null> {
+/**
+ * Dernière bonne réponse du studio, par adresse. Pas le cache de Next : il
+ * ressert une copie périmée au visiteur suivant, quel que soit son âge, et un
+ * épisode retiré resterait lisible. Ici, au plus une minute ; au-delà, la copie
+ * ne sert que si le studio ne répond pas.
+ */
+const memoire = new Map<string, { le: number; donnees: unknown }>();
+const FRAICHEUR = 60_000;
+const PLACES = 300;
+
+async function lire(adresse: string, langue: Locale, garder: (donnees: unknown) => boolean = () => true): Promise<unknown> {
+  let cle = '';
   try {
-    const url = new URL(process.env.ESPRESSO_FEED_URL ?? '');
+    const url = new URL(adresse, process.env.ESPRESSO_FEED_URL ?? '');
     url.searchParams.set('lang', langue);
-    const res = await fetch(url, { next: { revalidate: 120 }, signal: AbortSignal.timeout(5000) });
-    return res.ok ? lireEpisodes(await res.json()) : null;
+    cle = url.href;
+    const connu = memoire.get(cle);
+    if (connu && Date.now() - connu.le < FRAICHEUR) return connu.donnees;
+    const res = await fetch(url, { cache: 'no-store', signal: AbortSignal.timeout(5000) });
+    if (!res.ok) throw new Error(`studio HTTP ${res.status}`);
+    const donnees: unknown = await res.json();
+    memoire.delete(cle);
+    if (garder(donnees)) {
+      if (memoire.size >= PLACES) memoire.delete(memoire.keys().next().value!);
+      memoire.set(cle, { le: Date.now(), donnees });
+    }
+    return donnees;
   } catch {
-    return null;
+    const connu = memoire.get(cle);
+    // Studio muet : on garde la copie, sans refaire attendre chaque visiteur.
+    if (connu) connu.le = Date.now() - FRAICHEUR / 2;
+    return connu?.donnees ?? null;
   }
 }
+
+/** Les 60 derniers, textes compris. `null` : studio injoignable. Tableau vide : aucun épisode publié. */
+export async function chargerEpisodes(langue: Locale): Promise<EpisodeEspresso[] | null> {
+  const donnees = await lire('episodes.json', langue);
+  return donnees === null ? null : lireEpisodes(donnees);
+}
+
+const entree = z.object({ slug: z.string(), day: z.string().regex(/^\d{4}-\d{2}-\d{2}$/), title: z.string(), audioLang: z.string(), publishedAt: z.string() });
+export type EntreeEspresso = z.infer<typeof entree>;
+
+/** Tous les épisodes, du plus récent au plus ancien, sans leurs textes. `null` : studio injoignable. */
+export async function chargerIndex(langue: Locale): Promise<EntreeEspresso[] | null> {
+  const liste = z.object({ episodes: z.array(z.unknown()) }).safeParse(await lire('index.json', langue));
+  if (!liste.success) return null;
+  return liste.data.episodes.flatMap((e) => {
+    const r = entree.safeParse(e);
+    return r.success ? [r.data] : [];
+  });
+}
+
+/**
+ * Un épisode. `null` : inconnu ou retiré, la page répond 404. `panne` : le studio
+ * ne répond pas ; surtout pas 404, Google oublierait une page valable.
+ */
+export async function chargerEpisode(slug: string): Promise<EpisodeEspresso | null | 'panne'> {
+  if (!/^[a-z0-9-]{1,110}$/.test(slug)) return null;
+  const donnees = await lire(`episodes/${slug}.json`, 'fr', (d) => Boolean((d as { episode?: unknown } | null)?.episode));
+  const r = z.object({ episode: z.unknown() }).safeParse(donnees);
+  if (!r.success) return 'panne';
+  const e = lireEpisodes({ episodes: [r.data.episode] })[0];
+  return e && aSaPage(e) ? e : null;
+}
+
+/** Une page par épisode dit en français, et en français seulement : les traductions automatiques, non relues, restent sur /espresso. */
+export const aSaPage = (e: { audioLang: string }): boolean => e.audioLang === 'fr';
 
 /** Le 11 janvier 2027, jour du premier épisode, à Bruxelles. */
 const LANCEMENT = '2027-01-11';
@@ -99,4 +157,8 @@ export function dresser(episodes: EpisodeEspresso[] | null): {
   const tries = episodes.toSorted((a, b) => b.day.localeCompare(a.day) || b.publishedAt.localeCompare(a.publishedAt));
   const vedette = tries.find((e) => e.audioUrl) ?? null;
   return { etat: 'service', vedette, comptoir: tries.filter((e) => e !== vedette) };
+}
+
+export function dateLongue(jour: string, langue: Locale): string {
+  return new Intl.DateTimeFormat(`${langue}-BE`, { dateStyle: 'full', timeZone: 'UTC' }).format(new Date(`${jour}T12:00:00Z`));
 }

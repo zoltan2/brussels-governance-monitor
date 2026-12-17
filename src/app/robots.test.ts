@@ -133,7 +133,12 @@ describe('robots.txt', () => {
   });
 
   it('annonce le plan du site', async () => {
-    const { sitemap } = await robots();
-    expect(sitemap).toContain('/sitemap.xml');
+    const plans = async () => ([] as string[]).concat((await robots()).sitemap ?? []).map((u) => new URL(u).pathname);
+    vi.stubEnv('ESPRESSO_FEED_URL', '');
+    expect(await plans()).toEqual(['/sitemap.xml']);
+    // Podcast branché : ses épisodes ont leur propre plan.
+    vi.stubEnv('ESPRESSO_FEED_URL', 'https://studio.example/episodes.json');
+    expect(await plans()).toEqual(['/sitemap.xml', '/espresso/sitemap.xml']);
+    vi.unstubAllEnvs();
   });
 });

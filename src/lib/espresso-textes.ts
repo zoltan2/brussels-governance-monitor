@@ -75,7 +75,7 @@ export const TEXTES: Record<Locale, Textes> = {
     faq: [
       { q: 'C’est vraiment 90\u00a0secondes\u00a0?', r: 'À peu près. Comptez une à deux minutes, générique compris.' },
       { q: 'Dans quelle langue\u00a0?', r: 'Le podcast est en français. Une transcription traduite automatiquement est proposée en néerlandais, en anglais et en allemand quand elle est disponible.' },
-      { q: 'Je ne peux pas écouter le son.', r: 'Chaque épisode a sa transcription complète sur cette page.' },
+      { q: 'Je ne peux pas écouter le son.', r: 'Chaque épisode a sa page, avec sa transcription complète.' },
       { q: 'J’ai repéré une erreur.', r: 'Écrivez à contact@brusselsgovernance.be. Le son d’un épisode publié ne change plus.' },
     ],
   },
@@ -109,7 +109,7 @@ export const TEXTES: Record<Locale, Textes> = {
     comptoirIntro: 'De laatste afleveringen, met hun transcriptie en hun bronnen.',
     plusAnciens: 'Oudere afleveringen tonen',
     details: 'Transcriptie en bronnen',
-    transcription: 'Transcriptie lezen', automatique: 'Automatische vertaling van de oorspronkelijke aflevering.', sources: 'Bronnen', savoirPlus: 'Op BGM', pageEpisode: 'Pagina van de aflevering',
+    transcription: 'Transcriptie lezen', automatique: 'Automatische vertaling van de oorspronkelijke aflevering.', sources: 'Bronnen', savoirPlus: 'Op BGM', pageEpisode: 'Pagina van de aflevering (in het Frans)',
     langueAudio: { fr: 'audio in het Frans', nl: 'audio in het Nederlands', en: 'audio in het Engels' },
     quiTitre: 'Wie spreekt er?',
     qui: 'Ik ben Zoltán Jánosi, oprichter van Brussels Governance Monitor. Ik leg telkens één Brussels onderwerp uit, met bronnen en zonder partij te kiezen.',
@@ -127,7 +127,7 @@ export const TEXTES: Record<Locale, Textes> = {
     faq: [
       { q: 'Duurt het echt 90\u00a0seconden?', r: 'Ongeveer. Reken op één tot twee minuten, begin- en eindtune inbegrepen.' },
       { q: 'In welke taal?', r: 'De podcast start in het Frans. Een automatisch vertaalde transcriptie is er in het Nederlands, het Engels en het Duits wanneer ze beschikbaar is.' },
-      { q: 'Ik kan het geluid niet beluisteren.', r: 'Elke aflevering heeft haar volledige transcriptie op deze pagina.' },
+      { q: 'Ik kan het geluid niet beluisteren.', r: 'Elke recente aflevering heeft haar volledige transcriptie op deze pagina. Voor oudere afleveringen staat de Franse transcriptie op de pagina van de aflevering.' },
       { q: 'Ik heb een fout gezien.', r: 'Schrijf naar contact@brusselsgovernance.be. Het geluid van een gepubliceerde aflevering verandert niet meer.' },
     ],
   },
@@ -161,7 +161,7 @@ export const TEXTES: Record<Locale, Textes> = {
     comptoirIntro: 'The latest episodes, with their transcript and their sources.',
     plusAnciens: 'Show older episodes',
     details: 'Transcript and sources',
-    transcription: 'Read the transcript', automatique: 'Automatic translation of the original episode.', sources: 'Sources', savoirPlus: 'On BGM', pageEpisode: 'Episode page',
+    transcription: 'Read the transcript', automatique: 'Automatic translation of the original episode.', sources: 'Sources', savoirPlus: 'On BGM', pageEpisode: 'Episode page (in French)',
     langueAudio: { fr: 'audio in French', nl: 'audio in Dutch', en: 'audio in English' },
     quiTitre: 'Who is speaking?',
     qui: 'I am Zoltán Jánosi, founder of Brussels Governance Monitor. I explain one Brussels issue at a time, with sources and without taking sides.',
@@ -179,7 +179,7 @@ export const TEXTES: Record<Locale, Textes> = {
     faq: [
       { q: 'Is it really 90\u00a0seconds?', r: 'More or less. Allow one to two minutes, including the intro and outro.' },
       { q: 'In which language?', r: 'The podcast is launching in French. An automatically translated transcript is offered in Dutch, English and German when it is available.' },
-      { q: 'I cannot listen to the audio.', r: 'Every episode has its full transcript on this page.' },
+      { q: 'I cannot listen to the audio.', r: 'Every recent episode has its full transcript on this page. For older ones, the French transcript is on the episode page.' },
       { q: 'I have spotted an error.', r: 'Write to contact@brusselsgovernance.be. The audio of a published episode no longer changes.' },
     ],
   },
@@ -213,7 +213,7 @@ export const TEXTES: Record<Locale, Textes> = {
     comptoirIntro: 'Die neuesten Folgen, mit Transkript und Quellen.',
     plusAnciens: 'Ältere Folgen anzeigen',
     details: 'Transkript und Quellen',
-    transcription: 'Transkript lesen', automatique: 'Automatische Übersetzung der Originalfolge.', sources: 'Quellen', savoirPlus: 'Auf BGM', pageEpisode: 'Seite der Folge',
+    transcription: 'Transkript lesen', automatique: 'Automatische Übersetzung der Originalfolge.', sources: 'Quellen', savoirPlus: 'Auf BGM', pageEpisode: 'Seite der Folge (auf Französisch)',
     langueAudio: { fr: 'Audio auf Französisch', nl: 'Audio auf Niederländisch', en: 'Audio auf Englisch' },
     quiTitre: 'Wer spricht?',
     qui: 'Ich bin Zoltán Jánosi, Gründer von Brussels Governance Monitor. Ich erkläre jeweils ein Brüsseler Thema, mit Quellen und ohne Partei zu ergreifen.',
@@ -231,8 +231,15 @@ export const TEXTES: Record<Locale, Textes> = {
     faq: [
       { q: 'Sind es wirklich 90\u00a0Sekunden?', r: 'Ungefähr. Rechnen Sie mit ein bis zwei Minuten, einschließlich Vor- und Abspann.' },
       { q: 'In welcher Sprache?', r: 'Der Podcast ist auf Französisch. Ein automatisch übersetztes Transkript gibt es auf Niederländisch, Englisch und Deutsch, wenn es verfügbar ist.' },
-      { q: 'Ich kann den Ton nicht hören.', r: 'Jede Folge hat ihr vollständiges Transkript auf dieser Seite.' },
+      { q: 'Ich kann den Ton nicht hören.', r: 'Jede neuere Folge hat ihr vollständiges Transkript auf dieser Seite. Bei älteren steht das französische Transkript auf der Seite der Folge.' },
       { q: 'Ich habe einen Fehler entdeckt.', r: 'Schreiben Sie an contact@brusselsgovernance.be. Der Ton einer veröffentlichten Folge ändert sich nicht mehr.' },
     ],
   },
 };
+
+/** Textes de la page d'un épisode : elle n'existe qu'en français. */
+export const TEXTES_EPISODE = {
+  ecouter: 'Écouter l’épisode', transcription: 'La transcription', precedent: 'Épisode précédent', suivant: 'Épisode suivant', tous: 'Tous les épisodes',
+  script: 'Texte préparé pour l’épisode : il peut différer un peu de ce qui est dit.',
+  erreur: `Une erreur\u00a0? Écrivez à`,
+} as const;

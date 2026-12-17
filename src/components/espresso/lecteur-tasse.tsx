@@ -60,8 +60,9 @@ export function LecteurTasse({
   /**
    * Bande-annonce : paroles synchronisées, avec une traduction par phrase hors du
    * français. Épisode : son titre et sa description, car le flux n'a pas de temps.
+   * Titre `null` : il est déjà dans l'en-tête (page de l'épisode).
    */
-  paroles: { traductions?: string[] } | { titre: string; description: string | null };
+  paroles: { traductions?: string[] } | { titre: string | null; description: string | null };
   /** Titre, sous-titre et date, rendus par le serveur. */
   entete: React.ReactNode;
   /** Transcription et abonnement, rendus par le serveur. */
@@ -114,8 +115,8 @@ export function LecteurTasse({
 
       <div className={s.colonneTexte}>
         {'titre' in paroles ? (
-          <div ref={texte} className={s.paroles}>
-            <h2 className={`${s.phrase} ${s.longue}`}>{paroles.titre}</h2>
+          <div ref={texte} className={`${s.paroles} ${paroles.titre ? '' : s.sansTitre}`}>
+            {paroles.titre && <h2 className={`${s.phrase} ${s.longue}`}>{paroles.titre}</h2>}
             {paroles.description && <p className={s.traduction}>{paroles.description}</p>}
           </div>
         ) : (

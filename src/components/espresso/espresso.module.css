@@ -297,6 +297,56 @@
   line-height: 1.4;
 }
 
+/* Épisodes trop anciens pour le comptoir : une date, un titre, un lien. */
+.archives {
+  margin-top: 2.5rem;
+}
+.archives li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 1rem;
+  min-height: 2.75rem;
+}
+.ficheTitre a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Page d'un épisode : transcription à plat, puis les voisins. */
+.episodeTitre {
+  margin-top: 0.75rem;
+  max-width: 52rem;
+  text-wrap: balance;
+}
+.episodeCorps {
+  margin-top: clamp(3rem, 6vw, 4.5rem);
+}
+.episodeCorps .voletCorps {
+  color: var(--brume);
+}
+/* Sans titre ni paroles qui changent, aucune hauteur à réserver. */
+.sansTitre {
+  min-height: 0;
+}
+.episodeCorps .voletCorps {
+  padding-top: 1.5rem;
+  font-size: 1.0625rem;
+}
+.voisins {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 2px solid var(--trait);
+}
+.voisins a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+}
+
 /* --- Sections --- */
 .clair {
   /* Papier (#f2f6fb) en mode clair ; suit les autres modes du site. */

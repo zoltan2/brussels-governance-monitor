@@ -6,11 +6,14 @@ import { join } from 'node:path';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { routing } from '@/i18n/routing';
 import { BANDE_ANNONCE, minutes, rangPhrase, TRADUCTIONS_BANDE_ANNONCE } from './espresso-bande-annonce';
-import { chargerEpisodes, espressoActif, dresser, lancementAVenir, lireEpisodes, ORIGINE_AUDIO, PLATEFORMES } from './espresso';
+import { aSaPage, chargerEpisode, chargerEpisodes, chargerIndex, espressoActif, dresser, lancementAVenir, lireEpisodes, ORIGINE_AUDIO, PLATEFORMES } from './espresso';
 import { donneesStructurees } from './espresso-jsonld';
 import { TEXTES } from './espresso-textes';
 
-vi.mock('@/i18n/navigation', () => ({ getPathname: ({ locale, href }: { locale: string; href: string }) => `/${locale}${href}` }));
+vi.mock('@/i18n/navigation', () => ({
+  getPathname: ({ locale, href }: { locale: string; href: string | { pathname: string; params: { slug: string } } }) =>
+    `/${locale}${typeof href === 'string' ? href : href.pathname.replace('[slug]', href.params.slug)}`,
+}));
 
 const bon = {
   id: 'a', slug: '2026-12-16-sujet', day: '2026-12-16', title: 'Sujet', description: 'Texte', transcript: 'Un.\n\nDeux.', origin: 'speech', audioLang: 'fr',
@@ -80,7 +83,55 @@ describe('état de la page', () => {
     const [serie, e] = donneesStructurees('fr', TEXTES.fr, [ep('a', '2027-01-11')])['@graph'] as Record<string, unknown>[];
     expect(serie['@type']).toBe('PodcastSeries');
     expect(e).toMatchObject({ '@type': 'PodcastEpisode', partOfSeries: { '@id': serie['@id'] }, associatedMedia: { duration: 'PT88S' } });
-    expect(e.url).toMatch(/\/fr\/espresso#a$/);
+    expect(e.url).toMatch(/\/fr\/espresso\/a$/);
+    const adresse = (x: object) => (donneesStructurees('nl', TEXTES.nl, [ep('a', '2027-01-11', x)])['@graph'][1] as { url: string }).url;
+    expect(adresse({})).toMatch(/\/fr\/espresso\/a$/);
+    expect(adresse({ audioLang: 'nl' })).toMatch(/\/nl\/espresso#a$/);
+  });
+});
+
+describe('page d’un épisode', () => {
+  const studio = (reponse: () => Promise<Response>) => {
+    vi.stubEnv('ESPRESSO_FEED_URL', 'https://studio.example/public/v1/episodes.json');
+    const f = vi.fn<(url: URL) => Promise<Response>>(() => reponse());
+    vi.stubGlobal('fetch', f);
+    return f;
+  };
+  afterEach(() => { vi.useRealTimers(); });
+
+  it('lit l’épisode à son adresse ; inconnu ou mal écrit : null, donc 404', async () => {
+    const f = studio(async () => Response.json({ episode: { ...bon, slug: 'lu' } }));
+    expect(await chargerEpisode('lu')).toMatchObject({ slug: 'lu' });
+    expect(String(f.mock.calls[0][0])).toBe('https://studio.example/public/v1/episodes/lu.json?lang=fr');
+    expect(await chargerEpisode('../index')).toBeNull();
+    studio(async () => Response.json({ episode: null }));
+    expect(await chargerEpisode('inconnu')).toBeNull();
+  });
+  it('studio en panne : jamais 404, et la dernière copie sert encore', async () => {
+    vi.useFakeTimers();
+    studio(async () => new Response('', { status: 502 }));
+    expect(await chargerEpisode('jamais-vu')).toBe('panne');
+    expect(await chargerIndex('en')).toBeNull();
+    studio(async () => Response.json({ episode: { ...bon, slug: 'vu' } }));
+    expect(await chargerEpisode('vu')).toMatchObject({ slug: 'vu' });
+    vi.advanceTimersByTime(3_600_000);
+    studio(async () => { throw new Error('coupé'); });
+    expect(await chargerEpisode('vu')).toMatchObject({ slug: 'vu' });
+  });
+  it('épisode retiré : disparu en une minute, sans copie périmée, et il ne revient pas en cas de panne', async () => {
+    vi.useFakeTimers();
+    studio(async () => Response.json({ episode: { ...bon, slug: 'retire' } }));
+    expect(await chargerEpisode('retire')).toMatchObject({ slug: 'retire' });
+    vi.advanceTimersByTime(61_000);
+    studio(async () => Response.json({ episode: null }));
+    expect(await chargerEpisode('retire')).toBeNull();
+    studio(async () => { throw new Error('coupé'); });
+    expect(await chargerEpisode('retire')).toBe('panne');
+  });
+  it('seul un épisode dit en français a sa page', async () => {
+    expect(aSaPage({ audioLang: 'fr' })).toBe(true);
+    studio(async () => Response.json({ episode: { ...bon, slug: 'nl-1', audioLang: 'nl' } }));
+    expect(await chargerEpisode('nl-1')).toBeNull();
   });
 });
 

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:14:56.711Z",
+  "generatedAt": "2026-12-18T11:11:22.746Z",
   "locale": "en",
   "poolSize": 72,
   "questionsPerSession": 10,
@@ -100,6 +100,29 @@
       "id": "domain-climate-0",
       "source": "domain",
       "domain": "Climate",
+      "question": "According to the press release of the cabinet of the Brussels Secretary of State for the Environment of 18 December 2026, what share of the more than 600,000 Brussels homes has an EPC label F or G?",
+      "options": [
+        "About a tenth (11%)",
+        "Nearly a third (32%)",
+        "Nearly half (48%)",
+        "More than two thirds (68%)"
+      ],
+      "correct": 1,
+      "explanation": "According to the press release, nearly a third (32%) of the more than 600,000 Brussels homes have an EPC label F or G. The renovation strategy approved at first reading on 16 December 2026 plans to ban rent indexation for them from 2028.",
+      "sourceSlug": "/en/domains/climate",
+      "sourceTitle": "Climate: LEZ maintained, Renolution replaced, targets pending",
+      "provenance": {
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:bbe8aa48a78c071726fbe7ecd7d81d4a",
+        "generatedAt": "2026-12-18T11:11:22.746Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-climate-1",
+      "source": "domain",
+      "domain": "Climate",
       "question": "According to the Brussels government press release of 17 December 2026, below what annual income does a household get a 0% rate on a Reno-Boost renovation loan, launched in January 2027?",
       "options": [
         "Less than 76,407 euros",
@@ -113,31 +136,8 @@
       "sourceTitle": "Climate: LEZ maintained, Renolution replaced, targets pending",
       "provenance": {
         "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:67903b79535ea87b707427d24a36f4ea",
-        "generatedAt": "2026-12-18T09:14:56.711Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-climate-1",
-      "source": "domain",
-      "domain": "Climate",
-      "question": "According to BRUZZ of 13 December 2026, which free Brussels Environment service, suspended since 18 September 2026, has the Brussels government decided to restart through a new public contract?",
-      "options": [
-        "The renovation grants desk",
-        "The Sustainable Building Facilitator",
-        "The Info-Environment information line",
-        "The energy advice service for tenants"
-      ],
-      "correct": 1,
-      "explanation": "This helpdesk advises building professionals and co-owned buildings on energy-saving renovations. According to BRUZZ, the contract is due to be awarded in January 2027.",
-      "sourceSlug": "/en/domains/climate",
-      "sourceTitle": "Climate: LEZ maintained, Renolution replaced, targets pending",
-      "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:67903b79535ea87b707427d24a36f4ea",
-        "generatedAt": "2026-12-18T09:14:56.711Z",
+        "sourceContentHash": "sha256:bbe8aa48a78c071726fbe7ecd7d81d4a",
+        "generatedAt": "2026-12-18T11:11:22.746Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -330,6 +330,29 @@
       "id": "domain-housing-0",
       "source": "domain",
       "domain": "Housing",
+      "question": "On 16 December 2026 the Brussels government approved at first reading a measure banning the indexation of rents for homes with EPC label F or G. From which year would it apply, according to the press release of 18 December 2026?",
+      "options": [
+        "From 2033 onwards",
+        "From 2030 onwards",
+        "From 2028 onwards",
+        "From 2027 onwards"
+      ],
+      "correct": 2,
+      "explanation": "According to the Environment cabinet's press release, landlords could no longer index the rent of these homes from 2028; 2033 is the deadline by which homes with label F or G must be renovated. According to BRUZZ, Parliament must still approve the decision.",
+      "sourceSlug": "/en/domains/housing",
+      "sourceTitle": "Housing: 62,234 households waiting, the SLRB awaits its 131 million",
+      "provenance": {
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:e9eaf51fe985c924c60207c4ee080b59",
+        "generatedAt": "2026-12-18T11:11:22.746Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-housing-1",
+      "source": "domain",
+      "domain": "Housing",
       "question": "According to the Brussels government press release of 17 December 2026, which body grants the Reno-Boost renovation loans, launched in January 2027 with the Region's guarantee?",
       "options": [
         "The Housing Fund (Fonds du Logement)",
@@ -343,31 +366,8 @@
       "sourceTitle": "Housing: 62,234 households waiting, the SLRB awaits its 131 million",
       "provenance": {
         "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:518d896a67b2ee0f9ca99773ed67bd9e",
-        "generatedAt": "2026-12-18T09:14:56.711Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-housing-1",
-      "source": "domain",
-      "domain": "Housing",
-      "question": "According to BRUZZ on 16 December 2026, on what does the MR make its agreement to the 131 million euro tranche for the SLRB, the regional social housing company, conditional?",
-      "options": [
-        "An increase in social rents",
-        "A reform plan for the sector",
-        "A sale of public housing",
-        "An audit by the Court of Audit"
-      ],
-      "correct": 1,
-      "explanation": "According to BRUZZ, this social housing reform plan was not ready on 16 December 2026: the office of the State Secretary for Housing said it still had to be discussed with the sector.",
-      "sourceSlug": "/en/domains/housing",
-      "sourceTitle": "Housing: 62,234 households waiting, the SLRB awaits its 131 million",
-      "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:518d896a67b2ee0f9ca99773ed67bd9e",
-        "generatedAt": "2026-12-18T09:14:56.711Z",
+        "sourceContentHash": "sha256:e9eaf51fe985c924c60207c4ee080b59",
+        "generatedAt": "2026-12-18T11:11:22.746Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -849,8 +849,8 @@
       "sourceTitle": "Brussels CPASs",
       "provenance": {
         "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:d9ed79e37d3bdbda85aa4b0b9c8b7b17",
-        "generatedAt": "2026-12-18T09:14:56.711Z",
+        "sourceContentHash": "sha256:55389269e3608f262f359d8949f98991",
+        "generatedAt": "2026-12-18T11:11:22.746Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }

@@ -1,11 +1,34 @@
 {
-  "generatedAt": "2026-12-17T18:49:53.838Z",
+  "generatedAt": "2026-12-18T09:12:51.457Z",
   "locale": "fr",
   "poolSize": 72,
   "questionsPerSession": 10,
   "questions": [
     {
       "id": "domain-budget-0",
+      "source": "domain",
+      "domain": "Budget",
+      "question": "Dans un amendement déposé le 16 décembre 2026 au Parlement bruxellois (document A-347/6), quatre députés demandent de supprimer l'article 23 du budget des dépenses 2027 de la Région. Que permet cet article, selon leur justification ?",
+      "options": [
+        "Au gouvernement de reporter le vote du budget à l'année suivante",
+        "Aux communes d'emprunter sans l'accord de la tutelle régionale",
+        "Au gouvernement de redistribuer les crédits comme il le juge utile",
+        "Au Parlement de voter le budget sans l'avis de la Cour des comptes"
+      ],
+      "correct": 2,
+      "explanation": "Selon la justification de l'amendement, qui cite l'avis de la Cour des comptes, voter l'article 23 reviendrait à habiliter le gouvernement à redistribuer tous les crédits, ce qui viderait de sa substance le principe de spécialité budgétaire.",
+      "sourceSlug": "/fr/domaines/budget",
+      "sourceTitle": "Budget régional : cap sur l'équilibre en 2029",
+      "provenance": {
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:8ace38679db4c63796f5c90448531397",
+        "generatedAt": "2026-12-18T09:12:51.457Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-budget-1",
       "source": "domain",
       "domain": "Budget",
       "question": "Selon le rapport de la commission des Finances du Parlement bruxellois (document A-346/2), par combien de voix le budget des recettes et le budget des dépenses 2027 de la Région de Bruxelles-Capitale ont-ils chacun été adoptés en commission ?",
@@ -20,32 +43,9 @@
       "sourceSlug": "/fr/domaines/budget",
       "sourceTitle": "Budget régional : cap sur l'équilibre en 2029",
       "provenance": {
-        "sourceLastModified": "2026-12-15",
-        "sourceContentHash": "sha256:7746009c074776f2671a2b8e4fb8d831",
-        "generatedAt": "2026-12-15T09:41:38.499Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-budget-1",
-      "source": "domain",
-      "domain": "Budget",
-      "question": "Selon le projet de loi de finances fédéral pour 2027, déposé à la Chambre le 25 novembre 2026, à combien sont estimés les transferts de l'État fédéral à la Région de Bruxelles-Capitale pour 2027 ?",
-      "options": [
-        "2 843,2 millions d'euros",
-        "5 352,2 millions d'euros",
-        "4 148,7 millions d'euros",
-        "1 986,4 millions d'euros"
-      ],
-      "correct": 2,
-      "explanation": "Ces transferts sont calculés selon la loi spéciale de financement : impôt des personnes physiques fédéral et régional, impôts régionaux perçus par l'État fédéral et amendes routières.",
-      "sourceSlug": "/fr/domaines/budget",
-      "sourceTitle": "Budget régional : cap sur l'équilibre en 2029",
-      "provenance": {
-        "sourceLastModified": "2026-12-15",
-        "sourceContentHash": "sha256:7746009c074776f2671a2b8e4fb8d831",
-        "generatedAt": "2026-12-15T09:41:38.499Z",
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:8ace38679db4c63796f5c90448531397",
+        "generatedAt": "2026-12-18T09:12:51.457Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -100,6 +100,29 @@
       "id": "domain-climate-0",
       "source": "domain",
       "domain": "Climat",
+      "question": "Selon le communiqué du gouvernement bruxellois du 17 décembre 2026, sous quel revenu annuel un ménage obtient-il un taux de 0 % pour un prêt à la rénovation Reno-Boost, lancé en janvier 2027 ?",
+      "options": [
+        "Moins de 25 000 euros",
+        "Moins de 76 407 euros",
+        "Moins de 47 100 euros",
+        "Moins de 60 000 euros"
+      ],
+      "correct": 2,
+      "explanation": "Le taux est de 0 % sous 47 100 euros de revenus annuels et de 2,5 % jusqu'à 76 407 euros, ces plafonds étant majorés de 5 000 euros par personne à charge. Le prêt peut atteindre 60 000 euros.",
+      "sourceSlug": "/fr/domaines/climate",
+      "sourceTitle": "Climat : LEZ maintenue, Renolution remplacé, objectifs en suspens",
+      "provenance": {
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:93689391a098ebc8173e9f27a6fb943b",
+        "generatedAt": "2026-12-18T09:12:51.457Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-climate-1",
+      "source": "domain",
+      "domain": "Climat",
       "question": "Selon BRUZZ du 13 décembre 2026, quel service gratuit de Bruxelles Environnement, suspendu depuis le 18 septembre 2026, le gouvernement bruxellois a-t-il décidé de relancer par un nouveau marché public ?",
       "options": [
         "Le guichet des primes à la rénovation",
@@ -112,38 +135,38 @@
       "sourceSlug": "/fr/domaines/climate",
       "sourceTitle": "Climat : LEZ maintenue, Renolution remplacé, objectifs en suspens",
       "provenance": {
-        "sourceLastModified": "2026-12-14",
-        "sourceContentHash": "sha256:28faf143cb4693d6223a6aa77e233a0e",
-        "generatedAt": "2026-12-15T09:41:38.499Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-climate-1",
-      "source": "domain",
-      "domain": "Climat",
-      "question": "Selon le rapport de la commission de l'Environnement du Parlement bruxellois daté du 2 décembre 2026, à combien s'élève en crédits d'engagement le projet de budget 2027 de Brugel, le régulateur bruxellois de l'énergie ?",
-      "options": [
-        "4,9 millions d'euros",
-        "12,5 millions d'euros",
-        "7,3 millions d'euros",
-        "17,3 millions d'euros"
-      ],
-      "correct": 2,
-      "explanation": "La commission a approuvé ce budget par neuf voix et quatre abstentions. La baisse des dotations est complétée par un recours à la trésorerie propre de Brugel.",
-      "sourceSlug": "/fr/domaines/climate",
-      "sourceTitle": "Climat : LEZ maintenue, Renolution remplacé, objectifs en suspens",
-      "provenance": {
-        "sourceLastModified": "2026-12-14",
-        "sourceContentHash": "sha256:28faf143cb4693d6223a6aa77e233a0e",
-        "generatedAt": "2026-12-15T09:41:38.499Z",
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:93689391a098ebc8173e9f27a6fb943b",
+        "generatedAt": "2026-12-18T09:12:51.457Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
     },
     {
       "id": "domain-digital-0",
+      "source": "domain",
+      "domain": "Numérique",
+      "question": "Selon une dépêche Belga du 17 décembre 2026, à quelles instances la mutualité Solidaris Brabant a-t-elle signalé la cyberattaque constatée le 14 décembre 2026, lors de laquelle des données de membres ont été volées ?",
+      "options": [
+        "À la Banque nationale de Belgique et à l'Institut national d'assurance maladie-invalidité",
+        "Au Centre d'informatique pour la Région bruxelloise et à safe.brussels",
+        "À l'Autorité de protection des données et au Centre pour la cybersécurité Belgique",
+        "Au parquet de Bruxelles et à la police judiciaire fédérale"
+      ],
+      "correct": 2,
+      "explanation": "Selon la dépêche, qui cite le communiqué de la mutualité, l'incident a été signalé à l'Autorité de protection des données et au Centre pour la cybersécurité Belgique, et tous les services en ligne de la branche brabançonne ont été suspendus.",
+      "sourceSlug": "/fr/domaines/digital",
+      "sourceTitle": "Numérique : fracture digitale et simplification administrative",
+      "provenance": {
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:d0f041540bca995f009412cac8996dd1",
+        "generatedAt": "2026-12-18T09:12:51.457Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-digital-1",
       "source": "domain",
       "domain": "Numérique",
       "question": "Selon La Libre du 7 décembre 2026, quelle mesure le service informatique de l'Université libre de Bruxelles (ULB) a-t-il prise face à la cyberattaque signalée à son personnel ce jour-là ?",
@@ -158,32 +181,9 @@
       "sourceSlug": "/fr/domaines/digital",
       "sourceTitle": "Numérique : fracture digitale et simplification administrative",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:f7e57cc9151dc03fada370a093411d30",
-        "generatedAt": "2026-12-08T15:45:51.867Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-digital-1",
-      "source": "domain",
-      "domain": "Numérique",
-      "question": "Quelle plateforme de la Fédération Wallonie-Bruxelles a annoncé le 5 octobre 2026 avoir subi une cyberattaque ?",
-      "options": [
-        "EAD-online.be, pour l'autoformation",
-        "Irisbox, le guichet électronique",
-        "MyActiris, pour la recherche d'emploi",
-        "Smartschool, pour le suivi scolaire"
-      ],
-      "correct": 0,
-      "explanation": "L'Administration générale de l'enseignement confirme qu'une faille a été exploitée et que des données ont été exfiltrées. La plateforme est fermée jusqu'à la mi-octobre 2026.",
-      "sourceSlug": "/fr/domaines/digital",
-      "sourceTitle": "Numérique : fracture digitale et simplification administrative",
-      "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:f7e57cc9151dc03fada370a093411d30",
-        "generatedAt": "2026-12-08T15:45:51.867Z",
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:d0f041540bca995f009412cac8996dd1",
+        "generatedAt": "2026-12-18T09:12:51.457Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -238,6 +238,29 @@
       "id": "domain-education-0",
       "source": "domain",
       "domain": "Enseignement",
+      "question": "Selon une dépêche Belga du 18 décembre 2026, quel organisme pilote la recherche de l'ULB et de la VUB sur l'intelligence artificielle à l'école, financée par la Région bruxelloise pour 1,5 million d'euros ?",
+      "options": [
+        "Perspective.brussels, le bureau de planification",
+        "Innoviris, l'agence régionale de la recherche",
+        "Paradigm, le service informatique régional",
+        "Actiris, l'office régional de l'emploi"
+      ],
+      "correct": 1,
+      "explanation": "Innoviris pilote et suit le projet, mené pendant deux ans dans quatre écoles francophones et quatre écoles néerlandophones. L'organisation de l'enseignement reste une compétence des Communautés : la Région finance ici une recherche.",
+      "sourceSlug": "/fr/domaines/education",
+      "sourceTitle": "Enseignement : places en crèche, décrochage scolaire et tensions Cocof/VGC",
+      "provenance": {
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:5e1dd479109154faf678e0257fdc5edc",
+        "generatedAt": "2026-12-18T09:12:51.457Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-education-1",
+      "source": "domain",
+      "domain": "Enseignement",
       "question": "Quel âge doivent avoir les jeunes visés par Parcours+, le dispositif de la Cocof contre le décrochage scolaire, dont 35 projets ont été annoncés le 16 décembre 2026 ?",
       "options": [
         "De 3 à 12 ans",
@@ -250,32 +273,9 @@
       "sourceSlug": "/fr/domaines/education",
       "sourceTitle": "Enseignement : places en crèche, décrochage scolaire et tensions Cocof/VGC",
       "provenance": {
-        "sourceLastModified": "2026-12-16",
-        "sourceContentHash": "sha256:6bb847fe374206619dcfda35a4364d68",
-        "generatedAt": "2026-12-16T12:46:49.927Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-education-1",
-      "source": "domain",
-      "domain": "Enseignement",
-      "question": "Selon une dépêche Belga du 16 décembre 2026, quel montant la Région bruxelloise accorde-t-elle à l'ASBL Kozac pour lutter contre le décrochage dans l'enseignement néerlandophone ?",
-      "options": [
-        "0,4 million d'euros",
-        "1,2 million d'euros",
-        "5,6 millions d'euros",
-        "10,8 millions d'euros"
-      ],
-      "correct": 1,
-      "explanation": "Une demande d'explications déposée en septembre 2026 au conseil de la VGC citait 1,02 million d'euros et demandait pourquoi cette part est attribuée sans appel à projets.",
-      "sourceSlug": "/fr/domaines/education",
-      "sourceTitle": "Enseignement : places en crèche, décrochage scolaire et tensions Cocof/VGC",
-      "provenance": {
-        "sourceLastModified": "2026-12-16",
-        "sourceContentHash": "sha256:6bb847fe374206619dcfda35a4364d68",
-        "generatedAt": "2026-12-16T12:46:49.927Z",
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:5e1dd479109154faf678e0257fdc5edc",
+        "generatedAt": "2026-12-18T09:12:51.457Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -330,6 +330,29 @@
       "id": "domain-housing-0",
       "source": "domain",
       "domain": "Logement",
+      "question": "Selon le communiqué du gouvernement bruxellois du 17 décembre 2026, quel organisme octroie les prêts à la rénovation Reno-Boost, lancés en janvier 2027 avec la garantie de la Région ?",
+      "options": [
+        "La SLRB, société du logement social",
+        "Bruxelles Environnement",
+        "Finance&invest.brussels",
+        "Le Fonds du Logement"
+      ],
+      "correct": 3,
+      "explanation": "Les prêts Reno-Boost sont octroyés par le Fonds du Logement, avec la garantie et le soutien financier de la Région ; jusqu'à 66 millions d'euros par an pourront être mobilisés pendant trois ans.",
+      "sourceSlug": "/fr/domaines/housing",
+      "sourceTitle": "Logement : 62 234 ménages en attente, la SLRB attend ses 131 millions",
+      "provenance": {
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:031fc20ce08fee6f06777f7830b27672",
+        "generatedAt": "2026-12-18T09:12:51.457Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-housing-1",
+      "source": "domain",
+      "domain": "Logement",
       "question": "Selon BRUZZ du 16 décembre 2026, à quoi le MR conditionne-t-il son accord sur la tranche de 131 millions d'euros destinée à la SLRB, la société régionale du logement social ?",
       "options": [
         "D'une hausse des loyers sociaux",
@@ -342,32 +365,9 @@
       "sourceSlug": "/fr/domaines/housing",
       "sourceTitle": "Logement : 62 234 ménages en attente, la SLRB attend ses 131 millions",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:ef5d928a899500a8a277d5ac3fbc9971",
-        "generatedAt": "2026-12-17T18:49:53.838Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-housing-1",
-      "source": "domain",
-      "domain": "Logement",
-      "question": "Le projet d'ordonnance adopté en commission des Finances du Parlement bruxellois (document A-351/4, daté du 7 décembre 2026) crée pour la seule année 2027 une prime distincte de la prime Be Home. À quels bailleurs est-elle destinée ?",
-      "options": [
-        "Ceux qui louent par une agence immobilière sociale",
-        "Ceux qui rénovent un logement mis en location",
-        "Ceux qui louent à un ménage avec enfants à charge",
-        "Ceux dont le loyer est inférieur au loyer de référence"
-      ],
-      "correct": 3,
-      "explanation": "La prime est de 328 euros quand le loyer est inférieur à 80 % du loyer de référence et de 164 euros entre 80 et 100 %. Les baux conclus par une agence immobilière sociale en sont exclus.",
-      "sourceSlug": "/fr/domaines/housing",
-      "sourceTitle": "Logement : 62 234 ménages en attente, la SLRB attend ses 131 millions",
-      "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:ef5d928a899500a8a277d5ac3fbc9971",
-        "generatedAt": "2026-12-17T18:49:53.838Z",
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:031fc20ce08fee6f06777f7830b27672",
+        "generatedAt": "2026-12-18T09:12:51.457Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -836,21 +836,21 @@
       "id": "dossier-cpas-bruxellois-0",
       "source": "dossier",
       "domain": "Social",
-      "question": "Selon le projet de loi de finances fédéral pour 2027, déposé à la Chambre le 25 novembre 2026, à combien est estimé pour tout le pays le besoin de la subvention fédérale du revenu d'intégration en 2027 ?",
+      "question": "Selon le compte rendu de l'Assemblée réunie de la Cocom du 4 décembre 2026, quelle administration a été chargée d'ouvrir une enquête administrative sur les jetons de présence du CPAS de Saint-Josse-ten-Noode ?",
       "options": [
-        "1 250,6 millions d'euros",
-        "1 962,4 millions d'euros",
-        "3 910,5 millions d'euros",
-        "2 843,2 millions d'euros"
+        "Bruxelles Pouvoirs locaux, l'administration régionale",
+        "Brulocalis, l'association des communes",
+        "Iriscare, l'organisme de protection sociale",
+        "Vivalis, l'administration de la Cocom"
       ],
       "correct": 3,
-      "explanation": "Le projet prévoit aussi une dérogation de 414,4 millions d'euros au premier trimestre 2027, parce que ce crédit est lié au volume et assorti d'obligations de paiement légales.",
+      "explanation": "L'un des membres du Collège réuni chargés de l'Action sociale a indiqué avoir demandé cette enquête à Vivalis ; ses conclusions doivent permettre de renforcer le contrôle interne de ce CPAS et de tous les CPAS bruxellois.",
       "sourceSlug": "/fr/dossiers/cpas-bruxellois",
       "sourceTitle": "CPAS bruxellois",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:71f9d50ec84b9979f464d47372fcd61f",
-        "generatedAt": "2026-12-17T18:49:53.838Z",
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:0383db15220158d9f33ff03d3af529fa",
+        "generatedAt": "2026-12-18T09:12:51.457Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1480,21 +1480,21 @@
       "id": "dossier-slrb-0",
       "source": "dossier",
       "domain": "Logement",
-      "question": "Selon La DH, quel montant atteint en 2026 l'allocation régionale de solidarité versée aux sociétés immobilières de service public bruxelloises, après le complément validé par le gouvernement bruxellois le 10 décembre 2026 ?",
+      "question": "Selon La DH du 17 décembre 2026, quelle instance doit encore approuver, en janvier 2027, le contrat de gestion 2027-2031 de la SLRB, la société du logement social bruxellois, après le feu vert du gouvernement ?",
       "options": [
-        "45,30 millions d'euros",
-        "52,75 millions d'euros",
-        "69,14 millions d'euros",
-        "88,60 millions d'euros"
+        "La commission du Logement du Parlement",
+        "Le Conseil d'État, section de législation",
+        "Le conseil d'administration de la SLRB",
+        "L'assemblée des sociétés de logement social"
       ],
       "correct": 2,
-      "explanation": "Le complément est de 24,14 millions d'euros. Cette allocation compense 75 % du déficit social des sociétés de logement social.",
+      "explanation": "Selon La DH, qui cite la secrétaire d'État au Logement, le contrat approuvé par le gouvernement doit encore obtenir le feu vert du conseil d'administration de la SLRB en janvier 2027. C'est le cinquième contrat de gestion.",
       "sourceSlug": "/fr/dossiers/slrb",
       "sourceTitle": "SLRB",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:83b775f12178b4a80598dc41e1db56e6",
-        "generatedAt": "2026-12-17T18:49:53.838Z",
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:38a033ebbdbd03f7c3fa085b4babd3db",
+        "generatedAt": "2026-12-18T09:12:51.457Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1503,21 +1503,21 @@
       "id": "dossier-slrb-1",
       "source": "dossier",
       "domain": "Logement",
-      "question": "Dans quelle commune se trouvent les 108 logements sociaux du Logis-Floréal pour lesquels 25 millions d'euros ont été confirmés le 10 décembre 2026, selon La DH ?",
+      "question": "Selon La DH du 17 décembre 2026, combien de logements sociaux réceptionnés par an le contrat de gestion 2027-2031 de la SLRB prévoit-il comme socle à partir de 2030, d'après la secrétaire d'État bruxelloise au Logement ?",
       "options": [
-        "Watermael-Boitsfort",
-        "Berchem-Sainte-Agathe",
-        "Woluwe-Saint-Pierre",
-        "Molenbeek-Saint-Jean"
+        "250 logements par an",
+        "500 logements par an",
+        "100 logements par an",
+        "1 000 logements par an"
       ],
       "correct": 0,
-      "explanation": "Cette somme sert à rénover 27 immeubles. Elle fait partie d'environ 150 millions d'euros de subventions au logement social validées par le gouvernement bruxellois.",
+      "explanation": "La secrétaire d'État cite un socle de 250 logements sociaux réceptionnés par an à partir de 2030, un effort renforcé de rénovation et une meilleure lutte contre les logements inoccupés ; le texte du contrat n'est pas publié.",
       "sourceSlug": "/fr/dossiers/slrb",
       "sourceTitle": "SLRB",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:83b775f12178b4a80598dc41e1db56e6",
-        "generatedAt": "2026-12-17T18:49:53.838Z",
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:38a033ebbdbd03f7c3fa085b4babd3db",
+        "generatedAt": "2026-12-18T09:12:51.457Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1660,6 +1660,5 @@
         "promptVersion": "v3"
       }
     }
-  ],
-  "reviewedCount": 32
+  ]
 }

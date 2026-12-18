@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:12:51.457Z",
+  "generatedAt": "2026-12-18T11:10:45.683Z",
   "locale": "fr",
   "poolSize": 72,
   "questionsPerSession": 10,
@@ -100,6 +100,29 @@
       "id": "domain-climate-0",
       "source": "domain",
       "domain": "Climat",
+      "question": "Selon le communiqué du cabinet de la secrétaire d'État bruxelloise à l'Environnement du 18 décembre 2026, quelle part des plus de 600 000 logements bruxellois porte un label PEB F ou G ?",
+      "options": [
+        "Près de la moitié (48 %)",
+        "Environ un dixième (11 %)",
+        "Plus des deux tiers (68 %)",
+        "Près d'un tiers (32 %)"
+      ],
+      "correct": 3,
+      "explanation": "Selon le communiqué, près d'un tiers (32 %) des plus de 600 000 logements bruxellois ont un label PEB F ou G. La stratégie de rénovation approuvée en première lecture le 16 décembre 2026 prévoit d'y interdire l'indexation des loyers dès 2028.",
+      "sourceSlug": "/fr/domaines/climate",
+      "sourceTitle": "Climat : LEZ maintenue, Renolution remplacé, objectifs en suspens",
+      "provenance": {
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:067c9d3ce8d4e287578d8175e253497c",
+        "generatedAt": "2026-12-18T11:10:45.683Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-climate-1",
+      "source": "domain",
+      "domain": "Climat",
       "question": "Selon le communiqué du gouvernement bruxellois du 17 décembre 2026, sous quel revenu annuel un ménage obtient-il un taux de 0 % pour un prêt à la rénovation Reno-Boost, lancé en janvier 2027 ?",
       "options": [
         "Moins de 25 000 euros",
@@ -113,31 +136,8 @@
       "sourceTitle": "Climat : LEZ maintenue, Renolution remplacé, objectifs en suspens",
       "provenance": {
         "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:93689391a098ebc8173e9f27a6fb943b",
-        "generatedAt": "2026-12-18T09:12:51.457Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-climate-1",
-      "source": "domain",
-      "domain": "Climat",
-      "question": "Selon BRUZZ du 13 décembre 2026, quel service gratuit de Bruxelles Environnement, suspendu depuis le 18 septembre 2026, le gouvernement bruxellois a-t-il décidé de relancer par un nouveau marché public ?",
-      "options": [
-        "Le guichet des primes à la rénovation",
-        "Le Facilitateur Bâtiment Durable",
-        "Le service d'information Info-Environnement",
-        "Le conseil en énergie pour les locataires"
-      ],
-      "correct": 1,
-      "explanation": "Ce helpdesk conseille les professionnels du bâtiment et les copropriétés sur les rénovations économes en énergie. Selon BRUZZ, l'attribution du marché est prévue en janvier 2027.",
-      "sourceSlug": "/fr/domaines/climate",
-      "sourceTitle": "Climat : LEZ maintenue, Renolution remplacé, objectifs en suspens",
-      "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:93689391a098ebc8173e9f27a6fb943b",
-        "generatedAt": "2026-12-18T09:12:51.457Z",
+        "sourceContentHash": "sha256:067c9d3ce8d4e287578d8175e253497c",
+        "generatedAt": "2026-12-18T11:10:45.683Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -330,6 +330,29 @@
       "id": "domain-housing-0",
       "source": "domain",
       "domain": "Logement",
+      "question": "Le gouvernement bruxellois a approuvé en première lecture, le 16 décembre 2026, une mesure interdisant d'indexer le loyer des logements de label PEB F ou G. À partir de quelle année s'appliquerait-elle, selon le communiqué du 18 décembre 2026 ?",
+      "options": [
+        "À partir de 2033",
+        "À partir de 2030",
+        "À partir de 2028",
+        "À partir de 2027"
+      ],
+      "correct": 2,
+      "explanation": "Selon le communiqué du cabinet de l'Environnement, les bailleurs ne pourraient plus indexer le loyer de ces logements à partir de 2028 ; 2033 est l'échéance à laquelle les logements de label F ou G doivent être rénovés. Selon BRUZZ, le Parlement doit encore approuver la décision.",
+      "sourceSlug": "/fr/domaines/housing",
+      "sourceTitle": "Logement : 62 234 ménages en attente, la SLRB attend ses 131 millions",
+      "provenance": {
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:7c44a709d2d5468662d171a1ecbf57dc",
+        "generatedAt": "2026-12-18T11:10:45.683Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-housing-1",
+      "source": "domain",
+      "domain": "Logement",
       "question": "Selon le communiqué du gouvernement bruxellois du 17 décembre 2026, quel organisme octroie les prêts à la rénovation Reno-Boost, lancés en janvier 2027 avec la garantie de la Région ?",
       "options": [
         "La SLRB, société du logement social",
@@ -343,31 +366,8 @@
       "sourceTitle": "Logement : 62 234 ménages en attente, la SLRB attend ses 131 millions",
       "provenance": {
         "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:031fc20ce08fee6f06777f7830b27672",
-        "generatedAt": "2026-12-18T09:12:51.457Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-housing-1",
-      "source": "domain",
-      "domain": "Logement",
-      "question": "Selon BRUZZ du 16 décembre 2026, à quoi le MR conditionne-t-il son accord sur la tranche de 131 millions d'euros destinée à la SLRB, la société régionale du logement social ?",
-      "options": [
-        "D'une hausse des loyers sociaux",
-        "D'un plan de réforme du secteur",
-        "D'une vente de logements publics",
-        "D'un audit de la Cour des comptes"
-      ],
-      "correct": 1,
-      "explanation": "Selon BRUZZ, ce plan de réforme du logement social n'était pas prêt le 16 décembre 2026 : le cabinet de la secrétaire d'État au Logement indiquait qu'il devait encore être concerté avec le secteur.",
-      "sourceSlug": "/fr/domaines/housing",
-      "sourceTitle": "Logement : 62 234 ménages en attente, la SLRB attend ses 131 millions",
-      "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:031fc20ce08fee6f06777f7830b27672",
-        "generatedAt": "2026-12-18T09:12:51.457Z",
+        "sourceContentHash": "sha256:7c44a709d2d5468662d171a1ecbf57dc",
+        "generatedAt": "2026-12-18T11:10:45.683Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -849,8 +849,8 @@
       "sourceTitle": "CPAS bruxellois",
       "provenance": {
         "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:0383db15220158d9f33ff03d3af529fa",
-        "generatedAt": "2026-12-18T09:12:51.457Z",
+        "sourceContentHash": "sha256:1f878700fca73721a5056d7c57692ec6",
+        "generatedAt": "2026-12-18T11:10:45.683Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1660,6 +1660,5 @@
         "promptVersion": "v3"
       }
     }
-  ],
-  "reviewedCount": 30
+  ]
 }

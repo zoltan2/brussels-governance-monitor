@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:14:56.980Z",
+  "generatedAt": "2026-12-18T11:10:52.658Z",
   "locale": "de",
   "poolSize": 72,
   "questionsPerSession": 10,
@@ -100,6 +100,29 @@
       "id": "domain-climate-0",
       "source": "domain",
       "domain": "Klima",
+      "question": "Welcher Anteil der mehr als 600.000 Brüsseler Wohnungen hat laut der Mitteilung des Kabinetts der Brüsseler Staatssekretärin für Umwelt vom 18.12.2026 ein EPB-Label F oder G?",
+      "options": [
+        "Fast die Hälfte (48 %)",
+        "Fast ein Drittel (32 %)",
+        "Etwa ein Zehntel (11 %)",
+        "Mehr als zwei Drittel (68 %)"
+      ],
+      "correct": 1,
+      "explanation": "Laut der Mitteilung hat fast ein Drittel (32 %) der mehr als 600.000 Brüsseler Wohnungen ein EPB-Label F oder G. Die am 16.12.2026 in erster Lesung gebilligte Renovierungsstrategie sieht vor, die Mietindexierung dort ab 2028 zu verbieten.",
+      "sourceSlug": "/de/bereiche/climate",
+      "sourceTitle": "Klima: LEZ beibehalten, Renolution ersetzt, Ziele in der Schwebe",
+      "provenance": {
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:c709fddde8305df92291fd639edfcb29",
+        "generatedAt": "2026-12-18T11:10:52.658Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-climate-1",
+      "source": "domain",
+      "domain": "Klima",
       "question": "Unter welchem Jahreseinkommen erhält ein Haushalt laut der Pressemitteilung der Brüsseler Regierung vom 17.12.2026 einen Zinssatz von 0 % für ein Reno-Boost-Renovierungsdarlehen, das im Januar 2027 startet?",
       "options": [
         "Weniger als 25.000 Euro",
@@ -114,30 +137,7 @@
       "provenance": {
         "sourceLastModified": "2026-12-18",
         "sourceContentHash": "sha256:c709fddde8305df92291fd639edfcb29",
-        "generatedAt": "2026-12-18T09:14:56.980Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-climate-1",
-      "source": "domain",
-      "domain": "Klima",
-      "question": "Welchen kostenlosen Dienst von Brüssel Umwelt, der seit dem 18.09.2026 ausgesetzt ist, will die Brüsseler Regierung laut BRUZZ vom 13.12.2026 mit einem neuen öffentlichen Auftrag wieder in Gang bringen?",
-      "options": [
-        "Den Schalter für Renovierungsprämien",
-        "Den Facilitator Nachhaltiges Bauen",
-        "Den Informationsdienst Info-Umwelt",
-        "Die Energieberatung für Mieter"
-      ],
-      "correct": 1,
-      "explanation": "Dieser Helpdesk berät Fachleute aus dem Bauwesen und Miteigentümergemeinschaften zu energiesparenden Renovierungen. Laut BRUZZ ist die Vergabe des Auftrags für Januar 2027 geplant.",
-      "sourceSlug": "/de/bereiche/climate",
-      "sourceTitle": "Klima: LEZ beibehalten, Renolution ersetzt, Ziele in der Schwebe",
-      "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:c709fddde8305df92291fd639edfcb29",
-        "generatedAt": "2026-12-18T09:14:56.980Z",
+        "generatedAt": "2026-12-18T11:10:52.658Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -330,6 +330,29 @@
       "id": "domain-housing-0",
       "source": "domain",
       "domain": "Wohnen",
+      "question": "Die Brüsseler Regierung hat am 16.12.2026 in erster Lesung eine Maßnahme gebilligt, die die Indexierung der Miete von Wohnungen mit EPB-Label F oder G verbietet. Ab welchem Jahr würde sie laut der Mitteilung vom 18.12.2026 gelten?",
+      "options": [
+        "Ab dem Jahr 2033",
+        "Ab dem Jahr 2030",
+        "Ab dem Jahr 2027",
+        "Ab dem Jahr 2028"
+      ],
+      "correct": 3,
+      "explanation": "Laut der Mitteilung des Umweltkabinetts dürften Vermieter die Miete dieser Wohnungen ab 2028 nicht mehr indexieren; 2033 ist die Frist, bis zu der Wohnungen mit Label F oder G renoviert sein müssen. Laut BRUZZ muss das Parlament die Entscheidung noch billigen.",
+      "sourceSlug": "/de/bereiche/housing",
+      "sourceTitle": "Wohnungswesen: 62.234 Haushalte auf der Warteliste, die SLRB erwartet ihre 131 Millionen",
+      "provenance": {
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:38ca448b18ef4d16d2de1ab10124b06c",
+        "generatedAt": "2026-12-18T11:10:52.658Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-housing-1",
+      "source": "domain",
+      "domain": "Wohnen",
       "question": "Welche Einrichtung vergibt laut der Pressemitteilung der Brüsseler Regierung vom 17.12.2026 die Reno-Boost-Renovierungsdarlehen, die im Januar 2027 mit der Garantie der Region starten?",
       "options": [
         "Die SLRB, die Gesellschaft für sozialen Wohnungsbau",
@@ -344,30 +367,7 @@
       "provenance": {
         "sourceLastModified": "2026-12-18",
         "sourceContentHash": "sha256:38ca448b18ef4d16d2de1ab10124b06c",
-        "generatedAt": "2026-12-18T09:14:56.980Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-housing-1",
-      "source": "domain",
-      "domain": "Wohnen",
-      "question": "Wovon macht die MR laut BRUZZ vom 16. Dezember 2026 ihre Zustimmung zur Tranche von 131 Millionen Euro für die SLRB, die regionale Gesellschaft für sozialen Wohnungsbau, abhängig?",
-      "options": [
-        "Von einer Erhöhung der Sozialmieten",
-        "Von einem Reformplan für den Sektor",
-        "Von einem Verkauf öffentlicher Wohnungen",
-        "Von einer Prüfung des Rechnungshofs"
-      ],
-      "correct": 1,
-      "explanation": "Laut BRUZZ war dieser Reformplan für den sozialen Wohnungsbau am 16. Dezember 2026 nicht fertig: Nach Angaben des Kabinetts der Staatssekretärin für Wohnungswesen musste er noch mit dem Sektor abgestimmt werden.",
-      "sourceSlug": "/de/bereiche/housing",
-      "sourceTitle": "Wohnungswesen: 62.234 Haushalte auf der Warteliste, die SLRB erwartet ihre 131 Millionen",
-      "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:38ca448b18ef4d16d2de1ab10124b06c",
-        "generatedAt": "2026-12-18T09:14:56.980Z",
+        "generatedAt": "2026-12-18T11:10:52.658Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -850,7 +850,7 @@
       "provenance": {
         "sourceLastModified": "2026-12-18",
         "sourceContentHash": "sha256:4ec9855d6ce46a0283d01a291702f381",
-        "generatedAt": "2026-12-18T09:14:56.980Z",
+        "generatedAt": "2026-12-18T11:10:52.658Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }

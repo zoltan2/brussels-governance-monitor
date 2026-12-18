@@ -1,11 +1,34 @@
 {
-  "generatedAt": "2026-12-17T18:50:16.029Z",
+  "generatedAt": "2026-12-18T09:14:56.711Z",
   "locale": "en",
   "poolSize": 72,
   "questionsPerSession": 10,
   "questions": [
     {
       "id": "domain-budget-0",
+      "source": "domain",
+      "domain": "Budget",
+      "question": "In an amendment tabled on 16 December 2026 in the Brussels Parliament (document A-347/6), four MPs ask to delete Article 23 of the Region's 2027 expenditure budget. What does that article allow, according to their justification?",
+      "options": [
+        "Parliament to vote the budget without the Court of Audit's opinion",
+        "Municipalities to borrow without approval from regional supervision",
+        "The government to redistribute appropriations as it sees fit",
+        "The government to postpone the budget vote to the following year"
+      ],
+      "correct": 2,
+      "explanation": "According to the amendment's justification, which cites the Court of Audit's opinion, voting Article 23 would empower the government to redistribute all appropriations, emptying the principle of budgetary specialisation of its substance.",
+      "sourceSlug": "/en/domains/budget",
+      "sourceTitle": "Regional budget: targeting balance by 2029",
+      "provenance": {
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:8d139afa94c3a138cd66559d2b47f429",
+        "generatedAt": "2026-12-18T09:14:56.711Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-budget-1",
       "source": "domain",
       "domain": "Budget",
       "question": "According to the report of the Finance Committee of the Brussels Parliament (document A-346/2), by how many votes were the 2027 revenue budget and expenditure budget of the Brussels-Capital Region each adopted in committee?",
@@ -20,32 +43,9 @@
       "sourceSlug": "/en/domains/budget",
       "sourceTitle": "Regional budget: targeting balance by 2029",
       "provenance": {
-        "sourceLastModified": "2026-12-15",
-        "sourceContentHash": "sha256:d5c4ced777dd5130b0b4de16b67cf838",
-        "generatedAt": "2026-12-15T09:47:31.262Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-budget-1",
-      "source": "domain",
-      "domain": "Budget",
-      "question": "According to the federal finance bill for 2027, tabled in the Chamber on 25 November 2026, how much are the federal State's transfers to the Brussels-Capital Region estimated at for 2027?",
-      "options": [
-        "2,843.2 million euros",
-        "5,352.2 million euros",
-        "4,148.7 million euros",
-        "1,986.4 million euros"
-      ],
-      "correct": 2,
-      "explanation": "These transfers are calculated under the Special Financing Act: federal and regional personal income tax, regional taxes collected by the federal State, and traffic fines.",
-      "sourceSlug": "/en/domains/budget",
-      "sourceTitle": "Regional budget: targeting balance by 2029",
-      "provenance": {
-        "sourceLastModified": "2026-12-15",
-        "sourceContentHash": "sha256:d5c4ced777dd5130b0b4de16b67cf838",
-        "generatedAt": "2026-12-15T09:47:31.262Z",
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:8d139afa94c3a138cd66559d2b47f429",
+        "generatedAt": "2026-12-18T09:14:56.711Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -100,6 +100,29 @@
       "id": "domain-climate-0",
       "source": "domain",
       "domain": "Climate",
+      "question": "According to the Brussels government press release of 17 December 2026, below what annual income does a household get a 0% rate on a Reno-Boost renovation loan, launched in January 2027?",
+      "options": [
+        "Less than 76,407 euros",
+        "Less than 25,000 euros",
+        "Less than 47,100 euros",
+        "Less than 60,000 euros"
+      ],
+      "correct": 2,
+      "explanation": "The rate is 0% below 47,100 euros of annual income and 2.5% up to 76,407 euros, both ceilings being raised by 5,000 euros per dependant. The loan can reach 60,000 euros.",
+      "sourceSlug": "/en/domains/climate",
+      "sourceTitle": "Climate: LEZ maintained, Renolution replaced, targets pending",
+      "provenance": {
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:67903b79535ea87b707427d24a36f4ea",
+        "generatedAt": "2026-12-18T09:14:56.711Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-climate-1",
+      "source": "domain",
+      "domain": "Climate",
       "question": "According to BRUZZ of 13 December 2026, which free Brussels Environment service, suspended since 18 September 2026, has the Brussels government decided to restart through a new public contract?",
       "options": [
         "The renovation grants desk",
@@ -112,38 +135,38 @@
       "sourceSlug": "/en/domains/climate",
       "sourceTitle": "Climate: LEZ maintained, Renolution replaced, targets pending",
       "provenance": {
-        "sourceLastModified": "2026-12-14",
-        "sourceContentHash": "sha256:f746e3d97807a4f59116b38d7c9af0a6",
-        "generatedAt": "2026-12-15T09:47:31.262Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-climate-1",
-      "source": "domain",
-      "domain": "Climate",
-      "question": "According to the report of the Environment committee of the Brussels Parliament dated 2 December 2026, how much is the draft 2027 budget of Brugel, the Brussels energy regulator, in commitment appropriations?",
-      "options": [
-        "4.9 million euros",
-        "12.5 million euros",
-        "7.3 million euros",
-        "17.3 million euros"
-      ],
-      "correct": 2,
-      "explanation": "The committee approved this budget by nine votes and four abstentions. The fall in grants is made up by drawing on Brugel's own treasury.",
-      "sourceSlug": "/en/domains/climate",
-      "sourceTitle": "Climate: LEZ maintained, Renolution replaced, targets pending",
-      "provenance": {
-        "sourceLastModified": "2026-12-14",
-        "sourceContentHash": "sha256:f746e3d97807a4f59116b38d7c9af0a6",
-        "generatedAt": "2026-12-15T09:47:31.262Z",
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:67903b79535ea87b707427d24a36f4ea",
+        "generatedAt": "2026-12-18T09:14:56.711Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
     },
     {
       "id": "domain-digital-0",
+      "source": "domain",
+      "domain": "Digital",
+      "question": "According to a Belga dispatch of 17 December 2026, to which bodies did the Solidaris Brabant health fund report the cyberattack detected on 14 December 2026, in which members' data was stolen?",
+      "options": [
+        "The National Bank of Belgium and the National Institute for Health and Disability Insurance",
+        "The Data Protection Authority and the Centre for Cybersecurity Belgium",
+        "The Brussels Regional Informatics Centre and safe.brussels",
+        "The Brussels public prosecutor's office and the federal judicial police"
+      ],
+      "correct": 1,
+      "explanation": "According to the dispatch, which cites the fund's press release, the incident was reported to the Data Protection Authority and the Centre for Cybersecurity Belgium, and all online services of the Brabant branch were suspended.",
+      "sourceSlug": "/en/domains/digital",
+      "sourceTitle": "Digital: bridging the digital divide and administrative simplification",
+      "provenance": {
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:14991468d6466c2cbedba897070b83d3",
+        "generatedAt": "2026-12-18T09:14:56.711Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-digital-1",
       "source": "domain",
       "domain": "Digital",
       "question": "According to La Libre of 7 December 2026, what measure did the IT department of the Université libre de Bruxelles (ULB) take after the cyberattack reported to its staff that day?",
@@ -158,32 +181,9 @@
       "sourceSlug": "/en/domains/digital",
       "sourceTitle": "Digital: bridging the digital divide and administrative simplification",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:d801852737e07aaa11d0dce9789070b2",
-        "generatedAt": "2026-12-08T15:45:54.182Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-digital-1",
-      "source": "domain",
-      "domain": "Digital",
-      "question": "Which platform of the Wallonia-Brussels Federation announced on 5 October 2026 that it had suffered a cyberattack?",
-      "options": [
-        "EAD-online.be, for self-study",
-        "Irisbox, the electronic counter",
-        "MyActiris, for job searching",
-        "Smartschool, for school follow-up"
-      ],
-      "correct": 0,
-      "explanation": "The General Administration of Education confirms that a flaw was exploited and data were exfiltrated. The platform is closed until mid-October 2026.",
-      "sourceSlug": "/en/domains/digital",
-      "sourceTitle": "Digital: bridging the digital divide and administrative simplification",
-      "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:d801852737e07aaa11d0dce9789070b2",
-        "generatedAt": "2026-12-08T15:45:54.182Z",
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:14991468d6466c2cbedba897070b83d3",
+        "generatedAt": "2026-12-18T09:14:56.711Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -238,6 +238,29 @@
       "id": "domain-education-0",
       "source": "domain",
       "domain": "Education",
+      "question": "According to a Belga dispatch of 18 December 2026, which body steers the ULB and VUB research on artificial intelligence at school, funded by the Brussels Region with 1.5 million euros?",
+      "options": [
+        "Actiris, the regional employment office",
+        "Perspective.brussels, the planning office",
+        "Paradigm, the regional IT service",
+        "Innoviris, the regional research agency"
+      ],
+      "correct": 3,
+      "explanation": "Innoviris steers and monitors the project, run for two years in four French-speaking and four Dutch-speaking schools. Organising education remains a competence of the Communities: here the Region funds research.",
+      "sourceSlug": "/en/domains/education",
+      "sourceTitle": "Education: childcare places, school dropout and Cocof/VGC tensions",
+      "provenance": {
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:3231fde011e96e6744785b37c8173a83",
+        "generatedAt": "2026-12-18T09:14:56.711Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-education-1",
+      "source": "domain",
+      "domain": "Education",
       "question": "What age are the young people targeted by Parcours+, the Cocof scheme against early school leaving, for which 35 projects were announced on 16 December 2026?",
       "options": [
         "3 to 12",
@@ -250,32 +273,9 @@
       "sourceSlug": "/en/domains/education",
       "sourceTitle": "Education: childcare places, school dropout and Cocof/VGC tensions",
       "provenance": {
-        "sourceLastModified": "2026-12-16",
-        "sourceContentHash": "sha256:2e9862df130187de8272d3669a45a16b",
-        "generatedAt": "2026-12-16T12:46:53.352Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-education-1",
-      "source": "domain",
-      "domain": "Education",
-      "question": "According to a Belga dispatch of 16 December 2026, how much is the Brussels Region granting the non-profit Kozac to tackle early school leaving in Dutch-language education?",
-      "options": [
-        "EUR 0.4 million",
-        "EUR 1.2 million",
-        "EUR 5.6 million",
-        "EUR 10.8 million"
-      ],
-      "correct": 1,
-      "explanation": "A request for explanation tabled in September 2026 at the council of the VGC cited EUR 1.02 million and asked why this share is awarded without a call for projects.",
-      "sourceSlug": "/en/domains/education",
-      "sourceTitle": "Education: childcare places, school dropout and Cocof/VGC tensions",
-      "provenance": {
-        "sourceLastModified": "2026-12-16",
-        "sourceContentHash": "sha256:2e9862df130187de8272d3669a45a16b",
-        "generatedAt": "2026-12-16T12:46:53.352Z",
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:3231fde011e96e6744785b37c8173a83",
+        "generatedAt": "2026-12-18T09:14:56.711Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -330,6 +330,29 @@
       "id": "domain-housing-0",
       "source": "domain",
       "domain": "Housing",
+      "question": "According to the Brussels government press release of 17 December 2026, which body grants the Reno-Boost renovation loans, launched in January 2027 with the Region's guarantee?",
+      "options": [
+        "The Housing Fund (Fonds du Logement)",
+        "The SLRB, the social housing company",
+        "Brussels Environment, the agency",
+        "Finance&invest.brussels, the fund"
+      ],
+      "correct": 0,
+      "explanation": "The Reno-Boost loans are granted by the Housing Fund, with the guarantee and financial support of the Region; up to 66 million euros a year may be mobilised for three years.",
+      "sourceSlug": "/en/domains/housing",
+      "sourceTitle": "Housing: 62,234 households waiting, the SLRB awaits its 131 million",
+      "provenance": {
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:518d896a67b2ee0f9ca99773ed67bd9e",
+        "generatedAt": "2026-12-18T09:14:56.711Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-housing-1",
+      "source": "domain",
+      "domain": "Housing",
       "question": "According to BRUZZ on 16 December 2026, on what does the MR make its agreement to the 131 million euro tranche for the SLRB, the regional social housing company, conditional?",
       "options": [
         "An increase in social rents",
@@ -342,32 +365,9 @@
       "sourceSlug": "/en/domains/housing",
       "sourceTitle": "Housing: 62,234 households waiting, the SLRB awaits its 131 million",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:7479e5de0896b323fad7179c2fa71818",
-        "generatedAt": "2026-12-17T18:50:16.029Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-housing-1",
-      "source": "domain",
-      "domain": "Housing",
-      "question": "The draft ordinance adopted by the Finance Committee of the Brussels Parliament (document A-351/4, dated 7 December 2026) creates, for 2027 only, a premium separate from the Be Home premium. Which landlords is it meant for?",
-      "options": [
-        "Those who let through a social rental agency",
-        "Those who renovate a home they let",
-        "Those who let to a family with dependent children",
-        "Those whose rent is below the reference rent"
-      ],
-      "correct": 3,
-      "explanation": "The premium is 328 euros when the rent is below 80% of the reference rent and 164 euros between 80 and 100%. Leases concluded by a social rental agency are excluded.",
-      "sourceSlug": "/en/domains/housing",
-      "sourceTitle": "Housing: 62,234 households waiting, the SLRB awaits its 131 million",
-      "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:7479e5de0896b323fad7179c2fa71818",
-        "generatedAt": "2026-12-17T18:50:16.029Z",
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:518d896a67b2ee0f9ca99773ed67bd9e",
+        "generatedAt": "2026-12-18T09:14:56.711Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -836,21 +836,21 @@
       "id": "dossier-cpas-bruxellois-0",
       "source": "dossier",
       "domain": "Social",
-      "question": "According to the federal finance bill for 2027, tabled in the Chamber on 25 November 2026, how much is the need for the federal grant for the social integration income estimated at for the whole country in 2027?",
+      "question": "According to the record of the United Assembly of the Cocom of 4 December 2026, which administration was asked to open an administrative inquiry into the attendance fees of the CPAS of Saint-Josse-ten-Noode?",
       "options": [
-        "1,250.6 million euros",
-        "1,962.4 million euros",
-        "3,910.5 million euros",
-        "2,843.2 million euros"
+        "Vivalis, the Cocom administration",
+        "Brulocalis, the association of municipalities",
+        "Iriscare, the social protection body",
+        "Brussels Local Authorities, the regional administration"
       ],
-      "correct": 3,
-      "explanation": "The bill also provides a derogation of 414.4 million euros in the first quarter of 2027, because this is a volume-related credit subject to legal payment obligations.",
+      "correct": 0,
+      "explanation": "One of the members of the United College in charge of social action said he had asked Vivalis for this inquiry; its conclusions are meant to strengthen internal control at this CPAS and at all Brussels CPAS.",
       "sourceSlug": "/en/dossiers/cpas-bruxellois",
       "sourceTitle": "Brussels CPASs",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:d2e63a59694928c742fcaa0dce1cf181",
-        "generatedAt": "2026-12-17T18:50:16.029Z",
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:d9ed79e37d3bdbda85aa4b0b9c8b7b17",
+        "generatedAt": "2026-12-18T09:14:56.711Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1480,21 +1480,21 @@
       "id": "dossier-slrb-0",
       "source": "dossier",
       "domain": "Housing",
-      "question": "According to La DH, what amount does the regional solidarity allowance paid to the Brussels public service housing companies reach in 2026, after the top-up approved by the Brussels government on 10 December 2026?",
+      "question": "According to La DH of 17 December 2026, which body must still approve, in January 2027, the 2027-2031 management contract of the SLRB, the Brussels social housing company, after the government's green light?",
       "options": [
-        "45.30 million euros",
-        "52.75 million euros",
-        "69.14 million euros",
-        "88.60 million euros"
+        "Parliament's Housing Committee",
+        "The assembly of social housing companies",
+        "The board of directors of the SLRB",
+        "The Council of State, legislation section"
       ],
       "correct": 2,
-      "explanation": "The top-up is 24.14 million euros. This allowance offsets 75% of the social deficit of the public service housing companies.",
+      "explanation": "According to La DH, quoting the Secretary of State for Housing, the contract approved by the government still needs the green light of the SLRB's board of directors in January 2027. It is the fifth management contract.",
       "sourceSlug": "/en/dossiers/slrb",
       "sourceTitle": "SLRB",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:d826cfcb8a0275fff971dae54c1faa6e",
-        "generatedAt": "2026-12-17T18:50:16.029Z",
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:80b78400446e34c7346d96204058f147",
+        "generatedAt": "2026-12-18T09:14:56.711Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1503,21 +1503,21 @@
       "id": "dossier-slrb-1",
       "source": "dossier",
       "domain": "Housing",
-      "question": "In which municipality are the 108 Logis-Floréal social homes for which 25 million euros were confirmed on 10 December 2026, according to La DH?",
+      "question": "According to La DH of 17 December 2026, how many social homes delivered per year does the SLRB's 2027-2031 management contract set as a base from 2030, according to the Brussels Secretary of State for Housing?",
       "options": [
-        "Watermael-Boitsfort",
-        "Berchem-Sainte-Agathe",
-        "Woluwe-Saint-Pierre",
-        "Molenbeek-Saint-Jean"
+        "500 homes a year",
+        "250 homes a year",
+        "100 homes a year",
+        "1,000 homes a year"
       ],
-      "correct": 0,
-      "explanation": "The money is for renovating 27 buildings. It is part of about 150 million euros in social housing subsidies approved by the Brussels government.",
+      "correct": 1,
+      "explanation": "The Secretary of State cites a base of 250 social homes delivered per year from 2030, a stronger renovation effort and better action against vacant homes; the text of the contract has not been published.",
       "sourceSlug": "/en/dossiers/slrb",
       "sourceTitle": "SLRB",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:d826cfcb8a0275fff971dae54c1faa6e",
-        "generatedAt": "2026-12-17T18:50:16.029Z",
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:80b78400446e34c7346d96204058f147",
+        "generatedAt": "2026-12-18T09:14:56.711Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1661,5 +1661,5 @@
       }
     }
   ],
-  "reviewedCount": 32
+  "reviewedCount": 30
 }

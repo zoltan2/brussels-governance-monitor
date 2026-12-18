@@ -1,11 +1,34 @@
 {
-  "generatedAt": "2026-12-17T18:50:15.562Z",
+  "generatedAt": "2026-12-18T09:14:56.431Z",
   "locale": "nl",
   "poolSize": 72,
   "questionsPerSession": 10,
   "questions": [
     {
       "id": "domain-budget-0",
+      "source": "domain",
+      "domain": "Budget",
+      "question": "In een amendement dat op 16 december 2026 in het Brussels Parlement is ingediend (document A-347/6), vragen vier parlementsleden om artikel 23 van de uitgavenbegroting 2027 van het Gewest te schrappen. Wat laat dat artikel toe, volgens hun verantwoording?",
+      "options": [
+        "Dat het Parlement de begroting goedkeurt zonder advies van het Rekenhof",
+        "Dat de regering de stemming over de begroting een jaar uitstelt",
+        "Dat de regering kredieten herverdeelt zoals zij nuttig acht",
+        "Dat de gemeenten lenen zonder akkoord van het gewestelijk toezicht"
+      ],
+      "correct": 2,
+      "explanation": "Volgens de verantwoording van het amendement, die het advies van het Rekenhof aanhaalt, zou de goedkeuring van artikel 23 de regering machtigen om alle kredieten te herverdelen, wat het beginsel van de begrotingsspecialiteit zou uithollen.",
+      "sourceSlug": "/nl/domeinen/budget",
+      "sourceTitle": "Gewestelijk budget: koers op evenwicht in 2029",
+      "provenance": {
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:3a9c72e8ae426a8d696205afe3b7642a",
+        "generatedAt": "2026-12-18T09:14:56.431Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-budget-1",
       "source": "domain",
       "domain": "Budget",
       "question": "Met hoeveel stemmen werden de middelenbegroting en de uitgavenbegroting 2027 van het Brussels Hoofdstedelijk Gewest elk aangenomen in de commissie, volgens het verslag van de commissie voor Financiën van het Brussels Parlement (stuk A-346/2)?",
@@ -20,32 +43,9 @@
       "sourceSlug": "/nl/domeinen/budget",
       "sourceTitle": "Gewestelijk budget: koers op evenwicht in 2029",
       "provenance": {
-        "sourceLastModified": "2026-12-15",
-        "sourceContentHash": "sha256:f80cb83c058ec40e1153825ae24a4c6d",
-        "generatedAt": "2026-12-15T09:47:30.156Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-budget-1",
-      "source": "domain",
-      "domain": "Budget",
-      "question": "Op hoeveel raamt het ontwerp van federale Financiewet voor 2027, op 25 november 2026 bij de Kamer ingediend, de transfers van de federale Staat naar het Brussels Hoofdstedelijk Gewest voor 2027?",
-      "options": [
-        "2.843,2 miljoen euro",
-        "5.352,2 miljoen euro",
-        "4.148,7 miljoen euro",
-        "1.986,4 miljoen euro"
-      ],
-      "correct": 2,
-      "explanation": "Deze transfers worden berekend volgens de bijzondere financieringswet: federale en gewestelijke personenbelasting, gewestelijke belastingen die de federale Staat int, en verkeersboetes.",
-      "sourceSlug": "/nl/domeinen/budget",
-      "sourceTitle": "Gewestelijk budget: koers op evenwicht in 2029",
-      "provenance": {
-        "sourceLastModified": "2026-12-15",
-        "sourceContentHash": "sha256:f80cb83c058ec40e1153825ae24a4c6d",
-        "generatedAt": "2026-12-15T09:47:30.156Z",
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:3a9c72e8ae426a8d696205afe3b7642a",
+        "generatedAt": "2026-12-18T09:14:56.431Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -100,6 +100,29 @@
       "id": "domain-climate-0",
       "source": "domain",
       "domain": "Klimaat",
+      "question": "Onder welk jaarinkomen krijgt een gezin, volgens het persbericht van de Brusselse regering van 17 december 2026, een rentevoet van 0 % voor een Reno-Boost-renovatielening, gelanceerd in januari 2027?",
+      "options": [
+        "Minder dan 76.407 euro",
+        "Minder dan 60.000 euro",
+        "Minder dan 25.000 euro",
+        "Minder dan 47.100 euro"
+      ],
+      "correct": 3,
+      "explanation": "De rentevoet is 0 % onder 47.100 euro jaarinkomen en 2,5 % tot 76.407 euro; die grenzen worden verhoogd met 5.000 euro per persoon ten laste. De lening kan tot 60.000 euro bedragen.",
+      "sourceSlug": "/nl/domeinen/climate",
+      "sourceTitle": "Klimaat: LEZ behouden, Renolution vervangen, doelstellingen onopgelost",
+      "provenance": {
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:7b42202ffc4e6ed0a4031f044063f395",
+        "generatedAt": "2026-12-18T09:14:56.431Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-climate-1",
+      "source": "domain",
+      "domain": "Klimaat",
       "question": "Welke gratis dienst van Leefmilieu Brussel, opgeschort sinds 18 september 2026, wil de Brusselse regering volgens BRUZZ van 13 december 2026 opnieuw opstarten met een nieuwe overheidsopdracht?",
       "options": [
         "Het loket voor de renovatiepremies",
@@ -112,38 +135,38 @@
       "sourceSlug": "/nl/domeinen/climate",
       "sourceTitle": "Klimaat: LEZ behouden, Renolution vervangen, doelstellingen onopgelost",
       "provenance": {
-        "sourceLastModified": "2026-12-14",
-        "sourceContentHash": "sha256:c03246bf2eed4bb4d3e4a43f5efb6b63",
-        "generatedAt": "2026-12-15T09:47:30.156Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-climate-1",
-      "source": "domain",
-      "domain": "Klimaat",
-      "question": "Hoeveel bedraagt in vastleggingskredieten het ontwerp van begroting 2027 van Brugel, de Brusselse energieregulator, volgens het verslag van de commissie voor het Leefmilieu van het Brussels Parlement van 2 december 2026?",
-      "options": [
-        "4,9 miljoen euro",
-        "12,5 miljoen euro",
-        "7,3 miljoen euro",
-        "17,3 miljoen euro"
-      ],
-      "correct": 2,
-      "explanation": "De commissie keurde die begroting goed met negen stemmen en vier onthoudingen. De daling van de dotaties wordt aangevuld met de eigen thesaurie van Brugel.",
-      "sourceSlug": "/nl/domeinen/climate",
-      "sourceTitle": "Klimaat: LEZ behouden, Renolution vervangen, doelstellingen onopgelost",
-      "provenance": {
-        "sourceLastModified": "2026-12-14",
-        "sourceContentHash": "sha256:c03246bf2eed4bb4d3e4a43f5efb6b63",
-        "generatedAt": "2026-12-15T09:47:30.156Z",
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:7b42202ffc4e6ed0a4031f044063f395",
+        "generatedAt": "2026-12-18T09:14:56.431Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
     },
     {
       "id": "domain-digital-0",
+      "source": "domain",
+      "domain": "Digitaal",
+      "question": "Bij welke instanties heeft ziekenfonds Solidaris Brabant, volgens een Belga-bericht van 17 december 2026, de cyberaanval gemeld die op 14 december 2026 werd vastgesteld en waarbij gegevens van leden werden gestolen?",
+      "options": [
+        "Bij het parket van Brussel en de federale gerechtelijke politie",
+        "Bij de Nationale Bank van België en het Rijksinstituut voor ziekte- en invaliditeitsverzekering",
+        "Bij de Gegevensbeschermingsautoriteit en het Centrum voor Cybersecurity België",
+        "Bij het Centrum voor Informatica voor het Brussels Gewest en safe.brussels"
+      ],
+      "correct": 2,
+      "explanation": "Volgens het bericht, dat het persbericht van het ziekenfonds citeert, is het incident gemeld bij de Gegevensbeschermingsautoriteit en het Centrum voor Cybersecurity België, en zijn alle onlinediensten van de Brabantse tak opgeschort.",
+      "sourceSlug": "/nl/domeinen/digital",
+      "sourceTitle": "Digitaal: digitale kloof en administratieve vereenvoudiging",
+      "provenance": {
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:a142928dae0a866c09e0bc2b05651f5a",
+        "generatedAt": "2026-12-18T09:14:56.431Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-digital-1",
       "source": "domain",
       "domain": "Digitaal",
       "question": "Welke maatregel nam de informaticadienst van de Université libre de Bruxelles (ULB) volgens La Libre van 7 december 2026 na de cyberaanval die die dag aan het personeel werd gemeld?",
@@ -158,32 +181,9 @@
       "sourceSlug": "/nl/domeinen/digital",
       "sourceTitle": "Digitaal: digitale kloof en administratieve vereenvoudiging",
       "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:cb5cc18dcc2b708a73b721a85253f04b",
-        "generatedAt": "2026-12-08T15:45:53.032Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-digital-1",
-      "source": "domain",
-      "domain": "Digitaal",
-      "question": "Welk platform van de Federatie Wallonië-Brussel maakte op 5 oktober 2026 bekend dat het het slachtoffer was van een cyberaanval?",
-      "options": [
-        "EAD-online.be, voor zelfstudie",
-        "Irisbox, het elektronische loket",
-        "MyActiris, voor het zoeken naar werk",
-        "Smartschool, voor opvolging op school"
-      ],
-      "correct": 0,
-      "explanation": "De Algemene Administratie van het Onderwijs bevestigt dat een lek is misbruikt en dat gegevens zijn buitgemaakt. Het platform blijft gesloten tot midden oktober 2026.",
-      "sourceSlug": "/nl/domeinen/digital",
-      "sourceTitle": "Digitaal: digitale kloof en administratieve vereenvoudiging",
-      "provenance": {
-        "sourceLastModified": "2026-12-08",
-        "sourceContentHash": "sha256:cb5cc18dcc2b708a73b721a85253f04b",
-        "generatedAt": "2026-12-08T15:45:53.032Z",
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:a142928dae0a866c09e0bc2b05651f5a",
+        "generatedAt": "2026-12-18T09:14:56.431Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -238,6 +238,29 @@
       "id": "domain-education-0",
       "source": "domain",
       "domain": "Onderwijs",
+      "question": "Welke instelling leidt, volgens een Belga-bericht van 18 december 2026, het onderzoek van de ULB en de VUB naar artificiële intelligentie op school, dat het Brussels Gewest met 1,5 miljoen euro financiert?",
+      "options": [
+        "Paradigm, de gewestelijke informaticadienst",
+        "Innoviris, het gewestelijke onderzoeksagentschap",
+        "Actiris, de gewestelijke dienst voor arbeidsbemiddeling",
+        "Perspective.brussels, het planningsbureau"
+      ],
+      "correct": 1,
+      "explanation": "Innoviris leidt het project en volgt het op; het loopt twee jaar in vier Franstalige en vier Nederlandstalige scholen. De organisatie van het onderwijs blijft een bevoegdheid van de Gemeenschappen: het Gewest financiert hier een onderzoek.",
+      "sourceSlug": "/nl/domeinen/education",
+      "sourceTitle": "Onderwijs: kinderopvangplaatsen, schooluitval en spanningen Cocof/VGC",
+      "provenance": {
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:e85b82276ee5d24f7e5f7bbbc076b3ae",
+        "generatedAt": "2026-12-18T09:14:56.431Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-education-1",
+      "source": "domain",
+      "domain": "Onderwijs",
       "question": "Welke leeftijd hebben de jongeren op wie Parcours+ zich richt, het programma van de COCOF tegen schooluitval waarvan op 16 december 2026 35 projecten werden aangekondigd?",
       "options": [
         "Van 3 tot 12 jaar",
@@ -250,32 +273,9 @@
       "sourceSlug": "/nl/domeinen/education",
       "sourceTitle": "Onderwijs: kinderopvangplaatsen, schooluitval en spanningen Cocof/VGC",
       "provenance": {
-        "sourceLastModified": "2026-12-16",
-        "sourceContentHash": "sha256:60ca08a97dfe23cd645f2eb888ea98eb",
-        "generatedAt": "2026-12-16T12:46:53.087Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-education-1",
-      "source": "domain",
-      "domain": "Onderwijs",
-      "question": "Welk bedrag kent het Brussels Gewest volgens een Belga-bericht van 16 december 2026 toe aan de vzw Kozac tegen schooluitval in het Nederlandstalig onderwijs?",
-      "options": [
-        "0,4 miljoen euro",
-        "1,2 miljoen euro",
-        "5,6 miljoen euro",
-        "10,8 miljoen euro"
-      ],
-      "correct": 1,
-      "explanation": "Een vraag om uitleg die in september 2026 bij de raad van de VGC werd ingediend, noemde 1,02 miljoen euro en vroeg waarom dat aandeel zonder projectoproep wordt toegekend.",
-      "sourceSlug": "/nl/domeinen/education",
-      "sourceTitle": "Onderwijs: kinderopvangplaatsen, schooluitval en spanningen Cocof/VGC",
-      "provenance": {
-        "sourceLastModified": "2026-12-16",
-        "sourceContentHash": "sha256:60ca08a97dfe23cd645f2eb888ea98eb",
-        "generatedAt": "2026-12-16T12:46:53.087Z",
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:e85b82276ee5d24f7e5f7bbbc076b3ae",
+        "generatedAt": "2026-12-18T09:14:56.431Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -330,6 +330,29 @@
       "id": "domain-housing-0",
       "source": "domain",
       "domain": "Huisvesting",
+      "question": "Welke instelling kent, volgens het persbericht van de Brusselse regering van 17 december 2026, de Reno-Boost-renovatieleningen toe, die in januari 2027 worden gelanceerd met de waarborg van het Gewest?",
+      "options": [
+        "Finance&invest.brussels",
+        "Leefmilieu Brussel",
+        "De BGHM, de maatschappij voor sociale huisvesting",
+        "Het Woningfonds"
+      ],
+      "correct": 3,
+      "explanation": "De Reno-Boost-leningen worden toegekend door het Woningfonds, met de waarborg en de financiële steun van het Gewest; tot 66 miljoen euro per jaar kan gedurende drie jaar worden ingezet.",
+      "sourceSlug": "/nl/domeinen/housing",
+      "sourceTitle": "Huisvesting: 62.234 gezinnen op de wachtlijst, de BGHM wacht op haar 131 miljoen",
+      "provenance": {
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:5992925c2452106a5e216a8a8e436b35",
+        "generatedAt": "2026-12-18T09:14:56.431Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-housing-1",
+      "source": "domain",
+      "domain": "Huisvesting",
       "question": "Waaraan koppelt de MR volgens BRUZZ van 16 december 2026 haar akkoord over de schijf van 131 miljoen euro voor de BGHM, de gewestelijke maatschappij voor sociale huisvesting?",
       "options": [
         "Een verhoging van de sociale huren",
@@ -342,32 +365,9 @@
       "sourceSlug": "/nl/domeinen/housing",
       "sourceTitle": "Huisvesting: 62.234 gezinnen op de wachtlijst, de BGHM wacht op haar 131 miljoen",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:3a9fa69f048e46b9f7ba051c4ccad00a",
-        "generatedAt": "2026-12-17T18:50:15.562Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-housing-1",
-      "source": "domain",
-      "domain": "Huisvesting",
-      "question": "Het ontwerp van ordonnantie dat de commissie voor Financiën van het Brussels Parlement aannam (stuk A-351/4, gedateerd 7 december 2026) voert alleen voor 2027 een premie in die losstaat van de Be Home-premie. Voor welke verhuurders is ze bedoeld?",
-      "options": [
-        "Wie verhuurt via een sociaal verhuurkantoor",
-        "Wie een verhuurde woning renoveert",
-        "Wie verhuurt aan een gezin met kinderen ten laste",
-        "Wie minder vraagt dan de referentiehuurprijs"
-      ],
-      "correct": 3,
-      "explanation": "De premie bedraagt 328 euro als de huurprijs lager is dan 80 % van de referentiehuurprijs en 164 euro tussen 80 en 100 %. Huurcontracten van een sociaal verhuurkantoor zijn uitgesloten.",
-      "sourceSlug": "/nl/domeinen/housing",
-      "sourceTitle": "Huisvesting: 62.234 gezinnen op de wachtlijst, de BGHM wacht op haar 131 miljoen",
-      "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:3a9fa69f048e46b9f7ba051c4ccad00a",
-        "generatedAt": "2026-12-17T18:50:15.562Z",
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:5992925c2452106a5e216a8a8e436b35",
+        "generatedAt": "2026-12-18T09:14:56.431Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -836,21 +836,21 @@
       "id": "dossier-cpas-bruxellois-0",
       "source": "dossier",
       "domain": "Sociaal",
-      "question": "Op hoeveel raamt het ontwerp van federale Financiewet voor 2027, op 25 november 2026 bij de Kamer ingediend, voor het hele land de behoefte aan de federale toelage voor het leefloon in 2027?",
+      "question": "Welke administratie kreeg, volgens het verslag van de Verenigde Vergadering van de GGC van 4 december 2026, de opdracht om een administratief onderzoek te openen naar de presentiegelden van het OCMW van Sint-Joost-ten-Node?",
       "options": [
-        "1.250,6 miljoen euro",
-        "1.962,4 miljoen euro",
-        "3.910,5 miljoen euro",
-        "2.843,2 miljoen euro"
+        "Brulocalis, de vereniging van de gemeenten",
+        "Brussel Plaatselijke Besturen, de gewestelijke administratie",
+        "Iriscare, de instelling voor sociale bescherming",
+        "Vivalis, de administratie van de GGC"
       ],
       "correct": 3,
-      "explanation": "Het ontwerp voorziet ook een afwijking van 414,4 miljoen euro in het eerste kwartaal van 2027, omdat het om een volumegebonden krediet met wettelijke betalingsverplichtingen gaat.",
+      "explanation": "Een van de leden van het Verenigd College bevoegd voor Welzijn zei dat onderzoek aan Vivalis te hebben gevraagd; de conclusies moeten de interne controle van dit OCMW en van alle Brusselse OCMW's versterken.",
       "sourceSlug": "/nl/dossiers/cpas-bruxellois",
       "sourceTitle": "Brusselse OCMW's",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:9e1dfbb6350572b3214ec3db1748591e",
-        "generatedAt": "2026-12-17T18:50:15.562Z",
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:a00d1f9ca67f08b1e29b27182d73fcdb",
+        "generatedAt": "2026-12-18T09:14:56.431Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1480,21 +1480,21 @@
       "id": "dossier-slrb-0",
       "source": "dossier",
       "domain": "Huisvesting",
-      "question": "Welk bedrag bereikt in 2026 de gewestelijke solidariteitstoelage voor de Brusselse openbare vastgoedmaatschappijen, volgens La DH, na de aanvulling die de Brusselse regering op 10 december 2026 goedkeurde?",
+      "question": "Welke instantie moet, volgens La DH van 17 december 2026, in januari 2027 nog het beheerscontract 2027-2031 van de BGHM, de Brusselse maatschappij voor sociale huisvesting, goedkeuren, na het groene licht van de regering?",
       "options": [
-        "45,30 miljoen euro",
-        "52,75 miljoen euro",
-        "69,14 miljoen euro",
-        "88,60 miljoen euro"
+        "De commissie Huisvesting van het Parlement",
+        "De Raad van State, afdeling Wetgeving",
+        "De raad van bestuur van de BGHM",
+        "De vergadering van de sociale huisvestingsmaatschappijen"
       ],
       "correct": 2,
-      "explanation": "De aanvulling bedraagt 24,14 miljoen euro. Die toelage compenseert 75 % van het sociale tekort van de openbare vastgoedmaatschappijen.",
+      "explanation": "Volgens La DH, die de staatssecretaris voor Huisvesting citeert, moet het door de regering goedgekeurde contract in januari 2027 nog het groene licht krijgen van de raad van bestuur van de BGHM. Het is het vijfde beheerscontract.",
       "sourceSlug": "/nl/dossiers/slrb",
       "sourceTitle": "BGHM",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:1ddceba78da742022ebee2401e86a0cb",
-        "generatedAt": "2026-12-17T18:50:15.562Z",
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:e0f79130f02883d3da26aab8398d424d",
+        "generatedAt": "2026-12-18T09:14:56.431Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1503,21 +1503,21 @@
       "id": "dossier-slrb-1",
       "source": "dossier",
       "domain": "Huisvesting",
-      "question": "In welke gemeente liggen de 108 sociale woningen van Logis-Floréal waarvoor op 10 december 2026 25 miljoen euro werd bevestigd, volgens La DH?",
+      "question": "Hoeveel opgeleverde sociale woningen per jaar voorziet het beheerscontract 2027-2031 van de BGHM als sokkel vanaf 2030, volgens de Brusselse staatssecretaris voor Huisvesting, geciteerd door La DH op 17 december 2026?",
       "options": [
-        "Watermaal-Bosvoorde",
-        "Sint-Agatha-Berchem",
-        "Sint-Pieters-Woluwe",
-        "Sint-Jans-Molenbeek"
+        "100 woningen per jaar",
+        "250 woningen per jaar",
+        "1.000 woningen per jaar",
+        "500 woningen per jaar"
       ],
-      "correct": 0,
-      "explanation": "Dat bedrag dient om 27 gebouwen te renoveren. Het maakt deel uit van ongeveer 150 miljoen euro aan subsidies voor sociale huisvesting die de Brusselse regering goedkeurde.",
+      "correct": 1,
+      "explanation": "De staatssecretaris noemt een sokkel van 250 opgeleverde sociale woningen per jaar vanaf 2030, een grotere renovatie-inspanning en een betere aanpak van leegstand; de tekst van het contract is niet gepubliceerd.",
       "sourceSlug": "/nl/dossiers/slrb",
       "sourceTitle": "BGHM",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:1ddceba78da742022ebee2401e86a0cb",
-        "generatedAt": "2026-12-17T18:50:15.562Z",
+        "sourceLastModified": "2026-12-18",
+        "sourceContentHash": "sha256:e0f79130f02883d3da26aab8398d424d",
+        "generatedAt": "2026-12-18T09:14:56.431Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1661,5 +1661,5 @@
       }
     }
   ],
-  "reviewedCount": 32
+  "reviewedCount": 30
 }

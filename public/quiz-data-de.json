@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:10:51.785Z",
+  "generatedAt": "2026-12-19T12:26:22.253Z",
   "locale": "de",
   "poolSize": 72,
   "questionsPerSession": 10,
@@ -21,8 +21,8 @@
       "sourceTitle": "Regionalhaushalt: Kurs auf Haushaltsgleichgewicht bis 2029",
       "provenance": {
         "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:ca90648c4aba2939dcb8f4e70ab2b84f",
-        "generatedAt": "2026-12-19T10:10:51.785Z",
+        "sourceContentHash": "sha256:4b2ebdc73ef2e7c47ce9c322dccab9fa",
+        "generatedAt": "2026-12-19T12:26:22.253Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -31,21 +31,21 @@
       "id": "domain-budget-1",
       "source": "domain",
       "domain": "Budget",
-      "question": "In einem am 16.12.2026 im Brüsseler Parlament eingereichten Änderungsantrag (Dokument A-347/6) fordern vier Abgeordnete, Artikel 23 des Ausgabenhaushalts 2027 der Region zu streichen. Was erlaubt dieser Artikel laut ihrer Begründung?",
+      "question": "Wie hoch war laut La DH vom 19.12.2026 der durchschnittliche kommunale Zuschlag auf den Immobilienvorabzug in der Region Brüssel im Jahr 2026, gegenüber 2.513 im Jahr 2000?",
       "options": [
-        "Der Regierung, die Haushaltsabstimmung auf das Folgejahr zu verschieben",
-        "Den Gemeinden, ohne Zustimmung der regionalen Aufsicht Kredite aufzunehmen",
-        "Der Regierung, Mittel nach eigenem Ermessen umzuverteilen",
-        "Dem Parlament, den Haushalt ohne Stellungnahme des Rechnungshofs zu verabschieden"
+        "2.890",
+        "3.150",
+        "3.599",
+        "4.090"
       ],
       "correct": 2,
-      "explanation": "Laut der Begründung des Änderungsantrags, die die Stellungnahme des Rechnungshofs anführt, würde Artikel 23 die Regierung ermächtigen, alle Mittel umzuverteilen, was den Grundsatz der Spezialität des Haushalts aushöhlen würde.",
+      "explanation": "Im selben Zeitraum sank die durchschnittliche kommunale Personensteuer von 6,7 % auf 6,4 %, so die Zeitung. Für 2027 wenden mehrere Gemeinden einen anderen Vorabzug für Eigentümer an, die ihre Immobilie selbst bewohnen.",
       "sourceSlug": "/de/bereiche/budget",
       "sourceTitle": "Regionalhaushalt: Kurs auf Haushaltsgleichgewicht bis 2029",
       "provenance": {
         "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:ca90648c4aba2939dcb8f4e70ab2b84f",
-        "generatedAt": "2026-12-19T10:10:51.785Z",
+        "sourceContentHash": "sha256:4b2ebdc73ef2e7c47ce9c322dccab9fa",
+        "generatedAt": "2026-12-19T12:26:22.253Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -435,8 +435,8 @@
       "sourceTitle": "Mobilität: neuer Regionalplan, Metro 3 eingefroren, LEZ beibehalten",
       "provenance": {
         "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:3125e05c053c952457a3ebd6d6aae646",
-        "generatedAt": "2026-12-19T10:10:51.785Z",
+        "sourceContentHash": "sha256:8202787a869fa9850094b416630289b3",
+        "generatedAt": "2026-12-19T12:26:22.253Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -445,21 +445,21 @@
       "id": "domain-mobility-1",
       "source": "domain",
       "domain": "Mobilität",
-      "question": "Auf welchen Brüsseler Metrolinien fahren laut STIB, zitiert von BRUZZ am 17. Dezember 2026, noch die MX-Züge, von denen die ältesten fünfzig Jahre alt sind?",
+      "question": "An welchem Tag erreichte die Fahrradzählstelle am Quai des Charbonnages in Molenbeek-Saint-Jean laut BRUZZ vom 19.12.2026 ihre erste Million Passagen des Jahres 2026?",
       "options": [
-        "Linien 1 und 5",
-        "Linien 1 und 6",
-        "Linien 2 und 5",
-        "Linien 2 und 6"
+        "Am 3. Mai 2026",
+        "Am 3. Juli 2026",
+        "Am 3. September 2026",
+        "Am 3. November 2026"
       ],
-      "correct": 3,
-      "explanation": "Laut STIB gehen die meisten technischen Störungen auf diese Züge zurück: Die Linien 2 und 6 werden dreimal häufiger unterbrochen als die Linien 1 und 5.",
+      "correct": 1,
+      "explanation": "Laut BRUZZ überschritt die Zählstelle danach 2026 die Marke von zwei Millionen Passagen. 2019 zeigte der Zähler erst im November eine halbe Million an.",
       "sourceSlug": "/de/bereiche/mobility",
       "sourceTitle": "Mobilität: neuer Regionalplan, Metro 3 eingefroren, LEZ beibehalten",
       "provenance": {
         "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:3125e05c053c952457a3ebd6d6aae646",
-        "generatedAt": "2026-12-19T10:10:51.785Z",
+        "sourceContentHash": "sha256:8202787a869fa9850094b416630289b3",
+        "generatedAt": "2026-12-19T12:26:22.253Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }

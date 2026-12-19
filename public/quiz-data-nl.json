@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:10:51.208Z",
+  "generatedAt": "2026-12-19T12:26:19.710Z",
   "locale": "nl",
   "poolSize": 72,
   "questionsPerSession": 10,
@@ -21,8 +21,8 @@
       "sourceTitle": "Gewestelijk budget: koers op evenwicht in 2029",
       "provenance": {
         "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:b1f3df39b5394f8a9be86499608b2e3e",
-        "generatedAt": "2026-12-19T10:10:51.208Z",
+        "sourceContentHash": "sha256:b0f00c0215bcb89f5bad5b989921b474",
+        "generatedAt": "2026-12-19T12:26:19.710Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -31,21 +31,21 @@
       "id": "domain-budget-1",
       "source": "domain",
       "domain": "Budget",
-      "question": "In een amendement dat op 16 december 2026 in het Brussels Parlement is ingediend (document A-347/6), vragen vier parlementsleden om artikel 23 van de uitgavenbegroting 2027 van het Gewest te schrappen. Wat laat dat artikel toe, volgens hun verantwoording?",
+      "question": "Hoeveel gemeentelijke opcentiemen op de onroerende voorheffing telde het Brussels Gewest gemiddeld in 2026, tegenover 2.513 in 2000, volgens La DH van 19 december 2026?",
       "options": [
-        "Dat het Parlement de begroting goedkeurt zonder advies van het Rekenhof",
-        "Dat de regering de stemming over de begroting een jaar uitstelt",
-        "Dat de regering kredieten herverdeelt zoals zij nuttig acht",
-        "Dat de gemeenten lenen zonder akkoord van het gewestelijk toezicht"
+        "2.890",
+        "3.150",
+        "3.599",
+        "4.090"
       ],
       "correct": 2,
-      "explanation": "Volgens de verantwoording van het amendement, die het advies van het Rekenhof aanhaalt, zou de goedkeuring van artikel 23 de regering machtigen om alle kredieten te herverdelen, wat het beginsel van de begrotingsspecialiteit zou uithollen.",
+      "explanation": "Over dezelfde periode daalde de gemiddelde gemeentelijke personenbelasting van 6,7 % naar 6,4 %, volgens de krant. Voor 2027 passen meerdere gemeenten een andere voorheffing toe voor eigenaars die hun woning zelf bewonen.",
       "sourceSlug": "/nl/domeinen/budget",
       "sourceTitle": "Gewestelijk budget: koers op evenwicht in 2029",
       "provenance": {
         "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:b1f3df39b5394f8a9be86499608b2e3e",
-        "generatedAt": "2026-12-19T10:10:51.208Z",
+        "sourceContentHash": "sha256:b0f00c0215bcb89f5bad5b989921b474",
+        "generatedAt": "2026-12-19T12:26:19.710Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -435,8 +435,8 @@
       "sourceTitle": "Mobiliteit: nieuw gewestelijk plan, Metro 3 bevroren, LEZ behouden",
       "provenance": {
         "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:ca6ebb292d7800b796f330683502dfa9",
-        "generatedAt": "2026-12-19T10:10:51.208Z",
+        "sourceContentHash": "sha256:f1da70fbec10aa485781b0e62e4d213e",
+        "generatedAt": "2026-12-19T12:26:19.710Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -445,21 +445,21 @@
       "id": "domain-mobility-1",
       "source": "domain",
       "domain": "Mobiliteit",
-      "question": "Op welke Brusselse metrolijnen rijden volgens de MIVB, geciteerd door BRUZZ op 17 december 2026, nog MX-stellen, waarvan de oudste vijftig jaar oud zijn?",
+      "question": "Op welke dag bereikte de fietstelpaal aan de Koolmijnenkaai in Sint-Jans-Molenbeek zijn eerste miljoen passages van het jaar 2026, volgens BRUZZ van 19 december 2026?",
       "options": [
-        "Lijnen 1 en 5",
-        "Lijnen 1 en 6",
-        "Lijnen 2 en 5",
-        "Lijnen 2 en 6"
+        "Op 3 mei 2026",
+        "Op 3 juli 2026",
+        "Op 3 september 2026",
+        "Op 3 november 2026"
       ],
-      "correct": 3,
-      "explanation": "Volgens de MIVB komen de meeste technische incidenten door deze stellen: de lijnen 2 en 6 worden drie keer vaker onderbroken dan de lijnen 1 en 5.",
+      "correct": 1,
+      "explanation": "Volgens BRUZZ rondde de telpaal daarna in 2026 de kaap van twee miljoen passages. In 2019 stond de teller pas in november op een half miljoen.",
       "sourceSlug": "/nl/domeinen/mobility",
       "sourceTitle": "Mobiliteit: nieuw gewestelijk plan, Metro 3 bevroren, LEZ behouden",
       "provenance": {
         "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:ca6ebb292d7800b796f330683502dfa9",
-        "generatedAt": "2026-12-19T10:10:51.208Z",
+        "sourceContentHash": "sha256:f1da70fbec10aa485781b0e62e4d213e",
+        "generatedAt": "2026-12-19T12:26:19.710Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }

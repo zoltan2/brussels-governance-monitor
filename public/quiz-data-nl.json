@@ -1,11 +1,34 @@
 {
-  "generatedAt": "2026-12-18T11:11:21.473Z",
+  "generatedAt": "2026-12-19T10:10:51.208Z",
   "locale": "nl",
   "poolSize": 72,
   "questionsPerSession": 10,
   "questions": [
     {
       "id": "domain-budget-0",
+      "source": "domain",
+      "domain": "Budget",
+      "question": "Welk tekort beoogt de begroting 2027 van het Brussels Hoofdstedelijk Gewest, die het Brussels Parlement op 18 december 2026 goedkeurde, volgens een Belga-bericht dat BRUZZ en La Libre publiceerden?",
+      "options": [
+        "957 miljoen euro",
+        "719 miljoen euro",
+        "416 miljoen euro",
+        "528,6 miljoen euro"
+      ],
+      "correct": 1,
+      "explanation": "Het tekort werd in 2026 op 957 miljoen euro geraamd; het traject voorziet 416 miljoen in 2028 en daarna een evenwicht in 2029. De rentelasten op de schuld worden voor 2027 op 528,6 miljoen euro geraamd.",
+      "sourceSlug": "/nl/domeinen/budget",
+      "sourceTitle": "Gewestelijk budget: koers op evenwicht in 2029",
+      "provenance": {
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:b1f3df39b5394f8a9be86499608b2e3e",
+        "generatedAt": "2026-12-19T10:10:51.208Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-budget-1",
       "source": "domain",
       "domain": "Budget",
       "question": "In een amendement dat op 16 december 2026 in het Brussels Parlement is ingediend (document A-347/6), vragen vier parlementsleden om artikel 23 van de uitgavenbegroting 2027 van het Gewest te schrappen. Wat laat dat artikel toe, volgens hun verantwoording?",
@@ -20,38 +43,38 @@
       "sourceSlug": "/nl/domeinen/budget",
       "sourceTitle": "Gewestelijk budget: koers op evenwicht in 2029",
       "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:3a9c72e8ae426a8d696205afe3b7642a",
-        "generatedAt": "2026-12-18T09:14:56.431Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-budget-1",
-      "source": "domain",
-      "domain": "Budget",
-      "question": "Met hoeveel stemmen werden de middelenbegroting en de uitgavenbegroting 2027 van het Brussels Hoofdstedelijk Gewest elk aangenomen in de commissie, volgens het verslag van de commissie voor Financiën van het Brussels Parlement (stuk A-346/2)?",
-      "options": [
-        "13 stemmen tegen 2",
-        "9 stemmen tegen 6",
-        "8 stemmen tegen 7",
-        "12 stemmen tegen 3"
-      ],
-      "correct": 1,
-      "explanation": "De acht amendementen van DéFI werden verworpen met 9 stemmen tegen 6 en het amendement van Ecolo werd ingetrokken. De stemming in plenaire vergadering is gepland op 18 december 2026.",
-      "sourceSlug": "/nl/domeinen/budget",
-      "sourceTitle": "Gewestelijk budget: koers op evenwicht in 2029",
-      "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:3a9c72e8ae426a8d696205afe3b7642a",
-        "generatedAt": "2026-12-18T09:14:56.431Z",
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:b1f3df39b5394f8a9be86499608b2e3e",
+        "generatedAt": "2026-12-19T10:10:51.208Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
     },
     {
       "id": "domain-cleanliness-0",
+      "source": "domain",
+      "domain": "Netheid",
+      "question": "Op 18 december 2026 verstoorde een werkonderbreking in het depot van Net Brussel in Neder-Over-Heembeek de afvalophaling. Welk aandeel van de gele zakken werd die dag niet opgehaald in Sint-Pieters-Woluwe, volgens BRUZZ en een Belga-bericht?",
+      "options": [
+        "Ongeveer 10 %",
+        "Ongeveer 30 %",
+        "Ongeveer 60 %",
+        "Ongeveer 90 %"
+      ],
+      "correct": 2,
+      "explanation": "Ongeveer 50 % van de witte zakken werd niet opgehaald in Koekelberg en 30 % in Sint-Jans-Molenbeek. Volgens het bericht bleef de actie beperkt tot 18 december 2026.",
+      "sourceSlug": "/nl/domeinen/cleanliness",
+      "sourceTitle": "Netheid: regionale brigades en onmiddellijke boete-inning",
+      "provenance": {
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:473705211eabfcd23f29d91aa985f36c",
+        "generatedAt": "2026-12-19T10:10:51.208Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-cleanliness-1",
       "source": "domain",
       "domain": "Netheid",
       "question": "Wat bepaalt het samenwerkingsakkoord van 20 oktober 2026 tussen de drie Belgische gewesten over verpakkingsafval in verband met statiegeld?",
@@ -66,32 +89,9 @@
       "sourceSlug": "/nl/domeinen/cleanliness",
       "sourceTitle": "Netheid: regionale brigades en onmiddellijke boete-inning",
       "provenance": {
-        "sourceLastModified": "2026-12-16",
-        "sourceContentHash": "sha256:6ee540a80b69541d04e1f75befa48458",
-        "generatedAt": "2026-12-16T12:46:53.087Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-cleanliness-1",
-      "source": "domain",
-      "domain": "Netheid",
-      "question": "Met hoeveel moet het verpakkingsafval per inwoner tegen 2040 dalen volgens de Europese verordening 2025/40 over verpakkingen?",
-      "options": [
-        "Met 5 %",
-        "Met 10 %",
-        "Met 25 %",
-        "Met 15 %"
-      ],
-      "correct": 3,
-      "explanation": "De tussenstappen zijn 5 % tegen 2030 en 10 % tegen 2035, ten opzichte van 2018. Voor België is 2022 het referentiejaar, volgens het verslag van het Brussels Parlement van 9 december 2026.",
-      "sourceSlug": "/nl/domeinen/cleanliness",
-      "sourceTitle": "Netheid: regionale brigades en onmiddellijke boete-inning",
-      "provenance": {
-        "sourceLastModified": "2026-12-16",
-        "sourceContentHash": "sha256:6ee540a80b69541d04e1f75befa48458",
-        "generatedAt": "2026-12-16T12:46:53.087Z",
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:473705211eabfcd23f29d91aa985f36c",
+        "generatedAt": "2026-12-19T10:10:51.208Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -422,6 +422,29 @@
       "id": "domain-mobility-0",
       "source": "domain",
       "domain": "Mobiliteit",
+      "question": "De Lambermontlaan in Schaarbeek ging op 18 december 2026 weer open voor al het verkeer, volgens Vivaqua. Welke gebeurtenis had tot de afsluiting op 20 november 2026 geleid?",
+      "options": [
+        "Een waterlek dat het wegdek deed verzakken",
+        "Een brand in een nabijgelegen tramtunnel",
+        "De werf voor de vernieuwing van de tramsporen",
+        "Een verzakking door de werken aan metro 3"
+      ],
+      "correct": 0,
+      "explanation": "Het lek dateert van de nacht van 19 op 20 november 2026. Volgens Vivaqua brachten de inspecties een ander defect aan de leiding aan het licht, dat een ingreep in januari 2027 vergt.",
+      "sourceSlug": "/nl/domeinen/mobility",
+      "sourceTitle": "Mobiliteit: nieuw gewestelijk plan, Metro 3 bevroren, LEZ behouden",
+      "provenance": {
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:ca6ebb292d7800b796f330683502dfa9",
+        "generatedAt": "2026-12-19T10:10:51.208Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-mobility-1",
+      "source": "domain",
+      "domain": "Mobiliteit",
       "question": "Op welke Brusselse metrolijnen rijden volgens de MIVB, geciteerd door BRUZZ op 17 december 2026, nog MX-stellen, waarvan de oudste vijftig jaar oud zijn?",
       "options": [
         "Lijnen 1 en 5",
@@ -434,32 +457,9 @@
       "sourceSlug": "/nl/domeinen/mobility",
       "sourceTitle": "Mobiliteit: nieuw gewestelijk plan, Metro 3 bevroren, LEZ behouden",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:8bab092453000b942dbceed5378aacf1",
-        "generatedAt": "2026-12-17T18:50:15.562Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-mobility-1",
-      "source": "domain",
-      "domain": "Mobiliteit",
-      "question": "In hoeveel Brusselse gemeenten voert het gewestelijk agentschap parking.brussels volgens de RTBF van 16 december 2026 de parkeercontroles uit?",
-      "options": [
-        "Vijf",
-        "Negen",
-        "Dertien",
-        "Negentien"
-      ],
-      "correct": 2,
-      "explanation": "In die dertien gemeenten kondigde het agentschap aan op 24 en 31 december 2026 vanaf 13 uur niet te controleren, zonder dat parkeren gratis wordt, volgens BRUZZ.",
-      "sourceSlug": "/nl/domeinen/mobility",
-      "sourceTitle": "Mobiliteit: nieuw gewestelijk plan, Metro 3 bevroren, LEZ behouden",
-      "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:8bab092453000b942dbceed5378aacf1",
-        "generatedAt": "2026-12-17T18:50:15.562Z",
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:ca6ebb292d7800b796f330683502dfa9",
+        "generatedAt": "2026-12-19T10:10:51.208Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -560,21 +560,21 @@
       "id": "domain-urban-planning-0",
       "source": "domain",
       "domain": "Stedenbouw",
-      "question": "Wat vraagt de motie van de gemeenteraad van Sint-Lambrechts-Woluwe van 14 december 2026 aan het Gewest over het project van 184 woningen in de Neerveldstraat?",
+      "question": "Hoeveel dagen na de aanvraag leverde urban.brussels de vergunning af voor de restauratie van de Madeleinekerk in Brussel, die door een vrachtwagen was aangereden, volgens het persbericht van de staatssecretarissen voor Erfgoed en Stedenbouw van 18 december 2026?",
       "options": [
-        "Sociale woningen toevoegen",
-        "De gronden aankopen",
-        "De stedenbouwkundige vergunning weigeren",
-        "Een nieuwe school financieren"
+        "Acht dagen",
+        "Tweeëndertig dagen",
+        "Vijftien dagen",
+        "Zestig dagen"
       ],
-      "correct": 2,
-      "explanation": "Het project voorziet in de sloop van zeventien huizen. De motie werd eenparig goedgekeurd, bij onthouding van de MR-fractie, volgens BX1 en La DH; het Gewest levert de vergunning af.",
+      "correct": 0,
+      "explanation": "De aanvraag werd op 9 december 2026 ingediend en de vergunning op 17 december afgeleverd, 32 dagen na het ongeval. De werken, uitgevoerd door de Regie der Gebouwen, moeten in januari 2027 starten.",
       "sourceSlug": "/nl/domeinen/urban-planning",
       "sourceTitle": "Stedenbouw: versnelling van vergunningen en stedenbouwkundige amnestie",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:614e921dd8693b28a5f56ffd384cd0cf",
-        "generatedAt": "2026-12-17T18:50:15.562Z",
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:e127ecaf21bc162e09e51ac8698cb8fb",
+        "generatedAt": "2026-12-19T10:10:51.208Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -583,21 +583,21 @@
       "id": "domain-urban-planning-1",
       "source": "domain",
       "domain": "Stedenbouw",
-      "question": "Binnen welke termijn moet de Brusselse administratie sinds 20 augustus 2026 haar beslissing meedelen over een stedenbouwkundige vergunning voor zonnepanelen van ten hoogste 100 kW, te rekenen vanaf de verzending van het ontvangstbewijs?",
+      "question": "Volgens een Belga-bericht dat BRUZZ publiceerde, keurde het Brussels Parlement op 18 december 2026 een ordonnantie goed over het voormalige NAVO-hoofdkwartier in Haren, dat de FOD Justitie gebruikt voor rechtszaken. Tot welke datum verlengt ze de vrijstelling van stedenbouwkundige vergunning en milieuvergunning?",
       "options": [
-        "Vijftien dagen",
-        "Zestig dagen",
-        "Dertig dagen",
-        "Negentig dagen"
+        "8 december 2027",
+        "8 december 2028",
+        "8 december 2030",
+        "8 december 2035"
       ],
       "correct": 2,
-      "explanation": "De beslissing kan een toekenning of een weigering zijn. Zonder beslissing binnen die termijn geldt de vergunning als verleend, als het vermogen de bestaande aansluitcapaciteit op het net niet overschrijdt.",
+      "explanation": "Volgens document A-359/1 van het Brussels Parlement is het de derde verlenging van deze uitzonderingsregeling, die op 8 december 2020 in werking trad; de termijn moet toelaten de vergunningsaanvragen voor te bereiden.",
       "sourceSlug": "/nl/domeinen/urban-planning",
       "sourceTitle": "Stedenbouw: versnelling van vergunningen en stedenbouwkundige amnestie",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:614e921dd8693b28a5f56ffd384cd0cf",
-        "generatedAt": "2026-12-17T18:50:15.562Z",
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:e127ecaf21bc162e09e51ac8698cb8fb",
+        "generatedAt": "2026-12-19T10:10:51.208Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -836,21 +836,21 @@
       "id": "dossier-cpas-bruxellois-0",
       "source": "dossier",
       "domain": "Sociaal",
-      "question": "Welke administratie kreeg, volgens het verslag van de Verenigde Vergadering van de GGC van 4 december 2026, de opdracht om een administratief onderzoek te openen naar de presentiegelden van het OCMW van Sint-Joost-ten-Node?",
+      "question": "Bij welke administratie zei de Brusselse minister van Plaatselijke Besturen op 18 december 2026 in het Brussels Parlement een audit te hebben besteld naar de werking van het OCMW van Sint-Joost-ten-Node, volgens BRUZZ?",
       "options": [
-        "Brulocalis, de vereniging van de gemeenten",
-        "Brussel Plaatselijke Besturen, de gewestelijke administratie",
-        "Iriscare, de instelling voor sociale bescherming",
-        "Vivalis, de administratie van de GGC"
+        "Vivalis, de administratie van de GGC",
+        "audit.brussels, de gewestelijke auditadministratie",
+        "Het Rekenhof, op vraag van het Parlement",
+        "Brulocalis, de vereniging van de gemeenten"
       ],
-      "correct": 3,
-      "explanation": "Een van de leden van het Verenigd College bevoegd voor Welzijn zei dat onderzoek aan Vivalis te hebben gevraagd; de conclusies moeten de interne controle van dit OCMW en van alle Brusselse OCMW's versterken.",
+      "correct": 1,
+      "explanation": "De audit moet nagaan of de Brusselse wetgeving is nageleefd en of er geen overheidsgeld is verspild. Hij volgt op de hoge zitpenningen die bepaalde OCMW-raadsleden in 2025 ontvingen en waarover het Brusselse parket een opsporingsonderzoek heeft geopend.",
       "sourceSlug": "/nl/dossiers/cpas-bruxellois",
       "sourceTitle": "Brusselse OCMW's",
       "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:312b996b560066d11984bce1f6639106",
-        "generatedAt": "2026-12-18T11:11:21.473Z",
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:237eef2ec6d47442dccc83b2944031fc",
+        "generatedAt": "2026-12-19T10:10:51.208Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1480,21 +1480,21 @@
       "id": "dossier-slrb-0",
       "source": "dossier",
       "domain": "Huisvesting",
-      "question": "Welke instantie moet, volgens La DH van 17 december 2026, in januari 2027 nog het beheerscontract 2027-2031 van de BGHM, de Brusselse maatschappij voor sociale huisvesting, goedkeuren, na het groene licht van de regering?",
+      "question": "Tot welk jaar kan de BGHM, de Brusselse maatschappij voor sociale huisvesting, geen enkel nieuw woonproject ondersteunen, zelfs niet als het al vergund is, volgens haar algemeen directeur, geciteerd door BRUZZ op 19 december 2026?",
       "options": [
-        "De commissie Huisvesting van het Parlement",
-        "De Raad van State, afdeling Wetgeving",
-        "De raad van bestuur van de BGHM",
-        "De vergadering van de sociale huisvestingsmaatschappijen"
+        "Tot 2027",
+        "Tot 2029",
+        "Tot 2031",
+        "Tot 2035"
       ],
-      "correct": 2,
-      "explanation": "Volgens La DH, die de staatssecretaris voor Huisvesting citeert, moet het door de regering goedgekeurde contract in januari 2027 nog het groene licht krijgen van de raad van bestuur van de BGHM. Het is het vijfde beheerscontract.",
+      "correct": 1,
+      "explanation": "Volgens BRUZZ maakt een beslissing van de Brusselse regering alleen geld vrij voor lopende projecten. In Vorst staat een vergund project van 92 sociale woningen in de Glasblazerijlaan op de helling.",
       "sourceSlug": "/nl/dossiers/slrb",
       "sourceTitle": "BGHM",
       "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:e0f79130f02883d3da26aab8398d424d",
-        "generatedAt": "2026-12-18T09:14:56.431Z",
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:df09aa88eb99ac1991a689d7437b1788",
+        "generatedAt": "2026-12-19T10:10:51.208Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1515,9 +1515,9 @@
       "sourceSlug": "/nl/dossiers/slrb",
       "sourceTitle": "BGHM",
       "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:e0f79130f02883d3da26aab8398d424d",
-        "generatedAt": "2026-12-18T09:14:56.431Z",
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:df09aa88eb99ac1991a689d7437b1788",
+        "generatedAt": "2026-12-19T10:10:51.208Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1661,5 +1661,5 @@
       }
     }
   ],
-  "reviewedCount": 72
+  "reviewedCount": 62
 }

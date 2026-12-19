@@ -62,6 +62,62 @@ export interface EntreeNouveaute {
 export const ENTREES: readonly EntreeNouveaute[] = [
   // ── Décembre 2026 ─────────────────────────────────────────────
   {
+    id: 'confidentialite-mesure-audience-podcasts',
+    date: '2026-12-17',
+    type: 'ameliore',
+    etiquettes: ['vie-privee', 'transparence'],
+    textes: {
+      fr: {
+        titre: "La politique de confidentialité couvre la mesure d'audience des podcasts",
+        texte:
+          "Vous y trouvez maintenant comment sont mesurés les téléchargements de nos trois podcasts, avec la base légale et les transferts de données. Le texte précise aussi que les lecteurs audio du site lisent les fichiers sans cette mesure.",
+      },
+      nl: {
+        titre: "Het privacybeleid behandelt de luisteraarsmeting van de podcasts",
+        texte:
+          "U vindt er nu hoe de downloads van onze drie podcasts worden gemeten, met de rechtsgrond en de doorgiften van gegevens. De tekst vermeldt ook dat de audiospelers van de site de bestanden zonder die meting afspelen.",
+      },
+      en: {
+        titre: "The privacy policy now covers audience measurement for the podcasts",
+        texte:
+          "It now explains how downloads of our three podcasts are measured, with the legal basis and data transfers. It also states that the site's audio players play the files without this measurement.",
+      },
+      de: {
+        titre: "Die Datenschutzerklärung behandelt jetzt die Reichweitenmessung der Podcasts",
+        texte:
+          "Sie erfahren dort, wie die Downloads unserer drei Podcasts gemessen werden, mit Rechtsgrundlage und Datenübermittlungen. Der Text hält auch fest, dass die Audioplayer der Website die Dateien ohne diese Messung abspielen.",
+      },
+    },
+  },
+  {
+    id: 'selecteur-de-langue-par-liens',
+    date: '2026-12-15',
+    type: 'ameliore',
+    etiquettes: ['langues', 'accessibilite'],
+    textes: {
+      fr: {
+        titre: "Le choix de la langue se fait par quatre liens",
+        texte:
+          "Vous changez de langue en activant le lien DE, EN, FR ou NL de l'en-tête. La page ne change plus par accident au clavier, et la langue en cours est signalée.",
+      },
+      nl: {
+        titre: "De taalkeuze gebeurt via vier links",
+        texte:
+          "U wisselt van taal via de link DE, EN, FR of NL in de koptekst. De pagina wisselt niet meer per ongeluk met het toetsenbord en de huidige taal wordt aangeduid.",
+      },
+      en: {
+        titre: "Choose your language with four links",
+        texte:
+          "You change language by activating the DE, EN, FR or NL link in the header. The page no longer changes by accident from the keyboard, and the current language is marked.",
+      },
+      de: {
+        titre: "Die Sprache wählen Sie über vier Links",
+        texte:
+          "Sie wechseln die Sprache, indem Sie im Kopfbereich den Link DE, EN, FR oder NL aktivieren. Die Seite wechselt nicht mehr versehentlich per Tastatur, und die aktuelle Sprache ist gekennzeichnet.",
+      },
+    },
+  },
+  {
     id: 'digest-a-decouvrir',
     date: '2026-12-14',
     type: 'nouveau',
@@ -87,6 +143,34 @@ export const ENTREES: readonly EntreeNouveaute[] = [
         titre: "Der Digest stellt Ihnen jede Woche ein Werkzeug der Website vor",
         texte:
           "Jeden Montag hebt der Digest eine Seite oder ein Werkzeug der Website hervor, das Sie vielleicht noch nicht kennen. So entdecken Sie BGM Schritt für Schritt.",
+      },
+    },
+  },
+  {
+    id: 'accessibilite-clavier-lecteurs-ecran',
+    date: '2026-12-14',
+    type: 'ameliore',
+    etiquettes: ['accessibilite'],
+    textes: {
+      fr: {
+        titre: "Le site est plus facile à utiliser au clavier et avec un lecteur d'écran",
+        texte:
+          "Le menu mobile se parcourt entièrement au clavier et l'accueil en allemand ne déborde plus sur petit écran. Les lecteurs d'écran annoncent les libellés du menu et des sources dans la bonne langue.",
+      },
+      nl: {
+        titre: "De site is gemakkelijker te gebruiken met het toetsenbord en een schermlezer",
+        texte:
+          "Het mobiele menu is volledig met het toetsenbord te doorlopen en de Duitse startpagina loopt op een klein scherm niet meer over. Schermlezers kondigen de labels van het menu en van de bronnen in de juiste taal aan.",
+      },
+      en: {
+        titre: "The site is easier to use with a keyboard and a screen reader",
+        texte:
+          "The mobile menu can now be navigated fully by keyboard, and the German home page no longer overflows on a small screen. Screen readers announce the menu and source labels in the right language.",
+      },
+      de: {
+        titre: "Die Website lässt sich besser mit Tastatur und Screenreader bedienen",
+        texte:
+          "Das mobile Menü lässt sich vollständig mit der Tastatur durchlaufen, und die deutsche Startseite läuft auf kleinen Bildschirmen nicht mehr über. Screenreader sagen die Beschriftungen von Menü und Quellen in der richtigen Sprache an.",
       },
     },
   },

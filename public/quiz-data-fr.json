@@ -1,11 +1,34 @@
 {
-  "generatedAt": "2026-12-18T11:10:45.683Z",
+  "generatedAt": "2026-12-19T10:09:12.713Z",
   "locale": "fr",
   "poolSize": 72,
   "questionsPerSession": 10,
   "questions": [
     {
       "id": "domain-budget-0",
+      "source": "domain",
+      "domain": "Budget",
+      "question": "Selon une dépêche Belga publiée par BRUZZ et La Libre, quel déficit vise le budget 2027 de la Région de Bruxelles-Capitale, adopté par le Parlement bruxellois le 18 décembre 2026 ?",
+      "options": [
+        "957 millions d'euros",
+        "719 millions d'euros",
+        "416 millions d'euros",
+        "528,6 millions d'euros"
+      ],
+      "correct": 1,
+      "explanation": "Le déficit était affiché à 957 millions d'euros en 2026 ; la trajectoire prévoit 416 millions en 2028, puis l'équilibre en 2029. Les charges d'intérêt de la dette sont estimées à 528,6 millions d'euros en 2027.",
+      "sourceSlug": "/fr/domaines/budget",
+      "sourceTitle": "Budget régional : cap sur l'équilibre en 2029",
+      "provenance": {
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:861427bc18c7f2c3aa8a1953eea52e08",
+        "generatedAt": "2026-12-19T10:09:12.713Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-budget-1",
       "source": "domain",
       "domain": "Budget",
       "question": "Dans un amendement déposé le 16 décembre 2026 au Parlement bruxellois (document A-347/6), quatre députés demandent de supprimer l'article 23 du budget des dépenses 2027 de la Région. Que permet cet article, selon leur justification ?",
@@ -20,38 +43,38 @@
       "sourceSlug": "/fr/domaines/budget",
       "sourceTitle": "Budget régional : cap sur l'équilibre en 2029",
       "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:8ace38679db4c63796f5c90448531397",
-        "generatedAt": "2026-12-18T09:12:51.457Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-budget-1",
-      "source": "domain",
-      "domain": "Budget",
-      "question": "Selon le rapport de la commission des Finances du Parlement bruxellois (document A-346/2), par combien de voix le budget des recettes et le budget des dépenses 2027 de la Région de Bruxelles-Capitale ont-ils chacun été adoptés en commission ?",
-      "options": [
-        "13 voix contre 2",
-        "9 voix contre 6",
-        "8 voix contre 7",
-        "12 voix contre 3"
-      ],
-      "correct": 1,
-      "explanation": "Les huit amendements de DéFI ont été rejetés par 9 voix contre 6 et l'amendement d'Ecolo a été retiré. Le vote en séance plénière est envisagé le 18 décembre 2026.",
-      "sourceSlug": "/fr/domaines/budget",
-      "sourceTitle": "Budget régional : cap sur l'équilibre en 2029",
-      "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:8ace38679db4c63796f5c90448531397",
-        "generatedAt": "2026-12-18T09:12:51.457Z",
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:861427bc18c7f2c3aa8a1953eea52e08",
+        "generatedAt": "2026-12-19T10:09:12.713Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
     },
     {
       "id": "domain-cleanliness-0",
+      "source": "domain",
+      "domain": "Propreté",
+      "question": "Le 18 décembre 2026, un arrêt de travail au dépôt de Bruxelles-Propreté de Neder-Over-Heembeek a perturbé les collectes de déchets. Selon BRUZZ et une dépêche Belga, quelle part des sacs jaunes n'a pas été ramassée à Woluwe-Saint-Pierre ce jour-là ?",
+      "options": [
+        "Environ 10 %",
+        "Environ 30 %",
+        "Environ 60 %",
+        "Environ 90 %"
+      ],
+      "correct": 2,
+      "explanation": "Environ 50 % des sacs blancs n'ont pas été collectés à Koekelberg et 30 % à Molenbeek-Saint-Jean. Selon la dépêche, l'action était limitée à la journée du 18 décembre 2026.",
+      "sourceSlug": "/fr/domaines/cleanliness",
+      "sourceTitle": "Propreté : brigades régionales et perception immédiate des amendes",
+      "provenance": {
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:1800dab4fc945bf3b7c799cda7c15094",
+        "generatedAt": "2026-12-19T10:09:12.713Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-cleanliness-1",
       "source": "domain",
       "domain": "Propreté",
       "question": "Que prévoit, au sujet de la consigne, l'accord de coopération du 20 octobre 2026 entre les trois Régions belges sur les déchets d'emballages ?",
@@ -66,32 +89,9 @@
       "sourceSlug": "/fr/domaines/cleanliness",
       "sourceTitle": "Propreté : brigades régionales et perception immédiate des amendes",
       "provenance": {
-        "sourceLastModified": "2026-12-16",
-        "sourceContentHash": "sha256:711cbed391dbc4dec8a9800e07a504d8",
-        "generatedAt": "2026-12-16T12:46:49.927Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-cleanliness-1",
-      "source": "domain",
-      "domain": "Propreté",
-      "question": "De combien le règlement européen 2025/40 sur les emballages impose-t-il de réduire les déchets d'emballages par habitant d'ici 2040 ?",
-      "options": [
-        "De 5 %",
-        "De 10 %",
-        "De 25 %",
-        "De 15 %"
-      ],
-      "correct": 3,
-      "explanation": "Les étapes sont de 5 % d'ici 2030 et de 10 % d'ici 2035, par rapport à 2018. Pour la Belgique, l'année de référence est 2022, selon le rapport du Parlement bruxellois du 9 décembre 2026.",
-      "sourceSlug": "/fr/domaines/cleanliness",
-      "sourceTitle": "Propreté : brigades régionales et perception immédiate des amendes",
-      "provenance": {
-        "sourceLastModified": "2026-12-16",
-        "sourceContentHash": "sha256:711cbed391dbc4dec8a9800e07a504d8",
-        "generatedAt": "2026-12-16T12:46:49.927Z",
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:1800dab4fc945bf3b7c799cda7c15094",
+        "generatedAt": "2026-12-19T10:09:12.713Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -422,6 +422,29 @@
       "id": "domain-mobility-0",
       "source": "domain",
       "domain": "Mobilité",
+      "question": "Le boulevard Lambermont, à Schaerbeek, a rouvert à toute la circulation le 18 décembre 2026, selon Vivaqua. Quel événement avait entraîné sa fermeture le 20 novembre 2026 ?",
+      "options": [
+        "Une fuite d'eau qui a fait s'effondrer la chaussée",
+        "Un incendie dans un tunnel de tram voisin",
+        "Le chantier de renouvellement des voies du tram",
+        "Un affaissement lié aux travaux du métro 3"
+      ],
+      "correct": 0,
+      "explanation": "La fuite date de la nuit du 19 au 20 novembre 2026. Selon Vivaqua, les inspections ont révélé un autre défaut sur la conduite, qui nécessite une intervention en janvier 2027.",
+      "sourceSlug": "/fr/domaines/mobility",
+      "sourceTitle": "Mobilité : nouveau plan régional, Métro 3 gelé, LEZ maintenue",
+      "provenance": {
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:0614d7428ce1057b0cf8603ace050f71",
+        "generatedAt": "2026-12-19T10:09:12.713Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-mobility-1",
+      "source": "domain",
+      "domain": "Mobilité",
       "question": "Selon la STIB, citée par BRUZZ le 17 décembre 2026, sur quelles lignes du métro bruxellois circulent encore les rames MX, dont les plus anciennes ont cinquante ans ?",
       "options": [
         "Les lignes 1 et 5",
@@ -434,32 +457,9 @@
       "sourceSlug": "/fr/domaines/mobility",
       "sourceTitle": "Mobilité : nouveau plan régional, Métro 3 gelé, LEZ maintenue",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:6f90fced5ffc2cf64b653bfd3c7f874d",
-        "generatedAt": "2026-12-17T18:49:53.838Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-mobility-1",
-      "source": "domain",
-      "domain": "Mobilité",
-      "question": "Selon la RTBF du 16 décembre 2026, dans combien de communes bruxelloises l'agence régionale parking.brussels assure-t-elle les contrôles du stationnement ?",
-      "options": [
-        "Cinq",
-        "Neuf",
-        "Treize",
-        "Dix-neuf"
-      ],
-      "correct": 2,
-      "explanation": "Dans ces treize communes, l'agence a annoncé qu'elle ne contrôlerait pas le stationnement à partir de 13 h les 24 et 31 décembre 2026, sans rendre le stationnement gratuit, selon BRUZZ.",
-      "sourceSlug": "/fr/domaines/mobility",
-      "sourceTitle": "Mobilité : nouveau plan régional, Métro 3 gelé, LEZ maintenue",
-      "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:6f90fced5ffc2cf64b653bfd3c7f874d",
-        "generatedAt": "2026-12-17T18:49:53.838Z",
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:0614d7428ce1057b0cf8603ace050f71",
+        "generatedAt": "2026-12-19T10:09:12.713Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -560,21 +560,21 @@
       "id": "domain-urban-planning-0",
       "source": "domain",
       "domain": "Urbanisme",
-      "question": "Que demande à la Région la motion du conseil communal de Woluwe-Saint-Lambert du 14 décembre 2026 sur le projet de 184 logements de la rue Neerveld ?",
+      "question": "Selon le communiqué des secrétaires d'État au Patrimoine et à l'Urbanisme du 18 décembre 2026, combien de jours après la demande urban.brussels a-t-il délivré le permis de restauration de l'église de la Madeleine, à Bruxelles, percutée par un camion ?",
       "options": [
-        "D'ajouter des logements sociaux",
-        "De racheter les terrains",
-        "De refuser le permis d'urbanisme",
-        "De financer une nouvelle école"
+        "Huit jours",
+        "Trente-deux jours",
+        "Quinze jours",
+        "Soixante jours"
       ],
-      "correct": 2,
-      "explanation": "Le projet prévoit de démolir dix-sept maisons. La motion a été adoptée à l'unanimité, avec l'abstention du groupe MR, selon BX1 et La DH ; c'est la Région qui délivre le permis.",
+      "correct": 0,
+      "explanation": "La demande a été introduite le 9 décembre 2026 et le permis délivré le 17 décembre, 32 jours après l'accident. Les travaux, menés par la Régie des Bâtiments, doivent commencer en janvier 2027.",
       "sourceSlug": "/fr/domaines/urban-planning",
       "sourceTitle": "Urbanisme : accélération des permis et amnistie urbanistique",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:bedbf0be1258bcf64eca791a48aa0e4d",
-        "generatedAt": "2026-12-17T18:49:53.838Z",
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:1816e0d81d56f9ac3613a50f814b016f",
+        "generatedAt": "2026-12-19T10:09:12.713Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -583,21 +583,21 @@
       "id": "domain-urban-planning-1",
       "source": "domain",
       "domain": "Urbanisme",
-      "question": "Depuis le 20 août 2026, dans quel délai l'administration bruxelloise doit-elle notifier sa décision sur un permis d'urbanisme pour des panneaux solaires de 100 kW au plus, à compter de l'envoi de l'accusé de réception ?",
+      "question": "Selon une dépêche Belga publiée par BRUZZ, le Parlement bruxellois a adopté le 18 décembre 2026 une ordonnance sur l'ancien siège de l'OTAN, à Haren, que le SPF Justice utilise à des fins juridictionnelles. Jusqu'à quelle date prolonge-t-elle sa dispense de permis d'urbanisme et de permis d'environnement ?",
       "options": [
-        "Quinze jours",
-        "Soixante jours",
-        "Trente jours",
-        "Nonante jours"
+        "Le 8 décembre 2027",
+        "Le 8 décembre 2028",
+        "Le 8 décembre 2030",
+        "Le 8 décembre 2035"
       ],
       "correct": 2,
-      "explanation": "La décision peut être un octroi ou un refus. Sans décision dans ce délai, le permis est réputé octroyé si la capacité ne dépasse pas celle du raccordement existant au réseau.",
+      "explanation": "Selon le document A-359/1 du Parlement bruxellois, c'est la troisième prolongation de ce régime d'exception, entré en vigueur le 8 décembre 2020 ; le délai doit permettre de préparer les demandes de permis.",
       "sourceSlug": "/fr/domaines/urban-planning",
       "sourceTitle": "Urbanisme : accélération des permis et amnistie urbanistique",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:bedbf0be1258bcf64eca791a48aa0e4d",
-        "generatedAt": "2026-12-17T18:49:53.838Z",
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:1816e0d81d56f9ac3613a50f814b016f",
+        "generatedAt": "2026-12-19T10:09:12.713Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -836,21 +836,21 @@
       "id": "dossier-cpas-bruxellois-0",
       "source": "dossier",
       "domain": "Social",
-      "question": "Selon le compte rendu de l'Assemblée réunie de la Cocom du 4 décembre 2026, quelle administration a été chargée d'ouvrir une enquête administrative sur les jetons de présence du CPAS de Saint-Josse-ten-Noode ?",
+      "question": "Selon BRUZZ, à quelle administration le ministre bruxellois des Pouvoirs locaux a-t-il annoncé, le 18 décembre 2026 au Parlement bruxellois, avoir commandé un audit du fonctionnement du CPAS de Saint-Josse-ten-Noode ?",
       "options": [
-        "Bruxelles Pouvoirs locaux, l'administration régionale",
-        "Brulocalis, l'association des communes",
-        "Iriscare, l'organisme de protection sociale",
-        "Vivalis, l'administration de la Cocom"
+        "Vivalis, l'administration de la Cocom",
+        "audit.brussels, l'administration régionale d'audit",
+        "La Cour des comptes, à la demande du Parlement",
+        "Brulocalis, l'association des communes"
       ],
-      "correct": 3,
-      "explanation": "L'un des membres du Collège réuni chargés de l'Action sociale a indiqué avoir demandé cette enquête à Vivalis ; ses conclusions doivent permettre de renforcer le contrôle interne de ce CPAS et de tous les CPAS bruxellois.",
+      "correct": 1,
+      "explanation": "L'audit doit vérifier si la législation bruxelloise a été respectée et si de l'argent public n'a pas été gaspillé. Il suit les jetons de présence élevés perçus en 2025 par certains conseillers de l'action sociale, sur lesquels le parquet de Bruxelles a ouvert une information judiciaire.",
       "sourceSlug": "/fr/dossiers/cpas-bruxellois",
       "sourceTitle": "CPAS bruxellois",
       "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:1f878700fca73721a5056d7c57692ec6",
-        "generatedAt": "2026-12-18T11:10:45.683Z",
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:9fd42759c4953feeab399e3e65071090",
+        "generatedAt": "2026-12-19T10:09:12.713Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1480,21 +1480,21 @@
       "id": "dossier-slrb-0",
       "source": "dossier",
       "domain": "Logement",
-      "question": "Selon La DH du 17 décembre 2026, quelle instance doit encore approuver, en janvier 2027, le contrat de gestion 2027-2031 de la SLRB, la société du logement social bruxellois, après le feu vert du gouvernement ?",
+      "question": "Selon la directrice générale de la SLRB, la société du logement social bruxellois, citée par BRUZZ le 19 décembre 2026, jusqu'à quelle année la société ne peut-elle soutenir aucun nouveau projet de logements, même déjà autorisé ?",
       "options": [
-        "La commission du Logement du Parlement",
-        "Le Conseil d'État, section de législation",
-        "Le conseil d'administration de la SLRB",
-        "L'assemblée des sociétés de logement social"
+        "Jusqu'en 2027",
+        "Jusqu'en 2029",
+        "Jusqu'en 2031",
+        "Jusqu'en 2035"
       ],
-      "correct": 2,
-      "explanation": "Selon La DH, qui cite la secrétaire d'État au Logement, le contrat approuvé par le gouvernement doit encore obtenir le feu vert du conseil d'administration de la SLRB en janvier 2027. C'est le cinquième contrat de gestion.",
+      "correct": 1,
+      "explanation": "Selon BRUZZ, une décision du gouvernement bruxellois ne finance que les projets en cours. À Forest, un projet autorisé de 92 logements sociaux, avenue de la Verrerie, est menacé.",
       "sourceSlug": "/fr/dossiers/slrb",
       "sourceTitle": "SLRB",
       "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:38a033ebbdbd03f7c3fa085b4babd3db",
-        "generatedAt": "2026-12-18T09:12:51.457Z",
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:35d5b71c7b3828d3953342f5dac2d8a3",
+        "generatedAt": "2026-12-19T10:09:12.713Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1515,9 +1515,9 @@
       "sourceSlug": "/fr/dossiers/slrb",
       "sourceTitle": "SLRB",
       "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:38a033ebbdbd03f7c3fa085b4babd3db",
-        "generatedAt": "2026-12-18T09:12:51.457Z",
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:35d5b71c7b3828d3953342f5dac2d8a3",
+        "generatedAt": "2026-12-19T10:09:12.713Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1660,6 +1660,5 @@
         "promptVersion": "v3"
       }
     }
-  ],
-  "reviewedCount": 72
+  ]
 }

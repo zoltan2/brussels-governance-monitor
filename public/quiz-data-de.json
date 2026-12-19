@@ -1,11 +1,34 @@
 {
-  "generatedAt": "2026-12-18T11:11:24.035Z",
+  "generatedAt": "2026-12-19T10:10:51.785Z",
   "locale": "de",
   "poolSize": 72,
   "questionsPerSession": 10,
   "questions": [
     {
       "id": "domain-budget-0",
+      "source": "domain",
+      "domain": "Budget",
+      "question": "Welches Defizit strebt der Haushalt 2027 der Region Brüssel-Hauptstadt an, den das Brüsseler Parlament am 18.12.2026 angenommen hat, laut einer von BRUZZ und La Libre veröffentlichten Belga-Meldung?",
+      "options": [
+        "957 Millionen Euro",
+        "719 Millionen Euro",
+        "416 Millionen Euro",
+        "528,6 Millionen Euro"
+      ],
+      "correct": 1,
+      "explanation": "Das Defizit wurde 2026 mit 957 Millionen Euro ausgewiesen; der Pfad sieht 416 Millionen im Jahr 2028 und danach einen ausgeglichenen Haushalt im Jahr 2029 vor. Die Zinslasten der Schulden werden für 2027 auf 528,6 Millionen Euro geschätzt.",
+      "sourceSlug": "/de/bereiche/budget",
+      "sourceTitle": "Regionalhaushalt: Kurs auf Haushaltsgleichgewicht bis 2029",
+      "provenance": {
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:ca90648c4aba2939dcb8f4e70ab2b84f",
+        "generatedAt": "2026-12-19T10:10:51.785Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-budget-1",
       "source": "domain",
       "domain": "Budget",
       "question": "In einem am 16.12.2026 im Brüsseler Parlament eingereichten Änderungsantrag (Dokument A-347/6) fordern vier Abgeordnete, Artikel 23 des Ausgabenhaushalts 2027 der Region zu streichen. Was erlaubt dieser Artikel laut ihrer Begründung?",
@@ -20,38 +43,38 @@
       "sourceSlug": "/de/bereiche/budget",
       "sourceTitle": "Regionalhaushalt: Kurs auf Haushaltsgleichgewicht bis 2029",
       "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:4cfee9d979ee13611c121d5e4ea4c54b",
-        "generatedAt": "2026-12-18T09:14:56.980Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-budget-1",
-      "source": "domain",
-      "domain": "Budget",
-      "question": "Mit wie vielen Stimmen wurden der Einnahmenhaushalt und der Ausgabenhaushalt 2027 der Region Brüssel-Hauptstadt laut dem Bericht des Finanzausschusses des Brüsseler Parlaments (Dokument A-346/2) jeweils im Ausschuss angenommen?",
-      "options": [
-        "13 gegen 2 Stimmen",
-        "9 gegen 6 Stimmen",
-        "8 gegen 7 Stimmen",
-        "12 gegen 3 Stimmen"
-      ],
-      "correct": 1,
-      "explanation": "Die acht Änderungsanträge von DéFI wurden mit 9 gegen 6 Stimmen abgelehnt, der Änderungsantrag von Ecolo wurde zurückgezogen. Die Plenarabstimmung ist für den 18.12.2026 vorgesehen.",
-      "sourceSlug": "/de/bereiche/budget",
-      "sourceTitle": "Regionalhaushalt: Kurs auf Haushaltsgleichgewicht bis 2029",
-      "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:4cfee9d979ee13611c121d5e4ea4c54b",
-        "generatedAt": "2026-12-18T09:14:56.980Z",
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:ca90648c4aba2939dcb8f4e70ab2b84f",
+        "generatedAt": "2026-12-19T10:10:51.785Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
     },
     {
       "id": "domain-cleanliness-0",
+      "source": "domain",
+      "domain": "Sauberkeit",
+      "question": "Am 18.12.2026 störte eine Arbeitsniederlegung im Depot von Bruxelles-Propreté in Neder-Over-Heembeek die Müllabfuhr. Welcher Anteil der gelben Säcke blieb an diesem Tag in Woluwe-Saint-Pierre liegen, laut BRUZZ und einer Belga-Meldung?",
+      "options": [
+        "Rund 10 %",
+        "Rund 30 %",
+        "Rund 60 %",
+        "Rund 90 %"
+      ],
+      "correct": 2,
+      "explanation": "Rund 50 % der weißen Säcke wurden in Koekelberg und 30 % in Molenbeek-Saint-Jean nicht abgeholt. Laut der Meldung war die Aktion auf den 18.12.2026 begrenzt.",
+      "sourceSlug": "/de/bereiche/cleanliness",
+      "sourceTitle": "Sauberkeit: Regionalbrigaden und sofortige Bußgelderhebung",
+      "provenance": {
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:6ba114307a5c2d68eb4f250835990bce",
+        "generatedAt": "2026-12-19T10:10:51.785Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-cleanliness-1",
       "source": "domain",
       "domain": "Sauberkeit",
       "question": "Was sieht das Kooperationsabkommen vom 20.10.2026 zwischen den drei belgischen Regionen über Verpackungsabfälle zum Pfand vor?",
@@ -66,32 +89,9 @@
       "sourceSlug": "/de/bereiche/cleanliness",
       "sourceTitle": "Sauberkeit: Regionalbrigaden und sofortige Bußgelderhebung",
       "provenance": {
-        "sourceLastModified": "2026-12-16",
-        "sourceContentHash": "sha256:e4ac8fd52fc33978224c3cd423b690fc",
-        "generatedAt": "2026-12-16T12:46:53.620Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-cleanliness-1",
-      "source": "domain",
-      "domain": "Sauberkeit",
-      "question": "Um wie viel müssen die Verpackungsabfälle pro Einwohner bis 2040 laut der EU-Verordnung 2025/40 über Verpackungen sinken?",
-      "options": [
-        "Um 5 %",
-        "Um 10 %",
-        "Um 25 %",
-        "Um 15 %"
-      ],
-      "correct": 3,
-      "explanation": "Die Zwischenschritte sind 5 % bis 2030 und 10 % bis 2035, gegenüber 2018. Für Belgien ist 2022 das Bezugsjahr, laut dem Bericht des Brüsseler Parlaments vom 09.12.2026.",
-      "sourceSlug": "/de/bereiche/cleanliness",
-      "sourceTitle": "Sauberkeit: Regionalbrigaden und sofortige Bußgelderhebung",
-      "provenance": {
-        "sourceLastModified": "2026-12-16",
-        "sourceContentHash": "sha256:e4ac8fd52fc33978224c3cd423b690fc",
-        "generatedAt": "2026-12-16T12:46:53.620Z",
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:6ba114307a5c2d68eb4f250835990bce",
+        "generatedAt": "2026-12-19T10:10:51.785Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -422,6 +422,29 @@
       "id": "domain-mobility-0",
       "source": "domain",
       "domain": "Mobilität",
+      "question": "Der Boulevard Lambermont in Schaerbeek wurde am 18.12.2026 laut Vivaqua wieder für den gesamten Verkehr freigegeben. Welches Ereignis hatte am 20.11.2026 zu seiner Sperrung geführt?",
+      "options": [
+        "Ein Wasserleck, das die Fahrbahn einbrechen ließ",
+        "Ein Brand in einem nahen Straßenbahntunnel",
+        "Die Baustelle zur Erneuerung der Straßenbahngleise",
+        "Eine Senkung durch die Arbeiten an der Metro 3"
+      ],
+      "correct": 0,
+      "explanation": "Das Leck stammt aus der Nacht vom 19. auf den 20.11.2026. Laut Vivaqua brachten die Inspektionen einen weiteren Defekt an der Leitung ans Licht, der einen Eingriff im Januar 2027 erfordert.",
+      "sourceSlug": "/de/bereiche/mobility",
+      "sourceTitle": "Mobilität: neuer Regionalplan, Metro 3 eingefroren, LEZ beibehalten",
+      "provenance": {
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:3125e05c053c952457a3ebd6d6aae646",
+        "generatedAt": "2026-12-19T10:10:51.785Z",
+        "model": "claude-opus-5 (session Claude Code, sans appel API)",
+        "promptVersion": "v3"
+      }
+    },
+    {
+      "id": "domain-mobility-1",
+      "source": "domain",
+      "domain": "Mobilität",
       "question": "Auf welchen Brüsseler Metrolinien fahren laut STIB, zitiert von BRUZZ am 17. Dezember 2026, noch die MX-Züge, von denen die ältesten fünfzig Jahre alt sind?",
       "options": [
         "Linien 1 und 5",
@@ -434,32 +457,9 @@
       "sourceSlug": "/de/bereiche/mobility",
       "sourceTitle": "Mobilität: neuer Regionalplan, Metro 3 eingefroren, LEZ beibehalten",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:587d11a249e8fd712711eca2c0831219",
-        "generatedAt": "2026-12-17T18:50:26.955Z",
-        "model": "claude-opus-5 (session Claude Code, sans appel API)",
-        "promptVersion": "v3"
-      }
-    },
-    {
-      "id": "domain-mobility-1",
-      "source": "domain",
-      "domain": "Mobilität",
-      "question": "In wie vielen Brüsseler Gemeinden führt die regionale Agentur parking.brussels laut RTBF vom 16. Dezember 2026 die Parkkontrollen durch?",
-      "options": [
-        "Fünf",
-        "Neun",
-        "Dreizehn",
-        "Neunzehn"
-      ],
-      "correct": 2,
-      "explanation": "In diesen dreizehn Gemeinden kündigte die Agentur an, am 24. und 31. Dezember 2026 ab 13 Uhr nicht zu kontrollieren, ohne dass das Parken kostenlos wird, laut BRUZZ.",
-      "sourceSlug": "/de/bereiche/mobility",
-      "sourceTitle": "Mobilität: neuer Regionalplan, Metro 3 eingefroren, LEZ beibehalten",
-      "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:587d11a249e8fd712711eca2c0831219",
-        "generatedAt": "2026-12-17T18:50:26.955Z",
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:3125e05c053c952457a3ebd6d6aae646",
+        "generatedAt": "2026-12-19T10:10:51.785Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -560,21 +560,21 @@
       "id": "domain-urban-planning-0",
       "source": "domain",
       "domain": "Stadtplanung",
-      "question": "Was fordert der Antrag des Gemeinderats von Woluwe-Saint-Lambert vom 14. Dezember 2026 von der Region zum Projekt mit 184 Wohnungen in der Rue Neerveld?",
+      "question": "Wie viele Tage nach dem Antrag erteilte urban.brussels die Genehmigung zur Restaurierung der Madeleine-Kirche in Brüssel, die von einem Lastwagen gerammt worden war, laut der Pressemitteilung der Staatssekretärinnen für Denkmalschutz und Städtebau vom 18.12.2026?",
       "options": [
-        "Sozialwohnungen hinzuzufügen",
-        "Die Grundstücke zu kaufen",
-        "Die Städtebaugenehmigung zu verweigern",
-        "Eine neue Schule zu finanzieren"
+        "Acht Tage",
+        "Zweiunddreißig Tage",
+        "Fünfzehn Tage",
+        "Sechzig Tage"
       ],
-      "correct": 2,
-      "explanation": "Das Projekt sieht den Abriss von siebzehn Häusern vor. Der Antrag wurde laut BX1 und La DH einstimmig bei Enthaltung der MR-Fraktion angenommen; die Region erteilt die Genehmigung.",
+      "correct": 0,
+      "explanation": "Der Antrag wurde am 09.12.2026 eingereicht und die Genehmigung am 17.12.2026 erteilt, 32 Tage nach dem Unfall. Die Arbeiten unter Leitung der föderalen Gebäuderegie sollen im Januar 2027 beginnen.",
       "sourceSlug": "/de/bereiche/urban-planning",
       "sourceTitle": "Städtebau: schnellere Genehmigungen und städtebauliche Amnestie",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:68964ef1caa9427d6e70eb2b0efdab9c",
-        "generatedAt": "2026-12-17T18:50:26.955Z",
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:724b6b390a1b4ed39e438d835c4d6945",
+        "generatedAt": "2026-12-19T10:10:51.785Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -583,21 +583,21 @@
       "id": "domain-urban-planning-1",
       "source": "domain",
       "domain": "Stadtplanung",
-      "question": "Binnen welcher Frist muss die Brüsseler Verwaltung seit dem 20.08.2026 ihre Entscheidung über eine Städtebaugenehmigung für Solaranlagen bis 100 kW mitteilen, gerechnet ab dem Versand der Empfangsbestätigung?",
+      "question": "Laut einer von BRUZZ veröffentlichten Belga-Meldung nahm das Brüsseler Parlament am 18.12.2026 eine Ordonnanz über das ehemalige NATO-Hauptquartier in Haren an, das der FÖD Justiz für Gerichtsverfahren nutzt. Bis zu welchem Datum verlängert sie die Befreiung von der Städtebau- und der Umweltgenehmigung?",
       "options": [
-        "Fünfzehn Tage",
-        "Sechzig Tage",
-        "Dreißig Tage",
-        "Neunzig Tage"
+        "8. Dezember 2027",
+        "8. Dezember 2028",
+        "8. Dezember 2030",
+        "8. Dezember 2035"
       ],
       "correct": 2,
-      "explanation": "Die Entscheidung kann eine Erteilung oder eine Verweigerung sein. Ohne Entscheidung in dieser Frist gilt die Genehmigung als erteilt, wenn die Leistung die bestehende Anschlusskapazität an das Netz nicht übersteigt.",
+      "explanation": "Laut Dokument A-359/1 des Brüsseler Parlaments ist es die dritte Verlängerung dieser Ausnahmeregelung, die am 08.12.2020 in Kraft trat; die Frist soll die Vorbereitung der Genehmigungsanträge ermöglichen.",
       "sourceSlug": "/de/bereiche/urban-planning",
       "sourceTitle": "Städtebau: schnellere Genehmigungen und städtebauliche Amnestie",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:68964ef1caa9427d6e70eb2b0efdab9c",
-        "generatedAt": "2026-12-17T18:50:26.955Z",
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:724b6b390a1b4ed39e438d835c4d6945",
+        "generatedAt": "2026-12-19T10:10:51.785Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -836,21 +836,21 @@
       "id": "dossier-cpas-bruxellois-0",
       "source": "dossier",
       "domain": "Soziales",
-      "question": "Welche Verwaltung wurde laut dem Bericht der Vereinigten Versammlung der Cocom vom 04.12.2026 beauftragt, eine Verwaltungsuntersuchung zu den Sitzungsgeldern des ÖSHZ von Saint-Josse-ten-Noode einzuleiten?",
+      "question": "Bei welcher Verwaltung hat der Brüsseler Minister für lokale Behörden laut BRUZZ eine Prüfung der Arbeitsweise des ÖSHZ von Saint-Josse-ten-Noode in Auftrag gegeben, wie er am 18.12.2026 im Brüsseler Parlament ankündigte?",
       "options": [
-        "Brulocalis, die Vereinigung der Gemeinden",
-        "Brüssel Lokale Behörden, die regionale Verwaltung",
         "Vivalis, die Verwaltung der Cocom",
-        "Iriscare, die Einrichtung für sozialen Schutz"
+        "audit.brussels, die regionale Auditverwaltung",
+        "Der Rechnungshof, auf Bitte des Parlaments",
+        "Brulocalis, die Vereinigung der Gemeinden"
       ],
-      "correct": 2,
-      "explanation": "Eines der für Soziales zuständigen Mitglieder des Vereinigten Kollegiums gab an, Vivalis um diese Untersuchung gebeten zu haben; ihre Ergebnisse sollen die interne Kontrolle dieses ÖSHZ und aller Brüsseler ÖSHZ stärken.",
+      "correct": 1,
+      "explanation": "Die Prüfung soll klären, ob die Brüsseler Gesetzgebung eingehalten und kein öffentliches Geld verschwendet wurde. Sie folgt auf die hohen Sitzungsgelder, die einige Sozialhilferäte 2025 erhielten und zu denen die Brüsseler Staatsanwaltschaft Ermittlungen eingeleitet hat.",
       "sourceSlug": "/de/dossiers/cpas-bruxellois",
       "sourceTitle": "Brüsseler ÖSHZ",
       "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:db6436e3e38c0fcd8a0a062905b09d17",
-        "generatedAt": "2026-12-18T11:11:24.035Z",
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:24b995ce6d5595cc02bd3757f278bacd",
+        "generatedAt": "2026-12-19T10:10:51.785Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1480,21 +1480,21 @@
       "id": "dossier-slrb-0",
       "source": "dossier",
       "domain": "Wohnen",
-      "question": "Welches Gremium muss laut La DH vom 17.12.2026 im Januar 2027 noch den Verwaltungsvertrag 2027-2031 der SLRB, der Brüsseler Gesellschaft für sozialen Wohnungsbau, billigen, nach dem grünen Licht der Regierung?",
+      "question": "Bis zu welchem Jahr kann die SLRB, die Brüsseler Gesellschaft für sozialen Wohnungsbau, kein einziges neues Wohnprojekt unterstützen, auch kein bereits genehmigtes, laut ihrer Generaldirektorin, zitiert von BRUZZ am 19.12.2026?",
       "options": [
-        "Der Verwaltungsrat der SLRB",
-        "Der Wohnungsausschuss des Parlaments",
-        "Der Staatsrat, Abteilung Gesetzgebung",
-        "Die Versammlung der Sozialwohnungsgesellschaften"
+        "Bis 2027",
+        "Bis 2029",
+        "Bis 2031",
+        "Bis 2035"
       ],
-      "correct": 0,
-      "explanation": "Laut La DH, die die Staatssekretärin für Wohnungswesen zitiert, braucht der von der Regierung gebilligte Vertrag im Januar 2027 noch das grüne Licht des Verwaltungsrats der SLRB. Es ist der fünfte Verwaltungsvertrag.",
+      "correct": 1,
+      "explanation": "Laut BRUZZ finanziert ein Beschluss der Brüsseler Regierung nur laufende Projekte. In Forest ist ein genehmigtes Projekt mit 92 Sozialwohnungen an der Avenue de la Verrerie gefährdet.",
       "sourceSlug": "/de/dossiers/slrb",
       "sourceTitle": "SLRB",
       "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:f8b60100bcdaee79171a04d6d194f429",
-        "generatedAt": "2026-12-18T09:14:56.980Z",
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:83a059a092e549bc84874263f42f7e38",
+        "generatedAt": "2026-12-19T10:10:51.785Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1515,9 +1515,9 @@
       "sourceSlug": "/de/dossiers/slrb",
       "sourceTitle": "SLRB",
       "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:f8b60100bcdaee79171a04d6d194f429",
-        "generatedAt": "2026-12-18T09:14:56.980Z",
+        "sourceLastModified": "2026-12-19",
+        "sourceContentHash": "sha256:83a059a092e549bc84874263f42f7e38",
+        "generatedAt": "2026-12-19T10:10:51.785Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1661,5 +1661,5 @@
       }
     }
   ],
-  "reviewedCount": 72
+  "reviewedCount": 62
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:26:19.710Z",
+  "generatedAt": "2026-12-20T08:09:20.333Z",
   "locale": "nl",
   "poolSize": 72,
   "questionsPerSession": 10,
@@ -54,21 +54,21 @@
       "id": "domain-cleanliness-0",
       "source": "domain",
       "domain": "Netheid",
-      "question": "Op 18 december 2026 verstoorde een werkonderbreking in het depot van Net Brussel in Neder-Over-Heembeek de afvalophaling. Welk aandeel van de gele zakken werd die dag niet opgehaald in Sint-Pieters-Woluwe, volgens BRUZZ en een Belga-bericht?",
+      "question": "Welk aandeel van de metalen drankverpakkingen, waaronder blikjes, werd in 2024 in België gescheiden ingezameld, volgens de officiële cijfers die op 9 december 2026 in het Brussels Parlement werden aangehaald?",
       "options": [
-        "Ongeveer 10 %",
-        "Ongeveer 30 %",
-        "Ongeveer 60 %",
-        "Ongeveer 90 %"
+        "94,2 %",
+        "45,3 %",
+        "65,1 %",
+        "77,5 %"
       ],
       "correct": 2,
-      "explanation": "Ongeveer 50 % van de witte zakken werd niet opgehaald in Koekelberg en 30 % in Sint-Jans-Molenbeek. Volgens het bericht bleef de actie beperkt tot 18 december 2026.",
+      "explanation": "Het cijfer van 94,2 % telt alle gerecycleerde volumes, ongeacht de manier van inzamelen; voor petflessen is dat 77,5 %. De Europese doelstelling is 90 % gescheiden inzameling.",
       "sourceSlug": "/nl/domeinen/cleanliness",
       "sourceTitle": "Netheid: regionale brigades en onmiddellijke boete-inning",
       "provenance": {
-        "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:473705211eabfcd23f29d91aa985f36c",
-        "generatedAt": "2026-12-19T10:10:51.208Z",
+        "sourceLastModified": "2026-12-20",
+        "sourceContentHash": "sha256:32b7c24272c433100db32fe59178de45",
+        "generatedAt": "2026-12-20T08:09:20.333Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -89,9 +89,9 @@
       "sourceSlug": "/nl/domeinen/cleanliness",
       "sourceTitle": "Netheid: regionale brigades en onmiddellijke boete-inning",
       "provenance": {
-        "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:473705211eabfcd23f29d91aa985f36c",
-        "generatedAt": "2026-12-19T10:10:51.208Z",
+        "sourceLastModified": "2026-12-20",
+        "sourceContentHash": "sha256:32b7c24272c433100db32fe59178de45",
+        "generatedAt": "2026-12-20T08:09:20.333Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -112,9 +112,9 @@
       "sourceSlug": "/nl/domeinen/climate",
       "sourceTitle": "Klimaat: LEZ behouden, Renolution vervangen, doelstellingen onopgelost",
       "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:6802b68af13c1d2695b1f916c294c057",
-        "generatedAt": "2026-12-18T11:11:21.473Z",
+        "sourceLastModified": "2026-12-20",
+        "sourceContentHash": "sha256:c6de5bd6cc3699650ea71afb0cc967e8",
+        "generatedAt": "2026-12-20T08:09:20.333Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -135,9 +135,9 @@
       "sourceSlug": "/nl/domeinen/climate",
       "sourceTitle": "Klimaat: LEZ behouden, Renolution vervangen, doelstellingen onopgelost",
       "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:6802b68af13c1d2695b1f916c294c057",
-        "generatedAt": "2026-12-18T11:11:21.473Z",
+        "sourceLastModified": "2026-12-20",
+        "sourceContentHash": "sha256:c6de5bd6cc3699650ea71afb0cc967e8",
+        "generatedAt": "2026-12-20T08:09:20.333Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -802,9 +802,9 @@
       "sourceSlug": "/nl/dossiers/chute-gouvernement-federal",
       "sourceTitle": "Val van de federale regering",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:62984822079756ac086f1a67c0fb4cbc",
-        "generatedAt": "2026-12-17T18:50:15.562Z",
+        "sourceLastModified": "2026-12-20",
+        "sourceContentHash": "sha256:2ee0be02f80e304f46fd32ab0a7d38f3",
+        "generatedAt": "2026-12-20T08:09:20.333Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1056,8 +1056,8 @@
       "sourceTitle": "Fusie politiezones",
       "provenance": {
         "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:833ecfe2cc8f2cc0d2af9666b4e9d057",
-        "generatedAt": "2026-12-17T18:50:15.562Z",
+        "sourceContentHash": "sha256:e266ea19f61d6f4c282a252d61dedf86",
+        "generatedAt": "2026-12-20T08:09:20.333Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1526,21 +1526,21 @@
       "id": "dossier-survol-bruxelles-0",
       "source": "dossier",
       "domain": "Klimaat",
-      "question": "Wat stelde de dienst Geluid van Leefmilieu Brussel vast over de maatregel die sinds 1 oktober 2026 op de vliegroute RNP 07L wordt toegepast, volgens een Belga-bericht van 19 november 2026?",
+      "question": "Het Brussels Gewest kondigde op 9 december 2026 een samenwerkingsprotocol met het Vlaams Gewest aan over de toekomstige vergunning van Brussels Airport. Wat gebeurt er met de mogelijkheid om naar de rechter te stappen?",
       "options": [
-        "Een duidelijke daling van het geluid onder de route",
-        "Een stijging van het geluid dat 's nachts wordt gemeten",
-        "Geen significante verbetering van het geluid",
-        "Een verschuiving van het geluid naar andere gemeenten"
+        "Het Brussels Gewest ziet er vanaf 2026 van af",
+        "Het Brussels Gewest ziet er niet van af",
+        "Ze is opgeschort tot de vergunning van 2029",
+        "Ze wordt aan het Vlaams Gewest toevertrouwd"
       ],
-      "correct": 2,
-      "explanation": "Sinds 1 oktober 2026 lijnen de vliegtuigen zich verder en hoger uit, maar daarna volgen ze vrijwel hetzelfde dalingsprofiel als voordien. De vier meetstations onder de route tonen geen significante verbetering.",
+      "correct": 1,
+      "explanation": "Het protocol regelt overleg en de uitwisseling van informatie, gegevens en studies. Volgens de staatssecretaris voor Leefmilieu houdt het geen afstand in van lopende of toekomstige gerechtelijke procedures.",
       "sourceSlug": "/nl/dossiers/survol-bruxelles",
       "sourceTitle": "Overvliegen Brussel",
       "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:d8106943e05723e5a7742dd5f188187e",
-        "generatedAt": "2026-12-06T08:21:20.806Z",
+        "sourceLastModified": "2026-12-20",
+        "sourceContentHash": "sha256:6f41fe3af16f311fc7164dd2e65b4770",
+        "generatedAt": "2026-12-20T08:09:20.333Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1660,6 +1660,5 @@
         "promptVersion": "v3"
       }
     }
-  ],
-  "reviewedCount": 62
+  ]
 }

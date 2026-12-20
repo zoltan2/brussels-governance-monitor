@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:26:22.253Z",
+  "generatedAt": "2026-12-20T08:09:21.489Z",
   "locale": "de",
   "poolSize": 72,
   "questionsPerSession": 10,
@@ -54,21 +54,21 @@
       "id": "domain-cleanliness-0",
       "source": "domain",
       "domain": "Sauberkeit",
-      "question": "Am 18.12.2026 störte eine Arbeitsniederlegung im Depot von Bruxelles-Propreté in Neder-Over-Heembeek die Müllabfuhr. Welcher Anteil der gelben Säcke blieb an diesem Tag in Woluwe-Saint-Pierre liegen, laut BRUZZ und einer Belga-Meldung?",
+      "question": "Welcher Anteil der Getränkeverpackungen aus Metall, darunter Dosen, wurde 2024 in Belgien getrennt gesammelt, laut den am 09.12.2026 im Brüsseler Parlament genannten amtlichen Zahlen?",
       "options": [
-        "Rund 10 %",
-        "Rund 30 %",
-        "Rund 60 %",
-        "Rund 90 %"
+        "94,2 %",
+        "45,3 %",
+        "65,1 %",
+        "77,5 %"
       ],
       "correct": 2,
-      "explanation": "Rund 50 % der weißen Säcke wurden in Koekelberg und 30 % in Molenbeek-Saint-Jean nicht abgeholt. Laut der Meldung war die Aktion auf den 18.12.2026 begrenzt.",
+      "explanation": "Der Wert von 94,2 % zählt alle recycelten Mengen, unabhängig von der Art der Sammlung; bei PET-Flaschen liegt die Quote bei 77,5 %. Das europäische Ziel sind 90 % getrennte Sammlung.",
       "sourceSlug": "/de/bereiche/cleanliness",
       "sourceTitle": "Sauberkeit: Regionalbrigaden und sofortige Bußgelderhebung",
       "provenance": {
-        "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:6ba114307a5c2d68eb4f250835990bce",
-        "generatedAt": "2026-12-19T10:10:51.785Z",
+        "sourceLastModified": "2026-12-20",
+        "sourceContentHash": "sha256:440cbd7ad3bdf0ea6b8437759cffee23",
+        "generatedAt": "2026-12-20T08:09:21.489Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -89,9 +89,9 @@
       "sourceSlug": "/de/bereiche/cleanliness",
       "sourceTitle": "Sauberkeit: Regionalbrigaden und sofortige Bußgelderhebung",
       "provenance": {
-        "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:6ba114307a5c2d68eb4f250835990bce",
-        "generatedAt": "2026-12-19T10:10:51.785Z",
+        "sourceLastModified": "2026-12-20",
+        "sourceContentHash": "sha256:440cbd7ad3bdf0ea6b8437759cffee23",
+        "generatedAt": "2026-12-20T08:09:21.489Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -112,9 +112,9 @@
       "sourceSlug": "/de/bereiche/climate",
       "sourceTitle": "Klima: LEZ beibehalten, Renolution ersetzt, Ziele in der Schwebe",
       "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:6d3ff9cc5634e2fdef8185f6da4a4564",
-        "generatedAt": "2026-12-18T11:11:24.035Z",
+        "sourceLastModified": "2026-12-20",
+        "sourceContentHash": "sha256:60a7f99c0aa69216599c02f1a8e511e3",
+        "generatedAt": "2026-12-20T08:09:21.489Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -135,9 +135,9 @@
       "sourceSlug": "/de/bereiche/climate",
       "sourceTitle": "Klima: LEZ beibehalten, Renolution ersetzt, Ziele in der Schwebe",
       "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:6d3ff9cc5634e2fdef8185f6da4a4564",
-        "generatedAt": "2026-12-18T11:11:24.035Z",
+        "sourceLastModified": "2026-12-20",
+        "sourceContentHash": "sha256:60a7f99c0aa69216599c02f1a8e511e3",
+        "generatedAt": "2026-12-20T08:09:21.489Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -802,9 +802,9 @@
       "sourceSlug": "/de/dossiers/chute-gouvernement-federal",
       "sourceTitle": "Sturz der Föderalregierung",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:d34a0627224c2eaf951972b344efef44",
-        "generatedAt": "2026-12-17T18:50:26.955Z",
+        "sourceLastModified": "2026-12-20",
+        "sourceContentHash": "sha256:f8a96c06e17f9fd129d9190522f2223a",
+        "generatedAt": "2026-12-20T08:09:21.489Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1056,8 +1056,8 @@
       "sourceTitle": "Polizeizonen-Fusion",
       "provenance": {
         "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:396391237aaacfa3b278213d16909ba1",
-        "generatedAt": "2026-12-17T18:50:26.955Z",
+        "sourceContentHash": "sha256:4f3325ff45362db8e901215a331e2b2c",
+        "generatedAt": "2026-12-20T08:09:21.489Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1526,21 +1526,21 @@
       "id": "dossier-survol-bruxelles-0",
       "source": "dossier",
       "domain": "Klima",
-      "question": "Was hat die Lärmabteilung von Brüssel Umwelt laut einer Belga-Meldung vom 19.11.2026 zu der Maßnahme festgestellt, die seit dem 01.10.2026 auf der Flugroute RNP 07L angewandt wird?",
+      "question": "Die Region Brüssel kündigte am 09.12.2026 ein Kooperationsprotokoll mit der Flämischen Region zur künftigen Genehmigung von Brussels Airport an. Was wird aus der Möglichkeit, vor Gericht zu gehen?",
       "options": [
-        "Einen deutlichen Rückgang des Lärms unter der Route",
-        "Einen Anstieg des nachts gemessenen Lärms",
-        "Keine nennenswerte Verbesserung beim Lärm",
-        "Eine Verlagerung des Lärms in andere Gemeinden"
+        "Die Region Brüssel verzichtet ab 2026 darauf",
+        "Die Region Brüssel verzichtet nicht darauf",
+        "Sie ruht bis zur Genehmigung von 2029",
+        "Sie wird der Flämischen Region übertragen"
       ],
-      "correct": 2,
-      "explanation": "Seit dem 01.10.2026 richten sich die Flugzeuge weiter entfernt und höher aus, folgen danach aber praktisch demselben Sinkprofil wie zuvor. Die vier Messstationen unter der Route zeigen keine nennenswerte Verbesserung.",
+      "correct": 1,
+      "explanation": "Das Protokoll regelt Absprachen und den Austausch von Informationen, Daten und Studien. Laut der Staatssekretärin für Umwelt bedeutet es keinen Verzicht auf laufende oder künftige Gerichtsverfahren.",
       "sourceSlug": "/de/dossiers/survol-bruxelles",
       "sourceTitle": "Fluglärm Brüssel",
       "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:ad5428c941bd072af5a50faa5b0142e2",
-        "generatedAt": "2026-12-06T08:22:34.147Z",
+        "sourceLastModified": "2026-12-20",
+        "sourceContentHash": "sha256:6c5989dbfa28a1b4548f10b69f67188e",
+        "generatedAt": "2026-12-20T08:09:21.489Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1661,5 +1661,5 @@
       }
     }
   ],
-  "reviewedCount": 62
+  "reviewedCount": 61
 }

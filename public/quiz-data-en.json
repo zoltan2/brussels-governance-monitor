@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:26:21.011Z",
+  "generatedAt": "2026-12-20T08:09:20.905Z",
   "locale": "en",
   "poolSize": 72,
   "questionsPerSession": 10,
@@ -54,21 +54,21 @@
       "id": "domain-cleanliness-0",
       "source": "domain",
       "domain": "Cleanliness",
-      "question": "On 18 December 2026, a work stoppage at Bruxelles-Propreté's depot in Neder-Over-Heembeek disrupted waste collections. According to BRUZZ and a Belga dispatch, what share of yellow bags went uncollected in Woluwe-Saint-Pierre that day?",
+      "question": "According to the official figures quoted in the Brussels Parliament on 9 December 2026, what share of metal drinks packaging, including cans, was collected separately in Belgium in 2024?",
       "options": [
-        "About 10%",
-        "About 30%",
-        "About 60%",
-        "About 90%"
+        "94.2%",
+        "45.3%",
+        "65.1%",
+        "77.5%"
       ],
       "correct": 2,
-      "explanation": "About 50% of white bags went uncollected in Koekelberg and 30% in Molenbeek-Saint-Jean. According to the dispatch, the action was limited to 18 December 2026.",
+      "explanation": "The 94.2% figure counts all recycled volumes, however they were collected; the rate for PET bottles is 77.5%. The European target is 90% separate collection.",
       "sourceSlug": "/en/domains/cleanliness",
       "sourceTitle": "Cleanliness: regional brigades and immediate fine collection",
       "provenance": {
-        "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:5c8bcedb894bc1bf38ae00bad1a509be",
-        "generatedAt": "2026-12-19T10:10:51.479Z",
+        "sourceLastModified": "2026-12-20",
+        "sourceContentHash": "sha256:069f8b428450433478f1904a4c6cdddb",
+        "generatedAt": "2026-12-20T08:09:20.905Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -89,9 +89,9 @@
       "sourceSlug": "/en/domains/cleanliness",
       "sourceTitle": "Cleanliness: regional brigades and immediate fine collection",
       "provenance": {
-        "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:5c8bcedb894bc1bf38ae00bad1a509be",
-        "generatedAt": "2026-12-19T10:10:51.479Z",
+        "sourceLastModified": "2026-12-20",
+        "sourceContentHash": "sha256:069f8b428450433478f1904a4c6cdddb",
+        "generatedAt": "2026-12-20T08:09:20.905Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -112,9 +112,9 @@
       "sourceSlug": "/en/domains/climate",
       "sourceTitle": "Climate: LEZ maintained, Renolution replaced, targets pending",
       "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:bbe8aa48a78c071726fbe7ecd7d81d4a",
-        "generatedAt": "2026-12-18T11:11:22.746Z",
+        "sourceLastModified": "2026-12-20",
+        "sourceContentHash": "sha256:450c4dfe0e037f78b767190b6d2cb716",
+        "generatedAt": "2026-12-20T08:09:20.905Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -135,9 +135,9 @@
       "sourceSlug": "/en/domains/climate",
       "sourceTitle": "Climate: LEZ maintained, Renolution replaced, targets pending",
       "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:bbe8aa48a78c071726fbe7ecd7d81d4a",
-        "generatedAt": "2026-12-18T11:11:22.746Z",
+        "sourceLastModified": "2026-12-20",
+        "sourceContentHash": "sha256:450c4dfe0e037f78b767190b6d2cb716",
+        "generatedAt": "2026-12-20T08:09:20.905Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -802,9 +802,9 @@
       "sourceSlug": "/en/dossiers/chute-gouvernement-federal",
       "sourceTitle": "Fall of the federal government",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:b46e1f50eda8a427e24def1b682def9e",
-        "generatedAt": "2026-12-17T18:50:16.029Z",
+        "sourceLastModified": "2026-12-20",
+        "sourceContentHash": "sha256:3b1928827fbd16be8f226cf1fcfdcc26",
+        "generatedAt": "2026-12-20T08:09:20.905Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1056,8 +1056,8 @@
       "sourceTitle": "Police Zone Merger",
       "provenance": {
         "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:6a0cc623675249f9d8eb8c1069ad0c52",
-        "generatedAt": "2026-12-17T18:50:16.029Z",
+        "sourceContentHash": "sha256:a8867cc8017c05fa6aa9be1ee74a1892",
+        "generatedAt": "2026-12-20T08:09:20.905Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1526,21 +1526,21 @@
       "id": "dossier-survol-bruxelles-0",
       "source": "dossier",
       "domain": "Climate",
-      "question": "According to a Belga dispatch of 19 November 2026, what did Brussels Environment's noise department find about the measure applied since 1 October 2026 on the RNP 07L flight route?",
+      "question": "On 9 December 2026, the Brussels Region announced a cooperation protocol with the Flemish Region on the future permit for Brussels Airport. What happens to the possibility of going to court?",
       "options": [
-        "A clear fall in noise under the route",
-        "A rise in noise measured during the night",
-        "No significant improvement in noise",
-        "A shift of noise towards other municipalities"
+        "The Brussels Region gives it up from 2026",
+        "The Brussels Region does not give it up",
+        "It is suspended until the 2029 permit",
+        "It is handed over to the Flemish Region"
       ],
-      "correct": 2,
-      "explanation": "Since 1 October 2026, aircraft line up further out and higher, but they then follow practically the same descent profile as before. The four measuring stations located under the route show no significant improvement.",
+      "correct": 1,
+      "explanation": "The protocol organises consultations and an exchange of information, data and studies. According to the Secretary of State for the Environment, it does not waive any ongoing or future court proceedings.",
       "sourceSlug": "/en/dossiers/survol-bruxelles",
       "sourceTitle": "Aircraft overflight",
       "provenance": {
-        "sourceLastModified": "2026-12-05",
-        "sourceContentHash": "sha256:5b5de8aa6d5d2290a333166cd90bfa5c",
-        "generatedAt": "2026-12-06T08:20:02.969Z",
+        "sourceLastModified": "2026-12-20",
+        "sourceContentHash": "sha256:a16bf60dda5562003f1773574dcbad19",
+        "generatedAt": "2026-12-20T08:09:20.905Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1661,5 +1661,5 @@
       }
     }
   ],
-  "reviewedCount": 62
+  "reviewedCount": 61
 }

@@ -10,6 +10,8 @@ import { routing } from '@/i18n/routing';
 import { messagesPourLeClient } from '@/i18n/client-namespaces';
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
+import { AlerteSpeciale } from '@/components/alerte-speciale';
+import { getAlerteSpeciale } from '@/lib/a-la-une';
 import { AccessibilityToolbar } from '@/components/accessibility-toolbar';
 import { WidgetsFlottants } from '@/components/widgets-flottants';
 
@@ -209,11 +211,13 @@ export default async function LocaleLayout({
               {t('skipToContent')}
             </a>
             <Header />
+            {/* Alerte éditoriale de toutes les pages (data/a-la-une.json), sous l'en-tête. */}
+            <AlerteSpeciale alerte={getAlerteSpeciale(locale)} locale={locale} />
             <main id="main-content" className="flex-1" data-pagefind-body="">{children}</main>
             <Footer />
           </div>
           <AccessibilityToolbar />
-          {/* Bulle du chat et panneau de jeux, sauf sur le sondage lecteurs. */}
+          {/* Bulle du chat et panneau de jeux. */}
           <WidgetsFlottants locale={locale} />
         </NextIntlClientProvider>
       </body>

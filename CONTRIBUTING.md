@@ -17,6 +17,13 @@ If you spot a factual error in the published data, please use the feedback form 
 
 **https://governance.brussels**
 
+## Maintainers: delivery checklist
+
+Every delivery that changes something a visitor can see adds one entry to the "What's new" page
+(`/fr/nouveautes`, `/nl/nieuw`, `/en/whats-new`, `/de/neuigkeiten`): a new entry at the top of
+`src/lib/nouveautes/entrees.ts`, in the four languages. How-to and writing rules:
+`docs/nouveautes/AJOUTER.md`.
+
 ## Contact
 
 For any other inquiry: **contact@brusselsgovernance.be**

@@ -3,100 +3,207 @@
     "serment": {
       "date": "2026-02-14",
       "source": {
-        "libelle": "Source officielle à vérifier",
-        "url": "https://governance.brussels",
-        "confiance": "unconfirmed"
-      },
-      "provisoire": true
+        "libelle": "Parlement bruxellois, compte rendu n° 15",
+        "url": "https://weblex.irisnet.be/data/crb/cri/2025-26/00015/images.pdf",
+        "confiance": "official"
+      }
     },
     "lancement": "2026-02-06",
     "chiffres": [
       {
-        "id": "ouverture-1",
+        "id": "mises-a-jour",
         "etiquette": {
-          "fr": "Chiffre à choisir",
-          "nl": "Te kiezen cijfer",
-          "en": "Figure to be chosen",
-          "de": "Noch zu wählende Zahl"
+          "fr": "Mises à jour",
+          "nl": "Updates",
+          "en": "Updates",
+          "de": "Aktualisierungen"
         },
         "valeur": {
-          "fr": "à choisir",
-          "nl": "te kiezen",
-          "en": "to be chosen",
-          "de": "noch zu wählen"
+          "fr": "1 426",
+          "nl": "1.426",
+          "en": "1,426",
+          "de": "1.426"
         },
         "phrase": {
-          "fr": "Chiffre compté par BGM, à choisir et à vérifier avant publication.",
-          "nl": "Cijfer geteld door BGM, te kiezen en te controleren voor publicatie.",
-          "en": "Figure counted by BGM, to be chosen and checked before publication.",
-          "de": "Von BGM gezählte Zahl, vor der Veröffentlichung zu wählen und zu prüfen."
+          "fr": "mises à jour publiées du 6 février au 20 décembre 2026",
+          "nl": "updates gepubliceerd van 6 februari tot 20 december 2026",
+          "en": "updates published from 6 February to 20 December 2026",
+          "de": "veröffentlichte Aktualisierungen vom 6. Februar bis 20. Dezember 2026"
         },
         "source": {
-          "libelle": "Source à renseigner",
-          "url": "https://governance.brussels",
-          "confiance": "unconfirmed"
+          "libelle": "Brussels Governance Monitor",
+          "url": "https://governance.brussels/fr/mises-a-jour",
+          "confiance": "official"
         },
-        "provisoire": true
+        "lien": "/changelog"
       },
       {
-        "id": "ouverture-2",
+        "id": "digests",
         "etiquette": {
-          "fr": "Chiffre à choisir",
-          "nl": "Te kiezen cijfer",
-          "en": "Figure to be chosen",
-          "de": "Noch zu wählende Zahl"
+          "fr": "Digest",
+          "nl": "Digest",
+          "en": "Digest",
+          "de": "Digest"
         },
         "valeur": {
-          "fr": "à choisir",
-          "nl": "te kiezen",
-          "en": "to be chosen",
-          "de": "noch zu wählen"
+          "fr": "45",
+          "nl": "45",
+          "en": "45",
+          "de": "45"
         },
         "phrase": {
-          "fr": "Chiffre compté par BGM, à choisir et à vérifier avant publication.",
-          "nl": "Cijfer geteld door BGM, te kiezen en te controleren voor publicatie.",
-          "en": "Figure counted by BGM, to be chosen and checked before publication.",
-          "de": "Von BGM gezählte Zahl, vor der Veröffentlichung zu wählen und zu prüfen."
+          "fr": "digests hebdomadaires, de la semaine 7 à la semaine 51, sans interruption",
+          "nl": "wekelijkse digests, van week 7 tot week 51, zonder onderbreking",
+          "en": "weekly digests, from week 7 to week 51, without a gap",
+          "de": "wöchentliche Digests, von Woche 7 bis Woche 51, ohne Unterbrechung"
         },
         "source": {
-          "libelle": "Source à renseigner",
-          "url": "https://governance.brussels",
-          "confiance": "unconfirmed"
-        },
-        "provisoire": true
+          "libelle": "Brussels Governance Monitor",
+          "url": "https://governance.brussels/digest",
+          "confiance": "official"
+        }
       },
       {
-        "id": "ouverture-3",
+        "id": "sources",
         "etiquette": {
-          "fr": "Chiffre à choisir",
-          "nl": "Te kiezen cijfer",
-          "en": "Figure to be chosen",
-          "de": "Noch zu wählende Zahl"
+          "fr": "Sources",
+          "nl": "Bronnen",
+          "en": "Sources",
+          "de": "Quellen"
         },
         "valeur": {
-          "fr": "à choisir",
-          "nl": "te kiezen",
-          "en": "to be chosen",
-          "de": "noch zu wählen"
+          "fr": "3 200",
+          "nl": "3.200",
+          "en": "3,200",
+          "de": "3.200"
         },
         "phrase": {
-          "fr": "Chiffre compté par BGM, à choisir et à vérifier avant publication.",
-          "nl": "Cijfer geteld door BGM, te kiezen en te controleren voor publicatie.",
-          "en": "Figure counted by BGM, to be chosen and checked before publication.",
-          "de": "Von BGM gezählte Zahl, vor der Veröffentlichung zu wählen und zu prüfen."
+          "fr": "adresses de sources citées au moins, dans nos textes en français, au 20 décembre 2026",
+          "nl": "bronadressen op zijn minst, geciteerd in onze Franstalige teksten, op 20 december 2026",
+          "en": "source addresses at least, cited in our French texts, as of 20 December 2026",
+          "de": "Quellenadressen mindestens, in unseren französischen Texten zitiert, Stand 20. Dezember 2026"
         },
         "source": {
-          "libelle": "Source à renseigner",
-          "url": "https://governance.brussels",
-          "confiance": "unconfirmed"
+          "libelle": "Brussels Governance Monitor",
+          "url": "https://governance.brussels/fr/methodologie",
+          "confiance": "official"
         },
-        "provisoire": true
+        "lien": "/methodology"
       }
     ]
   },
   "faits": [
     {
-      "id": "vegetation",
+      "id": "chomage-indemnise",
+      "etiquette": {
+        "fr": "Emploi · Région",
+        "nl": "Werk · Gewest",
+        "en": "Employment · Region",
+        "de": "Beschäftigung · Region"
+      },
+      "valeur": {
+        "fr": "−49,9 %",
+        "nl": "−49,9 %",
+        "en": "−49.9%",
+        "de": "−49,9 %"
+      },
+      "phrase": {
+        "fr": "En octobre 2026, Bruxelles compte 30 307 chômeurs complets indemnisés, soit 49,9 % de moins en un an, la plus forte baisse des trois Régions.",
+        "nl": "In oktober 2026 telt Brussel 30.307 uitkeringsgerechtigde volledig werklozen, 49,9 % minder dan een jaar eerder, de sterkste daling van de drie gewesten.",
+        "en": "In October 2026, Brussels has 30,307 fully unemployed people on benefits, 49.9% fewer than a year earlier, the sharpest fall of the three Regions.",
+        "de": "Im Oktober 2026 zählt Brüssel 30.307 entschädigte Vollarbeitslose, 49,9 % weniger als ein Jahr zuvor, der stärkste Rückgang der drei Regionen."
+      },
+      "source": {
+        "libelle": "ONEM",
+        "url": "https://www.onem.be/page/chiffres-federaux-des-chomeurs-indemnises-octobre-2026",
+        "confiance": "official"
+      },
+      "lien": "/domains/employment",
+      "grand": true
+    },
+    {
+      "id": "budget-2027",
+      "etiquette": {
+        "fr": "Budget · Région",
+        "nl": "Begroting · Gewest",
+        "en": "Budget · Region",
+        "de": "Haushalt · Region"
+      },
+      "valeur": {
+        "fr": "719 M€",
+        "nl": "719 mln. €",
+        "en": "€719m",
+        "de": "719 Mio. €"
+      },
+      "phrase": {
+        "fr": "Déficit prévu au budget régional 2027, adopté par le Parlement le 18 décembre, contre 957 millions en 2026.",
+        "nl": "Tekort in de gewestbegroting 2027, door het Parlement goedgekeurd op 18 december, tegen 957 miljoen in 2026.",
+        "en": "Deficit planned in the 2027 regional budget, adopted by Parliament on 18 December, against 957 million in 2026.",
+        "de": "Defizit im Regionalhaushalt 2027, vom Parlament am 18. Dezember verabschiedet, gegenüber 957 Millionen 2026."
+      },
+      "source": {
+        "libelle": "BRUZZ, Belga",
+        "url": "https://www.bruzz.be/actua/politiek/brussels-parlement-keurt-begroting-en-verlaging-personenbelasting-voor-2027-goed-2026-12-18",
+        "confiance": "unconfirmed"
+      },
+      "lien": "/domains/budget"
+    },
+    {
+      "id": "fusion-polices",
+      "etiquette": {
+        "fr": "Sécurité · Fédéral",
+        "nl": "Veiligheid · Federaal",
+        "en": "Security · Federal",
+        "de": "Sicherheit · Föderal"
+      },
+      "valeur": {
+        "fr": "13 mai",
+        "nl": "13 mei",
+        "en": "13 May",
+        "de": "13. Mai"
+      },
+      "phrase": {
+        "fr": "La Chambre adopte la loi qui fusionne les six zones de police bruxelloises.",
+        "nl": "De Kamer keurt de wet goed die de zes Brusselse politiezones samenvoegt.",
+        "en": "The Chamber adopts the law merging the six Brussels police zones.",
+        "de": "Die Kammer verabschiedet das Gesetz zur Fusion der sechs Brüsseler Polizeizonen."
+      },
+      "source": {
+        "libelle": "Chambre, doc. 56 1342",
+        "url": "https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1342",
+        "confiance": "official"
+      },
+      "lien": "/dossiers/fusion-polices"
+    },
+    {
+      "id": "metro-3",
+      "etiquette": {
+        "fr": "Mobilité · Région",
+        "nl": "Mobiliteit · Gewest",
+        "en": "Mobility · Region",
+        "de": "Mobilität · Region"
+      },
+      "valeur": {
+        "fr": "24",
+        "nl": "24",
+        "en": "24",
+        "de": "24"
+      },
+      "phrase": {
+        "fr": "recommandations sur le métro 3, adoptées par le Parlement bruxellois le 17 juillet.",
+        "nl": "aanbevelingen over metro 3, door het Brussels Parlement goedgekeurd op 17 juli.",
+        "en": "recommendations on metro 3, adopted by the Brussels Parliament on 17 July.",
+        "de": "Empfehlungen zur Metro 3, vom Brüsseler Parlament am 17. Juli angenommen."
+      },
+      "source": {
+        "libelle": "La DH, Belga",
+        "url": "https://www.dhnet.be/regions/bruxelles/bruxelles-mobilite/2026/07/18/fiasco-du-metro-3-le-parlement-bruxellois-a-valide-les-recommandations-de-la-commission-speciale-MWO62OCKONDYTHSYILBUDQHBLY/",
+        "confiance": "official"
+      },
+      "lien": "/dossiers/metro-3"
+    },
+    {
+      "id": "ete-2026",
       "etiquette": {
         "fr": "Climat · Région",
         "nl": "Klimaat · Gewest",
@@ -104,175 +211,124 @@
         "de": "Klima · Region"
       },
       "valeur": {
-        "fr": "48,7 %",
-        "nl": "48,7 %",
-        "en": "48.7%",
-        "de": "48,7 %"
+        "fr": "20,3 °C",
+        "nl": "20,3 °C",
+        "en": "20.3 °C",
+        "de": "20,3 °C"
       },
       "phrase": {
-        "fr": "du territoire régional couvert par la végétation en 2023 ; 42,6 % sans la forêt de Soignes et le bois de la Cambre.",
-        "nl": "van het gewestelijk grondgebied was in 2023 bedekt met vegetatie; zonder het Zoniënwoud en het Ter Kamerenbos is dat 42,6 %.",
-        "en": "of the regional territory was covered by vegetation in 2023; 42.6% excluding the Sonian Forest and the Bois de la Cambre.",
-        "de": "des regionalen Gebiets waren 2023 mit Vegetation bedeckt; ohne den Sonienwald und den Bois de la Cambre sind es 42,6 %."
+        "fr": "Température moyenne de l'été à Uccle, la plus élevée depuis le début des mesures en 1833.",
+        "nl": "Gemiddelde zomertemperatuur in Ukkel, de hoogste sinds het begin van de metingen in 1833.",
+        "en": "Average summer temperature in Uccle, the highest since measurements began in 1833.",
+        "de": "Durchschnittstemperatur des Sommers in Uccle, die höchste seit Beginn der Messungen 1833."
       },
       "source": {
-        "libelle": "Bruxelles Environnement",
-        "url": "https://environnement.brussels/citoyen/documentation-et-outils/etat-des-lieux-de-lenvironnement/couverture-vegetale-et-qualite-biologique",
+        "libelle": "IRM",
+        "url": "https://www.meteo.be/fr/climat/climat-de-la-belgique/bilans-climatologiques/2026/ete",
         "confiance": "official"
       },
-      "lien": "/dossiers/rechauffement-bruxelles",
-      "grand": true
+      "lien": "/dossiers/rechauffement-bruxelles"
     },
     {
-      "id": "fait-2",
+      "id": "audi-forest",
       "etiquette": {
-        "fr": "Fait à choisir",
-        "nl": "Te kiezen feit",
-        "en": "Fact to be chosen",
-        "de": "Noch zu wählender Fakt"
+        "fr": "Forest · Commune",
+        "nl": "Vorst · Gemeente",
+        "en": "Forest · Municipality",
+        "de": "Forest · Gemeinde"
       },
       "valeur": {
-        "fr": "à choisir",
-        "nl": "te kiezen",
-        "en": "to be chosen",
-        "de": "noch zu wählen"
+        "fr": "3 000",
+        "nl": "3.000",
+        "en": "3,000",
+        "de": "3.000"
       },
       "phrase": {
-        "fr": "Fait à choisir et à vérifier avant publication.",
-        "nl": "Feit te kiezen en te controleren voor publicatie.",
-        "en": "Fact to be chosen and checked before publication.",
-        "de": "Fakt, vor der Veröffentlichung zu wählen und zu prüfen."
+        "fr": "emplois au moins, visés par l'accord du 1er septembre sur la reprise du site d'Audi.",
+        "nl": "banen op zijn minst, het doel van het akkoord van 1 september over de overname van de Audi-site.",
+        "en": "jobs at least, the aim of the 1 September agreement on the takeover of the Audi site.",
+        "de": "Arbeitsplätze mindestens, das Ziel der Vereinbarung vom 1. September zur Übernahme des Audi-Geländes."
       },
       "source": {
-        "libelle": "Source à renseigner",
-        "url": "https://governance.brussels",
-        "confiance": "unconfirmed"
+        "libelle": "BRUZZ",
+        "url": "https://www.bruzz.be/actua/stedenbouw/heylen-warehouses-neemt-audi-site-vorst-over-bedrijvenpark-creeren-met-3000-jobs-2026-09-01",
+        "confiance": "official"
       },
-      "provisoire": true
+      "lien": "/domains/economy"
     },
     {
-      "id": "fait-3",
+      "id": "demission-federale",
       "etiquette": {
-        "fr": "Fait à choisir",
-        "nl": "Te kiezen feit",
-        "en": "Fact to be chosen",
-        "de": "Noch zu wählender Fakt"
+        "fr": "Institutions · Fédéral",
+        "nl": "Instellingen · Federaal",
+        "en": "Institutions · Federal",
+        "de": "Institutionen · Föderal"
       },
       "valeur": {
-        "fr": "à choisir",
-        "nl": "te kiezen",
-        "en": "to be chosen",
-        "de": "noch zu wählen"
+        "fr": "12 décembre",
+        "nl": "12 december",
+        "en": "12 December",
+        "de": "12. Dezember"
       },
       "phrase": {
-        "fr": "Fait à choisir et à vérifier avant publication.",
-        "nl": "Feit te kiezen en te controleren voor publicatie.",
-        "en": "Fact to be chosen and checked before publication.",
-        "de": "Fakt, vor der Veröffentlichung zu wählen und zu prüfen."
+        "fr": "Le Roi accepte la démission du gouvernement fédéral. Les institutions bruxelloises restent en place.",
+        "nl": "De Koning aanvaardt het ontslag van de federale regering. De Brusselse instellingen blijven in functie.",
+        "en": "The King accepts the resignation of the federal government. The Brussels institutions stay in place.",
+        "de": "Der König nimmt den Rücktritt der föderalen Regierung an. Die Brüsseler Institutionen bleiben im Amt."
       },
       "source": {
-        "libelle": "Source à renseigner",
-        "url": "https://governance.brussels",
-        "confiance": "unconfirmed"
+        "libelle": "La Libre",
+        "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/12/crise-gouvernementale-bart-de-wever-remet-la-demission-du-gouvernement-au-roi-YIIAO7LJ4JHDLNJP5D4CVUZGLA/",
+        "confiance": "estimated"
       },
-      "provisoire": true
-    },
-    {
-      "id": "fait-4",
-      "etiquette": {
-        "fr": "Fait à choisir",
-        "nl": "Te kiezen feit",
-        "en": "Fact to be chosen",
-        "de": "Noch zu wählender Fakt"
-      },
-      "valeur": {
-        "fr": "à choisir",
-        "nl": "te kiezen",
-        "en": "to be chosen",
-        "de": "noch zu wählen"
-      },
-      "phrase": {
-        "fr": "Fait à choisir et à vérifier avant publication.",
-        "nl": "Feit te kiezen en te controleren voor publicatie.",
-        "en": "Fact to be chosen and checked before publication.",
-        "de": "Fakt, vor der Veröffentlichung zu wählen und zu prüfen."
-      },
-      "source": {
-        "libelle": "Source à renseigner",
-        "url": "https://governance.brussels",
-        "confiance": "unconfirmed"
-      },
-      "provisoire": true
-    },
-    {
-      "id": "fait-5",
-      "etiquette": {
-        "fr": "Fait à choisir",
-        "nl": "Te kiezen feit",
-        "en": "Fact to be chosen",
-        "de": "Noch zu wählender Fakt"
-      },
-      "valeur": {
-        "fr": "à choisir",
-        "nl": "te kiezen",
-        "en": "to be chosen",
-        "de": "noch zu wählen"
-      },
-      "phrase": {
-        "fr": "Fait à choisir et à vérifier avant publication.",
-        "nl": "Feit te kiezen en te controleren voor publicatie.",
-        "en": "Fact to be chosen and checked before publication.",
-        "de": "Fakt, vor der Veröffentlichung zu wählen und zu prüfen."
-      },
-      "source": {
-        "libelle": "Source à renseigner",
-        "url": "https://governance.brussels",
-        "confiance": "unconfirmed"
-      },
-      "provisoire": true
-    },
-    {
-      "id": "fait-6",
-      "etiquette": {
-        "fr": "Fait à choisir",
-        "nl": "Te kiezen feit",
-        "en": "Fact to be chosen",
-        "de": "Noch zu wählender Fakt"
-      },
-      "valeur": {
-        "fr": "à choisir",
-        "nl": "te kiezen",
-        "en": "to be chosen",
-        "de": "noch zu wählen"
-      },
-      "phrase": {
-        "fr": "Fait à choisir et à vérifier avant publication.",
-        "nl": "Feit te kiezen en te controleren voor publicatie.",
-        "en": "Fact to be chosen and checked before publication.",
-        "de": "Fakt, vor der Veröffentlichung zu wählen und zu prüfen."
-      },
-      "source": {
-        "libelle": "Source à renseigner",
-        "url": "https://governance.brussels",
-        "confiance": "unconfirmed"
-      },
-      "provisoire": true
+      "lien": "/dossiers/chute-gouvernement-federal"
     }
   ],
   "projet": {
     "visites": [
-      { "mois": "2026-02", "visites": 2546 },
-      { "mois": "2026-03", "visites": 2434 },
-      { "mois": "2026-04", "visites": 1697 },
-      { "mois": "2026-05", "visites": 1848 },
-      { "mois": "2026-06", "visites": 3831 },
-      { "mois": "2026-07", "visites": 3848 },
-      { "mois": "2026-08", "visites": 4349 },
-      { "mois": "2026-09", "visites": 5807 },
-      { "mois": "2026-10", "visites": 6282 }
+      {
+        "mois": "2026-02",
+        "visites": 2546
+      },
+      {
+        "mois": "2026-03",
+        "visites": 2434
+      },
+      {
+        "mois": "2026-04",
+        "visites": 1697
+      },
+      {
+        "mois": "2026-05",
+        "visites": 1848
+      },
+      {
+        "mois": "2026-06",
+        "visites": 3831
+      },
+      {
+        "mois": "2026-07",
+        "visites": 3848
+      },
+      {
+        "mois": "2026-08",
+        "visites": 4349
+      },
+      {
+        "mois": "2026-09",
+        "visites": 5807
+      },
+      {
+        "mois": "2026-10",
+        "visites": 6282
+      },
+      {
+        "mois": "2026-11",
+        "visites": 7168
+      }
     ],
     "depart": "2026-03",
-    "arrivee": "2026-10",
+    "arrivee": "2026-11",
     "chiffres": [
       {
         "id": "domaines",
@@ -310,10 +366,10 @@
           "de": "Dossiers"
         },
         "valeur": {
-          "fr": "34",
-          "nl": "34",
-          "en": "34",
-          "de": "34"
+          "fr": "36",
+          "nl": "36",
+          "en": "36",
+          "de": "36"
         },
         "phrase": {
           "fr": "dossiers publiés",
@@ -385,52 +441,49 @@
   },
   "echeances": [
     {
-      "id": "echeance-1",
-      "date": "",
+      "id": "treve-hivernale",
+      "date": "2027-03-15",
       "titre": {
-        "fr": "Échéance à choisir, datée et sourcée",
-        "nl": "Te kiezen termijn, gedateerd en met bron",
-        "en": "Deadline to be chosen, dated and sourced",
-        "de": "Noch zu wählende Frist, datiert und belegt"
+        "fr": "Fin de la trêve hivernale des expulsions locatives",
+        "nl": "Einde van de winterstop voor uithuiszettingen",
+        "en": "End of the winter ban on tenant evictions",
+        "de": "Ende des winterlichen Räumungsstopps für Mietwohnungen"
       },
       "source": {
-        "libelle": "Source à renseigner",
-        "url": "https://governance.brussels",
-        "confiance": "unconfirmed"
-      },
-      "provisoire": true
+        "libelle": "perspective.brussels",
+        "url": "https://perspective.brussels/sites/default/files/documents/monitoringexpulsions1_fr.pdf",
+        "confiance": "official"
+      }
     },
     {
-      "id": "echeance-2",
-      "date": "",
+      "id": "taxis",
+      "date": "2027-06-30",
       "titre": {
-        "fr": "Échéance à choisir, datée et sourcée",
-        "nl": "Te kiezen termijn, gedateerd en met bron",
-        "en": "Deadline to be chosen, dated and sourced",
-        "de": "Noch zu wählende Frist, datiert und belegt"
+        "fr": "Date limite fixée par la Cour constitutionnelle pour les règles sur les taxis entre Régions",
+        "nl": "Uiterste datum van het Grondwettelijk Hof voor de regels over taxi's tussen de gewesten",
+        "en": "Deadline set by the Constitutional Court for the rules on taxis between Regions",
+        "de": "Vom Verfassungsgerichtshof gesetzte Frist für die Regeln zu Taxis zwischen den Regionen"
       },
       "source": {
-        "libelle": "Source à renseigner",
-        "url": "https://governance.brussels",
-        "confiance": "unconfirmed"
-      },
-      "provisoire": true
+        "libelle": "Cour constitutionnelle, arrêt 154/2024",
+        "url": "https://fr.const-court.be/public/f/2024/2024-154f.pdf",
+        "confiance": "official"
+      }
     },
     {
-      "id": "echeance-3",
-      "date": "",
+      "id": "chomage-vague",
+      "date": "2027-07-01",
       "titre": {
-        "fr": "Échéance à choisir, datée et sourcée",
-        "nl": "Te kiezen termijn, gedateerd en met bron",
-        "en": "Deadline to be chosen, dated and sourced",
-        "de": "Noch zu wählende Frist, datiert und belegt"
+        "fr": "Nouvelle vague de fins de droit aux allocations de chômage",
+        "nl": "Nieuwe golf van mensen die hun werkloosheidsuitkering verliezen",
+        "en": "New wave of people losing their unemployment benefits",
+        "de": "Neue Welle von Menschen, die ihr Arbeitslosengeld verlieren"
       },
       "source": {
-        "libelle": "Source à renseigner",
-        "url": "https://governance.brussels",
-        "confiance": "unconfirmed"
-      },
-      "provisoire": true
+        "libelle": "Brulocalis, ONEM",
+        "url": "https://brulocalis.brussels/sites/default/files/2025-09/tub-144-fr-web-reforme-chomage-impact-cpas-bruxellois.pdf",
+        "confiance": "official"
+      }
     }
   ]
 }

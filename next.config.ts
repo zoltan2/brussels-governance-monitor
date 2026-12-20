@@ -49,19 +49,16 @@ const nextConfig: NextConfig = {
       // En production, Caddy intercepte `/u/*` AVANT l'application : ce bloc ne
       // sert qu'au developpement et a un deploiement sans Caddy.
       { source: '/u/script.js', destination: 'https://analytics.governance.brussels/script.js' },
+      // Fils RSS des nouveautés. Une adresse avec un point échappe au proxy
+      // next-intl, qui ne traduit donc pas le segment : on le fait ici. L'anglais
+      // (/en/whats-new/rss.xml) tombe directement sur la route.
+      { source: '/fr/nouveautes/rss.xml', destination: '/fr/whats-new/rss.xml' },
+      { source: '/nl/nieuw/rss.xml', destination: '/nl/whats-new/rss.xml' },
+      { source: '/de/neuigkeiten/rss.xml', destination: '/de/whats-new/rss.xml' },
     ];
   },
   async headers() {
     return [
-      // Sondage lecteurs : une page par session, jamais mise en cache, jamais
-      // indexée (src/app/[locale]/sondage/page.tsx).
-      ...['/fr/sondage', '/nl/enquete'].map((source) => ({
-        source,
-        headers: [
-          { key: 'Cache-Control', value: 'private, no-store' },
-          { key: 'X-Robots-Tag', value: 'noindex, nofollow' },
-        ],
-      })),
       {
         source: '/(.*)',
         headers: [
@@ -90,6 +87,8 @@ const nextConfig: NextConfig = {
               "style-src 'self' 'unsafe-inline'",
               "img-src 'self' data: https:",
               "font-src 'self'",
+              // BXL Espresso : l'audio vient du serveur podcast (src/lib/espresso.test.ts).
+              "media-src 'self' https://podcast.governance.brussels",
               // Les deux jeux quotidiens sont joués NATIVEMENT dans le panneau de jeux
               // (src/components/stuut-game.tsx, amai-game.tsx) et lisent l'API de chaque
               // jeu. `'self'` est une correspondance EXACTE de schéma, hôte et port : un

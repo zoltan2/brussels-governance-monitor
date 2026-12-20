@@ -7,6 +7,8 @@ import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { getDomainCard, getDossierCard } from '@/lib/content';
 import { routing, type Locale } from '@/i18n/routing';
+import { chargerEpisode, espressoActif } from '@/lib/espresso';
+import { imageEspresso } from '@/lib/espresso-image';
 import { isOgCardType, ogCardContent, type OgCardContent } from '@/lib/og-card';
 import { getTranslations } from 'next-intl/server';
 import { estLangue, formatHausse, getBilan, hausseEnPourcent, type Langue } from '@/lib/bilan-2026';
@@ -158,6 +160,21 @@ export async function GET(
 
   // Bilan 2026 : sa propre carte, bleu nuit et ambre, relue dans les données.
   if (type === 'bilan' && estLangue(locale)) return imageBilan(locale);
+
+  if (type === 'espresso' && (routing.locales as readonly string[]).includes(locale)) {
+    const f = await loadFonts();
+    // Le titre vient du studio, jamais de l'adresse. Inconnu ou panne : l'image du podcast.
+    const demande = searchParams.get('slug');
+    const episode = demande && espressoActif() ? await chargerEpisode(demande) : null;
+    return new ImageResponse(imageEspresso(locale as Locale, episode && episode !== 'panne' ? episode.title : undefined), {
+      width: 1200,
+      height: 630,
+      fonts: [
+        { name: 'Inter', data: f.interSemiBoldData!, weight: 600, style: 'normal' },
+        { name: 'Inter', data: f.interBoldData!, weight: 700, style: 'normal' },
+      ],
+    });
+  }
 
   // Fiche domaine ou dossier désignée par son slug : la route relit la fiche, et
   // l'URL de l'image ne change plus à chaque mise à jour (voir lib/og-card.ts).

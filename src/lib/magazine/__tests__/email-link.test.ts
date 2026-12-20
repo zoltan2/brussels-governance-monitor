@@ -46,6 +46,7 @@ describe('routes d’envoi du digest', () => {
 
   it('le texte de l’email porte le lien, avec le libellé de la langue', () => {
     const props = {
+      week: '2026-w47',
       updates: [],
       weekOf: '16 november 2026',
       unsubscribeUrl: 'https://governance.brussels/nl/subscribe/preferences?token=x',

@@ -39,7 +39,7 @@ export const EXPLAINER_LAST_MODIFIED: Record<string, string> = {
   'brussels-overview': '2026-09-19',
   // Table de compétences retirée au profit d'un lien vers who-decides-what
   // (commit c87c7734).
-  'levels-of-power': '2026-03-01',
+  'levels-of-power': '2026-12-13',
   'government-formation': '2026-11-13',
   // Réécriture texte validé le 19/09/2026 (PR #509).
   'brussels-paradox': '2026-09-19',
@@ -47,7 +47,7 @@ export const EXPLAINER_LAST_MODIFIED: Record<string, string> = {
   // Page créée après le lancement (commit f5412fbb, architecture multi-entités).
   'brussels-cosmopolitan': '2026-11-13',
   // Budget régional : 17,3 % du PIB belge en 2023, IBSA (commit eb552ae4, PR #510).
-  'brussels-region': '2026-09-19',
+  'brussels-region': '2026-12-17',
   // Lien « Voir aussi : la VGC » ajouté (commit 300e03d5).
   cocom: '2026-03-01',
   // Page créée après le lancement (commit f5412fbb, architecture multi-entités).
@@ -57,7 +57,7 @@ export const EXPLAINER_LAST_MODIFIED: Record<string, string> = {
   // Page créée après le lancement (commit f5412fbb, architecture multi-entités).
   'communities-in-brussels': '2026-09-28',
   // Volet fiscal corrigé (17,3 % du PIB belge en 2023) (commit eb552ae4, PR #510).
-  'federal-and-brussels': '2026-09-19',
+  'federal-and-brussels': '2026-12-13',
   // Lien vers le nouveau dossier vice-gouverneur ajouté (commit 2b9d0e08, PR #285).
   'who-decides-what': '2026-06-15',
   // Correction de grammaire allemande « Vom Gewest » → « Von der Region »

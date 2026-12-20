@@ -12,6 +12,7 @@ import {
   Preview,
   Text,
 } from '@react-email/components';
+import { avecUtm } from '@/lib/utm';
 
 interface ConfirmEmailProps {
   locale: string;
@@ -90,7 +91,7 @@ export default function ConfirmEmail({ locale, confirmUrl }: ConfirmEmailProps) 
 
           <Text style={styles.text}>{t.greeting}</Text>
 
-          <Button href={confirmUrl} style={styles.button}>
+          <Button href={avecUtm(confirmUrl, { source: 'bgm-email', campagne: 'confirmation', contenu: 'bouton' })} style={styles.button}>
             {t.button}
           </Button>
 

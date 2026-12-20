@@ -18,6 +18,7 @@ import {
   Section,
   Text,
 } from '@react-email/components';
+import { avecUtm } from '@/lib/utm';
 import { getTopicLabels } from './topic-labels';
 
 interface DejaAbonneEmailProps {
@@ -124,7 +125,7 @@ export default function DejaAbonneEmail({
             ))}
           </Section>
 
-          <Button href={confirmUrl} style={styles.button}>
+          <Button href={avecUtm(confirmUrl, { source: 'bgm-email', campagne: 'deja-abonne', contenu: 'bouton' })} style={styles.button}>
             {t.button}
           </Button>
 
@@ -133,7 +134,7 @@ export default function DejaAbonneEmail({
 
           <Hr style={styles.hr} />
 
-          <Link href={preferencesUrl} style={styles.preferencesLink}>
+          <Link href={avecUtm(preferencesUrl, { source: 'bgm-email', campagne: 'deja-abonne', contenu: 'preferences' })} style={styles.preferencesLink}>
             {t.preferences}
           </Link>
 

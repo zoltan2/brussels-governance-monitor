@@ -17,6 +17,8 @@ import { RefonteTile } from '@/components/admin/refonte-tile';
 import { GamesTile } from '@/components/admin/games-tile';
 import { QuizTile } from '@/components/admin/quiz-tile';
 import { SeoReportTile } from '@/components/admin/seo-report-tile';
+import { TachesTile } from '@/components/admin/taches-tile';
+import { TITRE_TACHES } from '@/components/admin/taches-vue';
 
 export const dynamic = 'force-dynamic';
 export const runtime = 'nodejs';
@@ -52,6 +54,9 @@ export default async function AdminHubPage({ params }: { params: Promise<{ local
         </Suspense>
         <Suspense fallback={<TileSkeleton title="Santé infra" />}>
           <InfraTile />
+        </Suspense>
+        <Suspense fallback={<TileSkeleton title={TITRE_TACHES} />}>
+          <TachesTile locale={locale} />
         </Suspense>
         <Suspense fallback={<TileSkeleton title="Abonnés" />}>
           <SubscribersTile />

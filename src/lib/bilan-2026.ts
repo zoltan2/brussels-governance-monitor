@@ -122,23 +122,32 @@ export function nomDuMois(mois: string, locale: Langue, format: 'long' | 'short'
   );
 }
 
+/** En français, le premier du mois s'écrit « 1er » ; `Intl` rend « 1 ». */
+function premierDuMois(texte: string, locale: Langue): string {
+  return locale === 'fr' ? texte.replace(/^1(?=\s)/, '1er') : texte;
+}
+
 /** Jour `AAAA-MM-JJ` sans l'année : `14 février`, `14. Februar`. */
 export function jourEtMois(jour: string, locale: Langue): string {
   const [a, m, j] = jour.split('-').map(Number);
-  return new Intl.DateTimeFormat(LOCALES_NOMBRES[locale], { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(
-    new Date(Date.UTC(a, m - 1, j)),
+  return premierDuMois(
+    new Intl.DateTimeFormat(LOCALES_NOMBRES[locale], { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(
+      new Date(Date.UTC(a, m - 1, j)),
+    ),
+    locale,
   );
 }
 
 /** Jour `AAAA-MM-JJ` complet : `14 février 2027`. */
 export function dateComplete(jour: string, locale: Langue): string {
   const [a, m, j] = jour.split('-').map(Number);
-  return new Intl.DateTimeFormat(LOCALES_NOMBRES[locale], {
+  const texte = new Intl.DateTimeFormat(LOCALES_NOMBRES[locale], {
     day: 'numeric',
     month: 'long',
     year: 'numeric',
     timeZone: 'UTC',
   }).format(new Date(Date.UTC(a, m - 1, j)));
+  return premierDuMois(texte, locale);
 }
 
 /** Nombre à la manière de la langue (fr-BE : espace insécable fine). */

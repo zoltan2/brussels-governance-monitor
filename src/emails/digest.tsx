@@ -10,7 +10,8 @@ import {
   Link,
   Preview,
 } from '@react-email/components';
-import type { EncartSondage } from '@/lib/sondage/encart-digest';
+import { avecUtm } from '@/lib/utm';
+import { outilDeLaSemaine } from '@/lib/digest-a-decouvrir';
 
 export interface DigestUpdate {
   title: string;
@@ -30,6 +31,8 @@ export interface DigestUpdate {
 
 export interface DigestEmailProps {
   locale: string;
+  /** Semaine ISO du digest (`2026-w50`, celle de pending-digest.json) : choisit l'outil du bloc « À découvrir ». */
+  week: string;
   updates: DigestUpdate[];
   weekOf: string;
   unsubscribeUrl: string;
@@ -41,8 +44,6 @@ export interface DigestEmailProps {
   feedbackYesUrl?: string;
   feedbackNoUrl?: string;
   magazineUrl?: string;
-  /** Encart du sondage lecteurs, en tête (fr et nl, campagne ouverte). */
-  sondage?: EncartSondage | null;
 }
 
 const STATUS_STYLES = {
@@ -81,8 +82,6 @@ const T: Record<string, {
   founderTitle: string;
   founderDesc: string;
   quizTeaser: string;
-  quizCta: string;
-  quizDesc: string;
   magazineLabel: string;
   feedbackQuestion: string;
   feedbackYes: string;
@@ -114,8 +113,6 @@ const T: Record<string, {
     founderTitle: 'Fondateur Brussels Governance Monitor',
     founderDesc: 'Brussels-based business developer & Digital Strategy Advisor',
     quizTeaser: 'Connaissez-vous vraiment Bruxelles ?',
-    quizCta: 'Testez vos connaissances',
-    quizDesc: '10 questions sur la gouvernance bruxelloise — un nouveau quiz chaque semaine.',
     magazineLabel: 'Lire en version magazine \u2192',
     feedbackQuestion: 'Ce digest vous a été utile ?',
     feedbackYes: '👍 Oui',
@@ -147,8 +144,6 @@ const T: Record<string, {
     founderTitle: 'Oprichter Brussels Governance Monitor',
     founderDesc: 'Brussels-based business developer & Digital Strategy Advisor',
     quizTeaser: 'Kent u Brussel echt?',
-    quizCta: 'Test uw kennis',
-    quizDesc: '10 vragen over het Brusselse bestuur — elke week een nieuwe quiz.',
     magazineLabel: 'Lees de magazine-versie \u2192',
     feedbackQuestion: 'Was deze digest nuttig voor u?',
     feedbackYes: '👍 Ja',
@@ -180,8 +175,6 @@ const T: Record<string, {
     founderTitle: 'Founder, Brussels Governance Monitor',
     founderDesc: 'Brussels-based business developer & Digital Strategy Advisor',
     quizTeaser: 'How well do you know Brussels?',
-    quizCta: 'Test your knowledge',
-    quizDesc: '10 questions on Brussels governance — a new quiz every week.',
     magazineLabel: 'Read the magazine edition \u2192',
     feedbackQuestion: 'Was this digest useful?',
     feedbackYes: '👍 Yes',
@@ -213,8 +206,6 @@ const T: Record<string, {
     founderTitle: 'Gründer, Brussels Governance Monitor',
     founderDesc: 'Brussels-based business developer & Digital Strategy Advisor',
     quizTeaser: 'Kennen Sie Brüssel wirklich?',
-    quizCta: 'Testen Sie Ihr Wissen',
-    quizDesc: '10 Fragen zur Brüsseler Governance — jede Woche ein neues Quiz.',
     magazineLabel: 'Magazine-Version lesen \u2192',
     feedbackQuestion: 'War dieser Digest nützlich?',
     feedbackYes: '👍 Ja',
@@ -242,9 +233,10 @@ export function generateDigestPlainText({
   commitmentCount,
   siteUrl,
   magazineUrl,
-  sondage,
+  week,
 }: DigestEmailProps): string {
   const t = T[locale] || T.fr;
+  const decouverte = outilDeLaSemaine(week, locale, { siteUrl, magazineUrl });
 
   // Strip markdown markers for plain text
   const plainNote = closingNote
@@ -255,7 +247,6 @@ export function generateDigestPlainText({
     `${t.title} — ${weekOf}`,
     t.welcome,
     '',
-    ...(sondage ? [sondage.titre.toUpperCase(), sondage.texte, `${sondage.bouton} : ${sondage.url}`, ''] : []),
     `${t.briefLabel}: ${summaryLine}`,
     '',
     t.weeklyNumberTitle,
@@ -263,7 +254,7 @@ export function generateDigestPlainText({
     weeklyNumber.label,
     weeklyNumber.source,
     '',
-    ...(magazineUrl ? [`${t.magazineLabel} ${magazineUrl}`, ''] : []),
+    ...(magazineUrl ? [`${t.magazineLabel} ${avecUtm(magazineUrl, { source: 'bgm-digest', campagne: 'weekly', contenu: 'magazine' })}`, ''] : []),
     `${t.commitmentsTitle}: ${commitmentCount} ${t.commitmentsDesc}`,
     `${siteUrl}/${locale}/${t.commitmentsLink}?utm_source=bgm-digest&utm_medium=email&utm_campaign=weekly&utm_content=commitments`,
     '',
@@ -312,8 +303,17 @@ export function generateDigestPlainText({
     lines.push('');
   }
 
+  if (decouverte) {
+    lines.push('---', '');
+    lines.push(decouverte.intitule.toUpperCase());
+    lines.push(decouverte.nom);
+    lines.push(decouverte.description);
+    lines.push(`${t.seeButton} ${decouverte.url}`);
+    lines.push('');
+  }
+
   lines.push('---', '');
-  lines.push(`${t.managePrefs}: ${unsubscribeUrl}`);
+  lines.push(`${t.managePrefs}: ${avecUtm(unsubscribeUrl, { source: 'bgm-digest', campagne: 'weekly', contenu: 'preferences' })}`);
   lines.push('');
   lines.push(`${t.brand} — governance.brussels`);
   lines.push(t.entity);
@@ -353,7 +353,7 @@ function renderFormattedText(
         );
       } else if (part.startsWith('http://') || part.startsWith('https://')) {
         result.push(
-          <a key={key} href={part} style={{ ...baseStyle, color: '#d97706', textDecoration: 'underline' }}>
+          <a key={key} href={avecUtm(part, { source: 'bgm-digest', campagne: 'weekly', contenu: 'texte' })} style={{ ...baseStyle, color: '#d97706', textDecoration: 'underline' }}>
             {part}
           </a>,
         );
@@ -383,9 +383,10 @@ export function DigestContent({
   feedbackYesUrl,
   feedbackNoUrl,
   magazineUrl,
-  sondage,
+  week,
 }: DigestEmailProps) {
   const t = T[locale] || T.fr;
+  const decouverte = outilDeLaSemaine(week, locale, { siteUrl, magazineUrl });
 
   return (
     <table
@@ -479,49 +480,6 @@ export function DigestContent({
             </table>
           </td>
         </tr>
-
-        {/* ===== SONDAGE LECTEURS (conditionnel, en tête) ===== */}
-        {sondage ? (
-          <tr>
-            <td style={{ padding: '28px 40px 0' }}>
-              <table
-                role="presentation"
-                width="100%"
-                cellPadding={0}
-                cellSpacing={0}
-                style={{ backgroundColor: '#fffbeb', borderRadius: '8px', borderLeft: '4px solid #f59e0b' }}
-              >
-                <tbody>
-                  <tr>
-                    <td style={{ padding: '18px 20px' }}>
-                      <p style={{ margin: '0 0 6px', color: '#1a2744', fontSize: '17px', fontWeight: 700, lineHeight: '1.3' }}>
-                        {sondage.titre}
-                      </p>
-                      <p style={{ margin: '0 0 14px', color: '#334155', fontSize: '14px', lineHeight: '1.5' }}>
-                        {sondage.texte}
-                      </p>
-                      <Button
-                        href={sondage.url}
-                        style={{
-                          display: 'inline-block',
-                          backgroundColor: '#1a2744',
-                          color: '#ffffff',
-                          fontSize: '14px',
-                          fontWeight: 600,
-                          textDecoration: 'none',
-                          padding: '10px 20px',
-                          borderRadius: '6px',
-                        }}
-                      >
-                        {sondage.bouton} →
-                      </Button>
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
-            </td>
-          </tr>
-        ) : null}
 
         {/* ===== EN BREF BAR ===== */}
         <tr>
@@ -635,7 +593,7 @@ export function DigestContent({
           <tr>
             <td style={{ padding: '16px 40px 0', textAlign: 'center' as const }}>
               <Button
-                href={magazineUrl}
+                href={avecUtm(magazineUrl, { source: 'bgm-digest', campagne: 'weekly', contenu: 'magazine' })}
                 style={{
                   display: 'inline-block',
                   backgroundColor: '#0f172a',
@@ -896,50 +854,65 @@ export function DigestContent({
           </tr>
         )}
 
-        {/* ===== QUIZ CTA ===== */}
-        <tr>
-          <td style={{ padding: '28px 40px 0' }}>
-            <table
-              role="presentation"
-              width="100%"
-              cellPadding={0}
-              cellSpacing={0}
-              style={{
-                backgroundColor: '#f0f4f8',
-                borderRadius: '10px',
-                overflow: 'hidden' as const,
-              }}
-            >
-              <tbody>
-                <tr>
-                  <td style={{ padding: '20px 24px', textAlign: 'center' as const }}>
-                    <p style={{ margin: '0 0 6px', color: '#1e293b', fontSize: '15px', fontWeight: 600 }}>
-                      {t.quizTeaser}
-                    </p>
-                    <p style={{ margin: '0 0 14px', color: '#64748b', fontSize: '13px' }}>
-                      {t.quizDesc}
-                    </p>
-                    <Link
-                      href={`${siteUrl}/${locale}/quiz?utm_source=bgm-digest&utm_medium=email&utm_campaign=quiz&utm_content=bottom-cta`}
-                      style={{
-                        display: 'inline-block',
-                        padding: '10px 24px',
-                        backgroundColor: '#1e3a5f',
-                        borderRadius: '8px',
-                        color: '#ffffff',
-                        fontSize: '14px',
-                        fontWeight: 600,
-                        textDecoration: 'none',
-                      }}
-                    >
-                      {t.quizCta} →
-                    </Link>
-                  </td>
-                </tr>
-              </tbody>
-            </table>
-          </td>
-        </tr>
+        {/* ===== À DÉCOUVRIR : un outil du site par semaine (src/lib/digest-a-decouvrir.ts) =====
+            Remplace l'encart fixe du quiz, à la même place et dans le même style. */}
+        {decouverte ? (
+          <tr>
+            <td style={{ padding: '28px 40px 0' }}>
+              <table
+                role="presentation"
+                width="100%"
+                cellPadding={0}
+                cellSpacing={0}
+                style={{
+                  backgroundColor: '#f0f4f8',
+                  borderRadius: '10px',
+                  overflow: 'hidden' as const,
+                }}
+              >
+                <tbody>
+                  <tr>
+                    <td style={{ padding: '20px 24px', textAlign: 'center' as const }}>
+                      <p
+                        style={{
+                          margin: '0 0 8px',
+                          color: '#64748b',
+                          fontSize: '11px',
+                          fontWeight: 700,
+                          letterSpacing: '0.1em',
+                          textTransform: 'uppercase' as const,
+                        }}
+                      >
+                        {decouverte.intitule}
+                      </p>
+                      <p style={{ margin: '0 0 6px', color: '#1e293b', fontSize: '15px', fontWeight: 600 }}>
+                        {decouverte.nom}
+                      </p>
+                      <p style={{ margin: '0 0 14px', color: '#64748b', fontSize: '13px', lineHeight: '1.5' }}>
+                        {decouverte.description}
+                      </p>
+                      <Link
+                        href={decouverte.url}
+                        style={{
+                          display: 'inline-block',
+                          padding: '10px 24px',
+                          backgroundColor: '#1e3a5f',
+                          borderRadius: '8px',
+                          color: '#ffffff',
+                          fontSize: '14px',
+                          fontWeight: 600,
+                          textDecoration: 'none',
+                        }}
+                      >
+                        {t.seeButton}
+                      </Link>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </td>
+          </tr>
+        ) : null}
 
         {/* ===== FEEDBACK ===== */}
         {feedbackYesUrl && feedbackNoUrl && (
@@ -968,7 +941,7 @@ export function DigestContent({
                           <tr>
                             <td style={{ paddingRight: '10px' }}>
                               <Link
-                                href={feedbackYesUrl}
+                                href={avecUtm(feedbackYesUrl, { source: 'bgm-digest', campagne: 'weekly', contenu: 'feedback-oui' })}
                                 style={{
                                   display: 'inline-block',
                                   padding: '8px 20px',
@@ -985,7 +958,7 @@ export function DigestContent({
                             </td>
                             <td>
                               <Link
-                                href={feedbackNoUrl}
+                                href={avecUtm(feedbackNoUrl, { source: 'bgm-digest', campagne: 'weekly', contenu: 'feedback-non' })}
                                 style={{
                                   display: 'inline-block',
                                   padding: '8px 20px',
@@ -1029,14 +1002,14 @@ export function DigestContent({
                   >
                     <p style={{ margin: '0 0 8px' }}>
                       <Link
-                        href={unsubscribeUrl}
+                        href={avecUtm(unsubscribeUrl, { source: 'bgm-digest', campagne: 'weekly', contenu: 'preferences' })}
                         style={{ color: '#64748b', fontSize: '12px', textDecoration: 'underline' }}
                       >
                         {t.managePrefs}
                       </Link>
                       <span style={{ color: '#cbd5e1', padding: '0 8px' }}>|</span>
                       <Link
-                        href={unsubscribeUrl}
+                        href={avecUtm(unsubscribeUrl, { source: 'bgm-digest', campagne: 'weekly', contenu: 'desabonnement' })}
                         style={{ color: '#64748b', fontSize: '12px', textDecoration: 'underline' }}
                       >
                         {t.unsubscribe}
@@ -1044,7 +1017,7 @@ export function DigestContent({
                     </p>
                     <p style={{ margin: '0 0 4px', color: '#94a3b8', fontSize: '11px' }}>
                       {t.brand} —{' '}
-                      <Link href={siteUrl} style={{ color: '#94a3b8', textDecoration: 'none' }}>
+                      <Link href={avecUtm(siteUrl, { source: 'bgm-digest', campagne: 'weekly', contenu: 'pied-site' })} style={{ color: '#94a3b8', textDecoration: 'none' }}>
                         governance.brussels
                       </Link>
                     </p>

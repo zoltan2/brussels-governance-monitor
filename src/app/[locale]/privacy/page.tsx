@@ -121,6 +121,14 @@ function PrivacyView() {
             <li>{t('thirdParties.anthropic')}</li>
             <li>{t('thirdParties.database')}</li>
             <li>{t('thirdParties.dropbox')}</li>
+            {/*
+              OP3 : préfixe posé par Castopod sur les fichiers audio des trois
+              flux RSS (constaté le 17/12/2026). Les lecteurs du site lisent
+              podcast.governance.brussels en direct, et media-src
+              (next.config.ts) n'autorise pas op3.dev. Contenu repris de
+              op3.dev/privacy ; aucun contrat de sous-traitance constaté.
+            */}
+            <li>{t('thirdParties.op3')}</li>
           </ul>
           <p className="text-xs text-neutral-500">{t('thirdParties.legalBasis')}</p>
           <p className="text-xs text-neutral-500">{t('thirdParties.transfers')}</p>
@@ -168,7 +176,7 @@ function PrivacyView() {
           <p>{t('chatbot.paragraph2')}</p>
 
           <p className="mt-8 text-xs text-neutral-500">
-            {t('lastUpdated', { date: '2026-11-03' })}
+            {t('lastUpdated', { date: '2026-12-17' })}
           </p>
         </div>
       </div>

@@ -93,11 +93,16 @@ const EVENEMENTS_LIENS = [
   'accueil-digest-abonnement',
   'accueil-magazine',
   'accueil-signal',
+  'accueil-espresso',
   'accueil-inventaire',
   'accueil-fiche',
   'accueil-quiz',
   'accueil-whatsapp',
   'accueil-inscription',
+  // Carte « À la une » de l'accueil et bandeau d'alerte de toutes les pages
+  // (data/a-la-une.json), avec le slug du dossier en propriété.
+  'accueil-a-la-une',
+  'alerte-speciale-clic',
   // Jeux natifs du panneau : les sorties vers le site.
   'jeux-stuut-dossier',
   'jeux-amai-barometre',
@@ -114,10 +119,17 @@ const EVENEMENTS_LIENS = [
   'soutien-clic',
   // En-tête, menu et pied de page, avec `zone` et `cible` (28/09/2026).
   'navigation-clic',
+  // Page Bruxelles Espresso : boutons d'abonnement (plateforme en propriété) et
+  // courriel « Proposer un sujet ».
+  'espresso-abonnement',
+  'espresso-sujet',
 ];
 
 /** Les actions sans navigation, mesurées par appel explicite. */
 const EVENEMENTS_ACTIONS = [
+  // Bruxelles Espresso : début et fin d'écoute.
+  'espresso-ecoute-debut',
+  'espresso-ecoute-fin',
   'jeux-ouvert',
   'jeux-onglet',
   'jeux-question-repondue',
@@ -150,12 +162,6 @@ const EVENEMENTS_ACTIONS = [
   'recherche-ouverte',
   'recherche-requete',
   'recherche-clic',
-  // Sondage lecteurs (spec bgm-ops 2026-09-25, § 13) : début, écran enregistré
-  // (`etape` en propriété, l'identifiant seul) et fin. JAMAIS une réponse : voir
-  // src/components/sondage/sondage.render.test.tsx.
-  'sondage_commence',
-  'sondage_etape',
-  'sondage_termine',
 ];
 
 /**

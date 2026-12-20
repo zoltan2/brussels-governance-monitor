@@ -8,7 +8,6 @@ import { getResend, EMAIL_FROM, listActiveContacts, resendCall } from '@/lib/res
 import { generateUnsubscribeToken } from '@/lib/token';
 import { collectDigestUpdates, generateSummaryLine } from '@/lib/digest-updates';
 import DigestPreviewEmail from '@/emails/digest-preview';
-import { encartSondageDigest } from '@/lib/sondage/encart-digest';
 import { isValidCronAuth } from '@/lib/cron-auth';
 import { resolveWeeklyNumber, weeklyNumberForLocale } from '@/lib/weekly-number';
 import { digestDejaEnvoye, isoWeekString } from '@/lib/digest-prepare-guard';
@@ -289,6 +288,7 @@ export async function GET(request: Request) {
       subject: `[PREVIEW] Digest ${week} — ${totalFrUpdates} mise${totalFrUpdates > 1 ? 's' : ''} à jour`,
       react: DigestPreviewEmail({
         locale: 'fr',
+        week,
         updates: previewUpdates,
         weekOf,
         unsubscribeUrl,
@@ -299,7 +299,6 @@ export async function GET(request: Request) {
         closingNote: pendingDigest.closingNote.fr,
         commitmentCount,
         siteUrl,
-        sondage: encartSondageDigest('fr', siteUrl),
         approveUrl,
         editUrl,
         subscriberCount,

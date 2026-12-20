@@ -227,6 +227,15 @@ export const routing = defineRouting({
       en: '/changelog',
       de: '/aenderungen',
     },
+    // Page « Nouveautés » : ce qui change sur le site lui-même, pour le public.
+    // À ne pas confondre avec `/changelog`, l'historique des mises à jour du contenu.
+    // Les fils RSS (`…/rss.xml`) sont réécrits dans next.config.ts.
+    '/whats-new': {
+      fr: '/nouveautes',
+      nl: '/nieuw',
+      en: '/whats-new',
+      de: '/neuigkeiten',
+    },
     '/transparency': {
       fr: '/transparence',
       nl: '/transparantie',
@@ -293,6 +302,8 @@ export const routing = defineRouting({
       de: '/unterstuetzen',
     },
     '/quiz': '/quiz',
+    '/espresso': '/espresso',
+    '/espresso/[slug]': '/espresso/[slug]',
     '/signal': '/signal',
     // `/subscribe` manquait a cette table. `buildMetadata` resout le chemin via
     // `getPathname` : sans entree, l'appel sans `path` retombait sur `/${locale}`
@@ -301,14 +312,6 @@ export const routing = defineRouting({
     // signal etait consolide sur l'accueil (audit 21/09).
     '/subscribe': '/subscribe',
     '/refonte': '/refonte',
-    // Sondage lecteurs du digest (FR et NL seulement : la page répond 404 en
-    // anglais et en allemand, qui gardent un chemin pour satisfaire le typage).
-    '/sondage': {
-      fr: '/sondage',
-      nl: '/enquete',
-      en: '/sondage',
-      de: '/sondage',
-    },
   },
 });
 

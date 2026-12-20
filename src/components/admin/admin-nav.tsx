@@ -15,6 +15,7 @@ export function AdminNav({ locale }: { locale: string }) {
   const links = [
     { href: `/${locale}/admin`, label: "Vue d'ensemble" },
     { href: `/${locale}/admin/rapport`, label: 'Audience' },
+    { href: `/${locale}/admin/taches`, label: 'Tâches' },
     { href: `/${locale}/admin/chat`, label: 'Chat' },
     { href: `/${locale}/admin/refonte`, label: 'Refonte' },
     { href: `/${locale}/admin/sondage`, label: 'Sondage' },

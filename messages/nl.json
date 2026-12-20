@@ -25,6 +25,8 @@
     "description": "Het Brusselse bestuur zichtbaar, verifieerbaar en begrijpelijk maken"
   },
   "nav": {
+    "mainNavLabel": "Hoofdnavigatie",
+    "menuLabel": "Menu",
     "skipToContent": "Naar inhoud",
     "home": "Home",
     "domains": "Domeinen",
@@ -65,10 +67,10 @@
       "resolved": "Opgelost"
     },
     "statusCitizen": {
-      "blocked": "Dit dossier kan niet vooruitgaan zonder een nieuwe regering.",
-      "delayed": "Dit dossier heeft vertraging opgelopen ten opzichte van het officiële tijdschema.",
-      "ongoing": "Dit dossier verloopt normaal binnen het huidige kader.",
-      "resolved": "Dit dossier is afgerond. Er is een officieel besluit genomen."
+      "blocked": "Dit domein kan niet vooruitgaan zonder een nieuwe regering.",
+      "delayed": "Dit domein heeft vertraging opgelopen ten opzichte van het officiële tijdschema.",
+      "ongoing": "Dit domein verloopt normaal binnen het huidige kader.",
+      "resolved": "In dit domein is een officieel besluit genomen."
     },
     "confidence": {
       "official": "Officiële bron",
@@ -163,6 +165,7 @@
     "communes": "Gemeenten",
     "dossiers": "Dossiers",
     "changelog": "Wijzigingen",
+    "whatsNew": "Nieuw",
     "radar": "Radar",
     "press": "Pers & data",
     "podcast": "Podcast",
@@ -562,9 +565,10 @@
       "anthropic": "Anthropic (AI-assistent): verwerkt de vragen aan de BGM-assistent om de antwoorden te genereren. Amerikaans bedrijf. De vragen worden niet aan een identiteit gekoppeld, en het e-mailadres dat de assistent kan vragen, wordt niet aan Anthropic doorgegeven.",
       "database": "Database: een SQLite-database op onze eigen server, bij Hetzner in Duitsland, bevat het register van voorbestellingen van het boek (voornaam en e-mailadres), de stemmen van de raadpleging over de startpagina, met het e-mailadres van de deelnemers die het hebben opgegeven, het logboek van de assistent (gestelde vragen en vingerafdrukken van de e-mailadressen die zijn opgegeven om extra vragen te ontgrendelen), de kenmerken van de Stripe-betalingen voor toegang tot de assistent het register van uitschrijvingen, dat alleen een vingerafdruk van het adres bewaart, en de lezersenquête over de digest: anonieme antwoorden en, apart, het e-mailadres en/of telefoonnummer van de lezers die instemmen met een gesprek (zie het betreffende onderdeel).",
       "dropbox": "Dropbox (back-up): elke zes uur wordt een kopie van deze database naar een Dropbox-opslag gestuurd, zodat ze bij een defect van de server kan worden hersteld. Sinds 29 september 2026 worden deze kopieën op onze server versleuteld voor ze worden verzonden: Dropbox kan ze niet lezen. De eerdere, niet-versleutelde kopieën zijn die dag verwijderd. Amerikaans bedrijf.",
-      "legalBasis": "Rechtsgrond: gerechtvaardigd belang (artikel 6.1.f AVG) voor Hetzner, Cloudflare, Umami, de database, de back-up ervan bij Dropbox en Anthropic; toestemming (artikel 6.1.a) voor Resend; uitvoering van de overeenkomst (artikel 6.1.b) voor Stripe.",
+      "op3": "OP3 (luistercijfers van de podcasts): telt de downloads van onze podcasts, Bruxelles Espresso, Le Briefing BGM en De Briefing BGM. Wanneer een podcastapp een aflevering downloadt, gaat de aanvraag via op3.dev voor ze bij het bestand aankomt. OP3 registreert de datum, de aflevering, de opgegeven app of het opgegeven toestel, het geografische gebied en de netwerkoperator die uit het IP-adres worden afgeleid, en het IP-adres zelf als vingerafdruk en in versleutelde vorm, met sleutels die elke maand worden vernieuwd. Er worden geen cookies geplaatst. De luistercijfers zijn openbaar, zonder IP-adres. OP3 vermeldt geen bewaartermijn. De audiospelers op deze site gaan niet via OP3. Onafhankelijk project, gehost bij Cloudflare, een Amerikaans bedrijf: https://op3.dev/privacy",
+      "legalBasis": "Rechtsgrond: gerechtvaardigd belang (artikel 6.1.f AVG) voor Hetzner, Cloudflare, Umami, de database, de back-up ervan bij Dropbox, Anthropic en OP3; toestemming (artikel 6.1.a) voor Resend; uitvoering van de overeenkomst (artikel 6.1.b) voor Stripe.",
       "statusPage": "Statuspagina van de dienst: https://status.governance.brussels",
-      "transfers": "Doorgifte buiten de EU: de server van de website, de statistieken en de database staan in Europa. Een back-upkopie van de database wordt toevertrouwd aan Dropbox, een Amerikaans bedrijf. Resend, Stripe, Anthropic (Verenigde Staten) en Cloudflare (Amerikaans bedrijf) werken onder modelcontractbepalingen (SCC's) of EU-US Data Privacy Framework (DPF). De DPA's van deze vier diensten worden aanvaard met hun gebruiksvoorwaarden."
+      "transfers": "Doorgifte buiten de EU: de server van de website, de statistieken en de database staan in Europa. Een back-upkopie van de database wordt toevertrouwd aan Dropbox, een Amerikaans bedrijf. Resend, Stripe, Anthropic (Verenigde Staten) en Cloudflare (Amerikaans bedrijf) werken onder modelcontractbepalingen (SCC's) of EU-US Data Privacy Framework (DPF). De DPA's van deze vier diensten worden aanvaard met hun gebruiksvoorwaarden. De downloadgegevens van de podcasts worden door OP3 verwerkt op het wereldwijde netwerk van Cloudflare, dus mogelijk buiten de EU."
     },
     "games": {
       "title": "Dagelijkse spellen (Stuutje en Amai)",
@@ -1157,7 +1161,7 @@
         "euStatus": "Operationeel",
         "federal": "Federale staat",
         "federalExamples": "Sociale zekerheid, justitie, fiscaliteit, NMBS, defensie",
-        "federalStatus": "Operationeel (Arizona-coalitie)",
+        "federalStatus": "Lopende zaken sinds 12 december 2026",
         "region": "Brussels Hoofdstedelijk Gewest",
         "regionExamples": "Huisvesting, werkgelegenheid, mobiliteit, leefmilieu, gewestelijke begroting",
         "regionStatus": "Operationeel (reg. Dilliès)",
@@ -1179,7 +1183,7 @@
       "federal": {
         "title": "De federale staat",
         "competences": "De federale staat beheert de sociale zekerheid (werkloosheid, pensioenen, gezondheidszorg), justitie, de federale politie, de nationale fiscaliteit, het spoor (NMBS) en defensie. Deze bevoegdheden hebben een directe impact op de Brusselaars: werkloosheidsuitkeringen, terugbetalingen van gezondheidszorg en de treinen die Brussel bedienen, hangen af van het federale niveau, niet van het Gewest.",
-        "asymmetry": "De federale regering (Arizona-coalitie) is operationeel sinds begin 2025. Gedurende meer dan een jaar nam ze beslissingen die Brussel troffen — fiscale hervormingen, herfinanciering van de deelgebieden, samenwerkingsakkoorden — zonder dat het Brussels Gewest een volwaardige regering had om zijn belangen te verdedigen in de onderhandelingen. Deze asymmetrie was een van de meest concrete gevolgen van de crisis. Sinds februari 2026 kan de regering-Dilliès Brussel opnieuw vertegenwoordigen op federaal niveau."
+        "asymmetry": "De federale regering (Arizona-coalitie), in functie sinds begin 2025, handelt de lopende zaken af sinds de Koning op 12 december 2026 haar ontslag heeft aanvaard. Gedurende meer dan een jaar nam ze beslissingen die Brussel troffen — fiscale hervormingen, herfinanciering van de deelgebieden, samenwerkingsakkoorden — zonder dat het Brussels Gewest een volwaardige regering had om zijn belangen te verdedigen in de onderhandelingen. Deze asymmetrie was een van de meest concrete gevolgen van de crisis. Sinds februari 2026 kan de regering-Dilliès Brussel opnieuw vertegenwoordigen op federaal niveau. Wat de val van de federale regering voor Brussel verandert, staat in <link>het dossier daarover</link>."
       },
       "regions": {
         "title": "De drie Gewesten: een ongeziene asymmetrie",
@@ -1342,8 +1346,14 @@
       "subtitle": "Regering, Parlement, bevoegdheden en begroting van het Gewest",
       "intro": "Het Brussels Hoofdstedelijk Gewest is een van de drie Gewesten van België, opgericht bij de bijzondere wet van 12 januari 1989. Het oefent eigen bevoegdheden uit op een grondgebied van 161 km² met 1,2 miljoen inwoners en 19 gemeenten.",
       "government": {
-        "title": "De gewestregering",
-        "description": "De Brusselse regering bestaat uit een Minister-President en vier ministers, waarvan minstens twee uit elke taalgroep (Franstalig en Nederlandstalig). Zij worden bijgestaan door drie gewestelijke staatssecretarissen. De regering oefent de uitvoerende macht uit: zij legt ordonnanties voor aan het Parlement, beheert de administratie en voert het gewestelijk beleid uit."
+        "title": "Hoe is de Brusselse Hoofdstedelijke Regering samengesteld?",
+        "description": "De Brusselse Hoofdstedelijke Regering telt vijf leden: een Franstalige minister-president en vier ministers, twee Franstalige en twee Nederlandstalige. Ze worden verkozen door het Brussels Parlement. De huidige regering legde de eed af op 14 februari 2026.",
+        "secretaries": "Op voorstel van de regering verkoos het Parlement ook drie gewestelijke staatssecretarissen, twee Franstalige en één Nederlandstalige. Zij zijn geen lid van de regering, maar wonen alle of sommige vergaderingen bij. Elke staatssecretaris is toegevoegd aan een regeringslid, dat de bevoegdheden bepaalt.",
+        "role": "De regering oefent de uitvoerende macht uit: zij legt ordonnanties voor aan het Parlement, beheert de administratie en voert het gewestelijk beleid uit.",
+        "sourceLabel": "Bronnen:",
+        "official": "be.brussels, namen en bevoegdheden van de regeringsleden",
+        "oath": "The Brussels Times, verkiezing en eedaflegging (in het Engels)",
+        "consulted": "(pagina's geraadpleegd op 17 december 2026)"
       },
       "parliament": {
         "title": "Het Brussels Parlement",
@@ -1465,7 +1475,7 @@
       },
       "beliris": {
         "title": "Beliris: de federaal-Brusselse link",
-        "description": "Het samenwerkingsakkoord Beliris, gesloten tussen de federale staat en het Gewest, financiert grote infrastructuurprojecten in Brussel: de metro (lijn 3), renovatie van openbare gebouwen, culturele en sportieve projecten. Beliris vertegenwoordigt ongeveer 125 miljoen euro per jaar en is een vorm van compensatie voor de hoofdstedelijke rol die Brussel speelt."
+        "description": "Het samenwerkingsakkoord Beliris, gesloten tussen de federale staat en het Gewest, financiert grote infrastructuurprojecten in Brussel: de metro (lijn 3), renovatie van openbare gebouwen, culturele en sportieve projecten. De federale dotatie voor Beliris bedraagt 143 miljoen euro per jaar voor 2025 en 2026 en is een vorm van compensatie voor de hoofdstedelijke rol die Brussel speelt."
       },
       "justice": {
         "title": "Justitie in Brussel",
@@ -1670,6 +1680,9 @@
     "protoCounterTitle": "Brusselse regering",
     "protoCounterSince": "dagen in functie, sinds de eedaflegging van {date}",
     "protoFormatsTitle": "Op de hoogte blijven",
+    "protoEspressoRythme": "Van maandag tot vrijdag",
+    "protoEspressoTeaser": "90 seconden om Brussel te begrijpen. In het Frans.",
+    "protoEspressoCta": "Ontdek de podcast",
     "protoWeekly": "Elke week",
     "protoDigestName": "De digest",
     "protoDigestWhat": "Wat er in het Gewest bewoog, beloften nagekomen of niet.",
@@ -1760,13 +1773,16 @@
     "copied": "Link gekopieerd!",
     "shareVia": "Delen via",
     "email": "E-mail",
+    "newWindow": "(opent in een nieuw venster)",
     "cite": "Citeren",
     "standard": "Standaard",
     "academic": "Academisch (APA)",
     "copy": "Kopiëren",
     "citationCopied": "Citaat gekopieerd!",
     "exportBibtex": "BibTeX exporteren",
-    "close": "Sluiten"
+    "close": "Sluiten",
+    "citeStandardTemplate": "Brussels Governance Monitor, ‘{title}’. Bijgewerkt op {date}. {url}",
+    "citeApaTemplate": "Brussels Governance Monitor. ({year}, {date}). {title}. Geraadpleegd op {today}, van {url}"
   },
   "feedback": {
     "button": "Fout melden",
@@ -2397,6 +2413,7 @@
       "unconfirmed": "Niet bevestigd"
     },
     "scrollyBeta": "bèta",
+    "scrollyLink": "Immersieve weergave",
     "suggest": {
       "title": "Ontbreekt er een dossier?",
       "description": "Stel een Brussels dossier voor dat we zouden moeten volgen.",
@@ -2581,7 +2598,7 @@
     "metaDescription": "Het jaaroverzicht 2026 van de Brussels Governance Monitor: het jaar in Brussel en het jaar van het project, elk cijfer met zijn bron.",
     "titre": "Brussel, 2026",
     "eyebrow": "Brussels Governance Monitor · jaaroverzicht",
-    "fil": "Twee eerste jaren die in dezelfde week beginnen: dat van een regering, en dat van een site die haar volgt.",
+    "fil": "Twee eerste jaren die met acht dagen verschil beginnen: dat van een site, en dan dat van de regering die ze volgt.",
     "chapitre": "Hoofdstuk {numero} van 4",
     "c1Titre": "Opening",
     "c1SousTitre": "van februari tot december 2026",
@@ -2596,7 +2613,7 @@
     "c3Titre": "BGM, het jaar van het project",
     "c3SousTitre": "wat het project heeft gebouwd, wat het publiek ermee deed",
     "audienceEtiquette": "Maandelijkse bezoeken",
-    "audiencePhrase": "Het aantal bezoeken is meer dan verdubbeld tussen {depart}, de eerste volledige maand, en {arrivee} 2026.",
+    "audiencePhrase": "Het aantal bezoeken is bijna verdrievoudigd tussen {depart}, de eerste volledige maand, en {arrivee} 2026.",
     "audienceSource": "Umami · {departValeur} bezoeken in {depart}, {arriveeValeur} in {arrivee} · bezoeken, geen bezoekers",
     "courbeTitre": "Bezoeken per maand, van {debut} tot {fin}",
     "courbeAlt": "Maandelijkse bezoeken in 2026: {liste}.",

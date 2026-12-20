@@ -44,6 +44,7 @@ import { RelatedDossiers } from '@/components/related-dossiers';
 import { TableOfContents } from '@/components/table-of-contents';
 import { SupportBanner } from '@/components/support-cta';
 import { TrackedLink } from '@/components/tracked-link';
+import { getAlerteSpeciale } from '@/lib/a-la-une';
 
 /**
  * Un seul nom d'événement Umami pour tous les liens internes de la page ; la
@@ -169,6 +170,8 @@ export default async function DossierDetailPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
       />
+      {/* Repère lu par globals.css : l'alerte du haut de page ne renvoie pas vers la page où l'on est déjà. */}
+      {getAlerteSpeciale(locale as Locale)?.slug === card.slug && <span hidden data-masque-alerte="" />}
       <DossierDetail card={card} locale={locale as Locale} isFallback={isFallback} siteUrl={siteUrl} />
     </>
   );
@@ -273,7 +276,6 @@ function DossierDetail({
             <a
               href={`/${locale}/dossiers/${getLocalizedSlug(card, locale as Locale)}/scrolly`}
               className="inline-flex items-center gap-1.5 rounded-full border border-brand-600 bg-brand-50 px-3 py-1 text-sm font-medium text-brand-800 transition-colors hover:bg-brand-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-700 focus-visible:ring-offset-2"
-              aria-label="Ouvrir la vue immersive scrollytelling de ce dossier"
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -288,8 +290,8 @@ function DossierDetail({
                   clipRule="evenodd"
                 />
               </svg>
-              Vue immersive
-              <span className="text-[10px] uppercase tracking-wide text-brand-700">{t('scrollyBeta')}</span>
+              {t('scrollyLink')}
+              <span className="text-xs uppercase tracking-wide text-brand-700">{t('scrollyBeta')}</span>
             </a>
           )}
         </div>
@@ -310,14 +312,14 @@ function DossierDetail({
             url={`${siteUrl}/${locale}/dossiers/${getLocalizedSlug(card, locale as Locale)}`}
             title={card.title}
             description={card.summary}
-            labels={{ share: tShare('share'), copyLink: tShare('copyLink'), copied: tShare('copied'), shareVia: tShare('shareVia'), email: tShare('email') }}
+            labels={{ share: tShare('share'), copyLink: tShare('copyLink'), copied: tShare('copied'), shareVia: tShare('shareVia'), email: tShare('email'), newWindow: tShare('newWindow') }}
           />
           <CiteButton
             url={`${siteUrl}/${locale}/dossiers/${getLocalizedSlug(card, locale as Locale)}`}
             title={card.title}
             date={card.lastModified}
             locale={locale}
-            labels={{ cite: tShare('cite'), standard: tShare('standard'), academic: tShare('academic'), copy: tShare('copy'), copied: tShare('citationCopied'), exportBibtex: tShare('exportBibtex'), close: tShare('close') }}
+            labels={{ cite: tShare('cite'), standard: tShare('standard'), academic: tShare('academic'), copy: tShare('copy'), copied: tShare('citationCopied'), exportBibtex: tShare('exportBibtex'), close: tShare('close'), standardCitation: tShare.raw('citeStandardTemplate'), apaCitation: tShare.raw('citeApaTemplate') }}
           />
         </div>
 

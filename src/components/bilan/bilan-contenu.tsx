@@ -136,6 +136,8 @@ export function BilanContenu({ bilan, locale, t }: { bilan: Bilan; locale: Langu
 
         {autres.map((f, i) => {
           const place = FAITS_PLACES[i] ?? FAITS_PLACES[FAITS_PLACES.length - 1];
+          // Sous la grande tuile, les faits vont par paires : le dernier resté seul prend la rangée.
+          const seul = i >= 5 && i === autres.length - 1 && i % 2 === 1;
           return (
             <Tuile
               key={f.id}
@@ -144,7 +146,7 @@ export function BilanContenu({ bilan, locale, t }: { bilan: Bilan; locale: Langu
               source={f.source}
               libelles={libelles(f.source)}
               lien={lien(f)}
-              className={place.classe}
+              className={seul ? 'bilan-col-6' : place.classe}
             >
               <GrandChiffre
                 valeur={f.valeur[locale]}

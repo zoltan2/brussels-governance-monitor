@@ -117,7 +117,7 @@ describe('GrandChiffre', () => {
 describe('CourbeVisites', () => {
   const { projet } = getBilan();
 
-  it('en allemand : role="img" et une alternative qui donne les neuf valeurs et les mois en allemand', () => {
+  it('en allemand : role="img" et une alternative qui donne les dix valeurs et les mois en allemand', () => {
     const { container } = render(
       <CourbeVisites
         points={projet.visites}
@@ -130,10 +130,10 @@ describe('CourbeVisites', () => {
     const svg = container.querySelector('svg')!;
     expect(svg.getAttribute('role')).toBe('img');
     const alt = svg.getAttribute('aria-label')!;
-    for (const v of ['2.546', '2.434', '1.697', '1.848', '3.831', '3.848', '4.349', '5.807', '6.282']) {
+    for (const v of ['2.546', '2.434', '1.697', '1.848', '3.831', '3.848', '4.349', '5.807', '6.282', '7.168']) {
       expect(alt).toContain(v);
     }
-    for (const mois of ['Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober']) {
+    for (const mois of ['Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November']) {
       expect(alt).toContain(mois);
     }
     expect(alt).toMatch(/^Monatliche Besuche 2026/);
@@ -156,12 +156,12 @@ describe('CourbeVisites', () => {
 
   it('les points sont calculés depuis les données (le plus haut en haut)', () => {
     const { container } = render(
-      <CourbeVisites points={projet.visites} locale="fr" depart="2026-03" arrivee="2026-10" alternative={(l) => l} />,
+      <CourbeVisites points={projet.visites} locale="fr" depart="2026-03" arrivee="2026-11" alternative={(l) => l} />,
     );
     const pts = container.querySelector('polyline')!.getAttribute('points')!.trim().split(/\s+/);
-    expect(pts).toHaveLength(9);
+    expect(pts).toHaveLength(10);
     const ys = pts.map((p) => Number(p.split(',')[1]));
-    expect(Math.min(...ys)).toBe(ys[8]); // octobre, le maximum
+    expect(Math.min(...ys)).toBe(ys[9]); // novembre, le maximum
     expect(Math.max(...ys)).toBe(ys[2]); // avril, le creux
   });
 });
@@ -220,7 +220,7 @@ describe('BilanContenu (page complète)', () => {
 
   it('la hausse d\'audience est calculée depuis les données, pas écrite en dur', () => {
     const b = structuredClone(getBilan());
-    expect(rendre('fr', b).container.textContent).toContain('+158 %');
+    expect(rendre('fr', b).container.textContent).toContain('+194 %');
     cleanup();
     b.projet.arrivee = '2026-09';
     expect(rendre('fr', b).container.textContent).toContain('+139 %');
@@ -244,9 +244,26 @@ describe('BilanContenu (page complète)', () => {
     for (const t of tuilesAvecChiffre) expect(t.querySelector('.bilan-src'), t.textContent ?? '').not.toBeNull();
   });
 
+  it('un dernier fait resté seul sur sa rangée la remplit', () => {
+    const b = structuredClone(getBilan());
+    expect(b.faits).toHaveLength(7);
+    const classe = (bilan: Bilan) => {
+      const { getByText } = rendre('fr', bilan);
+      return getByText('12 décembre').closest('.bilan-tuile')!.className;
+    };
+    expect(classe(b)).toContain('bilan-col-6');
+    cleanup();
+    b.faits.push({ ...b.faits[1], id: 'huitieme' });
+    expect(classe(b)).toContain('bilan-col-3');
+  });
+
   it('une donnée provisoire est signalée comme telle', () => {
-    const { container } = rendre('fr');
+    const b = structuredClone(getBilan());
+    b.faits[1].provisoire = true;
+    const { container } = rendre('fr', b);
     expect(container.textContent).toContain('donnée provisoire, à vérifier');
+    cleanup();
+    expect(rendre('fr').container.textContent).not.toContain('donnée provisoire');
   });
 
   it('allemand long dans une petite tuile : le titre passe à la ligne, le chiffre jamais', () => {

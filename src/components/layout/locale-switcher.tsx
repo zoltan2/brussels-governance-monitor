@@ -4,60 +4,64 @@
 'use client';
 
 import { useLocale, useTranslations } from 'next-intl';
-import { usePathname, useRouter } from '@/i18n/navigation';
+import { Link, usePathname } from '@/i18n/navigation';
 import { useParams } from 'next/navigation';
-import { routing, type Locale } from '@/i18n/routing';
+import { routing } from '@/i18n/routing';
 
+/**
+ * Choix de la langue : une liste de liens, pas un <select>.
+ *
+ * L'ancien <select> changeait de page dès que sa valeur changeait : sous
+ * Windows ou Firefox, une flèche du clavier suffisait (WCAG 3.2.2, technique
+ * d'échec F37, audit du 13/12/2026). Un lien ne part que sur activation.
+ *
+ * Texte visible : le code (FR, NL, EN, DE) ; le nom complet suit pour les
+ * lecteurs d'écran, ce qui garde le code dans le nom accessible (2.5.3).
+ * La langue courante n'est pas un lien : elle porte aria-current.
+ */
 export function LocaleSwitcher() {
   const t = useTranslations('locale');
   const locale = useLocale();
-  const router = useRouter();
-  // usePathname() returns the INTERNAL route pattern (e.g. '/domains/[slug]')
+  // usePathname() rend le MOTIF interne de la route (ex. '/domains/[slug]') ;
+  // useParams() rend les valeurs réelles (ex. { slug: 'mobility' }).
   const pathname = usePathname();
-  // useParams() returns the ACTUAL param values (e.g. { slug: 'mobility' })
   const params = useParams();
+  const slug = typeof params?.slug === 'string' ? params.slug : undefined;
 
-  function onSelectChange(e: React.ChangeEvent<HTMLSelectElement>) {
-    const nextLocale = e.target.value as Locale;
-    const slug = typeof params?.slug === 'string' ? params.slug : undefined;
-
-    if (slug) {
-      // Dynamic route: pathname is already the pattern '/domains/[slug]'
-      // Pass it with actual slug value from useParams()
-      router.replace(
-        { pathname, params: { slug } } as Parameters<typeof router.replace>[0],
-        { locale: nextLocale },
-      );
-    } else {
-      // Static route: pathname is the internal key like '/glossary'
-      router.replace(
-        pathname as Parameters<typeof router.replace>[0],
-        { locale: nextLocale },
-      );
-    }
-  }
+  const href = (
+    slug ? { pathname, params: { slug } } : pathname
+  ) as Parameters<typeof Link>[0]['href'];
 
   return (
-    <label htmlFor="locale-select" className="relative">
-      <span className="sr-only">{t('switchTo')}</span>
-      <select
-        id="locale-select"
-        name="language"
-        defaultValue={locale}
-        onChange={onSelectChange}
-        className="appearance-none rounded-md border border-neutral-500 bg-neutral-50 px-3 py-1.5 pr-8 text-sm text-neutral-700 hover:border-neutral-600 focus-visible:border-brand-600 focus-visible:ring-1 focus-visible:ring-brand-600"
-      >
-        {routing.locales.map((l) => (
-          <option key={l} value={l}>
-            {t(l)}
-          </option>
-        ))}
-      </select>
-      <span className="pointer-events-none absolute right-2 top-1/2 -translate-y-1/2 text-neutral-500">
-        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
-          <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-        </svg>
-      </span>
-    </label>
+    <ul aria-label={t('switchTo')} className="flex items-center gap-1 text-sm">
+      {routing.locales.map((l) => {
+        const code = l.toUpperCase();
+        const nom = <span className="sr-only">{t(l)}</span>;
+        return (
+          <li key={l}>
+            {l === locale ? (
+              <span
+                aria-current="true"
+                lang={l}
+                className="inline-flex min-h-6 min-w-6 items-center justify-center rounded-md bg-brand-900 px-2 py-1 font-semibold text-neutral-50"
+              >
+                <span>{code}</span>{' '}
+                {nom}
+              </span>
+            ) : (
+              <Link
+                href={href}
+                locale={l}
+                lang={l}
+                className="inline-flex min-h-6 min-w-6 items-center justify-center rounded-md px-2 py-1 font-medium text-neutral-700 underline-offset-2 hover:bg-neutral-100 hover:text-brand-900 hover:underline focus-visible:ring-1 focus-visible:ring-brand-600"
+              >
+                <span>{code}</span>{' '}
+                {nom}
+              </Link>
+            )}
+          </li>
+        );
+      })}
+    </ul>
   );
 }

@@ -10,7 +10,6 @@ import { generateUnsubscribeToken } from '@/lib/token';
 import { listUnsubscribeHeaders } from '@/lib/list-unsubscribe';
 import { collectDigestUpdates, filterUpdatesForSubscriber } from '@/lib/digest-updates';
 import DigestEmail, { generateDigestPlainText } from '@/emails/digest';
-import { encartSondageDigest } from '@/lib/sondage/encart-digest';
 import type { Locale } from '@/i18n/routing';
 import { getDigestEntries } from '@/lib/content';
 import { magazineUrlForSubscriber } from '@/lib/magazine/email-link';
@@ -181,6 +180,7 @@ export const POST = auth(async function POST(req) {
 
     const emailProps = {
       locale,
+      week: digest.week,
       updates,
       weekOf,
       unsubscribeUrl,
@@ -196,7 +196,6 @@ export const POST = auth(async function POST(req) {
       feedbackYesUrl: `${siteUrl}/digest/feedback?week=${digest.week}&vote=yes&lang=${locale}`,
       feedbackNoUrl: `${siteUrl}/digest/feedback?week=${digest.week}&vote=no&lang=${locale}`,
       magazineUrl,
-      sondage: encartSondageDigest(locale, siteUrl),
     };
 
     // eslint-disable-next-line @typescript-eslint/no-explicit-any

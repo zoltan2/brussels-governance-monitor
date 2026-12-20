@@ -712,3 +712,7 @@ details[open] .wc-clamp { -webkit-line-clamp: unset; }
 .wc-less { display: none; margin-top: 0.25rem; }
 details[open] .wc-more { display: none; }
 details[open] .wc-less { display: block; }
+
+/* Alerte spéciale (src/components/alerte-speciale.tsx) : masquée sur la page du
+   dossier vers lequel elle renvoie, qui pose un repère [data-masque-alerte]. */
+body:has([data-masque-alerte]) [data-alerte-speciale] { display: none; }

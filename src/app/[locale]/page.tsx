@@ -14,6 +14,8 @@ import { LatestUpdateBar } from '@/components/latest-update-bar';
 import { GovernmentTable } from '@/components/government-table';
 import { SupportCtaHome } from '@/components/support-cta';
 import { domainBadgeClass, dossierBadgeClass } from '@/lib/status-badge';
+import { CarteALaUne } from '@/components/carte-a-la-une';
+import { getDossierDuMoment } from '@/lib/a-la-une';
 import {
   getDomainCards,
   getSectorCards,
@@ -27,6 +29,7 @@ import { getActiveSignals } from '@/lib/radar';
 import { getHomepageBlurb, selectHomepageSignals } from '@/lib/homepage-signals';
 import { getSiteStats } from '@/lib/site-stats';
 import { getLatestUpdate } from '@/lib/changelog';
+import { BandeauNouveautes } from '@/components/bandeau-nouveautes';
 import { editionUrl, isMagazineLocale, type MagazineLocale } from '@/lib/magazine/locales';
 import { cn, formatDate } from '@/lib/utils';
 import { Link } from '@/i18n/navigation';
@@ -44,6 +47,7 @@ import { BandeauBilan } from '@/components/bilan/bandeau-accueil';
 import governmentData from '../../../data/government.json';
 import { CommitmentsBarometer } from '@/components/commitments-barometer';
 import commitmentsData from '../../../data/commitments.json';
+import espressoData from '../../../data/espresso.json';
 import {
   ArrowRight,
   ChevronRight,
@@ -60,6 +64,7 @@ import {
   Radio,
   type LucideIcon,
 } from 'lucide-react';
+import { Tasse } from '@/components/espresso/tasse';
 import { TrackedAnchor, TrackedLink } from '@/components/tracked-link';
 
 // Le Stuut et le magazine portent la même serif que leurs propres sites.
@@ -239,6 +244,9 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         locale={locale}
       />
 
+      {/* Le dossier du moment (data/a-la-une.json), juste sous les faits du jour. */}
+      <CarteALaUne dossier={getDossierDuMoment(loc)} locale={loc} />
+
       <section className="py-6 md:py-8">
         {/* La paire de l'accueil : surveiller à gauche,
             comprendre à droite. Le 3fr va à la surveillance, qui porte des phrases de
@@ -271,6 +279,9 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       <DomainsPreview cards={homeDomains} locale={locale} totalCount={domainCards.length} />
 
       <SectorsPreview cards={homeSectors} locale={locale} totalCount={sectorCards.length} />
+
+      {/* Nouveautés du site : entre « Secteurs clés » et le quiz (choix du 08/12/2026). */}
+      <BandeauNouveautes locale={loc} />
 
       {/* Dans cet ordre : le quiz, puis les chiffres et l'appel au soutien, juste
           avant « Restez informé ». */}
@@ -493,7 +504,7 @@ function WhatWeWatch({
     // La gouttière vient désormais du lg:gap-x-8 de la grille parente, plus d'une
     // marge intérieure : sans elle, les colonnes se touchaient et ce titre percutait
     // « Tout l'historique ».
-    <div aria-labelledby="watch-title" className="min-w-0">
+    <section aria-labelledby="watch-title" className="min-w-0">
       {/* Titre de colonne avec son icône. Le libellé reste
           « Ce qu'on surveille » et non « Suivre » : titre choisi en cours de projet. */}
       <div className="mb-4 flex items-center gap-2">
@@ -566,7 +577,7 @@ function WhatWeWatch({
           </div>
         </div>
       </div>
-    </div>
+    </section>
   );
 }
 
@@ -599,7 +610,7 @@ function UnderstandColumn({ locale }: { locale: string }) {
   ];
 
   return (
-    <div aria-labelledby="understand-title" className="min-w-0">
+    <section aria-labelledby="understand-title" className="min-w-0">
       <div className="mb-4 flex items-center gap-2">
         <BookOpen size={18} className="text-neutral-500" aria-hidden={true} />
         <h2
@@ -641,7 +652,7 @@ function UnderstandColumn({ locale }: { locale: string }) {
       <div className="mt-4">
         <GovernmentTable locale={locale} inline />
       </div>
-    </div>
+    </section>
   );
 }
 
@@ -744,8 +755,8 @@ function DossiersPreview({
                 eventData={{ type: 'dossier', slug: card.slug }}
                 className={cn(cardClass, i >= MOBILE_CARDS && 'max-md:hidden')}
               >
-                <div className="flex items-start justify-between gap-3">
-                  <h3 className="text-base font-semibold leading-snug text-neutral-900">
+                <div className="flex flex-wrap items-start justify-between gap-3">
+                  <h3 className="min-w-0 hyphens-auto break-words text-base font-semibold leading-snug text-neutral-900">
                     {card.title}
                   </h3>
                   <span className={dossierBadgeClass(card.phase)}>{td(`phase.${card.phase}`)}</span>
@@ -1169,6 +1180,32 @@ function FormatsSection({
             </FormatCard>
           )}
         </div>
+
+        {/* Podcast : fond nuit figé, comme sur sa page, pour que la tasse reste lisible
+            dans tous les modes d'affichage. Contrastes sur #0d2234 : blanc 16:1,
+            brume 11:1, crema 8:1. Interrupteur : data/espresso.json. */}
+        {espressoData.carteAccueil && (
+          <>
+            <RowLabel>
+              <span className="mt-6 block">{t('protoEspressoRythme')}</span>
+            </RowLabel>
+            <div className="relative flex items-center gap-4 rounded-lg bg-[#0d2234] p-4 text-white focus-within:ring-2 focus-within:ring-brand-700 focus-within:ring-offset-2 focus-within:ring-offset-neutral-50 sm:gap-6 print:hidden">
+              <Tasse f={0.6} className="h-20 w-20 shrink-0 sm:h-24 sm:w-24" />
+              <div className="min-w-0">
+                <h4 className="text-lg font-bold leading-tight sm:text-xl">Bruxelles Espresso</h4>
+                <p className="mt-1 text-sm leading-snug text-[#c5d9eb]">{t('protoEspressoTeaser')}</p>
+                <TrackedLink
+                  href="/espresso"
+                  event="accueil-espresso"
+                  className="mt-1 inline-flex min-h-6 items-center gap-1 text-sm font-semibold text-[#f2a93b] after:absolute after:inset-0 after:content-[''] hover:underline focus-visible:outline-none"
+                >
+                  {t('protoEspressoCta')}
+                  <ArrowRight size={14} aria-hidden={true} />
+                </TrackedLink>
+              </div>
+            </div>
+          </>
+        )}
       </div>
     </section>
   );

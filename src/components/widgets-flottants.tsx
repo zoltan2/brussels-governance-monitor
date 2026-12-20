@@ -3,18 +3,14 @@
 
 'use client';
 
-// Bulle du chat et panneau de jeux, montés sur toutes les pages SAUF celles de
-// src/lib/pages-sans-widgets.ts (le sondage lecteurs). Non montés plutôt que
-// masqués : ni bouton dans l'ordre de tabulation, ni code des jeux chargé.
+// Bulle du chat et panneau de jeux, montés sur toutes les pages. L'exception du
+// sondage lecteurs (src/lib/pages-sans-widgets.ts) a disparu avec la page, après
+// la clôture du 06/12/2026.
 
-import { usePathname } from 'next/navigation';
 import { ChatWidget } from '@/components/chat-widget';
 import { GamesPanel } from '@/components/games-panel';
-import { estPageSansWidgets } from '@/lib/pages-sans-widgets';
 
 export function WidgetsFlottants({ locale }: { locale: string }) {
-  const chemin = usePathname();
-  if (estPageSansWidgets(chemin)) return null;
   return (
     <>
       <ChatWidget />

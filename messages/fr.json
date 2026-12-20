@@ -25,6 +25,8 @@
     "description": "Rendre la gouvernance bruxelloise visible, vérifiable et compréhensible"
   },
   "nav": {
+    "mainNavLabel": "Navigation principale",
+    "menuLabel": "Menu",
     "skipToContent": "Aller au contenu",
     "home": "Accueil",
     "domains": "Domaines",
@@ -65,10 +67,10 @@
       "resolved": "Résolu"
     },
     "statusCitizen": {
-      "blocked": "Ce dossier ne peut pas avancer sans nouveau gouvernement.",
-      "delayed": "Ce dossier a pris du retard par rapport à son calendrier officiel.",
-      "ongoing": "Ce dossier avance normalement dans le cadre actuel.",
-      "resolved": "Ce dossier est terminé. Une décision officielle a été prise."
+      "blocked": "Ce domaine ne peut pas avancer sans nouveau gouvernement.",
+      "delayed": "Ce domaine a pris du retard par rapport au calendrier officiel.",
+      "ongoing": "Ce domaine avance normalement dans le cadre actuel.",
+      "resolved": "Une décision officielle a été prise dans ce domaine."
     },
     "confidence": {
       "official": "Source officielle",
@@ -163,6 +165,7 @@
     "communes": "Communes",
     "dossiers": "Dossiers",
     "changelog": "Mises à jour",
+    "whatsNew": "Nouveautés",
     "radar": "Radar",
     "press": "Presse & données",
     "podcast": "Podcast",
@@ -562,9 +565,10 @@
       "anthropic": "Anthropic (assistant IA) : traite les questions posées à l'assistant BGM pour produire les réponses. Société américaine. Les questions ne sont pas liées à une identité, et l'adresse email que l'assistant peut demander ne lui est pas transmise.",
       "database": "Base de données : une base SQLite sur notre propre serveur, chez Hetzner en Allemagne, contient le registre des précommandes du livre (prénom et adresse email), les votes de la consultation sur la page d'accueil, avec l'adresse email des votants qui l'ont laissée, le journal de l'assistant (questions posées et empreintes des adresses email données pour débloquer des questions), les identifiants des paiements Stripe de l'accès à l'assistant le registre des désabonnements, qui ne garde qu'une empreinte de l'adresse, et le sondage lecteurs du digest : des réponses anonymes et, à part, l'adresse email et/ou le numéro de téléphone des volontaires pour un échange (voir la section qui lui est consacrée).",
       "dropbox": "Dropbox (sauvegarde) : une copie de cette base de données est envoyée toutes les six heures vers un espace Dropbox, pour pouvoir la restaurer en cas de panne du serveur. Depuis le 29 septembre 2026, ces copies sont chiffrées sur notre serveur avant leur envoi : Dropbox ne peut pas les lire. Les copies antérieures, non chiffrées, ont été supprimées ce jour-là. Société américaine.",
-      "legalBasis": "Base légale : intérêt légitime (article 6.1.f du RGPD) pour Hetzner, Cloudflare, Umami, la base de données, sa sauvegarde chez Dropbox et Anthropic ; consentement (article 6.1.a) pour Resend ; exécution du contrat (article 6.1.b) pour Stripe.",
+      "op3": "OP3 (mesure d'audience des podcasts) : compte les téléchargements de nos podcasts, Bruxelles Espresso, Le Briefing BGM et De Briefing BGM. Quand une application de podcast télécharge un épisode, la demande passe par op3.dev avant d'arriver au fichier. OP3 enregistre la date, l'épisode, l'application ou l'appareil annoncé, la zone géographique et l'opérateur réseau déduits de l'adresse IP, et l'adresse IP elle-même sous forme d'empreinte et sous forme chiffrée, avec des clés renouvelées chaque mois. Aucun cookie n'est déposé. Les statistiques d'écoute sont publiques, sans adresse IP. OP3 n'indique pas de durée de conservation. Les lecteurs audio de ce site ne passent pas par OP3. Projet indépendant, hébergé chez Cloudflare, société américaine : https://op3.dev/privacy",
+      "legalBasis": "Base légale : intérêt légitime (article 6.1.f du RGPD) pour Hetzner, Cloudflare, Umami, la base de données, sa sauvegarde chez Dropbox, Anthropic et OP3 ; consentement (article 6.1.a) pour Resend ; exécution du contrat (article 6.1.b) pour Stripe.",
       "statusPage": "Page de statut du service : https://status.governance.brussels",
-      "transfers": "Transferts hors UE : le serveur du site, les statistiques et la base de données sont en Europe. Une copie de sauvegarde de la base est confiée à Dropbox, société américaine. Resend, Stripe, Anthropic (États-Unis) et Cloudflare (société américaine) opèrent sous clauses contractuelles types (SCCs) ou certification EU-US Data Privacy Framework (DPF). Les DPA de ces quatre services sont acceptés avec leurs conditions d'utilisation."
+      "transfers": "Transferts hors UE : le serveur du site, les statistiques et la base de données sont en Europe. Une copie de sauvegarde de la base est confiée à Dropbox, société américaine. Resend, Stripe, Anthropic (États-Unis) et Cloudflare (société américaine) opèrent sous clauses contractuelles types (SCCs) ou certification EU-US Data Privacy Framework (DPF). Les DPA de ces quatre services sont acceptés avec leurs conditions d'utilisation. Les données de téléchargement des podcasts sont traitées par OP3 sur le réseau mondial de Cloudflare, donc potentiellement hors de l'UE."
     },
     "games": {
       "title": "Jeux quotidiens (Stuut et Amai)",
@@ -1157,7 +1161,7 @@
         "euStatus": "Opérationnel",
         "federal": "État fédéral",
         "federalExamples": "Sécurité sociale, justice, fiscalité, SNCB, défense",
-        "federalStatus": "Opérationnel (gouv. Arizona)",
+        "federalStatus": "Affaires courantes depuis le 12 décembre 2026",
         "region": "Région de Bruxelles-Capitale",
         "regionExamples": "Logement, emploi, mobilité, environnement, budget régional",
         "regionStatus": "Opérationnel (gouv. Dilliès)",
@@ -1179,7 +1183,7 @@
       "federal": {
         "title": "L'État fédéral",
         "competences": "L'État fédéral gère la sécurité sociale (chômage, pensions, soins de santé), la justice, la police fédérale, la fiscalité nationale, le rail (SNCB/NMBS) et la défense. Ces compétences impactent directement les Bruxellois : les allocations de chômage, les remboursements de soins de santé et les trains qui desservent Bruxelles dépendent du fédéral, pas de la Région.",
-        "asymmetry": "Le gouvernement fédéral (coalition Arizona) est opérationnel depuis début 2025. Il prend des décisions qui impactent Bruxelles — réformes fiscales, refinancement des entités fédérées, accords de coopération. Pendant 613 jours, la Région n'avait pas de gouvernement de plein exercice pour défendre ses intérêts dans ces négociations. Depuis février 2026, le gouvernement Dilliès peut à nouveau représenter Bruxelles au niveau fédéral."
+        "asymmetry": "Le gouvernement fédéral (coalition Arizona), en place depuis début 2025, expédie les affaires courantes depuis que le Roi a accepté sa démission le 12 décembre 2026. Il a pris des décisions qui impactent Bruxelles — réformes fiscales, refinancement des entités fédérées, accords de coopération. Pendant 613 jours, la Région n'avait pas de gouvernement de plein exercice pour défendre ses intérêts dans ces négociations. Depuis février 2026, le gouvernement Dilliès peut à nouveau représenter Bruxelles au niveau fédéral. Ce que la chute du gouvernement fédéral change pour Bruxelles est détaillé dans <link>le dossier consacré</link>."
       },
       "regions": {
         "title": "Les trois Régions : une asymétrie inédite",
@@ -1342,8 +1346,14 @@
       "subtitle": "Gouvernement, Parlement, compétences et budget de la Région",
       "intro": "La Région de Bruxelles-Capitale est l'une des trois Régions de Belgique, créée par la loi spéciale du 12 janvier 1989. Elle exerce des compétences propres sur un territoire de 161 km² abritant 1,2 million d'habitants et 19 communes.",
       "government": {
-        "title": "Le gouvernement régional",
-        "description": "Le gouvernement bruxellois est composé d'un Ministre-Président et de quatre ministres, dont au moins deux de chaque groupe linguistique (francophone et néerlandophone). Il est assisté de trois secrétaires d'État régionaux. Le gouvernement exerce le pouvoir exécutif : il propose des ordonnances au Parlement, gère l'administration et met en œuvre les politiques régionales."
+        "title": "Comment est composé le gouvernement de la Région de Bruxelles-Capitale ?",
+        "description": "Le gouvernement de la Région de Bruxelles-Capitale compte cinq membres : un ministre-président francophone et quatre ministres, deux francophones et deux néerlandophones. Ils sont élus par le Parlement bruxellois. Le gouvernement actuel a prêté serment le 14 février 2026.",
+        "secretaries": "Sur proposition du gouvernement, le Parlement a aussi élu trois secrétaires d'État régionaux, deux francophones et un néerlandophone. Ils ne sont pas membres du gouvernement, mais assistent à tout ou partie de ses réunions. Chacun est adjoint à un membre du gouvernement, qui fixe ses compétences.",
+        "role": "Le gouvernement exerce le pouvoir exécutif : il propose des ordonnances au Parlement, gère l'administration et met en œuvre les politiques régionales.",
+        "sourceLabel": "Sources :",
+        "official": "be.brussels, noms et compétences des membres du gouvernement",
+        "oath": "The Brussels Times, élection et prestation de serment",
+        "consulted": "(pages consultées le 17 décembre 2026)"
       },
       "parliament": {
         "title": "Le Parlement bruxellois",
@@ -1465,7 +1475,7 @@
       },
       "beliris": {
         "title": "Beliris : le lien fédéral-bruxellois",
-        "description": "L'accord de coopération Beliris, conclu entre l'État fédéral et la Région, finance des grands projets d'infrastructure à Bruxelles : le métro (ligne 3), la rénovation de bâtiments publics, des projets culturels et sportifs. Beliris représente environ 125 millions d'euros par an et constitue une forme de compensation pour le rôle de capitale que joue Bruxelles."
+        "description": "L'accord de coopération Beliris, conclu entre l'État fédéral et la Région, finance des grands projets d'infrastructure à Bruxelles : le métro (ligne 3), la rénovation de bâtiments publics, des projets culturels et sportifs. La dotation fédérale de Beliris s'élève à 143 millions d'euros par an pour 2025 et 2026 et constitue une forme de compensation pour le rôle de capitale que joue Bruxelles."
       },
       "justice": {
         "title": "La justice à Bruxelles",
@@ -1670,6 +1680,9 @@
     "protoCounterTitle": "Gouvernement bruxellois",
     "protoCounterSince": "jours d'exercice, depuis la prestation de serment du {date}",
     "protoFormatsTitle": "Restez au courant",
+    "protoEspressoRythme": "Du lundi au vendredi",
+    "protoEspressoTeaser": "90 secondes pour comprendre Bruxelles.",
+    "protoEspressoCta": "Découvrir le podcast",
     "protoWeekly": "Chaque semaine",
     "protoDigestName": "Le digest",
     "protoDigestWhat": "Ce qui a bougé dans la Région, promesses tenues ou non.",
@@ -1760,13 +1773,16 @@
     "copied": "Lien copié !",
     "shareVia": "Partager via",
     "email": "Email",
+    "newWindow": "(s'ouvre dans une nouvelle fenêtre)",
     "cite": "Citer",
     "standard": "Standard",
     "academic": "Académique (APA)",
     "copy": "Copier",
     "citationCopied": "Citation copiée !",
     "exportBibtex": "Exporter BibTeX",
-    "close": "Fermer"
+    "close": "Fermer",
+    "citeStandardTemplate": "Brussels Governance Monitor, « {title} ». Mis à jour le {date}. {url}",
+    "citeApaTemplate": "Brussels Governance Monitor. ({year}, {date}). {title}. Récupéré le {today}, de {url}"
   },
   "feedback": {
     "button": "Signaler une erreur",
@@ -2397,6 +2413,7 @@
       "unconfirmed": "Non confirmé"
     },
     "scrollyBeta": "bêta",
+    "scrollyLink": "Vue immersive",
     "suggest": {
       "title": "Un dossier manque ?",
       "description": "Proposez un dossier bruxellois que nous devrions suivre.",
@@ -2581,7 +2598,7 @@
     "metaDescription": "Le bilan 2026 du Brussels Governance Monitor : l'année à Bruxelles et l'année du projet, chaque chiffre avec sa source.",
     "titre": "Bruxelles, 2026",
     "eyebrow": "Brussels Governance Monitor · bilan",
-    "fil": "Deux premières années qui commencent la même semaine : celle d'un gouvernement, celle d'un site qui le suit.",
+    "fil": "Deux premières années qui commencent à huit jours d'intervalle : celle d'un site, puis celle du gouvernement qu'il suit.",
     "chapitre": "Chapitre {numero} sur 4",
     "c1Titre": "Ouverture",
     "c1SousTitre": "de février à décembre 2026",
@@ -2596,7 +2613,7 @@
     "c3Titre": "BGM, l'année du projet",
     "c3SousTitre": "ce que le projet a construit, ce que le public en a fait",
     "audienceEtiquette": "Visites mensuelles",
-    "audiencePhrase": "Les visites ont plus que doublé entre {depart}, premier mois complet, et {arrivee} 2026.",
+    "audiencePhrase": "Les visites ont presque triplé entre {depart}, premier mois complet, et {arrivee} 2026.",
     "audienceSource": "Umami · {departValeur} visites en {depart}, {arriveeValeur} en {arrivee} · visites, pas visiteurs",
     "courbeTitre": "Visites par mois, de {debut} à {fin}",
     "courbeAlt": "Visites mensuelles en 2026 : {liste}.",

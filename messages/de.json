@@ -25,6 +25,8 @@
     "description": "Die Brüsseler Regierungsführung sichtbar, überprüfbar und verständlich machen"
   },
   "nav": {
+    "mainNavLabel": "Hauptnavigation",
+    "menuLabel": "Menü",
     "skipToContent": "Zum Inhalt",
     "home": "Startseite",
     "domains": "Bereiche",
@@ -65,10 +67,10 @@
       "resolved": "Gelöst"
     },
     "statusCitizen": {
-      "blocked": "Dieses Dossier kann ohne eine neue Regierung nicht vorankommen.",
-      "delayed": "Dieses Dossier hat gegenüber dem offiziellen Zeitplan Verzögerungen erfahren.",
-      "ongoing": "Dieses Dossier verläuft im aktuellen Rahmen normal.",
-      "resolved": "Dieses Dossier ist abgeschlossen. Eine offizielle Entscheidung wurde getroffen."
+      "blocked": "Dieser Bereich kann ohne eine neue Regierung nicht vorankommen.",
+      "delayed": "Dieser Bereich hat gegenüber dem offiziellen Zeitplan Verzögerungen erfahren.",
+      "ongoing": "Dieser Bereich verläuft im aktuellen Rahmen normal.",
+      "resolved": "In diesem Bereich wurde eine offizielle Entscheidung getroffen."
     },
     "confidence": {
       "official": "Offizielle Quelle",
@@ -163,6 +165,7 @@
     "communes": "Gemeinden",
     "dossiers": "Dossiers",
     "changelog": "Änderungen",
+    "whatsNew": "Neuigkeiten",
     "radar": "Radar",
     "press": "Presse & Daten",
     "podcast": "Podcast",
@@ -562,9 +565,10 @@
       "anthropic": "Anthropic (KI-Assistent): verarbeitet die an den BGM-Assistenten gestellten Fragen, um die Antworten zu erzeugen. US-amerikanisches Unternehmen. Die Fragen werden keiner Identität zugeordnet, und die E-Mail-Adresse, die der Assistent abfragen kann, wird nicht an Anthropic übermittelt.",
       "database": "Datenbank: Eine SQLite-Datenbank auf unserem eigenen Server bei Hetzner in Deutschland enthält das Register der Buchvorbestellungen (Vorname und E-Mail-Adresse), die Stimmen der Befragung zur Startseite, mit der E-Mail-Adresse der Teilnehmenden, die eine angegeben haben, das Protokoll des Assistenten (gestellte Fragen und Fingerabdrücke der E-Mail-Adressen, die zum Freischalten weiterer Fragen angegeben wurden), die Kennungen der Stripe-Zahlungen für den Zugang zum Assistenten das Register der Abmeldungen, das nur einen Fingerabdruck der Adresse speichert, sowie die Leserumfrage zum Digest: anonyme Antworten und, getrennt davon, die E-Mail-Adresse und/oder Telefonnummer der Personen, die einem Gespräch zustimmen (siehe den entsprechenden Abschnitt).",
       "dropbox": "Dropbox (Sicherung): Alle sechs Stunden wird eine Kopie dieser Datenbank in einen Dropbox-Speicher übertragen, damit sie bei einem Serverausfall wiederhergestellt werden kann. Seit dem 29. September 2026 werden diese Kopien auf unserem Server vor dem Versand verschlüsselt: Dropbox kann sie nicht lesen. Die früheren, unverschlüsselten Kopien wurden an diesem Tag gelöscht. US-Unternehmen.",
-      "legalBasis": "Rechtsgrundlage: berechtigtes Interesse (Artikel 6.1.f DSGVO) für Hetzner, Cloudflare, Umami, die Datenbank, ihre Sicherung bei Dropbox und Anthropic; Einwilligung (Artikel 6.1.a) für Resend; Vertragserfüllung (Artikel 6.1.b) für Stripe.",
+      "op3": "OP3 (Reichweitenmessung der Podcasts): zählt die Downloads unserer Podcasts Bruxelles Espresso, Le Briefing BGM und De Briefing BGM. Wenn eine Podcast-App eine Folge herunterlädt, läuft die Anfrage über op3.dev, bevor sie die Datei erreicht. OP3 speichert das Datum, die Folge, die angegebene App oder das angegebene Gerät, das aus der IP-Adresse abgeleitete geografische Gebiet und den Netzbetreiber sowie die IP-Adresse selbst als Fingerabdruck und in verschlüsselter Form, mit monatlich erneuerten Schlüsseln. Es werden keine Cookies gesetzt. Die Hörstatistiken sind öffentlich, ohne IP-Adressen. OP3 nennt keine Speicherdauer. Die Audioplayer auf dieser Website laufen nicht über OP3. Unabhängiges Projekt, gehostet bei Cloudflare, einem US-Unternehmen: https://op3.dev/privacy",
+      "legalBasis": "Rechtsgrundlage: berechtigtes Interesse (Artikel 6.1.f DSGVO) für Hetzner, Cloudflare, Umami, die Datenbank, ihre Sicherung bei Dropbox, Anthropic und OP3; Einwilligung (Artikel 6.1.a) für Resend; Vertragserfüllung (Artikel 6.1.b) für Stripe.",
       "statusPage": "Statusseite des Dienstes: https://status.governance.brussels",
-      "transfers": "Übermittlungen außerhalb der EU: Der Server der Website, die Statistiken und die Datenbank befinden sich in Europa. Eine Sicherungskopie der Datenbank wird Dropbox, einem US-Unternehmen, anvertraut. Resend, Stripe, Anthropic (Vereinigte Staaten) und Cloudflare (US-Unternehmen) arbeiten auf Grundlage von Standardvertragsklauseln (SCCs) oder der EU-US-Data-Privacy-Framework-Zertifizierung (DPF). Die DPAs dieser vier Dienste werden mit ihren Nutzungsbedingungen akzeptiert."
+      "transfers": "Übermittlungen außerhalb der EU: Der Server der Website, die Statistiken und die Datenbank befinden sich in Europa. Eine Sicherungskopie der Datenbank wird Dropbox, einem US-Unternehmen, anvertraut. Resend, Stripe, Anthropic (Vereinigte Staaten) und Cloudflare (US-Unternehmen) arbeiten auf Grundlage von Standardvertragsklauseln (SCCs) oder der EU-US-Data-Privacy-Framework-Zertifizierung (DPF). Die DPAs dieser vier Dienste werden mit ihren Nutzungsbedingungen akzeptiert. Die Download-Daten der Podcasts werden von OP3 im weltweiten Netz von Cloudflare verarbeitet, also möglicherweise außerhalb der EU."
     },
     "games": {
       "title": "Tägliche Spiele (Stuut und Amai)",
@@ -1157,7 +1161,7 @@
         "euStatus": "Operationell",
         "federal": "Bundesstaat",
         "federalExamples": "Soziale Sicherheit, Justiz, Steuerwesen, SNCB/NMBS, Verteidigung",
-        "federalStatus": "Operationell (Arizona-Koalition)",
+        "federalStatus": "Laufende Geschäfte seit dem 12. Dezember 2026",
         "region": "Region Brüssel-Hauptstadt",
         "regionExamples": "Wohnen, Beschäftigung, Mobilität, Umwelt, Regionalhaushalt",
         "regionStatus": "Operationell (Reg. Dilliès)",
@@ -1179,7 +1183,7 @@
       "federal": {
         "title": "Der Bundesstaat",
         "competences": "Der Bundesstaat verwaltet die soziale Sicherheit (Arbeitslosigkeit, Renten, Gesundheitsversorgung), die Justiz, die Bundespolizei, das nationale Steuerwesen, die Eisenbahn (SNCB/NMBS) und die Verteidigung. Diese Zuständigkeiten betreffen die Brüsseler direkt: Arbeitslosengeld, Erstattungen der Gesundheitsversorgung und die Züge, die Brüssel bedienen, hängen vom Bund ab, nicht von der Region.",
-        "asymmetry": "Die Bundesregierung (Arizona-Koalition) ist seit Anfang 2025 operationell. Während der Krise 2024-2026 traf sie Entscheidungen, die Brüssel betrafen — Steuerreformen, Refinanzierung der Teilstaaten, Kooperationsabkommen — ohne dass die Region Brüssel eine vollwertige Regierung hatte, um ihre Interessen in den Verhandlungen zu verteidigen. Seit Februar 2026 kann die Regierung Dilliès Brüssel wieder auf Bundesebene vertreten."
+        "asymmetry": "Die Föderalregierung (Arizona-Koalition), seit Anfang 2025 im Amt, führt nur noch die laufenden Geschäfte, seit der König am 12. Dezember 2026 ihren Rücktritt angenommen hat. Während der Krise 2024-2026 traf sie Entscheidungen, die Brüssel betrafen — Steuerreformen, Refinanzierung der Teilstaaten, Kooperationsabkommen — ohne dass die Region Brüssel eine vollwertige Regierung hatte, um ihre Interessen in den Verhandlungen zu verteidigen. Seit Februar 2026 kann die Regierung Dilliès Brüssel wieder auf föderaler Ebene vertreten. Was der Sturz der Föderalregierung für Brüssel ändert, erläutert <link>das entsprechende Dossier</link>."
       },
       "regions": {
         "title": "Die drei Regionen: eine beispiellose Asymmetrie",
@@ -1342,8 +1346,14 @@
       "subtitle": "Regierung, Parlament, Zuständigkeiten und Haushalt der Region",
       "intro": "Die Region Brüssel-Hauptstadt ist eine der drei Regionen Belgiens, gegründet durch das Sondergesetz vom 12. Januar 1989. Sie übt eigene Zuständigkeiten auf einem Gebiet von 161 km² mit 1,2 Millionen Einwohnern und 19 Gemeinden aus.",
       "government": {
-        "title": "Die Regionalregierung",
-        "description": "Die Brüsseler Regierung besteht aus einem Ministerpräsidenten und vier Ministern, von denen mindestens zwei aus jeder Sprachgruppe (französischsprachig und niederländischsprachig) stammen müssen. Sie werden von drei regionalen Staatssekretären unterstützt. Die Regierung übt die Exekutivgewalt aus: Sie legt dem Parlament Ordonnanzen vor, verwaltet die Administration und setzt die Regionalpolitik um."
+        "title": "Wie setzt sich die Regierung der Region Brüssel-Hauptstadt zusammen?",
+        "description": "Die Regierung der Region Brüssel-Hauptstadt hat fünf Mitglieder: einen französischsprachigen Ministerpräsidenten und vier Minister, zwei französischsprachige und zwei niederländischsprachige. Sie werden vom Brüsseler Parlament gewählt. Die aktuelle Regierung wurde am 14. Februar 2026 vereidigt.",
+        "secretaries": "Auf Vorschlag der Regierung wählte das Parlament außerdem drei regionale Staatssekretäre, zwei französischsprachige und einen niederländischsprachigen. Sie gehören der Regierung nicht an, nehmen aber an allen oder einigen ihrer Sitzungen teil. Jeder ist einem Regierungsmitglied beigeordnet, das die Zuständigkeiten festlegt.",
+        "role": "Die Regierung übt die Exekutivgewalt aus: Sie legt dem Parlament Ordonnanzen vor, verwaltet die Administration und setzt die Regionalpolitik um.",
+        "sourceLabel": "Quellen:",
+        "official": "be.brussels, Namen und Zuständigkeiten der Regierungsmitglieder (auf Englisch)",
+        "oath": "The Brussels Times, Wahl und Vereidigung (auf Englisch)",
+        "consulted": "(Seiten abgerufen am 17. Dezember 2026)"
       },
       "parliament": {
         "title": "Das Brüsseler Parlament",
@@ -1465,7 +1475,7 @@
       },
       "beliris": {
         "title": "Beliris: die Verbindung Bund-Brüssel",
-        "description": "Das Kooperationsabkommen Beliris zwischen dem Föderalstaat und der Region finanziert große Infrastrukturprojekte in Brüssel: die Metro (Linie 3), Renovierung öffentlicher Gebäude, Kultur- und Sportprojekte. Beliris umfasst etwa 125 Millionen Euro jährlich und stellt eine Art Ausgleich für die Hauptstadtrolle Brüssels dar."
+        "description": "Das Kooperationsabkommen Beliris zwischen dem Föderalstaat und der Region finanziert große Infrastrukturprojekte in Brüssel: die Metro (Linie 3), Renovierung öffentlicher Gebäude, Kultur- und Sportprojekte. Die föderale Dotation für Beliris beträgt 143 Millionen Euro jährlich für 2025 und 2026 und stellt eine Art Ausgleich für die Hauptstadtrolle Brüssels dar."
       },
       "justice": {
         "title": "Justiz in Brüssel",
@@ -1670,6 +1680,9 @@
     "protoCounterTitle": "Brüsseler Regierung",
     "protoCounterSince": "Tage im Amt, seit der Vereidigung am {date}",
     "protoFormatsTitle": "Auf dem Laufenden bleiben",
+    "protoEspressoRythme": "Von Montag bis Freitag",
+    "protoEspressoTeaser": "90 Sekunden, um Brüssel zu verstehen. Auf Französisch.",
+    "protoEspressoCta": "Podcast entdecken",
     "protoWeekly": "Jede Woche",
     "protoDigestName": "Der Digest",
     "protoDigestWhat": "Was sich in der Region tat, Zusagen gehalten oder nicht.",
@@ -1760,13 +1773,16 @@
     "copied": "Link kopiert!",
     "shareVia": "Teilen über",
     "email": "E-Mail",
+    "newWindow": "(öffnet sich in einem neuen Fenster)",
     "cite": "Zitieren",
     "standard": "Standard",
     "academic": "Akademisch (APA)",
     "copy": "Kopieren",
     "citationCopied": "Zitat kopiert!",
     "exportBibtex": "BibTeX exportieren",
-    "close": "Schließen"
+    "close": "Schließen",
+    "citeStandardTemplate": "Brussels Governance Monitor, „{title}“. Aktualisiert am {date}. {url}",
+    "citeApaTemplate": "Brussels Governance Monitor. ({year}, {date}). {title}. Abgerufen am {today}, von {url}"
   },
   "feedback": {
     "button": "Fehler melden",
@@ -2378,6 +2394,7 @@
       "unconfirmed": "Nicht bestätigt"
     },
     "scrollyBeta": "Beta",
+    "scrollyLink": "Immersive Ansicht",
     "suggest": {
       "title": "Fehlt ein Dossier?",
       "description": "Schlagen Sie ein Brüsseler Dossier vor, das wir verfolgen sollten.",
@@ -2581,7 +2598,7 @@
     "metaDescription": "Der Jahresrückblick 2026 des Brussels Governance Monitor: das Jahr in Brüssel und das Jahr des Projekts, jede Zahl mit ihrer Quelle.",
     "titre": "Brüssel, 2026",
     "eyebrow": "Brussels Governance Monitor · Jahresrückblick",
-    "fil": "Zwei erste Jahre, die in derselben Woche beginnen: das einer Regierung und das einer Website, die sie verfolgt.",
+    "fil": "Zwei erste Jahre, die im Abstand von acht Tagen beginnen: das einer Website und dann das der Regierung, die sie verfolgt.",
     "chapitre": "Kapitel {numero} von 4",
     "c1Titre": "Auftakt",
     "c1SousTitre": "von Februar bis Dezember 2026",
@@ -2596,7 +2613,7 @@
     "c3Titre": "BGM, das Jahr des Projekts",
     "c3SousTitre": "was das Projekt aufgebaut hat, was das Publikum daraus gemacht hat",
     "audienceEtiquette": "Monatliche Besuche",
-    "audiencePhrase": "Die Besuche haben sich zwischen {depart}, dem ersten vollständigen Monat, und {arrivee} 2026 mehr als verdoppelt.",
+    "audiencePhrase": "Die Besuche haben sich zwischen {depart}, dem ersten vollständigen Monat, und {arrivee} 2026 fast verdreifacht.",
     "audienceSource": "Umami · {departValeur} Besuche im {depart}, {arriveeValeur} im {arrivee} · Besuche, nicht Besucher",
     "courbeTitre": "Besuche pro Monat, {debut} bis {fin}",
     "courbeAlt": "Monatliche Besuche 2026: {liste}.",

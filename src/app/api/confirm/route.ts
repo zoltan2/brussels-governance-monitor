@@ -2,6 +2,7 @@
 // Copyright (c) 2024-2026 Advice That SRL. All rights reserved.
 
 import { NextResponse } from 'next/server';
+import { readJsonCapped } from '@/lib/request-guards';
 import { verifyConfirmToken, generateUnsubscribeToken } from '@/lib/token';
 import {
   getResend,
@@ -16,15 +17,16 @@ import { rateLimit } from '@/lib/rate-limit';
 import { pseudonymeEmail } from '@/lib/log-safe';
 import { estUnRetour, oublierDesabonnement } from '@/lib/desabonnements';
 import { enregistrerNouvelAbonne } from '@/lib/suivi-abonnes';
-import WelcomeEmail from '@/emails/welcome';
+import WelcomeEmail, { welcomeTranslation } from '@/emails/welcome';
+import { dossierPourBienvenue, lienDernierMagazine } from '@/lib/bienvenue';
+import type { Locale } from '@/i18n/routing';
 import { clientIp } from '@/lib/client-ip';
 
-const welcomeSubjects: Record<string, string> = {
-  fr: 'Bienvenue sur Brussels Governance Monitor',
-  nl: 'Welkom bij Brussels Governance Monitor',
-  en: 'Welcome to Brussels Governance Monitor',
-  de: 'Willkommen bei Brussels Governance Monitor',
-};
+// Réponses au mail de bienvenue : le texte invite à répondre, elles arrivent à
+// contact@ (même adresse que le mot mensuel des coulisses), jamais à noreply@.
+// Littéral plutôt qu'import : COULISSES_REPLY_TO vit dans coulisses/envoi.ts, qui
+// tirerait node:sqlite et tout l'envoi mensuel dans cette route.
+const WELCOME_REPLY_TO = 'contact@brusselsgovernance.be';
 
 export async function POST(request: Request) {
   try {
@@ -34,7 +36,13 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: 'too_many_requests' }, { status: 429 });
     }
 
-    const body = await request.json();
+    // Lecture plafonnée (64 Kio) : `request.json()` mettait en mémoire un corps
+    // de taille quelconque, y compris envoyé en morceaux (audit du 13/12/2026).
+    const lu = await readJsonCapped(request);
+    if (!lu.ok) {
+      return NextResponse.json({ error: lu.error }, { status: lu.status });
+    }
+    const body = (lu.value ?? {}) as { token?: unknown };
     const token = body.token;
 
     if (!token || typeof token !== 'string') {
@@ -92,11 +100,14 @@ export async function POST(request: Request) {
       resend.emails.send({
         from: EMAIL_FROM,
         to: email,
-        subject: welcomeSubjects[locale] || welcomeSubjects.fr,
+        replyTo: WELCOME_REPLY_TO,
+        subject: welcomeTranslation(locale).subject,
         react: WelcomeEmail({
           locale,
           topics,
           unsubscribeUrl,
+          dossier: dossierPourBienvenue(locale as Locale, siteUrl),
+          magazineUrl: lienDernierMagazine(locale),
         }),
         tags: [
           { name: 'type', value: 'welcome' },

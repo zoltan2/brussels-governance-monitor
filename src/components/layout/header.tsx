@@ -44,9 +44,16 @@ export function Header() {
       }
       // Focus trap: Tab cycles within the mobile menu
       if (e.key === 'Tab' && mobileMenuRef.current) {
-        const focusable = mobileMenuRef.current.querySelectorAll<HTMLElement>(
-          'a, button, input, select, textarea, [tabindex]:not([tabindex="-1"])'
-        );
+        // Le bouton qui ferme le menu (hors du conteneur) fait partie du cycle :
+        // sans lui, il restait visible mais inatteignable au clavier (WCAG 2.1.2).
+        const focusable = [
+          ...(mobileToggleRef.current ? [mobileToggleRef.current] : []),
+          ...Array.from(
+            mobileMenuRef.current.querySelectorAll<HTMLElement>(
+              'a, button, input, select, textarea, [tabindex]:not([tabindex="-1"])'
+            )
+          ),
+        ];
         if (focusable.length === 0) return;
         const first = focusable[0];
         const last = focusable[focusable.length - 1];
@@ -127,7 +134,7 @@ export function Header() {
             797 px alors que md n'en offre que 768. À 768 le logo passait sur trois
             lignes, « Domaines » le percutait et « Français » sortait de l'écran.
             À 1024 px il reste 99 px de marge. */}
-        <nav aria-label="Main" className="hidden items-center gap-4 lg:flex">
+        <nav aria-label={t('mainNavLabel')} className="hidden items-center gap-4 lg:flex">
           <NavLink zone="entete" href="/domains" className="inline-flex h-5 items-center text-sm text-neutral-600 hover:text-neutral-900">
             {t('domains')}
           </NavLink>
@@ -231,6 +238,15 @@ export function Header() {
                 <NavLink
                   zone="entete-menu"
                   role="menuitem"
+                  href="/espresso"
+                  onClick={() => setDropdownOpen(false)}
+                  className="block px-4 py-1.5 text-sm text-neutral-600 hover:bg-neutral-50 hover:text-neutral-900 focus-visible:bg-neutral-50 focus-visible:text-neutral-900"
+                >
+                  Bruxelles Espresso
+                </NavLink>
+                <NavLink
+                  zone="entete-menu"
+                  role="menuitem"
                   href="/press"
                   onClick={() => setDropdownOpen(false)}
                   className="block px-4 py-1.5 text-sm text-neutral-600 hover:bg-neutral-50 hover:text-neutral-900 focus-visible:bg-neutral-50 focus-visible:text-neutral-900"
@@ -268,7 +284,7 @@ export function Header() {
             onClick={() => setMenuOpen(!menuOpen)}
             className="inline-flex h-11 w-11 items-center justify-center rounded-md text-neutral-600 hover:bg-neutral-100 hover:text-neutral-900"
             aria-expanded={menuOpen}
-            aria-label="Menu"
+            aria-label={t('menuLabel')}
           >
             {menuOpen ? (
               <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
@@ -286,7 +302,7 @@ export function Header() {
       {/* Mobile menu */}
       {menuOpen && (
         <div ref={mobileMenuRef} className="border-t border-neutral-100 px-4 pb-4 lg:hidden">
-          <nav aria-label="Menu" className="flex flex-col pt-3">
+          <nav aria-label={t('menuLabel')} className="flex flex-col pt-3">
             <div className="pb-3">
               <Search raccourciClavier={false} />
             </div>
@@ -348,6 +364,9 @@ export function Header() {
                   {t('glossary')}
                 </NavLink>
                 <hr aria-hidden="true" className="my-1 border-neutral-100" />
+                <NavLink zone="entete-mobile" href="/espresso" onClick={() => setMenuOpen(false)} className="py-2.5 pl-4 text-sm text-neutral-600 hover:text-neutral-900">
+                  Bruxelles Espresso
+                </NavLink>
                 <NavLink zone="entete-mobile" href="/press" onClick={() => setMenuOpen(false)} className="py-2.5 pl-4 text-sm text-neutral-600 hover:text-neutral-900">
                   {t('press')}
                 </NavLink>

@@ -25,6 +25,8 @@
     "description": "Making Brussels governance visible, verifiable, and understandable"
   },
   "nav": {
+    "mainNavLabel": "Main navigation",
+    "menuLabel": "Menu",
     "skipToContent": "Skip to content",
     "home": "Home",
     "domains": "Domains",
@@ -65,10 +67,10 @@
       "resolved": "Resolved"
     },
     "statusCitizen": {
-      "blocked": "This issue cannot move forward without a new government.",
-      "delayed": "This issue has fallen behind its official schedule.",
-      "ongoing": "This issue is progressing normally within the current framework.",
-      "resolved": "This issue is concluded. An official decision has been taken."
+      "blocked": "This domain cannot move forward without a new government.",
+      "delayed": "This domain has fallen behind its official schedule.",
+      "ongoing": "This domain is progressing normally within the current framework.",
+      "resolved": "An official decision has been taken in this domain."
     },
     "confidence": {
       "official": "Official source",
@@ -163,6 +165,7 @@
     "communes": "Municipalities",
     "dossiers": "Dossiers",
     "changelog": "Updates",
+    "whatsNew": "What's new",
     "radar": "Radar",
     "press": "Press & data",
     "podcast": "Podcast",
@@ -562,9 +565,10 @@
       "anthropic": "Anthropic (AI assistant): processes the questions put to the BGM assistant in order to generate answers. US company. Questions are not linked to an identity, and the email address the assistant may ask for is not passed on to Anthropic.",
       "database": "Database: a SQLite database on our own server, at Hetzner in Germany, holds the book pre-order register (first name and email address), the votes of the consultation on the home page, with the email address of voters who left one, the assistant log (questions asked and fingerprints of the email addresses given to unlock more questions), the identifiers of Stripe payments for assistant access, the unsubscribe register, which keeps only a fingerprint of the address, and the digest reader survey: anonymous answers and, separately, the email address and/or phone number of readers who agree to a conversation (see the dedicated section).",
       "dropbox": "Dropbox (backup): a copy of this database is sent every six hours to a Dropbox storage space, so that it can be restored if the server fails. Since 29 September 2026, these copies are encrypted on our server before they are sent: Dropbox cannot read them. Earlier, unencrypted copies were deleted that day. US company.",
-      "legalBasis": "Legal basis: legitimate interest (GDPR article 6.1.f) for Hetzner, Cloudflare, Umami, the database, its backup at Dropbox and Anthropic; consent (article 6.1.a) for Resend; performance of a contract (article 6.1.b) for Stripe.",
+      "op3": "OP3 (podcast audience measurement): counts downloads of our podcasts, Bruxelles Espresso, Le Briefing BGM and De Briefing BGM. When a podcast app downloads an episode, the request goes through op3.dev before reaching the file. OP3 records the date, the episode, the app or device declared, the geographical area and network operator derived from the IP address, and the IP address itself as a fingerprint and in encrypted form, with keys renewed every month. No cookies are set. Listening statistics are public, without IP addresses. OP3 does not state a retention period. The audio players on this site do not go through OP3. Independent project, hosted by Cloudflare, a US company: https://op3.dev/privacy",
+      "legalBasis": "Legal basis: legitimate interest (GDPR article 6.1.f) for Hetzner, Cloudflare, Umami, the database, its backup at Dropbox, Anthropic and OP3; consent (article 6.1.a) for Resend; performance of a contract (article 6.1.b) for Stripe.",
       "statusPage": "Service status page: https://status.governance.brussels",
-      "transfers": "Transfers outside the EU: the website server, analytics and database are in Europe. A backup copy of the database is entrusted to Dropbox, a US company. Resend, Stripe, Anthropic (United States) and Cloudflare (US company) operate under standard contractual clauses (SCCs) or EU-US Data Privacy Framework (DPF) certification. The DPAs of these four services are accepted along with their terms."
+      "transfers": "Transfers outside the EU: the website server, analytics and database are in Europe. A backup copy of the database is entrusted to Dropbox, a US company. Resend, Stripe, Anthropic (United States) and Cloudflare (US company) operate under standard contractual clauses (SCCs) or EU-US Data Privacy Framework (DPF) certification. The DPAs of these four services are accepted along with their terms. Podcast download data is processed by OP3 on Cloudflare's global network, and therefore potentially outside the EU."
     },
     "games": {
       "title": "Daily games (Stuut and Amai)",
@@ -1157,7 +1161,7 @@
         "euStatus": "Operational",
         "federal": "Federal state",
         "federalExamples": "Social security, justice, taxation, SNCB/NMBS, defence",
-        "federalStatus": "Operational (Arizona coalition)",
+        "federalStatus": "Caretaker since 12 December 2026",
         "region": "Brussels-Capital Region",
         "regionExamples": "Housing, employment, mobility, environment, regional budget",
         "regionStatus": "Operational (Dilliès gov.)",
@@ -1179,7 +1183,7 @@
       "federal": {
         "title": "The federal state",
         "competences": "The federal state manages social security (unemployment, pensions, healthcare), justice, the federal police, national taxation, railways (SNCB/NMBS), and defence. These competences directly impact Brussels residents: unemployment benefits, healthcare reimbursements, and the trains serving Brussels depend on the federal level, not the Region.",
-        "asymmetry": "The federal government (Arizona coalition) has been operational since early 2025. During the 2024-2026 crisis, it made decisions that impacted Brussels — tax reforms, refinancing of federated entities, cooperation agreements — without the Brussels Region having a fully empowered government to defend its interests in negotiations. This asymmetry was one of the most concrete consequences of the crisis. Since February 2026, the Dilliès government can once again represent Brussels at the federal level."
+        "asymmetry": "The federal government (Arizona coalition), in office since early 2025, has been a caretaker government since the King accepted its resignation on 12 December 2026. During the 2024-2026 crisis, it made decisions that impacted Brussels — tax reforms, refinancing of federated entities, cooperation agreements — without the Brussels Region having a fully empowered government to defend its interests in negotiations. This asymmetry was one of the most concrete consequences of the crisis. Since February 2026, the Dilliès government can once again represent Brussels at the federal level. What the fall of the federal government changes for Brussels is set out in <link>the dedicated dossier</link>."
       },
       "regions": {
         "title": "The three Regions: an unprecedented asymmetry",
@@ -1342,8 +1346,14 @@
       "subtitle": "Government, Parliament, competences and budget of the Region",
       "intro": "The Brussels-Capital Region is one of Belgium's three Regions, established by the special law of 12 January 1989. It exercises its own competences over a territory of 161 km² housing 1.2 million inhabitants and 19 municipalities.",
       "government": {
-        "title": "The regional government",
-        "description": "The Brussels government consists of a Minister-President and four ministers, of whom at least two from each language group (French-speaking and Dutch-speaking). They are assisted by three regional state secretaries. The government exercises executive power: it proposes ordinances to Parliament, manages the administration and implements regional policies."
+        "title": "Who makes up the Government of the Brussels-Capital Region?",
+        "description": "The Government of the Brussels-Capital Region has five members: a French-speaking Minister-President and four ministers, two French-speaking and two Dutch-speaking. They are elected by the Brussels Parliament. The current government was sworn in on 14 February 2026.",
+        "secretaries": "On the government's proposal, Parliament also elected three regional state secretaries, two French-speaking and one Dutch-speaking. They are not members of the government but attend all or some of its meetings. Each is attached to a member of the government, who defines their responsibilities.",
+        "role": "The government exercises executive power: it proposes ordinances to Parliament, manages the administration and implements regional policies.",
+        "sourceLabel": "Sources:",
+        "official": "be.brussels, names and responsibilities of the government members",
+        "oath": "The Brussels Times, election and swearing-in",
+        "consulted": "(pages consulted on 17 December 2026)"
       },
       "parliament": {
         "title": "The Brussels Parliament",
@@ -1465,7 +1475,7 @@
       },
       "beliris": {
         "title": "Beliris: the federal-Brussels link",
-        "description": "The Beliris cooperation agreement, concluded between the federal state and the Region, finances major infrastructure projects in Brussels: the metro (line 3), renovation of public buildings, cultural and sports projects. Beliris represents approximately 125 million euros per year and constitutes a form of compensation for the capital role that Brussels plays."
+        "description": "The Beliris cooperation agreement, concluded between the federal state and the Region, finances major infrastructure projects in Brussels: the metro (line 3), renovation of public buildings, cultural and sports projects. The federal allocation for Beliris amounts to 143 million euros a year for 2025 and 2026 and constitutes a form of compensation for the capital role that Brussels plays."
       },
       "justice": {
         "title": "Justice in Brussels",
@@ -1670,6 +1680,9 @@
     "protoCounterTitle": "Brussels government",
     "protoCounterSince": "days in office, since the swearing-in of {date}",
     "protoFormatsTitle": "Keep up to date",
+    "protoEspressoRythme": "Monday to Friday",
+    "protoEspressoTeaser": "90 seconds to understand Brussels. In French.",
+    "protoEspressoCta": "Discover the podcast",
     "protoWeekly": "Every week",
     "protoDigestName": "The digest",
     "protoDigestWhat": "What moved in the Region, promises kept or not.",
@@ -1760,13 +1773,16 @@
     "copied": "Link copied!",
     "shareVia": "Share via",
     "email": "Email",
+    "newWindow": "(opens in a new window)",
     "cite": "Cite",
     "standard": "Standard",
     "academic": "Academic (APA)",
     "copy": "Copy",
     "citationCopied": "Citation copied!",
     "exportBibtex": "Export BibTeX",
-    "close": "Close"
+    "close": "Close",
+    "citeStandardTemplate": "Brussels Governance Monitor, “{title}”. Updated {date}. {url}",
+    "citeApaTemplate": "Brussels Governance Monitor. ({year}, {date}). {title}. Retrieved {today}, from {url}"
   },
   "feedback": {
     "button": "Report an error",
@@ -2378,6 +2394,7 @@
       "unconfirmed": "Unconfirmed"
     },
     "scrollyBeta": "beta",
+    "scrollyLink": "Immersive view",
     "suggest": {
       "title": "Missing a dossier?",
       "description": "Suggest a Brussels dossier we should be tracking.",
@@ -2581,7 +2598,7 @@
     "metaDescription": "The 2026 year in review of the Brussels Governance Monitor: the year in Brussels and the year of the project, every figure with its source.",
     "titre": "Brussels, 2026",
     "eyebrow": "Brussels Governance Monitor · year in review",
-    "fil": "Two first years that begin in the same week: one for a government, one for a site that follows it.",
+    "fil": "Two first years that begin eight days apart: one for a site, then one for the government it follows.",
     "chapitre": "Chapter {numero} of 4",
     "c1Titre": "Opening",
     "c1SousTitre": "from February to December 2026",
@@ -2596,7 +2613,7 @@
     "c3Titre": "BGM, the year of the project",
     "c3SousTitre": "what the project built, what the public made of it",
     "audienceEtiquette": "Monthly visits",
-    "audiencePhrase": "Visits more than doubled between {depart}, the first full month, and {arrivee} 2026.",
+    "audiencePhrase": "Visits almost tripled between {depart}, the first full month, and {arrivee} 2026.",
     "audienceSource": "Umami · {departValeur} visits in {depart}, {arriveeValeur} in {arrivee} · visits, not visitors",
     "courbeTitre": "Visits per month, {debut} to {fin}",
     "courbeAlt": "Monthly visits in 2026: {liste}.",

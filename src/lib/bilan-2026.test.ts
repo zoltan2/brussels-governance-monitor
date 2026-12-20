@@ -5,6 +5,7 @@ import { spawnSync } from 'node:child_process';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
+  dateComplete,
   donneesProvisoires,
   formatNombre,
   getBilan,
@@ -37,8 +38,8 @@ function chaines(v: unknown, out: string[] = []): string[] {
 }
 
 describe('hausseEnPourcent', () => {
-  it('mars → octobre : +158 % (borne de la spec)', () => {
-    expect(hausseEnPourcent(2434, 6282)).toBe(158);
+  it('mars → novembre : +194 % (bornes du bilan)', () => {
+    expect(hausseEnPourcent(2434, 7168)).toBe(194);
   });
   it('avril → octobre : +270 % (le creux, jamais utilisé comme base)', () => {
     expect(hausseEnPourcent(1697, 6282)).toBe(270);
@@ -54,6 +55,14 @@ describe('formatNombre', () => {
     expect(formatNombre(6282, 'nl')).toBe('6.282');
     expect(formatNombre(6282, 'de')).toBe('6.282');
     expect(formatNombre(6282, 'en')).toBe('6,282');
+  });
+});
+
+describe('dateComplete', () => {
+  it('français : « 1er » pour le premier du mois seulement', () => {
+    expect(dateComplete('2027-07-01', 'fr')).toBe('1er juillet 2027');
+    expect(dateComplete('2027-07-11', 'fr')).toBe('11 juillet 2027');
+    expect(dateComplete('2027-07-01', 'nl')).toBe('1 juli 2027');
   });
 });
 
@@ -88,7 +97,7 @@ describe('getBilan : le fichier data/bilan-2026.json', () => {
     for (const s of chaines(bilan)) expect(s, s).not.toContain('—');
   });
 
-  it('visites : février à octobre 2026, valeurs de la spec, bornes mars → octobre', () => {
+  it('visites : février à novembre 2026, relevé Umami, bornes mars → novembre', () => {
     expect(bilan.projet.visites).toEqual([
       { mois: '2026-02', visites: 2546 },
       { mois: '2026-03', visites: 2434 },
@@ -99,20 +108,21 @@ describe('getBilan : le fichier data/bilan-2026.json', () => {
       { mois: '2026-08', visites: 4349 },
       { mois: '2026-09', visites: 5807 },
       { mois: '2026-10', visites: 6282 },
+      { mois: '2026-11', visites: 7168 },
     ]);
     expect(bilan.projet.depart).toBe('2026-03');
-    expect(bilan.projet.arrivee).toBe('2026-10');
+    expect(bilan.projet.arrivee).toBe('2026-11');
   });
 
-  it('repères de la spec : serment le 14 février (provisoire tant que la source n\'est pas vérifiée), lancement le 6 février', () => {
+  it('repères de la spec : serment le 14 février, lancement le 6 février', () => {
     expect(bilan.ouverture.serment.date).toBe('2026-02-14');
     expect(bilan.ouverture.lancement).toBe('2026-02-06');
   });
 
-  it('chiffres du projet : 13 domaines, 34 dossiers, 19 communes, 11 langues', () => {
+  it('chiffres du projet : 13 domaines, 36 dossiers, 19 communes, 11 langues', () => {
     expect(bilan.projet.chiffres.map((f) => [f.id, f.valeur.fr])).toEqual([
       ['domaines', '13'],
-      ['dossiers', '34'],
+      ['dossiers', '36'],
       ['communes', '19'],
       ['langues-digest', '11'],
     ]);
@@ -166,17 +176,15 @@ describe('validerBilan : erreurs explicites', () => {
 
 describe('donneesProvisoires', () => {
   it('liste les identifiants marqués provisoire', () => {
-    const ids = donneesProvisoires(getBilan());
-    expect(ids).toContain('serment');
-    expect(ids.length).toBeGreaterThan(1);
+    const b = structuredClone(getBilan());
+    b.ouverture.serment.provisoire = true;
+    b.faits[1].provisoire = true;
+    b.echeances[0].provisoire = true;
+    expect(donneesProvisoires(b)).toEqual(['serment', b.faits[1].id, b.echeances[0].id]);
   });
 
-  it('renvoie [] quand plus rien n\'est provisoire', () => {
-    const b = structuredClone(getBilan());
-    b.ouverture.serment.provisoire = false;
-    for (const f of [...b.ouverture.chiffres, ...b.faits, ...b.projet.chiffres]) f.provisoire = false;
-    for (const e of b.echeances) e.provisoire = false;
-    expect(donneesProvisoires(b)).toEqual([]);
+  it('le fichier publié ne contient plus aucune donnée provisoire', () => {
+    expect(donneesProvisoires(getBilan())).toEqual([]);
   });
 });
 
@@ -194,10 +202,10 @@ describe('lienLocalise', () => {
 });
 
 describe('scripts/bilan-pret.ts', () => {
-  it('sort en code 1 et liste les identifiants tant qu\'une donnée est provisoire', () => {
+  it('sort en code 0 : la page peut être publiée', () => {
     const racine = resolve(__dirname, '../..');
     const r = spawnSync('npx', ['tsx', 'scripts/bilan-pret.ts'], { cwd: racine, encoding: 'utf8' });
-    expect(r.status).toBe(1);
-    expect(r.stdout + r.stderr).toContain('serment');
+    expect(r.status, r.stderr).toBe(0);
+    expect(r.stdout).toContain('peut être publiée');
   }, 30_000);
 });

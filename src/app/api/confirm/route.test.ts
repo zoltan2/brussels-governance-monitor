@@ -29,6 +29,16 @@ vi.mock('@/lib/resend', async (importOriginal) => ({
   resendCall: (fn: () => unknown) => fn(),
 }));
 vi.mock('@/lib/rate-limit', () => ({ rateLimit: () => ({ allowed: true, remaining: 9 }) }));
+// Le dossier du moment passe par la navigation next-intl, que vitest ne charge pas
+// ici : il est simulé, et testé à part dans src/lib/bienvenue.test.ts.
+vi.mock('@/lib/bienvenue', () => ({
+  dossierPourBienvenue: () => ({
+    titre: 'Chute du gouvernement fédéral',
+    description: 'Ce qui change pour Bruxelles.',
+    url: 'https://governance.brussels/fr/dossiers/chute-gouvernement-federal',
+  }),
+  lienDernierMagazine: () => 'https://magazine.governance.brussels/latest/',
+}));
 
 const { POST } = await import('./route');
 const { generateConfirmToken } = await import('@/lib/token');
@@ -175,5 +185,24 @@ describe('POST /api/confirm : abonné existant', () => {
     getContact.mockResolvedValue({ locale: 'fr', topics: ['mobility'], sources: ['website'], motMensuel: true });
     await POST(requete());
     expect(updateContactPreferences).toHaveBeenCalledWith(EMAIL, 'fr', ['mobility', 'budget'], ['website']);
+  });
+});
+
+describe('POST /api/confirm : mail de bienvenue', () => {
+  it('répond à contact@, jamais à noreply@, avec le nouvel objet', async () => {
+    await POST(requete());
+    const envoi = send.mock.calls[0][0];
+    expect(envoi.replyTo).toBe('contact@brusselsgovernance.be');
+    expect(envoi.subject).toBe('Bienvenue sur BGM, Bruxelles à suivre de près');
+  });
+
+  it('passe au gabarit le dossier du moment et le dernier magazine', async () => {
+    await POST(requete());
+    // La route appelle le gabarit comme une fonction : on lit le HTML produit.
+    const { renderToStaticMarkup } = await import('react-dom/server');
+    const html = renderToStaticMarkup(send.mock.calls[0][0].react);
+    expect(html).toContain('Chute du gouvernement fédéral');
+    expect(html).toContain('href="https://governance.brussels/fr/dossiers/chute-gouvernement-federal?utm_source=bgm-email&amp;utm_medium=email&amp;utm_campaign=bienvenue&amp;utm_content=dossier"');
+    expect(html).toContain('href="https://magazine.governance.brussels/latest/?utm_source=bgm-email&amp;utm_medium=email&amp;utm_campaign=bienvenue&amp;utm_content=magazine"');
   });
 });

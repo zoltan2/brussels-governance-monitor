@@ -29,8 +29,17 @@ import {
 import type { Locale } from '@/i18n/routing';
 import { getRadarLastModifiedDate } from '@/lib/radar';
 import { getLatestChangelogDate } from '@/lib/changelog';
+import { entreesPubliees } from '@/lib/nouveautes';
+import { espressoActif } from '@/lib/espresso';
 import { SITE_LAUNCH_DATE, getExplainerLastModified } from '@/lib/explainer-dates';
 import { BILAN_2026_PUBLICATION, donneesProvisoires, getBilan } from '@/lib/bilan-2026';
+
+/**
+ * Relu au plus toutes les heures sur le serveur. Figé au build, il ignorait
+ * `ESPRESSO_FEED_URL`, qui n'existe qu'à l'exécution : la page du podcast,
+ * allumée, n'y entrait jamais (constaté le 17/12/2026).
+ */
+export const revalidate = 3600;
 
 type Href = Parameters<typeof getPathname>[0]['href'];
 
@@ -306,6 +315,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { href: '/methodology' },
     { href: '/how-to-read' },
     { href: '/changelog' },
+    { href: '/whats-new' },
     { href: '/privacy' },
     { href: '/legal' },
     { href: '/terms' },
@@ -323,6 +333,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { href: '/quiz' },
     { href: '/signal' },
     { href: '/subscribe' },
+    // Absente tant que le podcast n'est pas branché (la page répond alors 404).
+    ...(espressoActif() ? [{ href: '/espresso' as const }] : []),
   ];
 
   const EXPLAINERS_PREFIX = '/explainers/';
@@ -337,6 +349,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     if (href === '/') return latestContentUpdate;
     if (href === '/radar') return getRadarLastModifiedDate();
     if (href === '/changelog') return getLatestChangelogDate();
+    if (href === '/whats-new') {
+      const derniere = entreesPubliees()[0]?.date;
+      return derniere ? new Date(`${derniere}T08:00:00Z`) : SITE_LAUNCH;
+    }
     if (typeof href === 'string' && href.startsWith(EXPLAINERS_PREFIX)) {
       const slug = href.slice(EXPLAINERS_PREFIX.length);
       return getExplainerLastModified(slug);

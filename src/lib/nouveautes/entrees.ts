@@ -62,6 +62,34 @@ export interface EntreeNouveaute {
 export const ENTREES: readonly EntreeNouveaute[] = [
   // ── Décembre 2026 ─────────────────────────────────────────────
   {
+    id: 'podcast-bruxelles-espresso',
+    date: '2026-12-17',
+    type: 'nouveau',
+    etiquettes: ['digest-magazine'],
+    textes: {
+      fr: {
+        titre: "Bruxelles Espresso, un podcast de 90 secondes sur Bruxelles",
+        texte:
+          "La page du podcast est en ligne, avec la bande-annonce et les liens pour s'abonner. Le premier épisode sort le lundi 11 janvier 2027, puis du lundi au vendredi, en français.",
+      },
+      nl: {
+        titre: "Bruxelles Espresso, een podcast van 90 seconden over Brussel",
+        texte:
+          "De pagina van de podcast staat online, met de trailer en de links om u te abonneren. De eerste aflevering verschijnt op maandag 11 januari 2027, daarna van maandag tot vrijdag, in het Frans.",
+      },
+      en: {
+        titre: "Bruxelles Espresso, a 90-second podcast about Brussels",
+        texte:
+          "The podcast page is online, with the trailer and the links to subscribe. The first episode comes out on Monday 11 January 2027, then Monday to Friday, in French.",
+      },
+      de: {
+        titre: "Bruxelles Espresso, ein Podcast von 90 Sekunden über Brüssel",
+        texte:
+          "Die Seite des Podcasts ist online, mit dem Trailer und den Links zum Abonnieren. Die erste Folge erscheint am Montag, dem 11. Januar 2027, danach von Montag bis Freitag, auf Französisch.",
+      },
+    },
+  },
+  {
     id: 'confidentialite-mesure-audience-podcasts',
     date: '2026-12-17',
     type: 'ameliore',
@@ -96,24 +124,24 @@ export const ENTREES: readonly EntreeNouveaute[] = [
     etiquettes: ['langues', 'accessibilite'],
     textes: {
       fr: {
-        titre: "Le choix de la langue se fait par quatre liens",
+        titre: "La langue se choisit directement dans l'en-tête",
         texte:
-          "Vous changez de langue en activant le lien DE, EN, FR ou NL de l'en-tête. La page ne change plus par accident au clavier, et la langue en cours est signalée.",
+          "Vous changez de langue en activant DE, EN, FR ou NL dans l'en-tête. La page ne change plus par accident au clavier, et la langue en cours est signalée.",
       },
       nl: {
-        titre: "De taalkeuze gebeurt via vier links",
+        titre: "U kiest de taal rechtstreeks in de koptekst",
         texte:
-          "U wisselt van taal via de link DE, EN, FR of NL in de koptekst. De pagina wisselt niet meer per ongeluk met het toetsenbord en de huidige taal wordt aangeduid.",
+          "U wisselt van taal door DE, EN, FR of NL in de koptekst te activeren. De pagina wisselt niet meer per ongeluk met het toetsenbord en de huidige taal wordt aangeduid.",
       },
       en: {
-        titre: "Choose your language with four links",
+        titre: "Choose your language directly in the header",
         texte:
-          "You change language by activating the DE, EN, FR or NL link in the header. The page no longer changes by accident from the keyboard, and the current language is marked.",
+          "You change language by activating DE, EN, FR or NL in the header. The page no longer changes by accident from the keyboard, and the current language is marked.",
       },
       de: {
-        titre: "Die Sprache wählen Sie über vier Links",
+        titre: "Die Sprache wählen Sie direkt im Kopfbereich",
         texte:
-          "Sie wechseln die Sprache, indem Sie im Kopfbereich den Link DE, EN, FR oder NL aktivieren. Die Seite wechselt nicht mehr versehentlich per Tastatur, und die aktuelle Sprache ist gekennzeichnet.",
+          "Sie wechseln die Sprache, indem Sie im Kopfbereich DE, EN, FR oder NL aktivieren. Die Seite wechselt nicht mehr versehentlich per Tastatur, und die aktuelle Sprache ist gekennzeichnet.",
       },
     },
   },

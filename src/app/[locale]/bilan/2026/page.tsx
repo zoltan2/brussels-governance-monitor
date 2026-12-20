@@ -48,6 +48,7 @@ export default async function Bilan2026Page({ params }: { params: Promise<{ loca
   // qu'un texte « à choisir » subsiste.
   return (
     <SearchExclude when={donneesProvisoires(bilan).length > 0}>
+      <span hidden data-masque-bandeau-bilan="" />
       <BilanContenu bilan={bilan} locale={locale} t={traduire} />
     </SearchExclude>
   );

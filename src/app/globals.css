@@ -716,3 +716,7 @@ details[open] .wc-less { display: block; }
 /* Alerte spéciale (src/components/alerte-speciale.tsx) : masquée sur la page du
    dossier vers lequel elle renvoie, qui pose un repère [data-masque-alerte]. */
 body:has([data-masque-alerte]) [data-alerte-speciale] { display: none; }
+
+/* Bandeau du bilan 2026 (src/components/bilan/bandeau-haut.tsx) : masqué sur
+   la page du bilan elle-même, qui pose un repère [data-masque-bandeau-bilan]. */
+body:has([data-masque-bandeau-bilan]) [data-bandeau-bilan] { display: none; }

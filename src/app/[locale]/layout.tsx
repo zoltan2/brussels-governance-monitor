@@ -10,8 +10,7 @@ import { routing } from '@/i18n/routing';
 import { messagesPourLeClient } from '@/i18n/client-namespaces';
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
-import { AlerteSpeciale } from '@/components/alerte-speciale';
-import { getAlerteSpeciale } from '@/lib/a-la-une';
+import { BandeauDuHaut } from '@/components/bilan/bandeau-haut';
 import { AccessibilityToolbar } from '@/components/accessibility-toolbar';
 import { WidgetsFlottants } from '@/components/widgets-flottants';
 
@@ -211,8 +210,8 @@ export default async function LocaleLayout({
               {t('skipToContent')}
             </a>
             <Header />
-            {/* Alerte éditoriale de toutes les pages (data/a-la-une.json), sous l'en-tête. */}
-            <AlerteSpeciale alerte={getAlerteSpeciale(locale)} locale={locale} />
+            {/* Sous l'en-tête, toutes les pages : l'alerte de data/a-la-une.json, ou le bilan 2026 du 24/12/2026 au 31/01/2027. */}
+            <BandeauDuHaut locale={locale} />
             <main id="main-content" className="flex-1" data-pagefind-body="">{children}</main>
             <Footer />
           </div>

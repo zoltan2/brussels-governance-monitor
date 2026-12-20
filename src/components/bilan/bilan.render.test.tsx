@@ -110,7 +110,7 @@ describe('GrandChiffre', () => {
     expect(el.classList.contains('bilan-chiffre')).toBe(true);
     expect(el.classList.contains('bilan-xxl')).toBe(true);
     expect(el.textContent).toBe('+158 %');
-    expect(el.style.getPropertyValue('--bilan-car')).toBe('6');
+    expect(el.style.getPropertyValue('--bilan-car')).toBe('6.5'); // six caractères, « % » compté 1,5
   });
 });
 

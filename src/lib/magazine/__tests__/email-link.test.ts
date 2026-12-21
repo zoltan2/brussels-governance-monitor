@@ -36,7 +36,8 @@ describe('magazineUrlForSubscriber', () => {
 // Jusqu'au 15/11/2026, les trois routes lisaient `digest.magazine` dans
 // pending-digest.json, qui n'a jamais eu ce champ : le lien n'est jamais parti.
 describe('routes d’envoi du digest', () => {
-  const routes = ['src/app/api/cron/digest/route.ts', 'src/app/api/digest/approve-from-review/route.ts', 'src/app/api/digest/test-send/route.ts'];
+  // Depuis le 21/12/2026, l'approbation et la route du lundi construisent le mail dans digest-mail.ts.
+  const routes = ['src/lib/digest-mail.ts', 'src/app/api/digest/test-send/route.ts'];
   it.each(routes)('%s calcule le lien par langue, plus jamais depuis pending-digest', (file) => {
     const src = readFileSync(join(process.cwd(), file), 'utf-8');
     expect(src).toContain('magazineUrlForSubscriber(digest.week, locale,');

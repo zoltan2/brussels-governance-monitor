@@ -5,14 +5,10 @@ import { auth } from '@/auth';
 import { sameOriginRefusal } from '@/lib/same-origin';
 import { NextResponse } from 'next/server';
 import { readGitHubFile, writeGitHubFile } from '@/lib/github';
-import { getResend, EMAIL_FROM, listActiveContacts, resendCall } from '@/lib/resend';
-import { generateUnsubscribeToken } from '@/lib/token';
-import { listUnsubscribeHeaders } from '@/lib/list-unsubscribe';
-import { collectDigestUpdates, filterUpdatesForSubscriber } from '@/lib/digest-updates';
-import DigestEmail, { generateDigestPlainText } from '@/emails/digest';
-import type { Locale } from '@/i18n/routing';
+import { getResend, listActiveContacts, resendCall } from '@/lib/resend';
+import { collectDigestUpdates } from '@/lib/digest-updates';
+import { construireMailsDigest } from '@/lib/digest-mail';
 import { getDigestEntries } from '@/lib/content';
-import { magazineUrlForSubscriber } from '@/lib/magazine/email-link';
 import { randomUUID } from 'node:crypto';
 import {
   VERROU_DIGEST,
@@ -21,30 +17,7 @@ import {
   reserverEnvoi,
 } from '@/lib/digest-envoi-garde';
 
-const SUPPORTED_LOCALES: Locale[] = ['fr', 'nl', 'en', 'de'];
 const BATCH_SIZE = 50;
-
-function formatWeekRange(date: Date, locale: string): string {
-  const localeMap: Record<string, string> = {
-    fr: 'fr-BE',
-    nl: 'nl-BE',
-    en: 'en-GB',
-    de: 'de-DE',
-  };
-  const end = new Date(date);
-  const start = new Date(end);
-  start.setDate(start.getDate() - 6);
-
-  const fmt = new Intl.DateTimeFormat(localeMap[locale] || 'fr-BE', {
-    day: 'numeric',
-    month: 'long',
-    year: 'numeric',
-  });
-
-  const startDay = start.getDate();
-  const endFormatted = fmt.format(end);
-  return `${startDay} — ${endFormatted}`;
-}
 
 function getNextMonday8CET(now: Date): Date {
   const target = new Date(now);
@@ -140,86 +113,24 @@ export const POST = auth(async function POST(req) {
 
   const { byLocale } = collectDigestUpdates(cutoff, siteUrl, digest.week);
 
+  // Noté AVANT de lire la liste : un abonné qui confirme pendant la lecture
+  // sera rattrapé le lundi plutôt qu'oublié (voir src/lib/digest-rattrapage.ts).
+  const listeLueA = new Date().toISOString();
   const contacts = await listActiveContacts();
-
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  const emailPayloads: any[] = [];
-  let skipped = 0;
 
   // Éditions du magazine parues cette semaine : lues dans les digests publiés.
   const hasMagazineBlock = (lang: string) =>
     Boolean(getDigestEntries(lang).find((e) => e.week === digest.week)?.magazine);
 
-  for (const contact of contacts) {
-    const locale = SUPPORTED_LOCALES.includes(contact.locale as Locale)
-      ? (contact.locale as Locale)
-      : 'fr';
-
-    const allUpdates = byLocale[locale] || [];
-    const updates = filterUpdatesForSubscriber(allUpdates, contact.topics);
-
-    if (updates.length === 0) {
-      skipped++;
-      continue;
-    }
-
-    const createdAt = new Date(digest.created_at);
-    const weekOf = formatWeekRange(createdAt, locale);
-    const weekNum = parseInt(digest.week.split('-w')[1], 10);
-    const unsubToken = generateUnsubscribeToken(contact.email);
-    const unsubscribeUrl = `${siteUrl}/${locale}/subscribe/preferences?token=${encodeURIComponent(unsubToken)}`;
-
-    const subjectMap: Record<string, string> = {
-      fr: `BGM Digest #${weekNum} — ${weekOf}`,
-      nl: `BGM Digest #${weekNum} — ${weekOf}`,
-      en: `BGM Digest #${weekNum} — ${weekOf}`,
-      de: `BGM Digest #${weekNum} — ${weekOf}`,
-    };
-
-    const magazineUrl = magazineUrlForSubscriber(digest.week, locale, hasMagazineBlock);
-
-    const emailProps = {
-      locale,
-      week: digest.week,
-      updates,
-      weekOf,
-      unsubscribeUrl,
-      summaryLine: digest.summary[locale] || digest.summary.fr,
-      weeklyNumber: {
-        value: digest.weeklyNumber.value,
-        label: digest.weeklyNumber.label[locale] || digest.weeklyNumber.label.fr,
-        source: digest.weeklyNumber.source[locale] || digest.weeklyNumber.source.fr,
-      },
-      closingNote: digest.closingNote[locale] || digest.closingNote.fr,
-      commitmentCount: digest.commitmentCount,
-      siteUrl,
-      feedbackYesUrl: `${siteUrl}/digest/feedback?week=${digest.week}&vote=yes&lang=${locale}`,
-      feedbackNoUrl: `${siteUrl}/digest/feedback?week=${digest.week}&vote=no&lang=${locale}`,
-      magazineUrl,
-    };
-
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    const payload: any = {
-      from: EMAIL_FROM,
-      to: contact.email,
-      replyTo: process.env.ADMIN_EMAIL,
-      subject: subjectMap[locale] || subjectMap.fr,
-      react: DigestEmail(emailProps),
-      text: generateDigestPlainText(emailProps),
-      headers: listUnsubscribeHeaders(siteUrl, unsubToken, locale),
-      tags: [
-        { name: 'type', value: 'digest' },
-        { name: 'locale', value: locale },
-        { name: 'week', value: digest.week },
-      ],
-    };
-
-    if (scheduledAt) {
-      payload.scheduledAt = scheduledAt;
-    }
-
-    emailPayloads.push(payload);
-  }
+  const { mails, skipped } = construireMailsDigest({
+    digest,
+    contacts,
+    byLocale,
+    siteUrl,
+    hasMagazineBlock,
+    scheduledAt,
+  });
+  const emailPayloads = mails.map((m) => m.payload);
 
   const resend = getResend();
   const renvoi = allowResend ? randomUUID() : undefined;
@@ -243,6 +154,10 @@ export const POST = auth(async function POST(req) {
 
   digest.sent = true;
   digest.sent_at = now.toISOString();
+  digest.listeLueA = listeLueA;
+  digest.envoiPrevuA = scheduledAt || now.toISOString();
+  // Un renvoi complet repart d'une liste neuve : l'ancien rattrapage ne compte plus.
+  delete digest.rattrapage;
 
   await writeGitHubFile(
     filePath,

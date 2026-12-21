@@ -17,8 +17,7 @@ describe('listUnsubscribeHeaders', () => {
 
   // Garde : aucun envoi ne doit reconstruire l'en-tête à la main vers une page.
   it.each([
-    'src/app/api/digest/approve-from-review/route.ts',
-    'src/app/api/cron/digest/route.ts',
+    'src/lib/digest-mail.ts',
     'src/app/api/digest/test-send/route.ts',
   ])('%s passe par listUnsubscribeHeaders', (fichier) => {
     const source = readFileSync(join(process.cwd(), fichier), 'utf8');

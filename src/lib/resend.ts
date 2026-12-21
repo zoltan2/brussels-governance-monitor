@@ -521,6 +521,8 @@ export interface ActiveContact {
   locale: string;
   topics: string[];
   sources: string[];
+  /** Date de création chez Resend, donc du clic de confirmation. Sert au rattrapage du lundi. */
+  createdAt?: string;
 }
 
 /**
@@ -612,6 +614,7 @@ export async function listActiveContacts(): Promise<ActiveContact[]> {
         locale,
         topics: topicsStr ? topicsStr.split(',') : [],
         sources: sourcesStr ? sourcesStr.split(',').filter(Boolean) : [],
+        createdAt: contact.created_at,
       });
     }
 

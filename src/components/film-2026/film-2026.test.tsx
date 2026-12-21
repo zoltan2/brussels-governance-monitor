@@ -63,8 +63,8 @@ describe('ouverture automatique', () => {
     await attendre(700);
     expect(screen.getByRole('dialog', { name: '2026 en une minute' })).toBeTruthy();
     expect(document.querySelector('video')!.muted).toBe(true);
-    expect(document.querySelector('video')!.getAttribute('src')).toBe('/film/bilan-2026-fr.mp4');
-    fireEvent.click(screen.getByRole('button', { name: /Fermer/ }));
+    expect(document.querySelector('video')!.getAttribute('src')).toBe('/film/bilan-2026-v2-fr.mp4');
+    fireEvent.click(screen.getByRole('button', { name: /Retour au site/ }));
     await attendre(500);
     expect(screen.queryByRole('dialog')).toBeNull();
     expect(screen.getByRole('button', { name: 'Revoir 2026' })).toBeTruthy();
@@ -131,7 +131,17 @@ describe('de la fin du film au soutien', () => {
     expect(JSON.stringify(track.mock.calls)).not.toMatch(/secret-mot|exemple/);
     expect(evenements()).toEqual(expect.arrayContaining(['film2026-fin', 'fleur2027-petale', 'fleur2027-message']));
     expect(memoire()).toMatchObject({ vu: true, fini: true, theme: 'climat', id: 'abc', mot: true });
+    expect(screen.getByRole('link', { name: 'Explorer les dossiers' }).getAttribute('href')).toBe('/dossiers');
     expect(screen.getByRole('link', { name: /Soutenir une fois/ }).getAttribute('href')).toContain('client_reference_id=film2026');
+  });
+  it('« Choisir un sujet » mène à la question, « Retour au site » ferme', async () => {
+    monter();
+    await attendre(1200);
+    fireEvent.click(screen.getByRole('button', { name: 'Choisir un sujet pour 2027' }));
+    expect(screen.getAllByRole('radio')).toHaveLength(7);
+    fireEvent.click(screen.getByRole('button', { name: /Retour au site/ }));
+    await attendre(500);
+    expect(screen.queryByRole('dialog')).toBeNull();
   });
   it('un envoi en échec garde le texte et le dit', async () => {
     vi.stubGlobal('fetch', vi.fn(async () => new Response('', { status: 503 })));

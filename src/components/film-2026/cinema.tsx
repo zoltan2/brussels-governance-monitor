@@ -51,6 +51,7 @@ export function Cinema({
   const ferme = useRef(false);
   const [phase, setPhase] = useState<Phase>(phaseInitiale);
   const [surDemande] = useState(lectureSurDemande);
+  const [dejaRepondu] = useState(() => Boolean(lireMemoire().theme));
   const [enLecture, setEnLecture] = useState(false);
   const [muet, setMuet] = useState(true);
   const [progres, setProgres] = useState(0);
@@ -205,7 +206,7 @@ export function Cinema({
                 setPhase(lireMemoire().theme ? 'merci' : 'question');
               }}
             >
-              {t.passer}
+              {dejaRepondu ? t.continuer : t.passer}
             </button>
           </div>
         </div>
@@ -435,6 +436,7 @@ function Merci({ locale, titreRef, surDepart }: { locale: LangueFilm; titreRef: 
       <hr />
       <div className={styles.commandes}>
         <Link href="/bilan/2026" onClick={suite('bilan')} className={cn(styles.pilule, styles.claire)}>{t.bilan}</Link>
+        <Link href="/dossiers" onClick={suite('dossiers')} className={styles.pilule}>{t.dossiers}</Link>
         <Link href="/subscribe" onClick={suite('digest')} className={styles.pilule}>{t.digest}</Link>
         <button type="button" onClick={partager} className={styles.pilule}>{t.partager}</button>
       </div>

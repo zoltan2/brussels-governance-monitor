@@ -563,7 +563,7 @@
       "resend": "Resend (E-Mails): versendet Bestätigungs-E-Mails, wöchentliche Zusammenfassungen, monatliche Neuigkeiten zum Projekt und den täglichen Stuut. Verarbeitet E-Mail-Adressen der Abonnenten. Sitz in den USA mit DSGVO-Konformität (DPA unterzeichnet).",
       "stripe": "Stripe (Zahlungen): verarbeitet finanzielle Unterstützung, Vorbestellungen des Buches und die Freischaltung des Assistenten. Die Eingabe der Zahlungsdaten erfolgt auf von Stripe gehosteten Seiten: die Website sieht und speichert keine Kartendaten. US-amerikanisches Unternehmen.",
       "anthropic": "Anthropic (KI-Assistent): verarbeitet die an den BGM-Assistenten gestellten Fragen, um die Antworten zu erzeugen. US-amerikanisches Unternehmen. Die Fragen werden keiner Identität zugeordnet, und die E-Mail-Adresse, die der Assistent abfragen kann, wird nicht an Anthropic übermittelt.",
-      "database": "Datenbank: Eine SQLite-Datenbank auf unserem eigenen Server bei Hetzner in Deutschland enthält das Register der Buchvorbestellungen (Vorname und E-Mail-Adresse), die Stimmen der Befragung zur Startseite, mit der E-Mail-Adresse der Teilnehmenden, die eine angegeben haben, das Protokoll des Assistenten (gestellte Fragen und Fingerabdrücke der E-Mail-Adressen, die zum Freischalten weiterer Fragen angegeben wurden), die Kennungen der Stripe-Zahlungen für den Zugang zum Assistenten das Register der Abmeldungen, das nur einen Fingerabdruck der Adresse speichert, sowie die Leserumfrage zum Digest: anonyme Antworten und, getrennt davon, die E-Mail-Adresse und/oder Telefonnummer der Personen, die einem Gespräch zustimmen (siehe den entsprechenden Abschnitt).",
+      "database": "Datenbank: Eine SQLite-Datenbank auf unserem eigenen Server bei Hetzner in Deutschland enthält das Register der Buchvorbestellungen (Vorname und E-Mail-Adresse), die Stimmen der Befragung zur Startseite, mit der E-Mail-Adresse der Teilnehmenden, die eine angegeben haben, das Protokoll des Assistenten (gestellte Fragen und Fingerabdrücke der E-Mail-Adressen, die zum Freischalten weiterer Fragen angegeben wurden), die Kennungen der Stripe-Zahlungen für den Zugang zum Assistenten das Register der Abmeldungen, das nur einen Fingerabdruck der Adresse speichert, sowie die Leserumfrage zum Digest: anonyme Antworten und, getrennt davon, die E-Mail-Adresse und/oder Telefonnummer der Personen, die einem Gespräch zustimmen (siehe den entsprechenden Abschnitt). Sie enthält auch die Antworten auf die Frage nach dem Film zum Jahresende (siehe den entsprechenden Abschnitt).",
       "dropbox": "Dropbox (Sicherung): Alle sechs Stunden wird eine Kopie dieser Datenbank in einen Dropbox-Speicher übertragen, damit sie bei einem Serverausfall wiederhergestellt werden kann. Seit dem 29. September 2026 werden diese Kopien auf unserem Server vor dem Versand verschlüsselt: Dropbox kann sie nicht lesen. Die früheren, unverschlüsselten Kopien wurden an diesem Tag gelöscht. US-Unternehmen.",
       "op3": "OP3 (Reichweitenmessung der Podcasts): zählt die Downloads unserer Podcasts Bruxelles Espresso, Le Briefing BGM und De Briefing BGM. Wenn eine Podcast-App eine Folge herunterlädt, läuft die Anfrage über op3.dev, bevor sie die Datei erreicht. OP3 speichert das Datum, die Folge, die angegebene App oder das angegebene Gerät, das aus der IP-Adresse abgeleitete geografische Gebiet und den Netzbetreiber sowie die IP-Adresse selbst als Fingerabdruck und in verschlüsselter Form, mit monatlich erneuerten Schlüsseln. Es werden keine Cookies gesetzt. Die Hörstatistiken sind öffentlich, ohne IP-Adressen. OP3 nennt keine Speicherdauer. Die Audioplayer auf dieser Website laufen nicht über OP3. Unabhängiges Projekt, gehostet bei Cloudflare, einem US-Unternehmen: https://op3.dev/privacy",
       "legalBasis": "Rechtsgrundlage: berechtigtes Interesse (Artikel 6.1.f DSGVO) für Hetzner, Cloudflare, Umami, die Datenbank, ihre Sicherung bei Dropbox, Anthropic und OP3; Einwilligung (Artikel 6.1.a) für Resend; Vertragserfüllung (Artikel 6.1.b) für Stripe.",
@@ -581,6 +581,10 @@
     "coulisses": {
       "title": "Hinter den Kulissen von BGM",
       "description": "Einmal im Monat erhalten Abonnenten des Digests eine persönliche Nachricht zum Stand des Projekts (auf Englisch für die deutsche Fassung), frühestens drei Wochen nach ihrer Anmeldung. Sie können sie jederzeit in Ihren Einstellungen abbestellen, ohne Folgen für den Digest. Wenn Sie antworten, geht Ihre Antwort an die unten genannte Kontaktadresse; die darin enthaltenen Anliegen können ohne Ihren Namen und Ihre Adresse notiert werden, um in der folgenden Nachricht darüber zu berichten. Wenn Sie sie abbestellen oder wieder aktivieren, notieren wir das Datum und den Weg (Schaltfläche Ihres E-Mail-Programms oder Einstellungsseite), mit einem HMAC-Fingerabdruck Ihrer Adresse, aus dem sie sich nicht ermitteln lässt, und nie der Adresse selbst, um zu erfahren, wie jede Nachricht ankommt; dieser Eintrag wird nach 24 Monaten gelöscht. Für jeden Versand führen wir ein Protokoll: Datum, Sprache, erhaltene Nachricht (Begrüßung oder Monatsausgabe), die Kennung Ihres Kontakts bei Resend und den HMAC-Fingerabdruck Ihrer Adresse, damit Sie nie zweimal dieselbe Nachricht erhalten. Dieses Protokoll wird aufbewahrt, solange Sie abonniert sind, und 24 Monate nach Ihrer Abmeldung beim nächsten monatlichen Versand gelöscht. Rechtsgrundlage: berechtigtes Interesse (Artikel 6.1.f DSGVO), nämlich die Abonnenten über die Entwicklung des Projekts zu informieren und ihre Meinung einzuholen."
+    },
+    "film2026": {
+      "title": "Film zum Jahresende und die Frage „Was sollen wir 2027 verfolgen?“",
+      "description": "Vom 22. Dezember 2026 bis zum 10. Januar 2027 öffnet sich auf der Website einmal ein Film, danach folgt eine Frage. Die Antwort ist freiwillig. Wir speichern dann auf unserem Server das gewählte Thema, die Sprache, die Seite, auf der Sie waren, sowie Datum und Uhrzeit. Wenn Sie etwas schreiben, speichern wir auch Ihren Text, Ihre E-Mail-Adresse, falls Sie sie angeben, und Ihre Zustimmung, zitiert zu werden. Ihr Text wird uns auch per E-Mail über Resend übermittelt. Ihre Adresse dient ausschließlich dazu, Ihnen zu antworten; sie wird spätestens sechs Monate nach dem Senden aus unserer Datenbank gelöscht. Wir veröffentlichen einen Text nur mit Ihrer Zustimmung und niemals Ihre Adresse. Ihre IP-Adresse wird nur im Arbeitsspeicher und höchstens 24 Stunden lang verwendet, um Missbrauch zu begrenzen; sie wird nicht gespeichert. Ihr Browser speichert lokal, dass der Film gesehen wurde, wo er angehalten hat, das gewählte Thema und die Nummer Ihrer Antwort. Die Reichweitenmessung (Umami) erfasst das Öffnen, den Verlauf und das Schließen des Films, das gewählte Thema und die benutzten Schaltflächen, nie Ihren Text oder Ihre Adresse. Rechtsgrundlage: berechtigtes Interesse (Artikel 6.1.f DSGVO), nämlich die Meinung der Besucherinnen und Besucher zu kennen. Sie können jederzeit über die unten stehende Kontaktadresse die Löschung Ihrer Antwort verlangen."
     },
     "survey": {
       "title": "Leserumfrage zum Digest",
@@ -1681,6 +1685,7 @@
     "protoCounterSince": "Tage im Amt, seit der Vereidigung am {date}",
     "protoFormatsTitle": "Auf dem Laufenden bleiben",
     "protoEspressoRythme": "Von Montag bis Freitag",
+    "protoEspressoAvant": "Erste Folge am Montag, dem 11. Januar 2027",
     "protoEspressoTeaser": "90 Sekunden, um Brüssel zu verstehen. Auf Französisch.",
     "protoEspressoCta": "Podcast entdecken",
     "protoWeekly": "Jede Woche",
@@ -2227,7 +2232,7 @@
     "limitation1": "Suchergebnis-Auszüge werden in HTML über Pagefind mit gestalteten <mark>-Tags gerendert, aber die Semantik « Highlight » wird nicht von allen Screenreadern angekündigt",
     "limitation3": "Ein automatisierter Test prüft die Kontrastverhältnisse der Palette im hellen, dunklen und kontrastreichen Modus, doch nicht jede Kombination aus Text und Hintergrund wurde Seite für Seite unter realen Bedingungen gemessen",
     "limitation4": "Die Qualität der Sprachsynthese hängt vom Browser und Betriebssystem des Nutzers ab",
-    "limitation5": "Die Barrierefreiheits-Schaltfläche (fest unten rechts) und die Schaltfläche des Assistenten (fest unten links) können ein tastaturfokussiertes Element am unteren Bildschirmrand teilweise verdecken (WCAG 2.4.11 Focus Not Obscured). Der Inhalt bleibt durch Scrollen erreichbar",
+    "limitation5": "Die Barrierefreiheits-Schaltfläche (fest unten rechts) und die Blume des Films 2026 (fest unten links, entfernbar) können ein tastaturfokussiertes Element am unteren Bildschirmrand teilweise verdecken (WCAG 2.4.11 Focus Not Obscured). Der Inhalt bleibt durch Scrollen erreichbar",
     "anysurferText": "Diese Website strebt die Konformität mit WCAG 2.2 Stufe AA an, dem Standard, auf dem das AnySurfer-Label basiert. Eine AnySurfer-Zertifizierung wurde noch nicht beantragt.",
     "feedbackTitle": "Rückmeldung",
     "linguisticTitle": "Sprachliche Barrierefreiheit",
@@ -2592,5 +2597,47 @@
     "emailEyebrow": "Lieber per E-Mail?",
     "emailBody": "Mit unserem E-Mail-Digest wählen Sie Ihre Bereiche, Dossiers und Gemeinden: Sie erhalten nur, was Sie betrifft.",
     "emailLink": "E-Mail-Digest einrichten"
+  },
+  "bilan2026": {
+    "metaTitle": "Brüssel, 2026: der Jahresrückblick",
+    "metaDescription": "Der Jahresrückblick 2026 des Brussels Governance Monitor: das Jahr in Brüssel und das Jahr des Projekts, jede Zahl mit ihrer Quelle.",
+    "titre": "Brüssel, 2026",
+    "eyebrow": "Brussels Governance Monitor · Jahresrückblick",
+    "fil": "Zwei erste Jahre, die im Abstand von acht Tagen beginnen: das einer Website und dann das der Regierung, die sie verfolgt.",
+    "chapitre": "Kapitel {numero} von 4",
+    "c1Titre": "Auftakt",
+    "c1SousTitre": "von Februar bis Dezember 2026",
+    "serment": "Die Brüsseler Regierung legt den Eid ab",
+    "lancement": "BGM beginnt",
+    "provisoire": "vorläufige Angabe, zu prüfen",
+    "c2Titre": "Das Jahr in Brüssel",
+    "c2SousTitre": "die wichtigsten Fakten des Jahres",
+    "communesEtiquette": "Die 19 Gemeinden",
+    "communesTexte": "Jede Brüsseler Gemeinde hat ihre eigene Seite.",
+    "communesLien": "Die Seiten der 19 Gemeinden ansehen",
+    "c3Titre": "BGM, das Jahr des Projekts",
+    "c3SousTitre": "was das Projekt aufgebaut hat, was das Publikum daraus gemacht hat",
+    "audienceEtiquette": "Monatliche Besuche",
+    "audiencePhrase": "Die Besuche haben sich zwischen {depart}, dem ersten vollständigen Monat, und {arrivee} 2026 fast verdreifacht.",
+    "audienceSource": "Umami · {departValeur} Besuche im {depart}, {arriveeValeur} im {arrivee} · Besuche, nicht Besucher",
+    "courbeTitre": "Besuche pro Monat, {debut} bis {fin}",
+    "courbeAlt": "Monatliche Besuche 2026: {liste}.",
+    "methode": "* {premier} ab dem 8. gezählt. Quelle: Umami, Website governance.brussels. Gezählt werden Besuche, nicht Besucher; die Besuche des Autors sind enthalten. Werkzeugwechsel am 20. Juni, ohne Auswirkung auf die Besuche. Umami ändert die Kennung der Besucher jeden Monat: Über die Treue von Monat zu Monat wird hier nichts behauptet.",
+    "c4Titre": "2027",
+    "c4SousTitre": "was offen bleibt",
+    "echeance": "Frist",
+    "dateAChoisir": "Datum noch zu wählen",
+    "appelTitre": "Wir machen 2027 weiter.",
+    "appelTexte": "Jeden Montag ein Digest, in Ihrer Sprache.",
+    "appelBouton": "Den Digest abonnieren",
+    "source": "Quelle",
+    "confiance": {
+      "official": "offiziell",
+      "estimated": "geschätzt",
+      "unconfirmed": "unbestätigt"
+    },
+    "lien": "Seite ansehen",
+    "bandeauTexte": "Brüssel, 2026: Der Jahresrückblick ist online.",
+    "bandeauLien": "Den Jahresrückblick 2026 ansehen"
   }
 }

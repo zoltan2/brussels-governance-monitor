@@ -988,6 +988,7 @@ const HORS_ROUTING = [
   '/admin/refonte',
   '/admin/relecture',
   '/admin/sondage',
+  '/admin/fleur',
   '/admin/taches',
   '/admin/coulisses',
   '/login',

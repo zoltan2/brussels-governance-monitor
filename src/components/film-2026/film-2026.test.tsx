@@ -1,0 +1,181 @@
+// @vitest-environment jsdom
+// SPDX-License-Identifier: LicenseRef-SOURCE-AVAILABLE
+// Copyright (c) 2024-2026 Advice That SRL. All rights reserved.
+
+import { act, cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { NextIntlClientProvider } from 'next-intl';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+
+const nav = vi.hoisted(() => ({ chemin: '/', push: vi.fn() }));
+const track = vi.hoisted(() => vi.fn());
+vi.mock('@/i18n/navigation', () => ({
+  usePathname: () => nav.chemin,
+  useRouter: () => ({ push: nav.push }),
+  Link: ({ href, children, ...p }: { href: unknown; children: React.ReactNode }) => (
+    <a href={typeof href === 'string' ? href : '#'} {...p}>{children}</a>
+  ),
+}));
+vi.mock('@/lib/analytics', () => ({ track }));
+vi.mock('next/dynamic', async () => {
+  const { Cinema } = await import('./cinema');
+  return { default: () => Cinema };
+});
+
+import { WidgetsFlottants } from '@/components/widgets-flottants';
+import { estPageCalme, Film2026 } from './film-2026';
+
+vi.mock('@/components/games-panel', () => ({ GamesPanel: () => null }));
+vi.mock('@/components/chat-widget', async (original) => ({
+  aUnAccesPaye: (await original<typeof import('@/components/chat-widget')>()).aUnAccesPaye,
+  ChatWidget: () => <div data-testid="chat" />,
+}));
+
+const CLE = 'bgm-film-2026';
+const memoire = () => JSON.parse(localStorage.getItem(CLE) ?? '{}');
+const evenements = () => track.mock.calls.map((c) => c[0]);
+const monter = (el: React.ReactNode = <Film2026 />) =>
+  render(<NextIntlClientProvider locale="fr" messages={{}}>{el}</NextIntlClientProvider>);
+const attendre = (ms: number) => act(async () => void (await vi.advanceTimersByTimeAsync(ms)));
+
+beforeEach(() => {
+  localStorage.clear();
+  track.mockClear();
+  nav.chemin = '/';
+  nav.push.mockClear();
+  window.history.replaceState(null, '', '/fr');
+  vi.useFakeTimers({ now: new Date('2026-12-23T10:00:00Z'), shouldAdvanceTime: true });
+  HTMLDialogElement.prototype.showModal = function () { this.open = true; };
+  HTMLMediaElement.prototype.play = vi.fn(async () => {});
+  HTMLMediaElement.prototype.pause = vi.fn();
+  vi.stubGlobal('fetch', vi.fn(async () => new Response(JSON.stringify({ id: 'abc' }))));
+});
+afterEach(() => {
+  cleanup();
+  vi.useRealTimers();
+  vi.unstubAllGlobals();
+});
+
+describe('ouverture automatique', () => {
+  it('une fois par visiteur, muette, puis la fleur', async () => {
+    const { unmount } = monter();
+    await attendre(500);
+    expect(screen.queryByRole('dialog')).toBeNull();
+    await attendre(700);
+    expect(screen.getByRole('dialog', { name: '2026 en une minute' })).toBeTruthy();
+    expect(document.querySelector('video')!.muted).toBe(true);
+    expect(document.querySelector('video')!.getAttribute('src')).toBe('/film/bilan-2026-fr.mp4');
+    fireEvent.click(screen.getByRole('button', { name: /Fermer/ }));
+    await attendre(500);
+    expect(screen.queryByRole('dialog')).toBeNull();
+    expect(screen.getByRole('button', { name: 'Revoir 2026' })).toBeTruthy();
+    unmount();
+    monter();
+    await attendre(5000);
+    expect(screen.queryByRole('dialog')).toBeNull();
+    expect(evenements()).toEqual(['film2026-ouvert', 'film2026-ferme']);
+  });
+  it.each(['/support', '/privacy', '/login', '/admin/fleur', '/subscribe/preferences'])('rien sur %s', async (c) => {
+    nav.chemin = c;
+    expect(estPageCalme(c)).toBe(true);
+    monter();
+    await attendre(5000);
+    expect(screen.queryByRole('dialog')).toBeNull();
+    expect(memoire().vu).toBeUndefined();
+  });
+  it('rien après le 10 janvier, ni film ni fleur', async () => {
+    vi.setSystemTime(new Date('2027-01-11T10:00:00Z'));
+    localStorage.setItem(CLE, '{"vu":true}');
+    const { container } = monter();
+    await attendre(5000);
+    expect(container.innerHTML).toBe('');
+  });
+  it('attend la fin d’une saisie', async () => {
+    monter(<><input aria-label="champ" /><Film2026 /></>);
+    screen.getByLabelText('champ').focus();
+    await attendre(3000);
+    expect(screen.queryByRole('dialog')).toBeNull();
+    (document.activeElement as HTMLElement).blur();
+    await attendre(2100);
+    expect(screen.getByRole('dialog')).toBeTruthy();
+  });
+  it('?film=1 rouvre le film déjà vu et nettoie l’adresse', async () => {
+    localStorage.setItem(CLE, '{"vu":true,"retiree":true}');
+    window.history.replaceState(null, '', '/fr?film=1');
+    monter();
+    await attendre(50);
+    expect(screen.getByRole('dialog')).toBeTruthy();
+    expect(window.location.search).toBe('');
+  });
+  it('mouvement réduit : le film attend un geste', async () => {
+    vi.stubGlobal('matchMedia', () => ({ matches: true, addEventListener() {}, removeEventListener() {} }));
+    monter();
+    await attendre(1200);
+    expect(HTMLMediaElement.prototype.play).not.toHaveBeenCalled();
+    expect(screen.getByRole('button', { name: /Lire le film/ })).toBeTruthy();
+  });
+});
+
+describe('de la fin du film au soutien', () => {
+  it('pétale, mot, merci ; Umami ne reçoit ni le mot ni l’adresse', async () => {
+    monter();
+    await attendre(1200);
+    fireEvent.ended(document.querySelector('video')!);
+    fireEvent.click(screen.getByRole('radio', { name: 'Climat' }));
+    fireEvent.change(screen.getByLabelText('Un mot à ajouter ?'), { target: { value: 'secret-mot' } });
+    fireEvent.change(screen.getByLabelText('Votre e-mail (facultatif)'), { target: { value: 'moi@exemple.be' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Envoyer' }));
+    await waitFor(() => expect(screen.getByText('Merci. C’est noté.')).toBeTruthy());
+    const corps = vi.mocked(fetch).mock.calls.map((c) => JSON.parse(String(c[1]!.body)));
+    expect(corps).toHaveLength(2);
+    expect(corps[1]).toMatchObject({ id: 'abc', theme: 'climat', message: 'secret-mot', email: 'moi@exemple.be', citable: false });
+    expect(JSON.stringify(track.mock.calls)).not.toMatch(/secret-mot|exemple/);
+    expect(evenements()).toEqual(expect.arrayContaining(['film2026-fin', 'fleur2027-petale', 'fleur2027-message']));
+    expect(memoire()).toMatchObject({ vu: true, fini: true, theme: 'climat', id: 'abc', mot: true });
+    expect(screen.getByRole('link', { name: /Soutenir une fois/ }).getAttribute('href')).toContain('client_reference_id=film2026');
+  });
+  it('un envoi en échec garde le texte et le dit', async () => {
+    vi.stubGlobal('fetch', vi.fn(async () => new Response('', { status: 503 })));
+    localStorage.setItem(CLE, '{"vu":true,"fini":true}');
+    monter();
+    await attendre(50);
+    fireEvent.click(screen.getByRole('button', { name: 'Que suivre en 2027 ?' }));
+    fireEvent.click(screen.getByRole('radio', { name: 'Autre' }));
+    fireEvent.change(screen.getByLabelText('Un mot à ajouter ?'), { target: { value: 'mot' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Envoyer' }));
+    await waitFor(() => expect(screen.getByText(/n’a pas abouti/)).toBeTruthy());
+    expect((screen.getByLabelText('Un mot à ajouter ?') as HTMLTextAreaElement).value).toBe('mot');
+  });
+});
+
+describe('la fleur et le chat', () => {
+  it('mène au bilan une fois la réponse donnée ; la croix la retire pour de bon', async () => {
+    localStorage.setItem(CLE, '{"vu":true,"fini":true,"theme":"budget"}');
+    monter();
+    await attendre(50);
+    fireEvent.click(screen.getByRole('button', { name: 'Voir le bilan 2026' }));
+    expect(nav.push).toHaveBeenCalledWith('/bilan/2026');
+    fireEvent.click(screen.getByRole('button', { name: 'Retirer la fleur' }));
+    expect(screen.queryByRole('button')).toBeNull();
+    expect(memoire().retiree).toBe(true);
+  });
+  it('absente de la page du bilan', async () => {
+    localStorage.setItem(CLE, '{"vu":true}');
+    nav.chemin = '/bilan/2026';
+    monter();
+    await attendre(50);
+    expect(screen.queryByRole('button')).toBeNull();
+  });
+  it.each([
+    ['personne sans accès', '', '/fr', false],
+    ['accès payé valable', '{"unlocked":true,"expires":1893456000000}', '/fr', true],
+    ['accès expiré', '{"unlocked":true,"expires":1}', '/fr', false],
+    ['retour du paiement', '', '/fr?chat_unlocked=1', true],
+  ])('bulle du chat, %s', async (_, acces, url, visible) => {
+    localStorage.setItem(CLE, '{"vu":true}');
+    if (acces) localStorage.setItem('bgm_chat_access', acces);
+    window.history.replaceState(null, '', url);
+    monter(<WidgetsFlottants locale="fr" />);
+    await attendre(50);
+    expect(Boolean(screen.queryByTestId('chat'))).toBe(visible);
+  });
+});

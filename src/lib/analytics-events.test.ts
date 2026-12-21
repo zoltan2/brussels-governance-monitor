@@ -123,6 +123,8 @@ const EVENEMENTS_LIENS = [
   // courriel « Proposer un sujet ».
   'espresso-abonnement',
   'espresso-sujet',
+  // Bandeau du bilan 2026, sous l'en-tête.
+  'bilan2026-bandeau',
 ];
 
 /** Les actions sans navigation, mesurées par appel explicite. */
@@ -162,6 +164,20 @@ const EVENEMENTS_ACTIONS = [
   'recherche-ouverte',
   'recherche-requete',
   'recherche-clic',
+  // Film « 2026 en une minute » (src/components/film-2026/) : ouverture avec
+  // `origine` (auto, fleur, lien, bilan), son, paliers, fin, passage, fermeture.
+  'film2026-ouvert',
+  'film2026-son',
+  'film2026-progression',
+  'film2026-fin',
+  'film2026-passe',
+  'film2026-ferme',
+  'film2026-suite',
+  // Question « Que faut-il suivre en 2027 ? » : le thème, JAMAIS le mot ni l'adresse.
+  'fleur2027-petale',
+  'fleur2027-message',
+  'fleur2027-clic',
+  'fleur2027-retiree',
 ];
 
 /**

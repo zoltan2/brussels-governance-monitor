@@ -36,6 +36,12 @@ interface A11yPrefs {
   fontScale: number;
   highContrast: boolean;
   dyslexicFont: boolean;
+  /**
+   * Le lecteur a quitté le mode sombre par le bouton : choix explicite du
+   * clair. `light-forced` ne le dit pas (posée chez tout lecteur non sombre).
+   * Lu par les pages qui ont une apparence sombre par défaut (bilan 2026).
+   */
+  clairChoisi?: boolean;
 }
 
 const defaults: A11yPrefs = {
@@ -64,6 +70,7 @@ function applyPrefs(prefs: A11yPrefs) {
   html.classList.toggle('dark', prefs.dark);
   // When user explicitly picks light mode, block the prefers-color-scheme media query
   html.classList.toggle('light-forced', !prefs.dark);
+  html.classList.toggle('clair-choisi', !prefs.dark && Boolean(prefs.clairChoisi));
   html.classList.toggle('high-contrast', prefs.highContrast);
   html.classList.toggle('dyslexic-font', prefs.dyslexicFont);
   html.style.setProperty('--font-scale', String(prefs.fontScale));
@@ -145,7 +152,8 @@ function AccessibilityToolbarInner({ labels: t, locale }: { labels: ToolbarLabel
     });
   }, []);
 
-  const toggleDark = () => update({ dark: !prefs.dark });
+  // Quitter le sombre par ce bouton est un choix explicite du clair.
+  const toggleDark = () => update({ dark: !prefs.dark, clairChoisi: prefs.dark });
   const toggleContrast = () => update({ highContrast: !prefs.highContrast });
   const toggleDyslexic = () => update({ dyslexicFont: !prefs.dyslexicFont });
 

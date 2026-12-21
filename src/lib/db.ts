@@ -195,6 +195,22 @@ CREATE TABLE IF NOT EXISTS sondage_entretiens (
 -- Ce CREATE est le schéma d'ORIGINE (#662), gardé tel quel : la migration
 -- migrerSondageEntretiens() ci-dessous le fait évoluer (email facultatif,
 -- colonne telephone), sur une base neuve comme sur la base de production.
+
+-- « Que faut-il suivre en 2027 ? », la question posée après le film du bilan
+-- (src/lib/film-2026/store.ts). Ni IP ni empreinte. L'adresse, facultative,
+-- s'efface après 180 jours (tâche prune-logs).
+CREATE TABLE IF NOT EXISTS fleur_reponses (
+  id      TEXT PRIMARY KEY,
+  theme   TEXT NOT NULL,
+  message TEXT NOT NULL DEFAULT '',
+  email   TEXT NOT NULL DEFAULT '',
+  citable INTEGER NOT NULL DEFAULT 0,
+  langue  TEXT NOT NULL,
+  page    TEXT NOT NULL DEFAULT '/',
+  statut  TEXT NOT NULL DEFAULT 'a_lire',
+  cree_le INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_fleur_reponses_cree ON fleur_reponses(cree_le);
 `;
 
 /** Schéma cible de sondage_entretiens (décision du 30/09/2026 : e-mail et/ou téléphone). */

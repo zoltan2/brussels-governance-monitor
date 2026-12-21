@@ -567,6 +567,11 @@ function isUnlocked(access: AccessState): boolean {
   return access.unlocked && access.expires > Date.now();
 }
 
+/** Accès payé encore valable, ou retour du paiement : la bulle reste affichée. */
+export function aUnAccesPaye(): boolean {
+  return isUnlocked(readAccess()) || new URLSearchParams(window.location.search).get('chat_unlocked') === '1';
+}
+
 export function ChatWidget() {
   // Sous 768 px, la bulle attend le premier défilement : voir use-reveal-on-scroll.ts.
   const revealed = useRevealOnScroll();

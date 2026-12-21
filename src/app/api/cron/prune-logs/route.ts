@@ -4,6 +4,7 @@
 import { NextResponse } from 'next/server';
 import { getDb } from '@/lib/db';
 import { pruneLogsSqlite, type LogStream } from '@/lib/chat-logs';
+import { purgerEmails } from '@/lib/film-2026/store';
 import { isValidCronAuth } from '@/lib/cron-auth';
 
 export const runtime = 'nodejs';
@@ -36,5 +37,8 @@ export async function GET(request: Request) {
     pruneLogsSqlite(db, stream);
   }
 
-  return NextResponse.json({ ok: true, pruned: STREAMS });
+  // Adresses laissées après le film du bilan : effacées au bout de 180 jours (/privacy).
+  const adressesEffacees = purgerEmails(db, 'echues');
+
+  return NextResponse.json({ ok: true, pruned: STREAMS, adressesEffacees });
 }

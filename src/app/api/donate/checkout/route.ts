@@ -38,7 +38,7 @@ export async function POST(request: Request) {
   if (!lu.ok && lu.status === 413) {
     return NextResponse.json({ error: lu.error }, { status: 413 });
   }
-  const body = (lu.ok ? lu.value : null) as { cents?: unknown; locale?: unknown } | null;
+  const body = (lu.ok ? lu.value : null) as { cents?: unknown; locale?: unknown; source?: unknown } | null;
   const cents = String(body?.cents ?? '');
   const priceId = PRICE_IDS[cents];
   if (!priceId) {
@@ -49,6 +49,9 @@ export async function POST(request: Request) {
   const locale = (routing.locales as readonly string[]).includes(demandee)
     ? demandee
     : routing.defaultLocale;
+
+  // Origine du don, lisible dans Stripe. Liste fermée : rien de libre venu du navigateur.
+  const source = body?.source === 'film2026' ? 'film2026' : undefined;
 
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
   const stripe = new Stripe(secret);
@@ -61,6 +64,7 @@ export async function POST(request: Request) {
       line_items: [{ price: priceId, quantity: 1 }],
       success_url: `${siteUrl}${supportPath}?donated=1`,
       cancel_url: `${siteUrl}${supportPath}`,
+      ...(source && { client_reference_id: source, metadata: { source } }),
       locale: locale as Stripe.Checkout.SessionCreateParams['locale'],
     });
 

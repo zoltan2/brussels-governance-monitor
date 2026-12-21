@@ -59,6 +59,8 @@ const nextConfig: NextConfig = {
   },
   async headers() {
     return [
+      // Film du bilan 2026 : un jour de cache, pour ne pas le retélécharger à chaque lecture.
+      { source: '/film/:fichier', headers: [{ key: 'Cache-Control', value: 'public, max-age=86400' }] },
       {
         source: '/(.*)',
         headers: [

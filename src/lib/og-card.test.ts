@@ -34,6 +34,7 @@ describe("URL de l'image sociale d'une fiche", () => {
   it('ne reconnaît que les types relus côté serveur', () => {
     expect(isOgCardType('domain')).toBe(true);
     expect(isOgCardType('dossier')).toBe(true);
+    expect(isOgCardType('bilan')).toBe(true);
     expect(isOgCardType('sector')).toBe(false);
     expect(isOgCardType(null)).toBe(false);
   });

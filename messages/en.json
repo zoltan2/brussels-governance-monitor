@@ -563,7 +563,7 @@
       "resend": "Resend (email): sends confirmation emails, weekly digests, monthly project news and the daily Stuut. Processes subscriber email addresses. Based in the United States with GDPR compliance (DPA signed).",
       "stripe": "Stripe (payments): processes financial support, book pre-orders and assistant unlocking. Card details are entered on pages hosted by Stripe: the site never sees or stores card data. US company.",
       "anthropic": "Anthropic (AI assistant): processes the questions put to the BGM assistant in order to generate answers. US company. Questions are not linked to an identity, and the email address the assistant may ask for is not passed on to Anthropic.",
-      "database": "Database: a SQLite database on our own server, at Hetzner in Germany, holds the book pre-order register (first name and email address), the votes of the consultation on the home page, with the email address of voters who left one, the assistant log (questions asked and fingerprints of the email addresses given to unlock more questions), the identifiers of Stripe payments for assistant access, the unsubscribe register, which keeps only a fingerprint of the address, and the digest reader survey: anonymous answers and, separately, the email address and/or phone number of readers who agree to a conversation (see the dedicated section).",
+      "database": "Database: a SQLite database on our own server, at Hetzner in Germany, holds the book pre-order register (first name and email address), the votes of the consultation on the home page, with the email address of voters who left one, the assistant log (questions asked and fingerprints of the email addresses given to unlock more questions), the identifiers of Stripe payments for assistant access, the unsubscribe register, which keeps only a fingerprint of the address, and the digest reader survey: anonymous answers and, separately, the email address and/or phone number of readers who agree to a conversation (see the dedicated section). It also contains the answers to the question asked after the year-end film (see the dedicated section).",
       "dropbox": "Dropbox (backup): a copy of this database is sent every six hours to a Dropbox storage space, so that it can be restored if the server fails. Since 29 September 2026, these copies are encrypted on our server before they are sent: Dropbox cannot read them. Earlier, unencrypted copies were deleted that day. US company.",
       "op3": "OP3 (podcast audience measurement): counts downloads of our podcasts, Bruxelles Espresso, Le Briefing BGM and De Briefing BGM. When a podcast app downloads an episode, the request goes through op3.dev before reaching the file. OP3 records the date, the episode, the app or device declared, the geographical area and network operator derived from the IP address, and the IP address itself as a fingerprint and in encrypted form, with keys renewed every month. No cookies are set. Listening statistics are public, without IP addresses. OP3 does not state a retention period. The audio players on this site do not go through OP3. Independent project, hosted by Cloudflare, a US company: https://op3.dev/privacy",
       "legalBasis": "Legal basis: legitimate interest (GDPR article 6.1.f) for Hetzner, Cloudflare, Umami, the database, its backup at Dropbox, Anthropic and OP3; consent (article 6.1.a) for Resend; performance of a contract (article 6.1.b) for Stripe.",
@@ -581,6 +581,10 @@
     "coulisses": {
       "title": "Behind the scenes at BGM",
       "description": "Once a month, digest subscribers receive a personal message on how the project is going, no earlier than three weeks after signing up. You can turn it off at any time in your preferences, without affecting the digest. If you reply, your reply reaches the contact address below; the requests it contains may be noted, without your name or address, to report back on them in the following message. If you turn it off or back on, we record the date and how you did it (your email client's button or the preferences page), with an HMAC fingerprint of your address, from which it cannot be recovered, and never the address itself, to learn how each message is received; this record is deleted after 24 months. For each sending, we keep a log: the date, the language, the message received (welcome or monthly edition), your contact's identifier at Resend and the HMAC fingerprint of your address, so that you never receive the same message twice. This log is kept for as long as you are subscribed, then deleted 24 months after you leave, at the next monthly sending. Legal basis: legitimate interest (Article 6.1.f GDPR), namely keeping subscribers informed of how the project evolves and asking for their views."
+    },
+    "film2026": {
+      "title": "Year-end film and the question “What should we follow in 2027?”",
+      "description": "From 22 December 2026 to 10 January 2027, a film opens once on the site and then asks a question. Answering is optional. If you answer, we record on our server the topic chosen, the language, the page you were on and the date and time. If you write a message, we also record your text, your email address if you give it, and your consent to be quoted. Your message is also sent to us by email, through Resend. Your address is used only to reply to you; it is deleted from our database no later than six months after you sent it. We publish a message only with your consent, and never your address. Your IP address is only used, in memory and for at most 24 hours, to limit abuse; it is not recorded. Your browser stores locally that the film has been seen, where it stopped, the topic chosen and the number of your answer. Audience measurement (Umami) records the opening, progress and closing of the film, the topic chosen and the buttons used, never your text or your address. Legal basis: legitimate interest (Article 6.1.f GDPR), namely knowing what visitors think. You can ask at any time for your answer to be deleted, using the contact address below."
     },
     "survey": {
       "title": "Digest reader survey",
@@ -1681,6 +1685,7 @@
     "protoCounterSince": "days in office, since the swearing-in of {date}",
     "protoFormatsTitle": "Keep up to date",
     "protoEspressoRythme": "Monday to Friday",
+    "protoEspressoAvant": "First episode on Monday 11 January 2027",
     "protoEspressoTeaser": "90 seconds to understand Brussels. In French.",
     "protoEspressoCta": "Discover the podcast",
     "protoWeekly": "Every week",
@@ -2227,7 +2232,7 @@
     "limitation1": "Search result excerpts are rendered in HTML via Pagefind with styled <mark> tags, but the « highlight » semantics are not announced by all screen readers",
     "limitation3": "An automated test checks the palette's contrast ratios in light, dark and high-contrast modes, but not every combination of text and background has been measured page by page under real-world conditions",
     "limitation4": "Text-to-speech quality depends on the user's browser and operating system",
-    "limitation5": "The accessibility button (fixed bottom-right) and the assistant button (fixed bottom-left) may partially obscure a keyboard-focused element near the bottom of the screen (WCAG 2.4.11 Focus Not Obscured). Content remains accessible by scrolling",
+    "limitation5": "The accessibility button (fixed bottom-right) and the 2026 film flower (fixed bottom-left, removable) may partially obscure a keyboard-focused element near the bottom of the screen (WCAG 2.4.11 Focus Not Obscured). Content remains accessible by scrolling",
     "anysurferText": "This website aims for WCAG 2.2 Level AA conformance, the standard on which the AnySurfer label is based. AnySurfer certification has not yet been sought.",
     "feedbackTitle": "Feedback",
     "linguisticTitle": "Linguistic accessibility",
@@ -2592,5 +2597,47 @@
     "emailEyebrow": "Prefer email?",
     "emailBody": "Our email digest lets you choose your domains, dossiers and municipalities: you only receive what concerns you.",
     "emailLink": "Set up the email digest"
+  },
+  "bilan2026": {
+    "metaTitle": "Brussels, 2026: the year in review",
+    "metaDescription": "The 2026 year in review of the Brussels Governance Monitor: the year in Brussels and the year of the project, every figure with its source.",
+    "titre": "Brussels, 2026",
+    "eyebrow": "Brussels Governance Monitor · year in review",
+    "fil": "Two first years that begin eight days apart: one for a site, then one for the government it follows.",
+    "chapitre": "Chapter {numero} of 4",
+    "c1Titre": "Opening",
+    "c1SousTitre": "from February to December 2026",
+    "serment": "The Brussels government is sworn in",
+    "lancement": "BGM begins",
+    "provisoire": "provisional data, to be checked",
+    "c2Titre": "The year in Brussels",
+    "c2SousTitre": "the key facts of the year",
+    "communesEtiquette": "The 19 municipalities",
+    "communesTexte": "Every Brussels municipality has its own page.",
+    "communesLien": "See the pages of the 19 municipalities",
+    "c3Titre": "BGM, the year of the project",
+    "c3SousTitre": "what the project built, what the public made of it",
+    "audienceEtiquette": "Monthly visits",
+    "audiencePhrase": "Visits almost tripled between {depart}, the first full month, and {arrivee} 2026.",
+    "audienceSource": "Umami · {departValeur} visits in {depart}, {arriveeValeur} in {arrivee} · visits, not visitors",
+    "courbeTitre": "Visits per month, {debut} to {fin}",
+    "courbeAlt": "Monthly visits in 2026: {liste}.",
+    "methode": "* {premier} counted from the 8th. Source: Umami, governance.brussels site. We count visits, not visitors; the author's own visits are included. Analytics tool changed on 20 June, with no effect on visits. Umami changes visitor identifiers every month: nothing is claimed here about loyalty from one month to the next.",
+    "c4Titre": "2027",
+    "c4SousTitre": "what remains open",
+    "echeance": "Deadline",
+    "dateAChoisir": "date to be chosen",
+    "appelTitre": "We carry on in 2027.",
+    "appelTexte": "A digest every Monday, in your language.",
+    "appelBouton": "Subscribe to the digest",
+    "source": "Source",
+    "confiance": {
+      "official": "official",
+      "estimated": "estimated",
+      "unconfirmed": "unconfirmed"
+    },
+    "lien": "See the page",
+    "bandeauTexte": "Brussels, 2026: the year in review is online.",
+    "bandeauLien": "See the 2026 year in review"
   }
 }

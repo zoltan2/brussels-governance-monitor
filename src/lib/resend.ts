@@ -521,6 +521,8 @@ export interface ActiveContact {
   locale: string;
   topics: string[];
   sources: string[];
+  /** Date de création chez Resend, donc du clic de confirmation. Sert au rattrapage du lundi. */
+  createdAt?: string;
 }
 
 /**
@@ -568,21 +570,32 @@ export async function countActiveContacts(): Promise<number | null> {
  * secondes. Réservé aux envois de digest, qui ont besoin de la locale et des
  * thèmes de chaque abonné. Pour un simple total, countActiveContacts().
  */
-export async function listActiveContacts(): Promise<ActiveContact[]> {
+/**
+ * `strict` : lève une erreur si une page ou un détail de contact n'a pas pu
+ * être lu, au lieu de rendre une liste incomplète. Le rattrapage du lundi en a
+ * besoin : il avance un repère après son passage, et un abonné absent d'une
+ * liste tronquée serait perdu pour la semaine sans aucun signal.
+ */
+export async function listActiveContacts(
+  options: { strict?: boolean } = {},
+): Promise<ActiveContact[]> {
   const resend = getResend();
   const contacts: ActiveContact[] = [];
   let cursor: string | undefined;
 
   for (;;) {
-    const options: { limit: number; after?: string } = {
+    const pagination: { limit: number; after?: string } = {
       limit: 100,
     };
-    if (cursor) options.after = cursor;
+    if (cursor) pagination.after = cursor;
 
     const { data, error } = await resendCall(() =>
-      resend.contacts.list(options),
+      resend.contacts.list(pagination),
     );
-    if (error || !data) break;
+    if (error || !data) {
+      if (options.strict) throw new Error(`contacts.list: ${error?.name ?? 'pas de données'}`);
+      break;
+    }
 
     for (const contact of data.data) {
       if (contact.unsubscribed) continue;
@@ -590,7 +603,10 @@ export async function listActiveContacts(): Promise<ActiveContact[]> {
       const { data: detail } = await resendCall(() =>
         resend.contacts.get({ id: contact.id }),
       );
-      if (!detail) continue;
+      if (!detail) {
+        if (options.strict) throw new Error(`contacts.get ${contact.id}: pas de données`);
+        continue;
+      }
 
       const props = detail.properties || {};
       const locale =
@@ -612,6 +628,7 @@ export async function listActiveContacts(): Promise<ActiveContact[]> {
         locale,
         topics: topicsStr ? topicsStr.split(',') : [],
         sources: sourcesStr ? sourcesStr.split(',').filter(Boolean) : [],
+        createdAt: contact.created_at,
       });
     }
 

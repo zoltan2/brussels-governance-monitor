@@ -121,9 +121,9 @@ describe('de la fin du film au soutien', () => {
     await attendre(1200);
     fireEvent.ended(document.querySelector('video')!);
     fireEvent.click(screen.getByRole('radio', { name: 'Climat' }));
-    fireEvent.change(screen.getByLabelText('Un mot à ajouter ?'), { target: { value: 'secret-mot' } });
+    fireEvent.change(screen.getByLabelText('Un message à ajouter ?'), { target: { value: 'secret-mot' } });
     fireEvent.change(screen.getByLabelText('Votre e-mail (facultatif)'), { target: { value: 'moi@exemple.be' } });
-    fireEvent.click(screen.getByRole('button', { name: 'Envoyer' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Envoyer ma réponse' }));
     await waitFor(() => expect(screen.getByText('Merci. C’est noté.')).toBeTruthy());
     const corps = vi.mocked(fetch).mock.calls.map((c) => JSON.parse(String(c[1]!.body)));
     expect(corps).toHaveLength(2);
@@ -143,17 +143,39 @@ describe('de la fin du film au soutien', () => {
     await attendre(500);
     expect(screen.queryByRole('dialog')).toBeNull();
   });
+  it('un seul bouton : sans message, le sujet choisi suffit', async () => {
+    localStorage.setItem(CLE, '{"vu":true,"fini":true}');
+    monter();
+    await attendre(50);
+    fireEvent.click(screen.getByRole('button', { name: 'Choisir un sujet pour 2027' }));
+    fireEvent.click(screen.getByRole('radio', { name: 'Budget' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Envoyer ma réponse' }));
+    await waitFor(() => expect(screen.getByText('Merci. C’est noté.')).toBeTruthy());
+    expect(fetch).toHaveBeenCalledTimes(1);
+    expect(evenements()).not.toContain('fleur2027-message');
+  });
+  it('sans message, un sujet non enregistré ne donne pas un faux merci', async () => {
+    vi.stubGlobal('fetch', vi.fn(async () => new Response('', { status: 503 })));
+    localStorage.setItem(CLE, '{"vu":true,"fini":true}');
+    monter();
+    await attendre(50);
+    fireEvent.click(screen.getByRole('button', { name: 'Choisir un sujet pour 2027' }));
+    fireEvent.click(screen.getByRole('radio', { name: 'Budget' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Envoyer ma réponse' }));
+    await waitFor(() => expect(screen.getByText(/n’a pas abouti/)).toBeTruthy());
+    expect(fetch).toHaveBeenCalledTimes(2);
+  });
   it('un envoi en échec garde le texte et le dit', async () => {
     vi.stubGlobal('fetch', vi.fn(async () => new Response('', { status: 503 })));
     localStorage.setItem(CLE, '{"vu":true,"fini":true}');
     monter();
     await attendre(50);
-    fireEvent.click(screen.getByRole('button', { name: 'Que suivre en 2027 ?' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Choisir un sujet pour 2027' }));
     fireEvent.click(screen.getByRole('radio', { name: 'Autre' }));
-    fireEvent.change(screen.getByLabelText('Un mot à ajouter ?'), { target: { value: 'mot' } });
-    fireEvent.click(screen.getByRole('button', { name: 'Envoyer' }));
+    fireEvent.change(screen.getByLabelText('Un message à ajouter ?'), { target: { value: 'mot' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Envoyer ma réponse' }));
     await waitFor(() => expect(screen.getByText(/n’a pas abouti/)).toBeTruthy());
-    expect((screen.getByLabelText('Un mot à ajouter ?') as HTMLTextAreaElement).value).toBe('mot');
+    expect((screen.getByLabelText('Un message à ajouter ?') as HTMLTextAreaElement).value).toBe('mot');
   });
 });
 

@@ -283,8 +283,13 @@ function Question({
     e.preventDefault();
     const f = new FormData(e.currentTarget);
     const message = String(f.get('message') ?? '').trim();
-    if (!message) return surSuite();
     setEtat('envoi');
+    if (!message) {
+      // Le sujet est parti au clic : on attend sa réponse, et on réessaie s'il s'est perdu.
+      await file.current;
+      if (!idReponse.current && !(await envoyer({ theme }))) return setEtat('erreur');
+      return surSuite();
+    }
     const ok = await envoyer({
       theme,
       message,
@@ -348,16 +353,6 @@ function Question({
             <button type="submit" disabled={etat === 'envoi'} className={cn(styles.pilule, styles.pleine)}>
               {etat === 'envoi' ? t.envoi : t.envoyer}
             </button>
-            <button
-              type="button"
-              className={styles.pilule}
-              onClick={() => {
-                // Le pétale n'a pas pu être enregistré : dernier essai, sans faire attendre.
-                if (!idReponse.current) void envoyer({ theme });
-                surSuite();
-              }}
-            >
-              {t.sansMot}</button>
           </div>
         </form>
       )}

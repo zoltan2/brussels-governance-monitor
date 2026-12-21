@@ -1,0 +1,433 @@
+/*
+  Film « 2026 en une minute », fleur en bas à gauche et question finale.
+  Couleurs figées, celles du film et de la fleur du logo : la fenêtre est un
+  écran de nuit, identique dans tous les modes d'affichage. Contrastes sur
+  #070d24 : crème 17:1, bleu clair 8:1. Tout mouvement est coupé sous
+  prefers-reduced-motion.
+*/
+
+/* ---------------------------------------------------------- la fenêtre -- */
+.cinema {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  overflow: hidden auto;
+  overscroll-behavior: contain;
+  background: #070d24;
+  color: #f8f5ec;
+  clip-path: circle(150vmax at 50% 50%);
+  animation: ouvrir 700ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.cinema::backdrop {
+  background: transparent;
+}
+@keyframes ouvrir {
+  from {
+    clip-path: circle(0 at 50% 50%);
+  }
+}
+/* Fermeture : l'écran se replie dans la fleur, en bas à gauche. */
+.replie {
+  clip-path: circle(0 at 44px calc(100% - 44px));
+  transition: clip-path 400ms cubic-bezier(0.7, 0, 0.84, 0);
+}
+
+/* Les six pétales qui s'écartent, puis restent en halo derrière l'écran. */
+.eclosion {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+.eclosion span {
+  grid-area: 1 / 1;
+  width: 60vmin;
+  height: 60vmin;
+  border-radius: 50%;
+  mix-blend-mode: screen;
+  opacity: 0.14;
+  transform: translateY(-42vmin);
+  animation: eclore 1400ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+@keyframes eclore {
+  from {
+    opacity: 0.95;
+    transform: translateY(0) scale(0.15);
+  }
+  40% {
+    opacity: 0.9;
+  }
+}
+
+.fermer {
+  position: fixed;
+  top: max(0.75rem, env(safe-area-inset-top));
+  right: max(0.75rem, env(safe-area-inset-right));
+  z-index: 2;
+  min-height: 44px;
+  padding: 0 1rem;
+  border-radius: 999px;
+  background: #f8f5ec;
+  color: #0b1022;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ------------------------------------------------------------ le film -- */
+.salle {
+  position: relative;
+  display: flex;
+  height: 100dvh;
+  min-height: 26rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 4rem 0.75rem max(0.75rem, env(safe-area-inset-bottom));
+}
+.ecran {
+  position: relative;
+  /* Prend la hauteur que les commandes laissent, quelle que soit la langue. */
+  flex: 0 1 calc((100vw - 1.5rem) * 16 / 9);
+  min-height: 0;
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+  border-radius: 1.25rem;
+  background: #000;
+  box-shadow: 0 1.5rem 5rem rgb(0 0 0 / 0.5);
+}
+.ecran video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.grandLire {
+  position: absolute;
+  inset: auto 0 12%;
+  width: fit-content;
+  min-height: 52px;
+  margin-inline: auto;
+  padding: 0 1.5rem;
+  border-radius: 999px;
+  background: #fde047;
+  color: #0b1022;
+  font-weight: 800;
+  cursor: pointer;
+}
+.texte {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  padding: 1.25rem 1.25rem 1.25rem 2.5rem;
+  overflow: auto;
+  list-style: decimal;
+  background: rgb(7 13 36 / 0.96);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+.texte li + li {
+  margin-top: 0.6rem;
+}
+.barre {
+  width: min(24rem, 100%);
+  height: 4px;
+  border-radius: 4px;
+  background: rgb(248 245 236 / 0.25);
+}
+.barre span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: #fde047;
+}
+
+.commandes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.pilule {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  padding: 0 1rem;
+  border: 1.5px solid rgb(248 245 236 / 0.6);
+  border-radius: 999px;
+  background: rgb(7 13 36 / 0.7);
+  color: #f8f5ec;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+.pilule:hover {
+  border-color: #f8f5ec;
+}
+.pilule:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+.pleine {
+  border-color: #fde047;
+  background: #fde047;
+  color: #0b1022;
+}
+.claire {
+  border-color: #f8f5ec;
+  background: #f8f5ec;
+  color: #0b1022;
+}
+.cinema :is(a, button, input, textarea, ol):focus-visible {
+  outline: 3px solid #38bdf8;
+  outline-offset: 3px;
+}
+/* La règle globale de focus change l'arrondi : on garde la forme des boutons. */
+:is(.fermer, .pilule, .grandLire, .bouton, .retirer):focus-visible {
+  border-radius: 999px;
+}
+/* Focus posé par le code pour les lecteurs d'écran, pas un élément à activer. */
+.cinema .grandTitre:focus {
+  outline: none;
+}
+
+/* ------------------------------------------- la question et le merci -- */
+.scene {
+  position: relative;
+  display: flex;
+  min-height: 100dvh;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  padding: 4.5rem 1rem 2rem;
+  text-align: center;
+  animation: monter 500ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+@keyframes monter {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+}
+.scene hr {
+  width: min(28rem, 100%);
+  border: 0;
+  border-top: 1px solid rgb(248 245 236 / 0.25);
+}
+.grandTitre {
+  max-width: 18ch;
+  font-size: clamp(1.9rem, 6vw, 3.25rem);
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+.soutien {
+  max-width: 34rem;
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+.copie,
+.erreur {
+  min-height: 1.4em;
+}
+.erreur {
+  color: #fde047;
+  font-weight: 600;
+}
+
+.corolle legend {
+  width: 100%;
+  margin-bottom: 0.75rem;
+  font-size: 1.05rem;
+}
+.rosace {
+  --taille: min(21.5rem, 88vw, 52dvh);
+  position: relative;
+  width: var(--taille);
+  height: var(--taille);
+  margin-inline: auto;
+}
+.choix {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  width: calc(var(--taille) * 0.345);
+  height: calc(var(--taille) * 0.345);
+  margin: calc(var(--taille) * -0.1725) 0 0 calc(var(--taille) * -0.1725);
+  place-items: center;
+  border-radius: 50%;
+  font-size: clamp(0.78rem, calc(var(--taille) * 0.045), 0.95rem);
+  font-weight: 800;
+  cursor: pointer;
+  transform: rotate(var(--angle)) translateX(calc(var(--taille) * 0.326)) rotate(calc(-1 * var(--angle)));
+  transition:
+    scale 250ms cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 250ms;
+}
+.choix input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.choix:hover {
+  scale: 1.06;
+}
+.choix:has(input:focus-visible) {
+  outline: 3px solid #f8f5ec;
+  outline-offset: 3px;
+}
+.repondu .choix:not(:has(input:checked)) {
+  opacity: 0.55;
+}
+.choix:has(input:checked) {
+  z-index: 1;
+  box-shadow: 0 0 0 4px #f8f5ec, 0 0 3rem rgb(253 224 71 / 0.5);
+  scale: 1.1;
+}
+.coeur {
+  width: calc(var(--taille) * 0.26);
+  height: calc(var(--taille) * 0.26);
+  margin: calc(var(--taille) * -0.13) 0 0 calc(var(--taille) * -0.13);
+  background: #ffffff;
+  color: #0b1022;
+  transform: none;
+}
+
+.mot {
+  display: grid;
+  width: min(30rem, 100%);
+  gap: 0.4rem;
+  text-align: left;
+  font-size: 0.9rem;
+  animation: monter 400ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.motTitre {
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+.mot textarea,
+.mot input[type='email'] {
+  width: 100%;
+  padding: 0.65rem 0.8rem;
+  border: 1.5px solid #8fa3c4;
+  border-radius: 0.6rem;
+  background: #ffffff;
+  color: #0b1022;
+  /* 16 px : en dessous, iOS agrandit la page à la saisie. */
+  font-size: 1rem;
+}
+.mot a {
+  color: #7dd3fc;
+  text-decoration: underline;
+}
+.case {
+  display: flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 0.6rem;
+}
+.case input {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+/* ------------------------------------------------ la fleur de rappel -- */
+.pose {
+  animation: poser 500ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+@keyframes poser {
+  from {
+    transform: scale(0);
+  }
+}
+.bouton {
+  display: flex;
+  height: 56px;
+  min-width: 56px;
+  align-items: center;
+  gap: 0;
+  padding: 0 8px;
+  border: 1px solid rgb(248 245 236 / 0.35);
+  border-radius: 999px;
+  background: #070d24;
+  color: #f8f5ec;
+  box-shadow: 0 4px 16px rgb(0 0 0 / 0.3);
+  cursor: pointer;
+}
+.bouton:focus-visible,
+.retirer:focus-visible {
+  outline: 3px solid #38bdf8;
+  outline-offset: 2px;
+}
+.etiquette {
+  max-width: 0;
+  overflow: hidden;
+  font-size: 0.9rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transition:
+    max-width 350ms cubic-bezier(0.16, 1, 0.3, 1),
+    padding 350ms;
+}
+.bouton:is(:hover, :focus-visible) .etiquette {
+  max-width: 16rem;
+  padding: 0 0.6rem 0 0.5rem;
+}
+.fleur .petale {
+  transform: translateY(-17px);
+  mix-blend-mode: normal;
+  transition: transform 350ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.bouton:is(:hover, :focus-visible) .petale {
+  transform: translateY(-27px);
+}
+.retirer {
+  position: absolute;
+  top: -10px;
+  left: 40px;
+  display: grid;
+  width: 24px;
+  height: 24px;
+  place-items: center;
+  border-radius: 50%;
+  background: #f8f5ec;
+  color: #0b1022;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.35);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cinema,
+  .eclosion span,
+  .scene,
+  .mot,
+  .pose {
+    animation: none;
+  }
+  .replie,
+  .choix,
+  .etiquette,
+  .fleur .petale {
+    transition: none;
+  }
+}

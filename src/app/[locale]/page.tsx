@@ -46,6 +46,7 @@ import { GovernmentDayCounter } from '@/components/government-day-counter';
 import governmentData from '../../../data/government.json';
 import { CommitmentsBarometer } from '@/components/commitments-barometer';
 import commitmentsData from '../../../data/commitments.json';
+import { jourBruxelles } from '@/lib/film-2026/film';
 import espressoData from '../../../data/espresso.json';
 import {
   ArrowRight,
@@ -1181,10 +1182,10 @@ function FormatsSection({
         {/* Podcast : fond nuit figé, comme sur sa page, pour que la tasse reste lisible
             dans tous les modes d'affichage. Contrastes sur #0d2234 : blanc 16:1,
             brume 11:1, crema 8:1. Interrupteur : data/espresso.json. */}
-        {espressoData.carteAccueil && (
+        {espressoData.carteAccueil.includes(locale) && (
           <>
             <RowLabel>
-              <span className="mt-6 block">{t('protoEspressoRythme')}</span>
+              <span className="mt-6 block">{t(jourBruxelles() < espressoData.premierEpisode ? 'protoEspressoAvant' : 'protoEspressoRythme')}</span>
             </RowLabel>
             <div className="relative flex items-center gap-4 rounded-lg bg-[#0d2234] p-4 text-white focus-within:ring-2 focus-within:ring-brand-700 focus-within:ring-offset-2 focus-within:ring-offset-neutral-50 sm:gap-6 print:hidden">
               <Tasse f={0.6} className="h-20 w-20 shrink-0 sm:h-24 sm:w-24" />

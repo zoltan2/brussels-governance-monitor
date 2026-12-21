@@ -62,6 +62,34 @@ export interface EntreeNouveaute {
 export const ENTREES: readonly EntreeNouveaute[] = [
   // ── Décembre 2026 ─────────────────────────────────────────────
   {
+    id: 'film-et-bilan-2026',
+    date: '2026-12-22',
+    type: 'nouveau',
+    etiquettes: ['transparence'],
+    textes: {
+      fr: {
+        titre: "L'année 2026 à Bruxelles, en un film d'une minute",
+        texte:
+          "Un film sans paroles retrace l'année bruxelloise, puis vous demande ce qu'il faut suivre en 2027. Le bilan complet de l'année est aussi en ligne, dans les quatre langues.",
+      },
+      nl: {
+        titre: "Het jaar 2026 in Brussel, in een film van één minuut",
+        texte:
+          "Een film zonder woorden vat het Brusselse jaar samen en vraagt u daarna wat we in 2027 moeten volgen. Het volledige jaaroverzicht staat ook online, in de vier talen.",
+      },
+      en: {
+        titre: "The year 2026 in Brussels, in a one-minute film",
+        texte:
+          "A film without speech looks back on the year in Brussels, then asks you what we should follow in 2027. The full year in review is also online, in all four languages.",
+      },
+      de: {
+        titre: "Das Jahr 2026 in Brüssel, in einem Film von einer Minute",
+        texte:
+          "Ein Film ohne Sprecher blickt auf das Brüsseler Jahr zurück und fragt Sie danach, was wir 2027 verfolgen sollen. Der vollständige Jahresrückblick ist ebenfalls online, in allen vier Sprachen.",
+      },
+    },
+  },
+  {
     id: 'podcast-bruxelles-espresso',
     date: '2026-12-17',
     type: 'nouveau',

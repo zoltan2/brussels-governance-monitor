@@ -31,6 +31,8 @@ export interface Fait {
   etiquette: Texte;
   valeur: Texte;
   phrase: Texte;
+  /** Précision de méthode, sous la phrase (tuile « grand » seulement). */
+  note?: Texte;
   source: Source;
   /** Chemin interne sans langue, sous sa forme de clé de `routing.pathnames` (`/communes`, `/domains/climate`). */
   lien?: string;
@@ -65,8 +67,8 @@ export interface Bilan {
 
 export const LANGUES: readonly Langue[] = ['fr', 'nl', 'en', 'de'];
 
-/** Date de publication prévue (décidée le 19/11/2026) : `lastModified` du sitemap. */
-export const BILAN_2026_PUBLICATION = '2026-12-24';
+/** Date de publication (avancée du 24 au 22/12/2026 par Zoltán, avec le film) : `lastModified` du sitemap. */
+export const BILAN_2026_PUBLICATION = '2026-12-22';
 
 /** Dernier jour du bandeau d'accueil (inclus). */
 export const BILAN_2026_FIN_BANDEAU = '2027-01-31';

@@ -143,6 +143,10 @@ function PrivacyView() {
           <h2 id="coulisses" className="scroll-mt-24 text-lg font-semibold text-neutral-900">{t('coulisses.title')}</h2>
           <p>{t('coulisses.description')}</p>
 
+          {/* Film du bilan 2026 : src/lib/film-2026/ (réponses, purge à 180 jours) et src/components/film-2026/. */}
+          <h2 id="film-2026" className="scroll-mt-24 text-lg font-semibold text-neutral-900">{t('film2026.title')}</h2>
+          <p>{t('film2026.description')}</p>
+
           {/*
             Sondage lecteurs (src/lib/sondage/, spec bgm-ops
             2026-09-25-sondage-lecteurs-design.md, § 13). Ancre #sondage : le
@@ -176,7 +180,7 @@ function PrivacyView() {
           <p>{t('chatbot.paragraph2')}</p>
 
           <p className="mt-8 text-xs text-neutral-500">
-            {t('lastUpdated', { date: '2026-12-17' })}
+            {t('lastUpdated', { date: '2026-12-22' })}
           </p>
         </div>
       </div>

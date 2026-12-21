@@ -2,6 +2,7 @@
 // Copyright (c) 2024-2026 Advice That SRL. All rights reserved.
 
 import { useTranslations } from 'next-intl';
+import { TrackedAnchor } from '@/components/tracked-link';
 import { AlerteSpeciale } from '@/components/alerte-speciale';
 import { getAlerteSpeciale } from '@/lib/a-la-une';
 import type { Locale } from '@/i18n/routing';
@@ -32,12 +33,13 @@ export function BandeauBilanContenu({ locale }: { locale: Langue }) {
     >
       <p className="mx-auto flex max-w-5xl flex-wrap items-center gap-x-4 gap-y-1 px-4 py-2 text-sm leading-snug">
         <span>{t('bandeauTexte')}</span>
-        <a
+        <TrackedAnchor
+          event="bilan2026-bandeau"
           href={lienLocalise('/bilan/2026', locale)}
           className="inline-flex min-h-[24px] items-center font-semibold text-bilan-accent underline underline-offset-2 hover:no-underline"
         >
           {t('bandeauLien')}
-        </a>
+        </TrackedAnchor>
       </p>
     </aside>
   );
@@ -49,7 +51,7 @@ export function choixBandeauDuHaut(aujourdhui: string, provisoires: string[]): '
 }
 
 /**
- * Bandeau sous l'en-tête, sur toutes les pages. Du 24 décembre 2026 au
+ * Bandeau sous l'en-tête, sur toutes les pages. Du 22 décembre 2026 au
  * 31 janvier 2027, et seulement quand plus aucune donnée du bilan n'est
  * provisoire, le bilan prend la place de l'alerte de data/a-la-une.json
  * (décision de Zoltán, 20/12/2026). Le reste du temps : l'alerte, si elle est

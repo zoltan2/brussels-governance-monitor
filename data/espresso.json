@@ -1,4 +1,7 @@
 {
-  "_comment": "Mise en avant du podcast Bruxelles Espresso, modifiable sans toucher au code. « carteAccueil » : carte « Du lundi au vendredi » de l'accueil, affichée si true, masquée si false. La page /espresso et ses liens du menu et du pied de page n'en dépendent pas.",
-  "carteAccueil": false
+  "_comment": "Mise en avant du podcast Bruxelles Espresso, modifiable sans toucher au code. « carteAccueil » : langues dont l'accueil montre la carte ([] la masque partout) ; français seulement, comme le podcast. « premierEpisode » : avant ce jour, la carte annonce la date ; ensuite, « Du lundi au vendredi ». La page /espresso et ses liens du menu et du pied de page n'en dépendent pas.",
+  "carteAccueil": [
+    "fr"
+  ],
+  "premierEpisode": "2027-01-11"
 }

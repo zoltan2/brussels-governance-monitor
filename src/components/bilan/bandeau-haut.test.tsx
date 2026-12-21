@@ -17,18 +17,19 @@ import { BandeauBilanContenu, choixBandeauDuHaut } from './bandeau-haut';
 // Le bandeau importe aussi l'alerte, dont le lien passe par la navigation de
 // next-intl : sans objet ici, où seul le bandeau du bilan est rendu.
 vi.mock('@/components/alerte-speciale', () => ({ AlerteSpeciale: () => null }));
+vi.mock('@/i18n/navigation', () => ({ Link: 'a' }));
 
 afterEach(() => cleanup());
 
 const MESSAGES = { fr, nl, en, de } as const;
 
-describe('bandeauVisible : du 24 décembre 2026 au 31 janvier 2027 inclus, et seulement sans donnée provisoire', () => {
+describe('bandeauVisible : du 22 décembre 2026 au 31 janvier 2027 inclus, et seulement sans donnée provisoire', () => {
   it.each([
-    ['2026-12-23', [], false],
-    ['2026-12-24', [], true],
+    ['2026-12-21', [], false],
+    ['2026-12-22', [], true],
     ['2027-01-31', [], true],
     ['2027-02-01', [], false],
-    ['2026-12-24', ['f2'], false],
+    ['2026-12-22', ['f2'], false],
   ] as const)('%s, provisoires %j → %s', (jour, provisoires, attendu) => {
     expect(bandeauVisible(jour, [...provisoires])).toBe(attendu);
   });
@@ -53,11 +54,11 @@ describe('BandeauBilanContenu', () => {
 
 describe('choixBandeauDuHaut : le bilan remplace l\'alerte pendant sa période, l\'alerte revient après', () => {
   it.each([
-    ['2026-12-23', [], 'alerte'],
-    ['2026-12-24', [], 'bilan'],
+    ['2026-12-21', [], 'alerte'],
+    ['2026-12-22', [], 'bilan'],
     ['2027-01-31', [], 'bilan'],
     ['2027-02-01', [], 'alerte'],
-    ['2026-12-24', ['f2'], 'alerte'],
+    ['2026-12-22', ['f2'], 'alerte'],
   ] as const)('%s, provisoires %j → %s', (jour, provisoires, attendu) => {
     expect(choixBandeauDuHaut(jour, [...provisoires])).toBe(attendu);
   });

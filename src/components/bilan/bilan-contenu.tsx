@@ -14,6 +14,7 @@ import {
   type Langue,
   type Source,
 } from '@/lib/bilan-2026';
+import { FilmBilan } from '@/components/film-2026/film-bilan';
 import { cn } from '@/lib/utils';
 import { Chapitre } from './chapitre';
 import { CourbeVisites } from './courbe-visites';
@@ -64,6 +65,8 @@ export function BilanContenu({ bilan, locale, t }: { bilan: Bilan; locale: Langu
 
   return (
     <div className="bilan-page bg-bilan-fond text-bilan-texte">
+      <FilmBilan locale={locale} />
+
       {/* 01 Ouverture */}
       <Chapitre
         numero={1}
@@ -129,6 +132,7 @@ export function BilanContenu({ bilan, locale, t }: { bilan: Bilan; locale: Langu
             <div>
               <GrandChiffre valeur={grand.valeur[locale]} taille="xxl" className="text-bilan-accent" />
               <p className="bilan-l mt-3">{grand.phrase[locale]}</p>
+              {grand.note ? <p className={cn('bilan-p mt-3', texteSecondaire('nuit'))}>{grand.note[locale]}</p> : null}
             </div>
             {grand.provisoire ? provisoire('nuit') : null}
           </Tuile>

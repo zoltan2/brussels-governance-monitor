@@ -1,28 +1,28 @@
 {
-  "week": "2026-w50",
-  "weekStart": "2026-12-07",
-  "created_at": "2026-12-13T20:00:14.333Z",
+  "week": "2026-w51",
+  "weekStart": "2026-12-14",
+  "created_at": "2026-12-20T20:00:06.500Z",
   "approved": true,
   "sent": true,
   "summary": {
-    "fr": "12 domaines, 17 dossiers, 3 secteurs, 14 communes mis à jour",
-    "nl": "12 domeinen, 17 dossiers, 3 sectoren, 14 gemeenten bijgewerkt",
-    "en": "12 domains, 17 dossiers, 3 sectors, 14 communes updated",
-    "de": "12 Bereiche, 17 Dossiers, 3 Sektoren, 14 Gemeinden aktualisiert"
+    "fr": "13 domaines, 14 dossiers, 4 secteurs, 15 communes mis à jour",
+    "nl": "13 domeinen, 14 dossiers, 4 sectoren, 15 gemeenten bijgewerkt",
+    "en": "13 domains, 14 dossiers, 4 sectors, 15 communes updated",
+    "de": "13 Bereiche, 14 Dossiers, 4 Sektoren, 15 Gemeinden aktualisiert"
   },
   "weeklyNumber": {
-    "value": "4 148,7 M€",
+    "value": "60 000 €",
     "label": {
-      "fr": "Les transferts de la loi spéciale de financement estimés pour la Région bruxelloise en 2027, que la loi de finances doit encore autoriser après la chute du gouvernement fédéral",
-      "nl": "De transfers uit de bijzondere financieringswet die voor 2027 voor het Brussels Gewest zijn geraamd en die de Financiewet nog moet machtigen na de val van de federale regering",
-      "en": "The Special Financing Act transfers estimated for the Brussels Region in 2027, which the finance bill still has to authorise after the fall of the federal government",
-      "de": "Die für 2027 geschätzten Transfers aus dem Sondergesetz über die Finanzierung an die Region Brüssel, die das Finanzgesetz nach dem Sturz der Föderalregierung noch ermächtigen muss"
+      "fr": "Le montant maximal que les ménages bruxellois pourront emprunter avec les prêts à la rénovation Reno-Boost, à 0 % ou 2,5 % selon leurs revenus, à partir de janvier 2027",
+      "nl": "Het maximumbedrag dat Brusselse huishoudens vanaf januari 2027 kunnen lenen met de renovatieleningen Reno-Boost, tegen 0 % of 2,5 % naargelang hun inkomen",
+      "en": "The maximum amount Brussels households will be able to borrow through Reno-Boost renovation loans, at 0% or 2.5% depending on income, from January 2027",
+      "de": "Der Höchstbetrag, den Brüsseler Haushalte ab Januar 2027 mit den Renovierungsdarlehen Reno-Boost leihen können, je nach Einkommen zu 0 % oder 2,5 %"
     },
     "source": {
-      "fr": "Chambre des représentants, projet de loi de finances pour l'année budgétaire 2027, DOC 56 1912/001 (25 novembre 2026)",
-      "nl": "Kamer van volksvertegenwoordigers, ontwerp van Financiewet voor het begrotingsjaar 2027, DOC 56 1912/001 (25 november 2026)",
-      "en": "Chamber of Representatives, finance bill for the 2027 budget year, DOC 56 1912/001 (25 November 2026)",
-      "de": "Abgeordnetenkammer, Entwurf des Finanzgesetzes für das Haushaltsjahr 2027, DOC 56 1912/001 (25.11.2026)"
+      "fr": "Cabinet de la secrétaire d'État à l'Environnement, communiqué du 17 décembre 2026",
+      "nl": "Kabinet van de staatssecretaris voor Leefmilieu, persbericht van 17 december 2026",
+      "en": "Office of the Secretary of State for the Environment, press release of 17 December 2026",
+      "de": "Kabinett der Staatssekretärin für Umwelt, Mitteilung vom 17.12.2026"
     }
   },
   "closingNote": {
@@ -38,6 +38,7 @@
     "climate",
     "digital",
     "economy",
+    "education",
     "employment",
     "housing",
     "institutional",
@@ -46,39 +47,45 @@
     "social",
     "urban-planning",
     "dossier-accessibilite-pmr",
-    "dossier-acs",
+    "dossier-bifff",
     "dossier-chute-gouvernement-federal",
     "dossier-cpas-bruxellois",
     "dossier-data-centers",
-    "dossier-egalite-des-chances",
-    "dossier-enseignement",
     "dossier-fusion-polices",
+    "dossier-good-move",
     "dossier-mobilite-partagee",
-    "dossier-plan-securite",
     "dossier-rechauffement-bruxelles",
     "dossier-reforme-administration",
-    "dossier-seniors",
     "dossier-slrb",
-    "dossier-taxis-bruxellois",
+    "dossier-survol-bruxelles",
     "dossier-titres-services-economie-sociale",
     "dossier-vivaqua",
     "culture",
     "environment",
+    "housing-sector",
     "nonprofit",
     "commune-anderlecht",
+    "commune-auderghem",
+    "commune-berchem-sainte-agathe",
     "commune-bruxelles-ville",
-    "commune-etterbeek",
     "commune-forest",
-    "commune-ganshoren",
-    "commune-ixelles",
     "commune-jette",
+    "commune-koekelberg",
     "commune-molenbeek-saint-jean",
     "commune-saint-gilles",
     "commune-saint-josse-ten-noode",
     "commune-schaerbeek",
     "commune-uccle",
     "commune-watermael-boitsfort",
-    "commune-woluwe-saint-lambert"
+    "commune-woluwe-saint-lambert",
+    "commune-woluwe-saint-pierre"
   ],
-  "sent_at": "2026-12-13T20:18:59.218Z"
+  "sent_at": "2026-12-20T20:33:52.977Z",
+  "listeLueA": "2026-12-20T20:33:52.977Z",
+  "envoiPrevuA": "2026-12-21T07:00:00.000Z",
+  "rattrapage": {
+    "jusqua": "2026-12-21T07:00:00.000Z",
+    "envoyes": 1,
+    "faitA": "2026-12-21T07:23:19.841Z"
+  }
 }

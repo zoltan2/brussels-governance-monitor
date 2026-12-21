@@ -25,7 +25,7 @@ const listActiveContacts = vi.fn();
 vi.mock('@/lib/resend', () => ({
   getResend: () => ({ emails: { send }, batch: { send: batchSend } }),
   EMAIL_FROM: 'BGM <noreply@mail.example.org>',
-  listActiveContacts: () => listActiveContacts(),
+  listActiveContacts: (...a: unknown[]) => listActiveContacts(...a),
   resendCall: (fn: () => unknown) => fn(),
 }));
 
@@ -103,6 +103,7 @@ describe('GET /api/cron/digest — rattrapage', () => {
     const corps = await res.json();
 
     expect(corps).toMatchObject({ success: true, action: 'rattrapage', sent: 1, jusqua: '2026-12-21T07:00:00.000Z' });
+    expect(listActiveContacts).toHaveBeenCalledWith({ strict: true });
     expect(batchSend).not.toHaveBeenCalled();
     expect(send).toHaveBeenCalledTimes(1);
     const [payload, options] = send.mock.calls[0];
@@ -134,6 +135,48 @@ describe('GET /api/cron/digest — rattrapage', () => {
     send.mockResolvedValue({ data: null, error: { name: 'rate_limit_exceeded' } });
     const corps = await (await GET(requete())).json();
     expect(corps).toMatchObject({ success: false, sent: 0 });
+    expect(writeGitHubFile).not.toHaveBeenCalled();
+  });
+
+  it('relance après un échec partiel : celui déjà servi n’est pas renvoyé, le repère avance', async () => {
+    // Scénario de la relecture du 21/12 : A reçu au 1er passage, B en échec.
+    listActiveContacts.mockResolvedValue([
+      contact('a', '2026-12-21 05:00:00+00'),
+      contact('b', '2026-12-21 05:30:00+00'),
+    ]);
+    readGitHubFile.mockResolvedValue(fichier(digestParti()));
+    send
+      .mockResolvedValueOnce({ data: { id: 'e1' }, error: null })
+      .mockResolvedValueOnce({ data: null, error: { name: 'rate_limit_exceeded' } });
+    const premier = await (await GET(requete())).json();
+    expect(premier).toMatchObject({ success: false, sent: 1 });
+    expect(writeGitHubFile).not.toHaveBeenCalled();
+
+    // Second passage : Resend refuse la clé de A (déjà parti), B part.
+    vi.setSystemTime(new Date('2026-12-21T09:00:00Z'));
+    send
+      .mockResolvedValueOnce({ data: null, error: { name: 'invalid_idempotent_request' } })
+      .mockResolvedValueOnce({ data: { id: 'e2' }, error: null });
+    const second = await (await GET(requete())).json();
+    expect(second).toMatchObject({ success: true, sent: 1, dejaPartis: 1 });
+    const ecrit = JSON.parse(writeGitHubFile.mock.calls[0][1]);
+    expect(ecrit.rattrapage).toMatchObject({ jusqua: '2026-12-21T07:00:00.000Z', envoyes: 1 });
+  });
+
+  it('plus de 18 h après l’envoi : plus aucun envoi, même si le repère n’a pas avancé', async () => {
+    vi.setSystemTime(new Date('2026-12-22T09:30:00Z'));
+    readGitHubFile.mockResolvedValue(fichier(digestParti()));
+    const corps = await (await GET(requete())).json();
+    expect(corps).toMatchObject({ action: 'none' });
+    expect(send).not.toHaveBeenCalled();
+  });
+
+  it('liste des contacts illisible : 500, rien n’est envoyé ni écrit', async () => {
+    readGitHubFile.mockResolvedValue(fichier(digestParti()));
+    listActiveContacts.mockRejectedValue(new Error('contacts.list: rate_limit_exceeded'));
+    const res = await GET(requete());
+    expect(res.status).toBe(500);
+    expect(send).not.toHaveBeenCalled();
     expect(writeGitHubFile).not.toHaveBeenCalled();
   });
 

@@ -22,8 +22,15 @@
  * seules deux heures et un compte.
  */
 
-/** Au-delà, le digest suivant est préparé : on ne rattrape plus l'ancien. */
-const FENETRE_APRES_MS = 6 * 24 * 60 * 60 * 1000;
+/**
+ * Au-delà de 18 h après l'envoi, plus de rattrapage. Resend garde une clé
+ * d'idempotence 24 h, et le contenu du mail change à chaque passage (le jeton
+ * de désabonnement porte sa date d'expiration) : passé ce délai, une relance
+ * après un échec partiel renverrait le digest à ceux qui l'ont déjà reçu.
+ * 18 h laissent une marge pour le premier envoi, qui peut partir une heure
+ * avant l'heure programmée en été.
+ */
+const FENETRE_APRES_MS = 18 * 60 * 60 * 1000;
 
 /**
  * Lit une date de Resend. La liste des contacts la rend sous la forme
@@ -48,20 +55,29 @@ export function dateDeResend(valeur: string | undefined): number | null {
 
 /**
  * Les contacts confirmés strictement après la lecture de la liste et au plus
- * tard à l'heure d'envoi. Un contact sans date lisible est écarté : mieux vaut
- * un oubli signalé qu'un second exemplaire dans la boîte d'un abonné.
+ * tard à l'heure d'envoi. Un contact sans date lisible est écarté et compté
+ * dans `illisibles`, que la route remonte dans sa réponse.
+ *
+ * Aux bords, la règle penche vers le doublon plutôt que vers l'oubli :
+ * `listeLueA` est noté juste AVANT la lecture de la liste, donc un contact créé
+ * pendant cette lecture peut être à la fois dans le lot et dans le rattrapage.
+ * La bande dure moins d'une seconde.
  */
 export function contactsARattraper<T extends { createdAt?: string }>(
   contacts: T[],
   listeLueA: string,
   envoiA: string,
-): T[] {
+): { cibles: T[]; illisibles: number } {
   const debut = Date.parse(listeLueA);
   const fin = Date.parse(envoiA);
-  return contacts.filter((c) => {
+  const cibles: T[] = [];
+  let illisibles = 0;
+  for (const c of contacts) {
     const t = dateDeResend(c.createdAt);
-    return t !== null && t > debut && t <= fin;
-  });
+    if (t === null) illisibles++;
+    else if (t > debut && t <= fin) cibles.push(c);
+  }
+  return { cibles, illisibles };
 }
 
 export interface EtatRattrapage {
@@ -97,13 +113,24 @@ export function decisionRattrapage(digest: EtatRattrapage, maintenant: Date): De
     return { rattraper: false, raison: 'Heures illisibles dans pending-digest.json' };
   }
   const t = maintenant.getTime();
-  if (t > envoi + FENETRE_APRES_MS) return { rattraper: false, raison: 'Fenêtre de rattrapage passée' };
+  if (t > envoi + FENETRE_APRES_MS) {
+    return { rattraper: false, raison: 'Fenêtre de rattrapage passée (18 h après l’envoi)' };
+  }
   const jusqua = Math.min(t, envoi);
   if (jusqua <= depuis) return { rattraper: false, raison: 'Rien de nouveau à couvrir' };
   return { rattraper: true, depuis: new Date(depuis).toISOString(), jusqua: new Date(jusqua).toISOString() };
 }
 
-/** Une clé par semaine et par contact : Resend refuse le second envoi pendant 24 h. */
+/**
+ * Une clé par semaine et par contact. Resend la garde 24 h ; le contenu
+ * changeant à chaque passage, un second envoi répond `invalid_idempotent_request`
+ * au lieu de partir. La route le compte comme déjà parti : voir `dejaParti`.
+ */
 export function cleIdempotenceRattrapage(semaine: string, contactId: string): string {
   return ['digest', semaine, 'rattrapage', contactId].join(':');
+}
+
+/** Réponse de Resend à une clé déjà utilisée : le mail de ce contact est déjà parti. */
+export function dejaParti(erreur: { name?: string } | null | undefined): boolean {
+  return erreur?.name === 'invalid_idempotent_request';
 }

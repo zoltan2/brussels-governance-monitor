@@ -2,7 +2,7 @@
 // Copyright (c) 2024-2026 Advice That SRL. All rights reserved.
 
 import { describe, expect, it } from 'vitest';
-import { contactsARattraper, dateDeResend, decisionRattrapage } from './digest-rattrapage';
+import { contactsARattraper, dateDeResend, decisionRattrapage, dejaParti } from './digest-rattrapage';
 
 describe('dateDeResend', () => {
   it('lit le format renvoyé par Resend (espace, microsecondes, +00)', () => {
@@ -40,11 +40,12 @@ describe('contactsARattraper', () => {
       envoiA,
     );
     // Pile à la lecture : déjà dans le lot (la liste est lue après cet instant).
-    expect(r.map((x) => x.id)).toEqual(['nuit', 'pile-envoi']);
+    expect(r.cibles.map((x) => x.id)).toEqual(['nuit', 'pile-envoi']);
+    expect(r.illisibles).toBe(0);
   });
 
-  it('écarte un contact sans date lisible plutôt que de risquer un doublon', () => {
-    expect(contactsARattraper([c('sans'), c('mauvaise', 'demain')], listeLueA, envoiA)).toEqual([]);
+  it('écarte un contact sans date lisible et le compte', () => {
+    expect(contactsARattraper([c('sans'), c('mauvaise', 'demain')], listeLueA, envoiA)).toEqual({ cibles: [], illisibles: 2 });
   });
 });
 
@@ -92,8 +93,17 @@ describe('decisionRattrapage', () => {
     expect(decisionRattrapage({ ...base, envoiPrevuA: 'n’importe quoi' }, a('2026-12-21T07:00:05Z'))).toMatchObject({ rattraper: false });
   });
 
-  it('plus de 6 jours après l’envoi : rien, le digest suivant arrive', () => {
-    expect(decisionRattrapage(base, a('2026-12-27T07:00:01Z'))).toMatchObject({ rattraper: false });
-    expect(decisionRattrapage(base, a('2026-12-26T07:00:00Z')).rattraper).toBe(true);
+  it('plus de 18 h après l’envoi : rien, la clé d’idempotence ne protégerait plus d’un doublon', () => {
+    expect(decisionRattrapage(base, a('2026-12-22T01:00:01Z'))).toMatchObject({ rattraper: false });
+    expect(decisionRattrapage(base, a('2026-12-22T01:00:00Z')).rattraper).toBe(true);
+  });
+});
+
+describe('dejaParti', () => {
+  it('reconnaît la réponse de Resend à une clé déjà utilisée, et rien d’autre', () => {
+    expect(dejaParti({ name: 'invalid_idempotent_request' })).toBe(true);
+    expect(dejaParti({ name: 'concurrent_idempotent_requests' })).toBe(false);
+    expect(dejaParti({ name: 'rate_limit_exceeded' })).toBe(false);
+    expect(dejaParti(null)).toBe(false);
   });
 });

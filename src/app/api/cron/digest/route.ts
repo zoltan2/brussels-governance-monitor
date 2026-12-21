@@ -18,6 +18,7 @@ import {
   cleIdempotenceRattrapage,
   contactsARattraper,
   decisionRattrapage,
+  dejaParti,
   type EtatRattrapage,
 } from '@/lib/digest-rattrapage';
 
@@ -192,9 +193,10 @@ function magazineDeLaSemaine(week: string) {
 /**
  * Envoie le digest déjà parti aux abonnés confirmés entre la lecture de la
  * liste à l'approbation et l'envoi. Un mail par contact, chacun avec sa clé
- * d'idempotence. Le repère `rattrapage.jusqua` n'avance que si tout est parti :
- * un passage suivant réessaie, et Resend refuse pendant 24 h de renvoyer à ceux
- * qui l'ont déjà reçu.
+ * d'idempotence. Le repère `rattrapage.jusqua` n'avance que si tout est parti.
+ * Un passage suivant réessaie : Resend répond alors `invalid_idempotent_request`
+ * pour ceux qui l'ont déjà reçu, compté comme déjà parti. La fenêtre de 18 h
+ * (digest-rattrapage.ts) garantit que ces clés sont encore valables.
  */
 async function rattrapage(digest: DigestEnAttente, sha: string, siteUrl: string) {
   const decision = decisionRattrapage(digest, new Date());
@@ -210,7 +212,8 @@ async function rattrapage(digest: DigestEnAttente, sha: string, siteUrl: string)
 
   let contacts;
   try {
-    contacts = await listActiveContacts();
+    // Stricte : une liste tronquée ferait avancer le repère sans le contact manquant.
+    contacts = await listActiveContacts({ strict: true });
   } catch (err) {
     return NextResponse.json(
       { error: 'Failed to fetch contacts', detail: String(err) },
@@ -218,7 +221,10 @@ async function rattrapage(digest: DigestEnAttente, sha: string, siteUrl: string)
     );
   }
 
-  const cibles = contactsARattraper(contacts, decision.depuis, decision.jusqua);
+  const { cibles, illisibles } = contactsARattraper(contacts, decision.depuis, decision.jusqua);
+  if (illisibles > 0) {
+    console.warn(`digest rattrapage: ${illisibles} contact(s) sans date de création lisible, écartés`);
+  }
   if (cibles.length === 0) {
     // Rien à écrire : un passage suivant refera le même constat, sans envoi.
     return NextResponse.json({
@@ -229,6 +235,7 @@ async function rattrapage(digest: DigestEnAttente, sha: string, siteUrl: string)
       jusqua: decision.jusqua,
       sent: 0,
       skipped: 0,
+      illisibles: illisibles || undefined,
     });
   }
 
@@ -242,12 +249,15 @@ async function rattrapage(digest: DigestEnAttente, sha: string, siteUrl: string)
 
   const resend = getResend();
   let sent = 0;
+  let dejaPartis = 0;
   const errors: string[] = [];
   for (const { contact, payload } of mails) {
     try {
       const idempotencyKey = cleIdempotenceRattrapage(digest.week, contact.id);
       const { error } = await resendCall(() => resend.emails.send(payload, { idempotencyKey }));
-      if (error) errors.push(`${contact.id}: ${JSON.stringify(error)}`);
+      // Clé déjà utilisée (passage précédent dans les 24 h) : ce contact l'a déjà reçu.
+      if (dejaParti(error)) dejaPartis++;
+      else if (error) errors.push(`${contact.id}: ${JSON.stringify(error)}`);
       else sent++;
     } catch (err) {
       errors.push(`${contact.id}: ${String(err)}`);
@@ -279,7 +289,9 @@ async function rattrapage(digest: DigestEnAttente, sha: string, siteUrl: string)
     depuis: decision.depuis,
     jusqua: decision.jusqua,
     sent,
+    dejaPartis: dejaPartis || undefined,
     skipped,
+    illisibles: illisibles || undefined,
     errors: errors.length > 0 ? errors : undefined,
   });
 }

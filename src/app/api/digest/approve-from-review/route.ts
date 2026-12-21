@@ -114,7 +114,8 @@ export const POST = auth(async function POST(req) {
   const { byLocale } = collectDigestUpdates(cutoff, siteUrl, digest.week);
 
   // Noté AVANT de lire la liste : un abonné qui confirme pendant la lecture
-  // sera rattrapé le lundi plutôt qu'oublié (voir src/lib/digest-rattrapage.ts).
+  // sera rattrapé le lundi plutôt qu'oublié, quitte à un rare doublon dans
+  // cette bande de moins d'une seconde (voir src/lib/digest-rattrapage.ts).
   const listeLueA = new Date().toISOString();
   const contacts = await listActiveContacts();
 

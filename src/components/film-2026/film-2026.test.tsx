@@ -22,6 +22,8 @@ vi.mock('next/dynamic', async () => {
 });
 
 import { WidgetsFlottants } from '@/components/widgets-flottants';
+import { routing } from '@/i18n/routing';
+import { ATTENTE_MAX_MS, PAGES_CALMES, scriptAvantAffichage } from '@/lib/film-2026/avant-affichage';
 import { estPageCalme, Film2026 } from './film-2026';
 
 vi.mock('@/components/games-panel', () => ({ GamesPanel: () => null }));
@@ -39,6 +41,7 @@ const attendre = (ms: number) => act(async () => void (await vi.advanceTimersByT
 
 beforeEach(() => {
   localStorage.clear();
+  delete document.documentElement.dataset.film;
   track.mockClear();
   nav.chemin = '/';
   nav.push.mockClear();
@@ -112,6 +115,68 @@ describe('ouverture automatique', () => {
     await attendre(1200);
     expect(HTMLMediaElement.prototype.play).not.toHaveBeenCalled();
     expect(screen.getByRole('button', { name: /Lire le film/ })).toBeTruthy();
+  });
+});
+
+describe('écran de nuit avant le premier affichage', () => {
+  const poser = (locale = 'fr') => {
+    (0, eval)(scriptAvantAffichage(locale));
+    return document.documentElement.dataset.film;
+  };
+  it('couvre la page, ouvre sans délai, puis se lève après l’éclosion', async () => {
+    expect(poser()).toBe('attendu');
+    monter();
+    await attendre(100);
+    expect(screen.getByRole('dialog')).toBeTruthy();
+    expect(document.documentElement.dataset.film).toBe('attendu');
+    await attendre(800);
+    expect(document.documentElement.dataset.film).toBeUndefined();
+  });
+  it('fermer tout de suite rend la page', async () => {
+    poser();
+    monter();
+    await attendre(100);
+    fireEvent.click(screen.getByRole('button', { name: /Retour au site/ }));
+    expect(document.documentElement.dataset.film).toBeUndefined();
+  });
+  it('code du film en retard : la page n’est plus recouverte, la fleur propose', async () => {
+    poser();
+    await attendre(ATTENTE_MAX_MS + 10);
+    expect(document.documentElement.dataset.film).toBe('tard');
+    monter();
+    await attendre(5000);
+    expect(screen.queryByRole('dialog')).toBeNull();
+    expect(screen.getByRole('button', { name: 'Revoir 2026' })).toBeTruthy();
+  });
+  it('en retard mais demandé par ?film=1 : le film s’ouvre', async () => {
+    window.history.replaceState(null, '', '/fr?film=1');
+    poser();
+    await attendre(ATTENTE_MAX_MS + 10);
+    monter();
+    await attendre(100);
+    expect(screen.getByRole('dialog')).toBeTruthy();
+  });
+  it('pas d’écran si le film est déjà vu, hors dates, ou onglet caché', () => {
+    localStorage.setItem(CLE, '{"vu":true}');
+    expect(poser()).toBeUndefined();
+    localStorage.clear();
+    vi.setSystemTime(new Date('2027-01-11T10:00:00Z'));
+    expect(poser()).toBeUndefined();
+    vi.setSystemTime(new Date('2026-12-23T10:00:00Z'));
+    const cache = vi.spyOn(document, 'visibilityState', 'get').mockReturnValue('hidden');
+    expect(poser()).toBeUndefined();
+    cache.mockRestore();
+    expect(poser()).toBe('attendu');
+  });
+  it.each(routing.locales)('pages calmes, adresses traduites : %s', (l) => {
+    const chemins = routing.pathnames as Record<string, string | Record<string, string>>;
+    for (const p of PAGES_CALMES) {
+      const v = chemins[p] ?? p;
+      window.history.replaceState(null, '', `/${l}${typeof v === 'string' ? v : v[l]}`);
+      expect(poser(l), window.location.pathname).toBeUndefined();
+    }
+    window.history.replaceState(null, '', `/${l}`);
+    expect(poser(l)).toBe('attendu');
   });
 });
 

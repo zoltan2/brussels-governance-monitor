@@ -9,6 +9,7 @@ import { useLocale } from 'next-intl';
 import { usePathname, useRouter } from '@/i18n/navigation';
 import { HIDDEN_UNTIL_SCROLL, useRevealOnScroll } from '@/components/use-reveal-on-scroll';
 import { track } from '@/lib/analytics';
+import { PAGES_CALMES, etatEcran, leverEcran } from '@/lib/film-2026/avant-affichage';
 import { estLangueFilm, filmEnCours, type LangueFilm } from '@/lib/film-2026/film';
 import { cn } from '@/lib/utils';
 import { Fleur } from './fleur';
@@ -21,18 +22,11 @@ const Cinema = dynamic(() => import('./cinema').then((m) => m.Cinema), { ssr: fa
 
 type Phase = 'film' | 'question';
 
-/**
- * Pages où rien ne s'ouvre et où la fleur ne paraît pas : on n'interrompt pas
- * quelqu'un qui paie, s'inscrit, se connecte ou lit ses droits. Chemins de
- * `routing.pathnames`, sans langue.
- */
-const PAGES_CALMES = ['/support', '/login', '/admin', '/review', '/privacy', '/terms', '/legal', '/accessibility', '/subscribe'];
-
 export function estPageCalme(chemin: string): boolean {
   return PAGES_CALMES.some((p) => chemin === p || chemin.startsWith(`${p}/`));
 }
 
-/** Délai avant l'ouverture automatique : le temps que la page s'affiche. */
+/** Délai avant l'ouverture quand la page est déjà visible (sans écran de nuit). */
 const DELAI_MS = 1000;
 
 /**
@@ -69,6 +63,8 @@ function Declencheur({ locale, auDessusDuChat }: { locale: LangueFilm; auDessusD
     }
 
     let minuteur = 0;
+    let parti = false;
+    const ecran = etatEcran();
     const essayer = () => {
       const actif = document.activeElement;
       // Onglet en arrière-plan, saisie en cours ou autre fenêtre ouverte : on attend.
@@ -77,18 +73,41 @@ function Declencheur({ locale, auDessusDuChat }: { locale: LangueFilm; auDessusD
         (actif instanceof HTMLElement && actif.matches('input, textarea, select')) ||
         document.querySelector('[role="dialog"], dialog[open]')
       ) {
+        leverEcran();
         minuteur = window.setTimeout(essayer, 2000);
         return;
       }
       // Sans mémoire possible, le film reviendrait à chaque page : on renonce.
-      if (!noter({ vu: true }) && !demande) return;
+      if (!noter({ vu: true }) && !demande) return leverEcran();
       track('film2026-ouvert', { origine: demande ? 'lien' : 'auto', langue: locale });
       setOuvert({ phase: 'film', reprise: 0 });
     };
+    // La page a fini par paraître avant le film : on ne la recouvre pas.
+    const renoncer = () => {
+      leverEcran();
+      noter({ vu: true });
+      setMemoire(lireMemoire());
+    };
+    // Écran de nuit posé : on ouvre dès que le cinéma est chargé.
+    const ouvrirSousEcran = () =>
+      import('./cinema').then(
+        () => {
+          if (parti) return;
+          if (demande || etatEcran() === 'attendu') essayer();
+          else renoncer();
+        },
+        () => leverEcran(),
+      );
     // Différé : pas de setState synchrone dans l'effet.
-    const premier = window.setTimeout(() => setMemoire(m), 0);
-    if (demande || !m.vu) minuteur = window.setTimeout(essayer, demande ? 0 : DELAI_MS);
+    const premier = window.setTimeout(() => {
+      setMemoire(m);
+      if (!demande && m.vu) return leverEcran();
+      if (ecran === 'attendu') void ouvrirSousEcran();
+      else if (ecran === 'tard' && !demande) renoncer();
+      else minuteur = window.setTimeout(essayer, demande ? 0 : DELAI_MS);
+    }, 0);
     return () => {
+      parti = true;
       window.clearTimeout(premier);
       window.clearTimeout(minuteur);
     };

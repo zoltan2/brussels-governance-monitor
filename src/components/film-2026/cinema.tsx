@@ -7,6 +7,7 @@ import { useEffect, useId, useRef, useState, type FormEvent } from 'react';
 import { Link } from '@/i18n/navigation';
 import { track } from '@/lib/analytics';
 import { MESSAGE_MAX, cheminAffiche, cheminVideo, type LangueFilm, type ThemeFleur } from '@/lib/film-2026/film';
+import { leverEcran } from '@/lib/film-2026/avant-affichage';
 import { cn } from '@/lib/utils';
 import { PETALES } from './fleur';
 import { lireMemoire, noter } from './memoire';
@@ -64,7 +65,11 @@ export function Cinema({
     const racine = document.documentElement;
     const avant = racine.style.overflow;
     racine.style.overflow = 'hidden';
+    // L'écran de nuit reste le temps de l'éclosion (700 ms), sinon la page se voit autour du cercle.
+    const ecran = window.setTimeout(leverEcran, 800);
     return () => {
+      window.clearTimeout(ecran);
+      leverEcran();
       racine.style.overflow = avant;
     };
   }, []);
@@ -87,6 +92,7 @@ export function Cinema({
   function fermer() {
     if (ferme.current) return;
     ferme.current = true;
+    leverEcran();
     const s = videoRef.current?.currentTime ?? 0;
     if (phase === 'film') noter({ t: s });
     track('film2026-ferme', { etape: phase, seconde: Math.round(s) });

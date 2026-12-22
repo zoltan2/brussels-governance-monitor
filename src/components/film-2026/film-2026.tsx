@@ -9,7 +9,7 @@ import { useLocale } from 'next-intl';
 import { usePathname, useRouter } from '@/i18n/navigation';
 import { HIDDEN_UNTIL_SCROLL, useRevealOnScroll } from '@/components/use-reveal-on-scroll';
 import { track } from '@/lib/analytics';
-import { PAGES_CALMES, etatEcran, leverEcran } from '@/lib/film-2026/avant-affichage';
+import { PAGES_CALMES, etatEcran, leverEcran, tenirEcran } from '@/lib/film-2026/avant-affichage';
 import { estLangueFilm, filmEnCours, type LangueFilm } from '@/lib/film-2026/film';
 import { cn } from '@/lib/utils';
 import { Fleur } from './fleur';
@@ -79,6 +79,7 @@ function Declencheur({ locale, auDessusDuChat }: { locale: LangueFilm; auDessusD
       }
       // Sans mémoire possible, le film reviendrait à chaque page : on renonce.
       if (!noter({ vu: true }) && !demande) return leverEcran();
+      tenirEcran();
       track('film2026-ouvert', { origine: demande ? 'lien' : 'auto', langue: locale });
       setOuvert({ phase: 'film', reprise: 0 });
     };

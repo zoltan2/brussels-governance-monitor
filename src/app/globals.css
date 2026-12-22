@@ -723,7 +723,7 @@ body:has([data-masque-bandeau-bilan]) [data-bandeau-bilan] { display: none; }
 
 /* Film 2026 : écran de nuit en attendant le film (src/lib/film-2026/avant-affichage.ts).
    Même fond que la fenêtre du film, au-dessus de tout le reste. */
-html[data-film='attendu'] body::before {
+html:is([data-film='attendu'], [data-film='ouvre']) body::before {
   content: '';
   position: fixed;
   inset: 0;
@@ -731,7 +731,7 @@ html[data-film='attendu'] body::before {
   background: #070d24;
 }
 @media print {
-  html[data-film='attendu'] body::before {
+  html:is([data-film='attendu'], [data-film='ouvre']) body::before {
     display: none;
   }
 }

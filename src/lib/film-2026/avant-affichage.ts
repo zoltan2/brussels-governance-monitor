@@ -7,6 +7,7 @@
  * `<html data-film>` ; le style est dans globals.css.
  *
  * - `attendu` : l'écran couvre la page, le film arrive ;
+ * - `ouvre` : le film s'ouvre, le minuteur ne peut plus lever l'écran ;
  * - `tard` : le code du film n'est pas venu à temps, la page est rendue. Le film
  *   ne la recouvre plus, la fleur le propose.
  */
@@ -43,6 +44,13 @@ export function scriptAvantAffichage(locale: string): string {
 }
 
 export const etatEcran = () => document.documentElement.dataset.film;
+/** Le film s'ouvre : l'écran tient jusqu'à lui. Filet de 3 s s'il ne se montait pas. */
+export function tenirEcran(): void {
+  const racine = document.documentElement;
+  if (racine.dataset.film !== 'attendu') return;
+  racine.dataset.film = 'ouvre';
+  window.setTimeout(leverEcran, 3000);
+}
 export function leverEcran(): void {
   delete document.documentElement.dataset.film;
 }

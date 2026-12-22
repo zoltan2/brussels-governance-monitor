@@ -128,8 +128,19 @@ describe('écran de nuit avant le premier affichage', () => {
     monter();
     await attendre(100);
     expect(screen.getByRole('dialog')).toBeTruthy();
-    expect(document.documentElement.dataset.film).toBe('attendu');
+    expect(document.documentElement.dataset.film).toBe('ouvre');
     await attendre(800);
+    expect(document.documentElement.dataset.film).toBeUndefined();
+  });
+  it('le minuteur ne lève pas l’écran pendant que le film s’ouvre', async () => {
+    poser();
+    await attendre(ATTENTE_MAX_MS - 200);
+    monter();
+    await attendre(100);
+    expect(screen.getByRole('dialog')).toBeTruthy();
+    await attendre(300);
+    expect(document.documentElement.dataset.film).toBe('ouvre');
+    await attendre(600);
     expect(document.documentElement.dataset.film).toBeUndefined();
   });
   it('fermer tout de suite rend la page', async () => {

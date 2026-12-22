@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T08:09:21.489Z",
+  "generatedAt": "2026-12-22T11:17:11.203Z",
   "locale": "de",
   "poolSize": 72,
   "questionsPerSession": 10,
@@ -54,21 +54,21 @@
       "id": "domain-cleanliness-0",
       "source": "domain",
       "domain": "Sauberkeit",
-      "question": "Welcher Anteil der Getränkeverpackungen aus Metall, darunter Dosen, wurde 2024 in Belgien getrennt gesammelt, laut den am 09.12.2026 im Brüsseler Parlament genannten amtlichen Zahlen?",
+      "question": "Wem gehört am Bahnhof Brüssel-Süd der Gehweg der überdachten Straße (rue Couverte), laut La DH vom 21.12.2026?",
       "options": [
-        "94,2 %",
-        "45,3 %",
-        "65,1 %",
-        "77,5 %"
+        "Der STIB",
+        "Der SNCB",
+        "Infrabel",
+        "Bruxelles-Propreté"
       ],
-      "correct": 2,
-      "explanation": "Der Wert von 94,2 % zählt alle recycelten Mengen, unabhängig von der Art der Sammlung; bei PET-Flaschen liegt die Quote bei 77,5 %. Das europäische Ziel sind 90 % getrennte Sammlung.",
+      "correct": 1,
+      "explanation": "Die überdachte Straße hat mehrere Verwalter: Der Gehweg gehört der SNCB, die Fahrbahnen unterhält die Region über Bruxelles-Propreté, den Straßenbahnbereich die STIB und die Decke Infrabel.",
       "sourceSlug": "/de/bereiche/cleanliness",
       "sourceTitle": "Sauberkeit: Regionalbrigaden und sofortige Bußgelderhebung",
       "provenance": {
-        "sourceLastModified": "2026-12-20",
-        "sourceContentHash": "sha256:440cbd7ad3bdf0ea6b8437759cffee23",
-        "generatedAt": "2026-12-20T08:09:21.489Z",
+        "sourceLastModified": "2026-12-21",
+        "sourceContentHash": "sha256:22739f17f3e06c693d5cbf7375126d52",
+        "generatedAt": "2026-12-22T11:17:11.203Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -77,21 +77,21 @@
       "id": "domain-cleanliness-1",
       "source": "domain",
       "domain": "Sauberkeit",
-      "question": "Was sieht das Kooperationsabkommen vom 20.10.2026 zwischen den drei belgischen Regionen über Verpackungsabfälle zum Pfand vor?",
+      "question": "In welchem Jahr sollen laut dem Bahnhofsplan Eingreifbrigaden für Sauberkeit in den Brüsseler Bahnhofsvierteln eingesetzt werden, laut einer Belga-Meldung vom 21.12.2026?",
       "options": [
-        "Es ist ab 2027 Pflicht",
-        "Es gilt nur für Dosen",
-        "Es erfordert die Einigung der drei Regionen",
-        "Es ist bis 2040 verboten"
+        "2025",
+        "2026",
+        "2027",
+        "2030"
       ],
       "correct": 2,
-      "explanation": "Das Abkommen legt einen Mindestrahmen fest: Ein Pfand würde ein ausführendes Kooperationsabkommen erfordern. Der Umweltausschuss des Brüsseler Parlaments nahm den Zustimmungstext mit 11 Stimmen bei 3 Enthaltungen an, laut seinem Bericht vom 09.12.2026.",
+      "explanation": "Diese Brigaden sollen eingreifen, wenn eine Verschlechterung der Sauberkeit festgestellt wird. Das von der Staatssekretärin für öffentliche Sauberkeit genannte Ziel ist eine „dauerhafte Pflege“.",
       "sourceSlug": "/de/bereiche/cleanliness",
       "sourceTitle": "Sauberkeit: Regionalbrigaden und sofortige Bußgelderhebung",
       "provenance": {
-        "sourceLastModified": "2026-12-20",
-        "sourceContentHash": "sha256:440cbd7ad3bdf0ea6b8437759cffee23",
-        "generatedAt": "2026-12-20T08:09:21.489Z",
+        "sourceLastModified": "2026-12-21",
+        "sourceContentHash": "sha256:22739f17f3e06c693d5cbf7375126d52",
+        "generatedAt": "2026-12-22T11:17:11.203Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -100,21 +100,21 @@
       "id": "domain-climate-0",
       "source": "domain",
       "domain": "Klima",
-      "question": "Welcher Anteil der mehr als 600.000 Brüsseler Wohnungen hat laut der Mitteilung des Kabinetts der Brüsseler Staatssekretärin für Umwelt vom 18.12.2026 ein EPB-Label F oder G?",
+      "question": "Welche Quelle macht 55 % der direkten Treibhausgasemissionen der Region Brüssel aus, laut dem Bericht 2023-2024 von Umwelt Brüssel zum Zustand der Umwelt?",
       "options": [
-        "Fast die Hälfte (48 %)",
-        "Fast ein Drittel (32 %)",
-        "Etwa ein Zehntel (11 %)",
-        "Mehr als zwei Drittel (68 %)"
+        "Der Straßenverkehr",
+        "Die Müllverbrennung",
+        "Die Industriebetriebe",
+        "Die Energie der Gebäude"
       ],
-      "correct": 1,
-      "explanation": "Laut der Mitteilung hat fast ein Drittel (32 %) der mehr als 600.000 Brüsseler Wohnungen ein EPB-Label F oder G. Die am 16.12.2026 in erster Lesung gebilligte Renovierungsstrategie sieht vor, die Mietindexierung dort ab 2028 zu verbieten.",
+      "correct": 3,
+      "explanation": "Der Energieverbrauch der Gebäude steht an erster Stelle. Der Verkehrssektor macht 25 % der Emissionen der Region aus, fast ausschließlich durch den Straßenverkehr.",
       "sourceSlug": "/de/bereiche/climate",
       "sourceTitle": "Klima: LEZ beibehalten, Renolution ersetzt, Ziele in der Schwebe",
       "provenance": {
-        "sourceLastModified": "2026-12-20",
-        "sourceContentHash": "sha256:60a7f99c0aa69216599c02f1a8e511e3",
-        "generatedAt": "2026-12-20T08:09:21.489Z",
+        "sourceLastModified": "2026-12-21",
+        "sourceContentHash": "sha256:a3947cd0f5c228e8ea7a33a5ad72a460",
+        "generatedAt": "2026-12-22T11:17:11.203Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -123,21 +123,21 @@
       "id": "domain-climate-1",
       "source": "domain",
       "domain": "Klima",
-      "question": "Unter welchem Jahreseinkommen erhält ein Haushalt laut der Pressemitteilung der Brüsseler Regierung vom 17.12.2026 einen Zinssatz von 0 % für ein Reno-Boost-Renovierungsdarlehen, das im Januar 2027 startet?",
+      "question": "Um wie viel sind die Treibhausgasemissionen der Region Brüssel zwischen 2005 und 2024 gesunken, laut Umwelt Brüssel?",
       "options": [
-        "Weniger als 25.000 Euro",
-        "Weniger als 60.000 Euro",
-        "Weniger als 47.100 Euro",
-        "Weniger als 76.407 Euro"
+        "Um 12 %",
+        "Um 30 %",
+        "Um 47 %",
+        "Um 67 %"
       ],
-      "correct": 2,
-      "explanation": "Der Zinssatz beträgt 0 % unter 47.100 Euro Jahreseinkommen und 2,5 % bis 76.407 Euro; beide Grenzen erhöhen sich um 5.000 Euro pro unterhaltsberechtigter Person. Das Darlehen kann bis zu 60.000 Euro betragen.",
+      "correct": 1,
+      "explanation": "Gegenüber 1990 beträgt der Rückgang 21 %. Das Reduktionsziel für 2030 liegt laut dem Luft-Klima-Energie-Plan bei 47 %, das für 2040 laut der Klimaverordnung bei 67 %.",
       "sourceSlug": "/de/bereiche/climate",
       "sourceTitle": "Klima: LEZ beibehalten, Renolution ersetzt, Ziele in der Schwebe",
       "provenance": {
-        "sourceLastModified": "2026-12-20",
-        "sourceContentHash": "sha256:60a7f99c0aa69216599c02f1a8e511e3",
-        "generatedAt": "2026-12-20T08:09:21.489Z",
+        "sourceLastModified": "2026-12-21",
+        "sourceContentHash": "sha256:a3947cd0f5c228e8ea7a33a5ad72a460",
+        "generatedAt": "2026-12-22T11:17:11.203Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -204,9 +204,9 @@
       "sourceSlug": "/de/bereiche/economy",
       "sourceTitle": "Wirtschaft: Städtische Freizone (Hafen + Audi Forest), KI-Hauptstadt",
       "provenance": {
-        "sourceLastModified": "2026-12-16",
-        "sourceContentHash": "sha256:a225b9f7652122f0f2366936937fd527",
-        "generatedAt": "2026-12-16T12:46:53.620Z",
+        "sourceLastModified": "2026-12-22",
+        "sourceContentHash": "sha256:328fbc534a36613f8d9d11077e1a322b",
+        "generatedAt": "2026-12-22T11:17:11.203Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -215,21 +215,21 @@
       "id": "domain-economy-1",
       "source": "domain",
       "domain": "Wirtschaft",
-      "question": "Wozu dient das Kanalwasser für die Müllverbrennungsanlage in Neder-Over-Heembeek, um das laut BRUZZ vom 12.12.2026 mit dem Hafen Brüssel gestritten wird?",
+      "question": "Wie empfängt visit.brussels Touristen nach der Schließung seiner beiden Empfangsbüros im Jahr 2026, laut L'Avenir vom 22.12.2026?",
       "options": [
-        "Zur Kühlung des Dampfs der Turbinen",
-        "Zum Waschen der Müllwagen",
-        "Zum Sortieren von Wertstoffen",
-        "Zum Bewässern der Parks der Region"
+        "In einem einzigen Büro am Flughafen",
+        "In den Gemeindehäusern",
+        "Bei Partnern und über Infosäulen",
+        "Mit Führern in der Metro"
       ],
-      "correct": 0,
-      "explanation": "Laut BRUZZ beläuft sich die von Bruxelles-Propreté bestrittene Rechnung auf rund 5 Millionen Euro. Ein Ordonnanzentwurf soll dem Hafen das Recht geben, diese Gebühren zu erheben.",
+      "correct": 2,
+      "explanation": "Die regionale Tourismusagentur setzt auf einen dezentralen Empfang bei Partnern, Infosäulen und digitale Hilfsmittel, darunter einen Chatbot.",
       "sourceSlug": "/de/bereiche/economy",
       "sourceTitle": "Wirtschaft: Städtische Freizone (Hafen + Audi Forest), KI-Hauptstadt",
       "provenance": {
-        "sourceLastModified": "2026-12-16",
-        "sourceContentHash": "sha256:a225b9f7652122f0f2366936937fd527",
-        "generatedAt": "2026-12-16T12:46:53.620Z",
+        "sourceLastModified": "2026-12-22",
+        "sourceContentHash": "sha256:328fbc534a36613f8d9d11077e1a322b",
+        "generatedAt": "2026-12-22T11:17:11.203Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -296,9 +296,9 @@
       "sourceSlug": "/de/bereiche/employment",
       "sourceTitle": "Beschäftigung: Ziel 70 %, verstärkte Aktivierung und Zweisprachigkeit",
       "provenance": {
-        "sourceLastModified": "2026-12-14",
-        "sourceContentHash": "sha256:e27a92fdda320fd4909307c868313882",
-        "generatedAt": "2026-12-15T09:47:32.061Z",
+        "sourceLastModified": "2026-12-22",
+        "sourceContentHash": "sha256:0eae20199ec48ed09914d5f37fb43cf1",
+        "generatedAt": "2026-12-22T11:17:11.203Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -307,21 +307,21 @@
       "id": "domain-employment-1",
       "source": "domain",
       "domain": "Beschäftigung",
-      "question": "Welcher Anteil der Brüsseler zwischen 20 und 64 Jahren war im dritten Quartal 2026 erwerbstätig, laut der Arbeitskräfteerhebung, die Statbel am 10.12.2026 veröffentlichte?",
+      "question": "Welcher Anteil der Brüsseler, die im ersten Halbjahr 2026 ihr Arbeitslosengeld verloren, war im September 2026 weder beim ÖSHZ noch bei der Krankenkasse noch in einer neuen Stelle erfasst, laut BRUZZ?",
       "options": [
-        "58,9 %",
-        "70,0 %",
-        "65,2 %",
-        "73,0 %"
+        "12 %",
+        "34 %",
+        "58 %",
+        "86 %"
       ],
-      "correct": 2,
-      "explanation": "Im zweiten Quartal 2026 lag die Quote bei 64,7 %; laut Statbel ist die Veränderung statistisch nicht signifikant. In Flandern sind es 77,2 %, in der Wallonie 68,1 %.",
+      "correct": 1,
+      "explanation": "Das sind 9.444 Personen, laut der von BRUZZ zitierten Antwort des Brüsseler Beschäftigungsministers. Von ihnen blieben 86 % bei Actiris eingeschrieben.",
       "sourceSlug": "/de/bereiche/employment",
       "sourceTitle": "Beschäftigung: Ziel 70 %, verstärkte Aktivierung und Zweisprachigkeit",
       "provenance": {
-        "sourceLastModified": "2026-12-14",
-        "sourceContentHash": "sha256:e27a92fdda320fd4909307c868313882",
-        "generatedAt": "2026-12-15T09:47:32.061Z",
+        "sourceLastModified": "2026-12-22",
+        "sourceContentHash": "sha256:0eae20199ec48ed09914d5f37fb43cf1",
+        "generatedAt": "2026-12-22T11:17:11.203Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -468,21 +468,21 @@
       "id": "domain-security-0",
       "source": "domain",
       "domain": "Sicherheit",
-      "question": "Wo wurde laut BRUZZ am 16. Dezember 2026 das zweite Brüsseler Betreuungszentrum für Opfer sexualisierter Gewalt eröffnet?",
+      "question": "Welche Polizeizone bestätigt als einzige ihre Teilnahme am föderalen Pilotprojekt mit weniger tödlichen Waffen, das am 21.12.2026 angekündigt wurde, laut VRT NWS vom 22.12.2026?",
       "options": [
-        "Im UZ Brussel, in Jette",
-        "Im Krankenhaus Erasme, in Anderlecht",
-        "Im Krankenhaus Delta, in Auderghem",
-        "In der Klinik Saint-Jean, in Brüssel"
+        "Antwerpen",
+        "Brüssel-Hauptstadt/Ixelles",
+        "Sint-Niklaas",
+        "Sylle et Dendre"
       ],
       "correct": 0,
-      "explanation": "Es ergänzt das Zentrum im Krankenhaus Saint-Pierre. Hilfe auf Niederländisch ist dort garantiert, und für die Behandlung ist keine Anzeige nötig.",
+      "explanation": "Der föderale Innenminister hatte diese vier Zonen genannt. Brüssel-Hauptstadt/Ixelles und Sint-Niklaas bestreiten ihre Teilnahme, laut VRT NWS.",
       "sourceSlug": "/de/bereiche/security",
       "sourceTitle": "Sicherheit: Drogenkommissar, Bahnhofsplan, stabile Kriminalitätsrate",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:ab08cea93e3705166f55cf1871d8e033",
-        "generatedAt": "2026-12-17T18:50:26.955Z",
+        "sourceLastModified": "2026-12-22",
+        "sourceContentHash": "sha256:ba06e929b978616f8517142e35febd54",
+        "generatedAt": "2026-12-22T11:17:11.203Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -491,21 +491,21 @@
       "id": "domain-security-1",
       "source": "domain",
       "domain": "Sicherheit",
-      "question": "Wie viele Brüsseler Gemeinden haben laut dem Brüsseler Ministerpräsidenten im Ausschuss für Innere Angelegenheiten am 8. Dezember 2026 ein Protokollabkommen unterzeichnet, um das Gesetz über den administrativen Ansatz anzuwenden?",
+      "question": "Welche Brüsseler Gemeinden verhängen für die Nacht des 31.12.2026 vorbeugenden Hausarrest, laut einer Umfrage von BRUZZ bei den Gemeinden?",
       "options": [
-        "Drei",
-        "Zehn",
-        "Vierzehn",
-        "Neunzehn"
+        "Anderlecht und Molenbeek-Saint-Jean",
+        "Schaerbeek und Evere",
+        "Ixelles und Saint-Gilles",
+        "Stadt Brüssel und Saint-Josse-ten-Noode"
       ],
-      "correct": 1,
-      "explanation": "Drei Gemeinden haben zudem die Polizeiverordnung verabschiedet, die für Integritätsuntersuchungen nötig ist. Der Ministerpräsident räumt ein, dass diese Instrumente gegen die organisierte Kriminalität zu langsam eingeführt werden.",
+      "correct": 3,
+      "explanation": "Es sind laut BRUZZ die einzigen beiden der neunzehn Gemeinden, die diese Maßnahme zu Silvester anwenden.",
       "sourceSlug": "/de/bereiche/security",
       "sourceTitle": "Sicherheit: Drogenkommissar, Bahnhofsplan, stabile Kriminalitätsrate",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:ab08cea93e3705166f55cf1871d8e033",
-        "generatedAt": "2026-12-17T18:50:26.955Z",
+        "sourceLastModified": "2026-12-22",
+        "sourceContentHash": "sha256:ba06e929b978616f8517142e35febd54",
+        "generatedAt": "2026-12-22T11:17:11.203Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -514,21 +514,21 @@
       "id": "domain-social-0",
       "source": "domain",
       "domain": "Soziales",
-      "question": "Wie viele Personen beziehen laut dem Dashboard des ÖPD Sozialeingliederung im August 2026 das Eingliederungseinkommen in der Region Brüssel?",
+      "question": "Was finanziert der Brussels Deal in Brüssel, laut der allgemeinen Begründung zum Haushalt 2027 der Gemeinsamen Gemeinschaftskommission (Cocom)?",
       "options": [
-        "Rund 31.300",
-        "Rund 45.800",
-        "Rund 103.100",
-        "Rund 58.800"
+        "Sozialwohnungen für kinderreiche Familien",
+        "Krippenplätze für Alleinerziehende",
+        "Aufnahmeplätze für Asylsuchende",
+        "Krankenhausbetten für Obdachlose"
       ],
-      "correct": 3,
-      "explanation": "Das sind 28,5 % mehr als im August 2025. Ganz Flandern zählt im selben Monat 55.307. Das Eingliederungseinkommen ist durch ein föderales Gesetz geregelt und wird von den ÖSHZ ausgezahlt.",
+      "correct": 2,
+      "explanation": "Diese föderal finanzierte Regelung soll das Fedasil-Netz entlasten. Ab 2027 übernimmt die Cocom einen Teil dieser Ausgaben.",
       "sourceSlug": "/de/bereiche/social",
       "sourceTitle": "Soziales: Aufnahmesystem gekürzt, Samusocial überlastet, ÖSHZ unter Druck",
       "provenance": {
-        "sourceLastModified": "2026-12-16",
-        "sourceContentHash": "sha256:de1799f0e34f620604c42139c1ddbeb5",
-        "generatedAt": "2026-12-16T12:46:53.620Z",
+        "sourceLastModified": "2026-12-22",
+        "sourceContentHash": "sha256:3a41be229b1329902fc847ece8c89fd0",
+        "generatedAt": "2026-12-22T11:17:11.203Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -549,9 +549,9 @@
       "sourceSlug": "/de/bereiche/social",
       "sourceTitle": "Soziales: Aufnahmesystem gekürzt, Samusocial überlastet, ÖSHZ unter Druck",
       "provenance": {
-        "sourceLastModified": "2026-12-16",
-        "sourceContentHash": "sha256:de1799f0e34f620604c42139c1ddbeb5",
-        "generatedAt": "2026-12-16T12:46:53.620Z",
+        "sourceLastModified": "2026-12-22",
+        "sourceContentHash": "sha256:3a41be229b1329902fc847ece8c89fd0",
+        "generatedAt": "2026-12-22T11:17:11.203Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -848,9 +848,9 @@
       "sourceSlug": "/de/dossiers/cpas-bruxellois",
       "sourceTitle": "Brüsseler ÖSHZ",
       "provenance": {
-        "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:24b995ce6d5595cc02bd3757f278bacd",
-        "generatedAt": "2026-12-19T10:10:51.785Z",
+        "sourceLastModified": "2026-12-22",
+        "sourceContentHash": "sha256:ae7edd1bef740da55ade31f6fd37988b",
+        "generatedAt": "2026-12-22T11:17:11.203Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -871,9 +871,9 @@
       "sourceSlug": "/de/dossiers/data-centers-ia-energie",
       "sourceTitle": "Rechenzentren & KI",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:96b1b4f7eebed44c3bfcd31641fe72ae",
-        "generatedAt": "2026-12-17T18:50:26.955Z",
+        "sourceLastModified": "2026-12-22",
+        "sourceContentHash": "sha256:6f20a1cdf9eb87695412c3edd9178451",
+        "generatedAt": "2026-12-22T11:17:11.203Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -882,21 +882,21 @@
       "id": "dossier-data-centers-ia-energie-1",
       "source": "dossier",
       "domain": "Digital",
-      "question": "Was würde das geplante 24-MW-Rechenzentrum in der Avenue Rusatira in Ganshoren laut BRUZZ und La DH vom 9. Dezember 2026 ersetzen?",
+      "question": "Ab welcher Leistung fordern die Ecolo-Abgeordneten im Brüsseler Parlament ein Moratorium für neue Genehmigungen von Rechenzentren, in ihrem Entschließungsantrag vom Dezember 2026?",
       "options": [
-        "Ein stillgelegtes Busdepot",
-        "Ein ehemaliges Postverteilzentrum",
-        "Eine Zeitungsdruckerei",
-        "Eine ehemalige Industriebäckerei"
+        "1 MW",
+        "5 MW",
+        "24 MW",
+        "50 MW"
       ],
-      "correct": 3,
-      "explanation": "Das Gelände von Lantmännen Unibake steht seit 2023 leer. Der Genehmigungsantrag wird Anfang 2027 erwartet, und die Gemeinde kündigt eine ablehnende Stellungnahme an.",
+      "correct": 1,
+      "explanation": "Laut einer Belga-Meldung vom 21.12.2026 würde das Moratorium bis zu einer Rahmenordonnanz gelten. Der Text will auch Trinkwasser zur Kühlung verbieten.",
       "sourceSlug": "/de/dossiers/data-centers-ia-energie",
       "sourceTitle": "Rechenzentren & KI",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:96b1b4f7eebed44c3bfcd31641fe72ae",
-        "generatedAt": "2026-12-17T18:50:26.955Z",
+        "sourceLastModified": "2026-12-22",
+        "sourceContentHash": "sha256:6f20a1cdf9eb87695412c3edd9178451",
+        "generatedAt": "2026-12-22T11:17:11.203Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1043,21 +1043,21 @@
       "id": "dossier-fusion-polices-0",
       "source": "dossier",
       "domain": "Sicherheit",
-      "question": "Warum erklärte der Verfassungsgerichtshof die Klage der Polizeizonen Brüssel-Nord und Brüssel-West gegen das Fusionsgesetz laut RTBF vom 17. Dezember 2026 für unzulässig?",
+      "question": "Wozu dient die KUL-Norm, der föderale Verteilungsschlüssel von 1999 für die belgischen Polizeizonen?",
       "options": [
-        "Ihr Antrag kam nach Ablauf der gesetzlichen Frist",
-        "Das angefochtene Gesetz ist noch nicht veröffentlicht",
-        "Der Schaden für ihre Aufgaben ist nicht erklärt",
-        "Nur das Brüsseler Parlament konnte klagen"
+        "Zur Festlegung ihrer föderalen Grunddotation",
+        "Zur Festlegung der Gehälter ihrer Beamten",
+        "Zur Festlegung ihrer Gebietsgrenzen",
+        "Zur Festlegung der Zahl ihrer Wachen"
       ],
-      "correct": 2,
-      "explanation": "Nach Auffassung des Gerichtshofs kann eine öffentliche Einrichtung ein Gesetz nur anfechten, wenn es ihren öffentlichen Aufgaben unmittelbar schadet. Das Fusionsgesetz gilt weiter.",
+      "correct": 0,
+      "explanation": "Laut BRUZZ vom 21.12.2026 ist ein neues Modell fertig, aber eine geschäftsführende föderale Regierung kann diese Reform nicht umsetzen.",
       "sourceSlug": "/de/dossiers/fusion-polices",
       "sourceTitle": "Polizeizonen-Fusion",
       "provenance": {
-        "sourceLastModified": "2026-12-17",
-        "sourceContentHash": "sha256:4f3325ff45362db8e901215a331e2b2c",
-        "generatedAt": "2026-12-20T08:09:21.489Z",
+        "sourceLastModified": "2026-12-21",
+        "sourceContentHash": "sha256:d666b372a538fcd286c5056d3dcf8c09",
+        "generatedAt": "2026-12-22T11:17:11.203Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1661,5 +1661,5 @@
       }
     }
   ],
-  "reviewedCount": 61
+  "reviewedCount": 52
 }

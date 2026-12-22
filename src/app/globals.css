@@ -720,3 +720,18 @@ body:has([data-masque-alerte]) [data-alerte-speciale] { display: none; }
 /* Bandeau du bilan 2026 (src/components/bilan/bandeau-haut.tsx) : masqué sur
    la page du bilan elle-même, qui pose un repère [data-masque-bandeau-bilan]. */
 body:has([data-masque-bandeau-bilan]) [data-bandeau-bilan] { display: none; }
+
+/* Film 2026 : écran de nuit en attendant le film (src/lib/film-2026/avant-affichage.ts).
+   Même fond que la fenêtre du film, au-dessus de tout le reste. */
+html[data-film='attendu'] body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  background: #070d24;
+}
+@media print {
+  html[data-film='attendu'] body::before {
+    display: none;
+  }
+}

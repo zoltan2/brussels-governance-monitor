@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:17:08.696Z",
+  "generatedAt": "2026-12-23T12:31:32.866Z",
   "locale": "nl",
   "poolSize": 72,
   "questionsPerSession": 10,
@@ -20,9 +20,9 @@
       "sourceSlug": "/nl/domeinen/budget",
       "sourceTitle": "Gewestelijk budget: koers op evenwicht in 2029",
       "provenance": {
-        "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:b0f00c0215bcb89f5bad5b989921b474",
-        "generatedAt": "2026-12-19T12:26:19.710Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:10ee7b91aa8dfa9ad46f6ddf357dfa15",
+        "generatedAt": "2026-12-23T12:31:32.866Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -31,21 +31,21 @@
       "id": "domain-budget-1",
       "source": "domain",
       "domain": "Budget",
-      "question": "Hoeveel gemeentelijke opcentiemen op de onroerende voorheffing telde het Brussels Gewest gemiddeld in 2026, tegenover 2.513 in 2000, volgens La DH van 19 december 2026?",
+      "question": "Welke dotatie geeft het Brussels Hoofdstedelijk Gewest in 2027 aan het Brussels Parlement, volgens de begroting van het Parlement die in december 2026 werd aangenomen (document A-367/3)?",
       "options": [
-        "2.890",
-        "3.150",
-        "3.599",
-        "4.090"
+        "48,5 miljoen euro",
+        "61,2 miljoen euro",
+        "74,8 miljoen euro",
+        "92,3 miljoen euro"
       ],
-      "correct": 2,
-      "explanation": "Over dezelfde periode daalde de gemiddelde gemeentelijke personenbelasting van 6,7 % naar 6,4 %, volgens de krant. Voor 2027 passen meerdere gemeenten een andere voorheffing toe voor eigenaars die hun woning zelf bewonen.",
+      "correct": 1,
+      "explanation": "Het bedrag is hetzelfde als in 2026 na aanpassing: de dotatie van 2026 werd met 800.000 euro verlaagd om bij te dragen aan de begrotingsinspanning van het Gewest.",
       "sourceSlug": "/nl/domeinen/budget",
       "sourceTitle": "Gewestelijk budget: koers op evenwicht in 2029",
       "provenance": {
-        "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:b0f00c0215bcb89f5bad5b989921b474",
-        "generatedAt": "2026-12-19T12:26:19.710Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:10ee7b91aa8dfa9ad46f6ddf357dfa15",
+        "generatedAt": "2026-12-23T12:31:32.866Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -54,21 +54,21 @@
       "id": "domain-cleanliness-0",
       "source": "domain",
       "domain": "Netheid",
-      "question": "Van wie is het voetpad van de overdekte straat (rue Couverte) aan het station Brussel-Zuid, volgens La DH van 21 december 2026?",
+      "question": "De Stad Brussel en de lokale politie voerden in 2026 96 gezamenlijke acties tegen sluikstorten uit, volgens La DH van 23 december 2026. Hoeveel waren dat er in 2024?",
       "options": [
-        "Van de MIVB",
-        "Van de NMBS",
-        "Van Infrabel",
-        "Van Net Brussel"
+        "12",
+        "24",
+        "48",
+        "72"
       ],
       "correct": 1,
-      "explanation": "De overdekte straat heeft meerdere beheerders: het voetpad is van de NMBS, het Gewest onderhoudt de rijwegen via Net Brussel, de MIVB de tramzone en Infrabel het plafond.",
+      "explanation": "Bij de twee acties van 20 en 21 december 2026, in Laken, op de Heizel en in Neder-Over-Heembeek, werd 3,28 ton afval opgeruimd en voor 12.350 euro aan taksen opgelegd, volgens een Belga-bericht.",
       "sourceSlug": "/nl/domeinen/cleanliness",
       "sourceTitle": "Netheid: regionale brigades en onmiddellijke boete-inning",
       "provenance": {
-        "sourceLastModified": "2026-12-21",
-        "sourceContentHash": "sha256:c2cdb6d154bd0825b6f981b43a0f2cb6",
-        "generatedAt": "2026-12-22T11:17:08.696Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:b1b17d690cf0ca1b5a91f9588d5a9762",
+        "generatedAt": "2026-12-23T12:31:32.866Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -89,9 +89,9 @@
       "sourceSlug": "/nl/domeinen/cleanliness",
       "sourceTitle": "Netheid: regionale brigades en onmiddellijke boete-inning",
       "provenance": {
-        "sourceLastModified": "2026-12-21",
-        "sourceContentHash": "sha256:c2cdb6d154bd0825b6f981b43a0f2cb6",
-        "generatedAt": "2026-12-22T11:17:08.696Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:b1b17d690cf0ca1b5a91f9588d5a9762",
+        "generatedAt": "2026-12-23T12:31:32.866Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -112,9 +112,9 @@
       "sourceSlug": "/nl/domeinen/climate",
       "sourceTitle": "Klimaat: LEZ behouden, Renolution vervangen, doelstellingen onopgelost",
       "provenance": {
-        "sourceLastModified": "2026-12-21",
-        "sourceContentHash": "sha256:1d4b4d90a5caf24850b6921eeca80ac0",
-        "generatedAt": "2026-12-22T11:17:08.696Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:b1f45ed10b3026508c8d268359dfa1f2",
+        "generatedAt": "2026-12-23T12:31:32.866Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -123,21 +123,21 @@
       "id": "domain-climate-1",
       "source": "domain",
       "domain": "Klimaat",
-      "question": "Met hoeveel daalde de uitstoot van broeikasgassen van het Brussels Gewest tussen 2005 en 2024, volgens Leefmilieu Brussel?",
+      "question": "De gewestelijke subsidie voor de gemeentelijke ambtenaren die de energieprestatie van gebouwen (EPB) opvolgen, wordt in 2027 niet verlengd, volgens La DH van 23 december 2026. Wie blijft in Brussel wettelijk verantwoordelijk voor de EPB-controle?",
       "options": [
-        "Met 12 %",
-        "Met 30 %",
-        "Met 47 %",
-        "Met 67 %"
+        "De federale regering",
+        "Leefmilieu Brussel",
+        "De notarissen",
+        "De gemeenten"
       ],
-      "correct": 1,
-      "explanation": "Ten opzichte van 1990 bedraagt de daling 21 %. De reductiedoelstelling voor 2030 is 47 % volgens het Lucht-Klimaat-Energieplan, die voor 2040 is 67 % volgens de klimaatordonnantie.",
+      "correct": 3,
+      "explanation": "Daaraan herinnert het kabinet van de staatssecretaris voor Energie, dat de krant citeert. De EPB-controle is een verplichting die Europa oplegt en die in Brussel sinds 2008 geldt.",
       "sourceSlug": "/nl/domeinen/climate",
       "sourceTitle": "Klimaat: LEZ behouden, Renolution vervangen, doelstellingen onopgelost",
       "provenance": {
-        "sourceLastModified": "2026-12-21",
-        "sourceContentHash": "sha256:1d4b4d90a5caf24850b6921eeca80ac0",
-        "generatedAt": "2026-12-22T11:17:08.696Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:b1f45ed10b3026508c8d268359dfa1f2",
+        "generatedAt": "2026-12-23T12:31:32.866Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -192,21 +192,21 @@
       "id": "domain-economy-0",
       "source": "domain",
       "domain": "Economie",
-      "question": "Sinds welk jaar betaalt de vennootschap Centre de Tri, een dochter van Net Brussel, de Haven van Brussel geen vergoeding meer voor het kanaalwater, volgens het parlementair verslag van 9 december 2026?",
+      "question": "Welke bezettingsgraad haalden de Brusselse hotels in juni 2026, volgens de cijfers van de minister-president in L'Avenir van 22 december 2026?",
       "options": [
-        "Sinds 2018",
-        "Sinds 2022",
-        "Sinds 2024",
-        "Sinds 2026"
+        "52 %",
+        "69 %",
+        "81 %",
+        "94 %"
       ],
-      "correct": 1,
-      "explanation": "Volgens de minister van Economie betwist de vennootschap het recht van de Haven om die vergoeding te vorderen. De rechtbank van eerste aanleg in Brussel stelde de Haven op 24 april 2026 in het ongelijk.",
+      "correct": 2,
+      "explanation": "In juli 2026 was dat 75 % en in augustus 69 %. Het aantal overnachtingen daalde met 0,4 % ten opzichte van de zomer van 2025.",
       "sourceSlug": "/nl/domeinen/economy",
       "sourceTitle": "Economie: Stedelijke Vrijhandelszone (Haven + Audi Forest), hoofdstad van AI",
       "provenance": {
-        "sourceLastModified": "2026-12-22",
-        "sourceContentHash": "sha256:6e821913d16b8febee37db8461931cbb",
-        "generatedAt": "2026-12-22T11:17:08.696Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:9e6b539472d1d76c9169f42f50bf1bc2",
+        "generatedAt": "2026-12-23T12:31:32.866Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -227,9 +227,9 @@
       "sourceSlug": "/nl/domeinen/economy",
       "sourceTitle": "Economie: Stedelijke Vrijhandelszone (Haven + Audi Forest), hoofdstad van AI",
       "provenance": {
-        "sourceLastModified": "2026-12-22",
-        "sourceContentHash": "sha256:6e821913d16b8febee37db8461931cbb",
-        "generatedAt": "2026-12-22T11:17:08.696Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:9e6b539472d1d76c9169f42f50bf1bc2",
+        "generatedAt": "2026-12-23T12:31:32.866Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -422,21 +422,21 @@
       "id": "domain-mobility-0",
       "source": "domain",
       "domain": "Mobiliteit",
-      "question": "De Lambermontlaan in Schaarbeek ging op 18 december 2026 weer open voor al het verkeer, volgens Vivaqua. Welke gebeurtenis had tot de afsluiting op 20 november 2026 geleid?",
+      "question": "Welke Brusselse tunnel krijgt 100 miljoen euro uit het Beliris-aanhangsel dat de federale regering op 22 december 2026 goedkeurde, volgens een Belga-bericht?",
       "options": [
-        "Een waterlek dat het wegdek deed verzakken",
-        "Een brand in een nabijgelegen tramtunnel",
-        "De werf voor de vernieuwing van de tramsporen",
-        "Een verzakking door de werken aan metro 3"
+        "De Belliard-Wettunnel",
+        "De Montgomerytunnel",
+        "De Hallepoorttunnel",
+        "De Rogiertunnel"
       ],
       "correct": 0,
-      "explanation": "Het lek dateert van de nacht van 19 op 20 november 2026. Volgens Vivaqua brachten de inspecties een ander defect aan de leiding aan het licht, dat een ingreep in januari 2027 vergt.",
+      "explanation": "Het aanhangsel verdeelt 286 miljoen euro voor 2025 en 2026, waarvan 157 miljoen voor tunnels, bruggen en viaducten. Beliris is het fonds waarmee de federale staat werken in Brussel financiert.",
       "sourceSlug": "/nl/domeinen/mobility",
       "sourceTitle": "Mobiliteit: nieuw gewestelijk plan, Metro 3 bevroren, LEZ behouden",
       "provenance": {
-        "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:f1da70fbec10aa485781b0e62e4d213e",
-        "generatedAt": "2026-12-19T12:26:19.710Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:b6497fa4a8a0c06d7f3f69c8416b9b00",
+        "generatedAt": "2026-12-23T12:31:32.866Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -445,21 +445,21 @@
       "id": "domain-mobility-1",
       "source": "domain",
       "domain": "Mobiliteit",
-      "question": "Op welke dag bereikte de fietstelpaal aan de Koolmijnenkaai in Sint-Jans-Molenbeek zijn eerste miljoen passages van het jaar 2026, volgens BRUZZ van 19 december 2026?",
+      "question": "Hoeveel plaatsen moet de transitparking Stalle in Ukkel bieden na de uitbreiding die de Brusselse regering in december 2026 nieuw leven inblies, volgens BRUZZ?",
       "options": [
-        "Op 3 mei 2026",
-        "Op 3 juli 2026",
-        "Op 3 september 2026",
-        "Op 3 november 2026"
+        "380 plaatsen",
+        "560 plaatsen",
+        "750 plaatsen",
+        "1.134 plaatsen"
       ],
-      "correct": 1,
-      "explanation": "Volgens BRUZZ rondde de telpaal daarna in 2026 de kaap van twee miljoen passages. In 2019 stond de teller pas in november op een half miljoen.",
+      "correct": 2,
+      "explanation": "In december 2026 telt de parking 380 gratis plaatsen. Het oorspronkelijke project, dat vastzit door een geschil met de aannemer, voorzag er 1.134.",
       "sourceSlug": "/nl/domeinen/mobility",
       "sourceTitle": "Mobiliteit: nieuw gewestelijk plan, Metro 3 bevroren, LEZ behouden",
       "provenance": {
-        "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:f1da70fbec10aa485781b0e62e4d213e",
-        "generatedAt": "2026-12-19T12:26:19.710Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:b6497fa4a8a0c06d7f3f69c8416b9b00",
+        "generatedAt": "2026-12-23T12:31:32.866Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -514,21 +514,21 @@
       "id": "domain-social-0",
       "source": "domain",
       "domain": "Sociaal",
-      "question": "Wat financiert de Brussels Deal in Brussel, volgens de algemene toelichting bij de begroting 2027 van de Gemeenschappelijke Gemeenschapscommissie (GGC)?",
+      "question": "Welk beleidsniveau is in België verantwoordelijk voor de opvang van asielzoekers?",
       "options": [
-        "Sociale woningen voor grote gezinnen",
-        "Crècheplaatsen voor alleenstaande ouders",
-        "Opvangplaatsen voor asielzoekers",
-        "Ziekenhuisbedden voor daklozen"
+        "De federale staat",
+        "Het Brussels Gewest",
+        "De gemeenten",
+        "De Gemeenschappen"
       ],
-      "correct": 2,
-      "explanation": "Deze regeling, met federaal geld, moet het netwerk van Fedasil ontlasten. Vanaf 2027 neemt de GGC een deel van deze uitgaven over.",
+      "correct": 0,
+      "explanation": "In Brussel valt de noodopvang daarentegen onder de Gemeenschappelijke Gemeenschapscommissie (GGC). De federale minister van Asiel kondigde op 23 december 2026 aan dat de wachtlijst voor een opvangplaats op nul staat.",
       "sourceSlug": "/nl/domeinen/social",
       "sourceTitle": "Sociaal: opvangsysteem ingekrompen, Samusocial verzadigd, OCMW's onder druk",
       "provenance": {
-        "sourceLastModified": "2026-12-22",
-        "sourceContentHash": "sha256:2a4e5da0781694885ad4d60a7ddde2fd",
-        "generatedAt": "2026-12-22T11:17:08.696Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:0b90724669233d8ad9fa9217225ddd41",
+        "generatedAt": "2026-12-23T12:31:32.866Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -549,9 +549,9 @@
       "sourceSlug": "/nl/domeinen/social",
       "sourceTitle": "Sociaal: opvangsysteem ingekrompen, Samusocial verzadigd, OCMW's onder druk",
       "provenance": {
-        "sourceLastModified": "2026-12-22",
-        "sourceContentHash": "sha256:2a4e5da0781694885ad4d60a7ddde2fd",
-        "generatedAt": "2026-12-22T11:17:08.696Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:0b90724669233d8ad9fa9217225ddd41",
+        "generatedAt": "2026-12-23T12:31:32.866Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -572,9 +572,9 @@
       "sourceSlug": "/nl/domeinen/urban-planning",
       "sourceTitle": "Stedenbouw: versnelling van vergunningen en stedenbouwkundige amnestie",
       "provenance": {
-        "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:e127ecaf21bc162e09e51ac8698cb8fb",
-        "generatedAt": "2026-12-19T10:10:51.208Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:81423b6848900f1e058dfea2424062c1",
+        "generatedAt": "2026-12-23T12:31:32.866Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -583,21 +583,21 @@
       "id": "domain-urban-planning-1",
       "source": "domain",
       "domain": "Stedenbouw",
-      "question": "Volgens een Belga-bericht dat BRUZZ publiceerde, keurde het Brussels Parlement op 18 december 2026 een ordonnantie goed over het voormalige NAVO-hoofdkwartier in Haren, dat de FOD Justitie gebruikt voor rechtszaken. Tot welke datum verlengt ze de vrijstelling van stedenbouwkundige vergunning en milieuvergunning?",
+      "question": "Wie staat achter « Demain Egmont », het project voor de heraanleg van de Waterloolaan en de Gulden-Vlieslaan waarover op 16 december 2026 een openbaar onderzoek begon, volgens de RTBF?",
       "options": [
-        "8 december 2027",
-        "8 december 2028",
-        "8 december 2030",
-        "8 december 2035"
+        "Het Brussels Gewest",
+        "De Stad Brussel",
+        "De gemeente Elsene",
+        "Een groep handelaars"
       ],
-      "correct": 2,
-      "explanation": "Volgens document A-359/1 van het Brussels Parlement is het de derde verlenging van deze uitzonderingsregeling, die op 8 december 2020 in werking trad; de termijn moet toelaten de vergunningsaanvragen voor te bereiden.",
+      "correct": 3,
+      "explanation": "Het voorziet in drie glazen structuren over 180 meter en de schrapping van ongeveer 250 van de 370 parkeerplaatsen. Het Gewest heeft een eigen project voor dezelfde lanen.",
       "sourceSlug": "/nl/domeinen/urban-planning",
       "sourceTitle": "Stedenbouw: versnelling van vergunningen en stedenbouwkundige amnestie",
       "provenance": {
-        "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:e127ecaf21bc162e09e51ac8698cb8fb",
-        "generatedAt": "2026-12-19T10:10:51.208Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:81423b6848900f1e058dfea2424062c1",
+        "generatedAt": "2026-12-23T12:31:32.866Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -802,9 +802,9 @@
       "sourceSlug": "/nl/dossiers/chute-gouvernement-federal",
       "sourceTitle": "Val van de federale regering",
       "provenance": {
-        "sourceLastModified": "2026-12-20",
-        "sourceContentHash": "sha256:2ee0be02f80e304f46fd32ab0a7d38f3",
-        "generatedAt": "2026-12-20T08:09:20.333Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:94c316dc7c030d9dcf4626c1f576f152",
+        "generatedAt": "2026-12-23T12:31:32.866Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1661,5 +1661,5 @@
       }
     }
   ],
-  "reviewedCount": 72
+  "reviewedCount": 64
 }

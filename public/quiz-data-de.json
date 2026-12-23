@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:17:11.203Z",
+  "generatedAt": "2026-12-23T12:32:56.510Z",
   "locale": "de",
   "poolSize": 72,
   "questionsPerSession": 10,
@@ -20,9 +20,9 @@
       "sourceSlug": "/de/bereiche/budget",
       "sourceTitle": "Regionalhaushalt: Kurs auf Haushaltsgleichgewicht bis 2029",
       "provenance": {
-        "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:4b2ebdc73ef2e7c47ce9c322dccab9fa",
-        "generatedAt": "2026-12-19T12:26:22.253Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:56d64c7a8fdf8cbdb031587f96ca5280",
+        "generatedAt": "2026-12-23T12:32:56.510Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -31,21 +31,21 @@
       "id": "domain-budget-1",
       "source": "domain",
       "domain": "Budget",
-      "question": "Wie hoch war laut La DH vom 19.12.2026 der durchschnittliche kommunale Zuschlag auf den Immobilienvorabzug in der Region Brüssel im Jahr 2026, gegenüber 2.513 im Jahr 2000?",
+      "question": "Welche Dotation zahlt die Region Brüssel-Hauptstadt 2027 an das Brüsseler Parlament, laut dem im Dezember 2026 angenommenen Haushalt des Parlaments (Dokument A-367/3)?",
       "options": [
-        "2.890",
-        "3.150",
-        "3.599",
-        "4.090"
+        "48,5 Millionen Euro",
+        "61,2 Millionen Euro",
+        "74,8 Millionen Euro",
+        "92,3 Millionen Euro"
       ],
-      "correct": 2,
-      "explanation": "Im selben Zeitraum sank die durchschnittliche kommunale Personensteuer von 6,7 % auf 6,4 %, so die Zeitung. Für 2027 wenden mehrere Gemeinden einen anderen Vorabzug für Eigentümer an, die ihre Immobilie selbst bewohnen.",
+      "correct": 1,
+      "explanation": "Der Betrag ist derselbe wie 2026 nach der Anpassung: Die Dotation 2026 wurde um 800.000 Euro gekürzt, um zur Haushaltsanstrengung der Region beizutragen.",
       "sourceSlug": "/de/bereiche/budget",
       "sourceTitle": "Regionalhaushalt: Kurs auf Haushaltsgleichgewicht bis 2029",
       "provenance": {
-        "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:4b2ebdc73ef2e7c47ce9c322dccab9fa",
-        "generatedAt": "2026-12-19T12:26:22.253Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:56d64c7a8fdf8cbdb031587f96ca5280",
+        "generatedAt": "2026-12-23T12:32:56.510Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -54,21 +54,21 @@
       "id": "domain-cleanliness-0",
       "source": "domain",
       "domain": "Sauberkeit",
-      "question": "Wem gehört am Bahnhof Brüssel-Süd der Gehweg der überdachten Straße (rue Couverte), laut La DH vom 21.12.2026?",
+      "question": "Die Stadt Brüssel und die lokale Polizei führten 2026 laut La DH vom 23.12.2026 96 gemeinsame Einsätze gegen illegale Müllablagerungen durch. Wie viele waren es 2024?",
       "options": [
-        "Der STIB",
-        "Der SNCB",
-        "Infrabel",
-        "Bruxelles-Propreté"
+        "12",
+        "24",
+        "48",
+        "72"
       ],
       "correct": 1,
-      "explanation": "Die überdachte Straße hat mehrere Verwalter: Der Gehweg gehört der SNCB, die Fahrbahnen unterhält die Region über Bruxelles-Propreté, den Straßenbahnbereich die STIB und die Decke Infrabel.",
+      "explanation": "Bei den beiden Einsätzen am 20. und 21.12.2026 in Laeken, am Heysel und in Neder-Over-Heembeek wurden laut einer Belga-Meldung 3,28 Tonnen Abfall geräumt und 12.350 Euro an Abgaben verhängt.",
       "sourceSlug": "/de/bereiche/cleanliness",
       "sourceTitle": "Sauberkeit: Regionalbrigaden und sofortige Bußgelderhebung",
       "provenance": {
-        "sourceLastModified": "2026-12-21",
-        "sourceContentHash": "sha256:22739f17f3e06c693d5cbf7375126d52",
-        "generatedAt": "2026-12-22T11:17:11.203Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:e29f9a1918d271bee74f6daf4aefc506",
+        "generatedAt": "2026-12-23T12:32:56.510Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -89,9 +89,9 @@
       "sourceSlug": "/de/bereiche/cleanliness",
       "sourceTitle": "Sauberkeit: Regionalbrigaden und sofortige Bußgelderhebung",
       "provenance": {
-        "sourceLastModified": "2026-12-21",
-        "sourceContentHash": "sha256:22739f17f3e06c693d5cbf7375126d52",
-        "generatedAt": "2026-12-22T11:17:11.203Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:e29f9a1918d271bee74f6daf4aefc506",
+        "generatedAt": "2026-12-23T12:32:56.510Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -112,9 +112,9 @@
       "sourceSlug": "/de/bereiche/climate",
       "sourceTitle": "Klima: LEZ beibehalten, Renolution ersetzt, Ziele in der Schwebe",
       "provenance": {
-        "sourceLastModified": "2026-12-21",
-        "sourceContentHash": "sha256:a3947cd0f5c228e8ea7a33a5ad72a460",
-        "generatedAt": "2026-12-22T11:17:11.203Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:52079242565e41b4424546fa97a7f40b",
+        "generatedAt": "2026-12-23T12:32:56.510Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -123,21 +123,21 @@
       "id": "domain-climate-1",
       "source": "domain",
       "domain": "Klima",
-      "question": "Um wie viel sind die Treibhausgasemissionen der Region Brüssel zwischen 2005 und 2024 gesunken, laut Umwelt Brüssel?",
+      "question": "Der regionale Zuschuss für die kommunalen Beauftragten für die Energieeffizienz von Gebäuden (EPB) wird laut La DH vom 23.12.2026 für 2027 nicht verlängert. Wer bleibt in Brüssel gesetzlich für die EPB-Kontrolle verantwortlich?",
       "options": [
-        "Um 12 %",
-        "Um 30 %",
-        "Um 47 %",
-        "Um 67 %"
+        "Die Föderalregierung",
+        "Umwelt Brüssel",
+        "Die Notare",
+        "Die Gemeinden"
       ],
-      "correct": 1,
-      "explanation": "Gegenüber 1990 beträgt der Rückgang 21 %. Das Reduktionsziel für 2030 liegt laut dem Luft-Klima-Energie-Plan bei 47 %, das für 2040 laut der Klimaverordnung bei 67 %.",
+      "correct": 3,
+      "explanation": "Daran erinnert das von der Zeitung zitierte Kabinett der Staatssekretärin für Energie. Die EPB-Kontrolle ist eine von Europa auferlegte Pflicht, die in Brüssel seit 2008 gilt.",
       "sourceSlug": "/de/bereiche/climate",
       "sourceTitle": "Klima: LEZ beibehalten, Renolution ersetzt, Ziele in der Schwebe",
       "provenance": {
-        "sourceLastModified": "2026-12-21",
-        "sourceContentHash": "sha256:a3947cd0f5c228e8ea7a33a5ad72a460",
-        "generatedAt": "2026-12-22T11:17:11.203Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:52079242565e41b4424546fa97a7f40b",
+        "generatedAt": "2026-12-23T12:32:56.510Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -192,21 +192,21 @@
       "id": "domain-economy-0",
       "source": "domain",
       "domain": "Wirtschaft",
-      "question": "Seit welchem Jahr zahlt die Gesellschaft Centre de Tri, eine Tochter von Bruxelles-Propreté, dem Hafen Brüssel keine Gebühr mehr für das Kanalwasser, laut dem Parlamentsbericht vom 09.12.2026?",
+      "question": "Welche Auslastung erreichten die Brüsseler Hotels im Juni 2026, laut den in L'Avenir vom 22.12.2026 wiedergegebenen Zahlen des Ministerpräsidenten?",
       "options": [
-        "Seit 2018",
-        "Seit 2022",
-        "Seit 2024",
-        "Seit 2026"
+        "52 %",
+        "69 %",
+        "81 %",
+        "94 %"
       ],
-      "correct": 1,
-      "explanation": "Laut dem Wirtschaftsminister bestreitet die Gesellschaft das Recht des Hafens, diese Gebühr zu verlangen. Das Gericht erster Instanz Brüssel gab dem Hafen am 24.04.2026 unrecht.",
+      "correct": 2,
+      "explanation": "Im Juli 2026 waren es 75 %, im August 69 %. Die Übernachtungen sanken gegenüber dem Sommer 2025 um 0,4 %.",
       "sourceSlug": "/de/bereiche/economy",
       "sourceTitle": "Wirtschaft: Städtische Freizone (Hafen + Audi Forest), KI-Hauptstadt",
       "provenance": {
-        "sourceLastModified": "2026-12-22",
-        "sourceContentHash": "sha256:328fbc534a36613f8d9d11077e1a322b",
-        "generatedAt": "2026-12-22T11:17:11.203Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:01ab190210e60b7c1cb1b735a098a562",
+        "generatedAt": "2026-12-23T12:32:56.510Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -227,9 +227,9 @@
       "sourceSlug": "/de/bereiche/economy",
       "sourceTitle": "Wirtschaft: Städtische Freizone (Hafen + Audi Forest), KI-Hauptstadt",
       "provenance": {
-        "sourceLastModified": "2026-12-22",
-        "sourceContentHash": "sha256:328fbc534a36613f8d9d11077e1a322b",
-        "generatedAt": "2026-12-22T11:17:11.203Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:01ab190210e60b7c1cb1b735a098a562",
+        "generatedAt": "2026-12-23T12:32:56.510Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -422,21 +422,21 @@
       "id": "domain-mobility-0",
       "source": "domain",
       "domain": "Mobilität",
-      "question": "Der Boulevard Lambermont in Schaerbeek wurde am 18.12.2026 laut Vivaqua wieder für den gesamten Verkehr freigegeben. Welches Ereignis hatte am 20.11.2026 zu seiner Sperrung geführt?",
+      "question": "Welcher Brüsseler Tunnel erhält laut einer Belga-Meldung 100 Millionen Euro aus der Beliris-Zusatzvereinbarung, die die Föderalregierung am 22.12.2026 gebilligt hat?",
       "options": [
-        "Ein Wasserleck, das die Fahrbahn einbrechen ließ",
-        "Ein Brand in einem nahen Straßenbahntunnel",
-        "Die Baustelle zur Erneuerung der Straßenbahngleise",
-        "Eine Senkung durch die Arbeiten an der Metro 3"
+        "Der Tunnel Belliard-Loi",
+        "Der Tunnel Montgomery",
+        "Der Tunnel Porte de Hal",
+        "Der Tunnel Rogier"
       ],
       "correct": 0,
-      "explanation": "Das Leck stammt aus der Nacht vom 19. auf den 20.11.2026. Laut Vivaqua brachten die Inspektionen einen weiteren Defekt an der Leitung ans Licht, der einen Eingriff im Januar 2027 erfordert.",
+      "explanation": "Die Zusatzvereinbarung verteilt 286 Millionen Euro für 2025 und 2026, davon 157 Millionen für Tunnel, Brücken und Viadukte. Beliris ist der Fonds, über den der Föderalstaat Arbeiten in Brüssel finanziert.",
       "sourceSlug": "/de/bereiche/mobility",
       "sourceTitle": "Mobilität: neuer Regionalplan, Metro 3 eingefroren, LEZ beibehalten",
       "provenance": {
-        "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:8202787a869fa9850094b416630289b3",
-        "generatedAt": "2026-12-19T12:26:22.253Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:22aef7edbb4b3d54879cc9d6d24098a5",
+        "generatedAt": "2026-12-23T12:32:56.510Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -445,21 +445,21 @@
       "id": "domain-mobility-1",
       "source": "domain",
       "domain": "Mobilität",
-      "question": "An welchem Tag erreichte die Fahrradzählstelle am Quai des Charbonnages in Molenbeek-Saint-Jean laut BRUZZ vom 19.12.2026 ihre erste Million Passagen des Jahres 2026?",
+      "question": "Wie viele Plätze soll der P+R-Parkplatz Stalle in Uccle nach der Erweiterung bieten, die die Brüsseler Regierung im Dezember 2026 neu belebt hat, laut BRUZZ?",
       "options": [
-        "Am 3. Mai 2026",
-        "Am 3. Juli 2026",
-        "Am 3. September 2026",
-        "Am 3. November 2026"
+        "380 Plätze",
+        "560 Plätze",
+        "750 Plätze",
+        "1.134 Plätze"
       ],
-      "correct": 1,
-      "explanation": "Laut BRUZZ überschritt die Zählstelle danach 2026 die Marke von zwei Millionen Passagen. 2019 zeigte der Zähler erst im November eine halbe Million an.",
+      "correct": 2,
+      "explanation": "Im Dezember 2026 hat der Parkplatz 380 kostenlose Plätze. Das ursprüngliche Projekt, das durch einen Streit mit dem Bauunternehmen blockiert ist, sah 1.134 vor.",
       "sourceSlug": "/de/bereiche/mobility",
       "sourceTitle": "Mobilität: neuer Regionalplan, Metro 3 eingefroren, LEZ beibehalten",
       "provenance": {
-        "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:8202787a869fa9850094b416630289b3",
-        "generatedAt": "2026-12-19T12:26:22.253Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:22aef7edbb4b3d54879cc9d6d24098a5",
+        "generatedAt": "2026-12-23T12:32:56.510Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -514,21 +514,21 @@
       "id": "domain-social-0",
       "source": "domain",
       "domain": "Soziales",
-      "question": "Was finanziert der Brussels Deal in Brüssel, laut der allgemeinen Begründung zum Haushalt 2027 der Gemeinsamen Gemeinschaftskommission (Cocom)?",
+      "question": "Welche Ebene ist in Belgien für die Aufnahme von Asylsuchenden zuständig?",
       "options": [
-        "Sozialwohnungen für kinderreiche Familien",
-        "Krippenplätze für Alleinerziehende",
-        "Aufnahmeplätze für Asylsuchende",
-        "Krankenhausbetten für Obdachlose"
+        "Der Föderalstaat",
+        "Die Region Brüssel",
+        "Die Gemeinden",
+        "Die Gemeinschaften"
       ],
-      "correct": 2,
-      "explanation": "Diese föderal finanzierte Regelung soll das Fedasil-Netz entlasten. Ab 2027 übernimmt die Cocom einen Teil dieser Ausgaben.",
+      "correct": 0,
+      "explanation": "Für die Notunterbringung in Brüssel ist dagegen die Gemeinsame Gemeinschaftskommission (Cocom) zuständig. Die föderale Ministerin für Asyl gab am 23.12.2026 bekannt, dass die Warteliste für einen Aufnahmeplatz bei null steht.",
       "sourceSlug": "/de/bereiche/social",
       "sourceTitle": "Soziales: Aufnahmesystem gekürzt, Samusocial überlastet, ÖSHZ unter Druck",
       "provenance": {
-        "sourceLastModified": "2026-12-22",
-        "sourceContentHash": "sha256:3a41be229b1329902fc847ece8c89fd0",
-        "generatedAt": "2026-12-22T11:17:11.203Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:937be9839edfacf5db7e872d5ecf2eeb",
+        "generatedAt": "2026-12-23T12:32:56.510Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -549,9 +549,9 @@
       "sourceSlug": "/de/bereiche/social",
       "sourceTitle": "Soziales: Aufnahmesystem gekürzt, Samusocial überlastet, ÖSHZ unter Druck",
       "provenance": {
-        "sourceLastModified": "2026-12-22",
-        "sourceContentHash": "sha256:3a41be229b1329902fc847ece8c89fd0",
-        "generatedAt": "2026-12-22T11:17:11.203Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:937be9839edfacf5db7e872d5ecf2eeb",
+        "generatedAt": "2026-12-23T12:32:56.510Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -572,9 +572,9 @@
       "sourceSlug": "/de/bereiche/urban-planning",
       "sourceTitle": "Städtebau: schnellere Genehmigungen und städtebauliche Amnestie",
       "provenance": {
-        "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:724b6b390a1b4ed39e438d835c4d6945",
-        "generatedAt": "2026-12-19T10:10:51.785Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:f5bfa09faffba572b0c70997eff5d78e",
+        "generatedAt": "2026-12-23T12:32:56.510Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -583,21 +583,21 @@
       "id": "domain-urban-planning-1",
       "source": "domain",
       "domain": "Stadtplanung",
-      "question": "Laut einer von BRUZZ veröffentlichten Belga-Meldung nahm das Brüsseler Parlament am 18.12.2026 eine Ordonnanz über das ehemalige NATO-Hauptquartier in Haren an, das der FÖD Justiz für Gerichtsverfahren nutzt. Bis zu welchem Datum verlängert sie die Befreiung von der Städtebau- und der Umweltgenehmigung?",
+      "question": "Wer steht laut der RTBF hinter « Demain Egmont », dem Projekt zur Umgestaltung des Boulevard de Waterloo und der Avenue de la Toison d'Or, zu dem am 16.12.2026 die öffentliche Untersuchung begann?",
       "options": [
-        "8. Dezember 2027",
-        "8. Dezember 2028",
-        "8. Dezember 2030",
-        "8. Dezember 2035"
+        "Die Region Brüssel",
+        "Die Stadt Brüssel",
+        "Die Gemeinde Ixelles",
+        "Eine Händlergruppe"
       ],
-      "correct": 2,
-      "explanation": "Laut Dokument A-359/1 des Brüsseler Parlaments ist es die dritte Verlängerung dieser Ausnahmeregelung, die am 08.12.2020 in Kraft trat; die Frist soll die Vorbereitung der Genehmigungsanträge ermöglichen.",
+      "correct": 3,
+      "explanation": "Es sieht drei verglaste Bauten auf 180 Metern und den Wegfall von rund 250 der 370 Parkplätze vor. Die Region hat ein eigenes Projekt für dieselben Straßen.",
       "sourceSlug": "/de/bereiche/urban-planning",
       "sourceTitle": "Städtebau: schnellere Genehmigungen und städtebauliche Amnestie",
       "provenance": {
-        "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:724b6b390a1b4ed39e438d835c4d6945",
-        "generatedAt": "2026-12-19T10:10:51.785Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:f5bfa09faffba572b0c70997eff5d78e",
+        "generatedAt": "2026-12-23T12:32:56.510Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -802,9 +802,9 @@
       "sourceSlug": "/de/dossiers/chute-gouvernement-federal",
       "sourceTitle": "Sturz der Föderalregierung",
       "provenance": {
-        "sourceLastModified": "2026-12-20",
-        "sourceContentHash": "sha256:f8a96c06e17f9fd129d9190522f2223a",
-        "generatedAt": "2026-12-20T08:09:21.489Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:7668ff4e54daa6c16752a295a3f44264",
+        "generatedAt": "2026-12-23T12:32:56.510Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1661,5 +1661,5 @@
       }
     }
   ],
-  "reviewedCount": 72
+  "reviewedCount": 64
 }

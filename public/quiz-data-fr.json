@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:17:07.204Z",
+  "generatedAt": "2026-12-23T12:30:05.395Z",
   "locale": "fr",
   "poolSize": 72,
   "questionsPerSession": 10,
@@ -20,9 +20,9 @@
       "sourceSlug": "/fr/domaines/budget",
       "sourceTitle": "Budget régional : cap sur l'équilibre en 2029",
       "provenance": {
-        "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:ebb4ebec89cf967c105b404627e6aa59",
-        "generatedAt": "2026-12-19T12:26:17.952Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:e383ed1a9ed511d3d0c349f556365092",
+        "generatedAt": "2026-12-23T12:30:05.395Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -31,21 +31,21 @@
       "id": "domain-budget-1",
       "source": "domain",
       "domain": "Budget",
-      "question": "Selon La DH du 19 décembre 2026, quel était en 2026 le nombre moyen de centimes additionnels communaux au précompte immobilier en Région bruxelloise, contre 2 513 en 2000 ?",
+      "question": "Quelle dotation la Région de Bruxelles-Capitale verse-t-elle au Parlement bruxellois en 2027, selon le budget du Parlement adopté en décembre 2026 (document A-367/3) ?",
       "options": [
-        "2 890",
-        "3 150",
-        "3 599",
-        "4 090"
+        "48,5 millions d'euros",
+        "61,2 millions d'euros",
+        "74,8 millions d'euros",
+        "92,3 millions d'euros"
       ],
-      "correct": 2,
-      "explanation": "Sur la même période, l'impôt communal moyen sur les revenus est passé de 6,7 % à 6,4 %, selon le journal. Pour 2027, plusieurs communes appliquent un précompte différent aux propriétaires qui occupent leur bien.",
+      "correct": 1,
+      "explanation": "Le montant est le même qu'en 2026 après ajustement : la dotation de 2026 a été réduite de 800 000 euros pour contribuer à l'effort budgétaire de la Région.",
       "sourceSlug": "/fr/domaines/budget",
       "sourceTitle": "Budget régional : cap sur l'équilibre en 2029",
       "provenance": {
-        "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:ebb4ebec89cf967c105b404627e6aa59",
-        "generatedAt": "2026-12-19T12:26:17.952Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:e383ed1a9ed511d3d0c349f556365092",
+        "generatedAt": "2026-12-23T12:30:05.395Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -54,21 +54,21 @@
       "id": "domain-cleanliness-0",
       "source": "domain",
       "domain": "Propreté",
-      "question": "À la gare de Bruxelles-Midi, à qui appartient le trottoir de la rue Couverte, selon La DH du 21 décembre 2026 ?",
+      "question": "La Ville de Bruxelles et la police locale ont mené 96 opérations conjointes contre les dépôts clandestins en 2026, selon La DH du 23 décembre 2026. Combien y en avait-il eu en 2024 ?",
       "options": [
-        "À la STIB",
-        "À la SNCB",
-        "À Infrabel",
-        "À Bruxelles-Propreté"
+        "12",
+        "24",
+        "48",
+        "72"
       ],
       "correct": 1,
-      "explanation": "La rue Couverte a plusieurs gestionnaires : le trottoir appartient à la SNCB, les voiries sont entretenues par la Région via Bruxelles-Propreté, la zone du tram par la STIB et le plafond par Infrabel.",
+      "explanation": "Lors des deux opérations des 20 et 21 décembre 2026, à Laeken, au Heysel et à Neder-Over-Heembeek, 3,28 tonnes de déchets ont été ramassées et 12 350 euros de taxes infligés, selon une dépêche Belga.",
       "sourceSlug": "/fr/domaines/cleanliness",
       "sourceTitle": "Propreté : brigades régionales et perception immédiate des amendes",
       "provenance": {
-        "sourceLastModified": "2026-12-21",
-        "sourceContentHash": "sha256:ad413ba1046cd7a26af30482f3f89e70",
-        "generatedAt": "2026-12-22T11:17:07.204Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:7981f30b44a3b526f10f93ddec6e697b",
+        "generatedAt": "2026-12-23T12:30:05.395Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -89,9 +89,9 @@
       "sourceSlug": "/fr/domaines/cleanliness",
       "sourceTitle": "Propreté : brigades régionales et perception immédiate des amendes",
       "provenance": {
-        "sourceLastModified": "2026-12-21",
-        "sourceContentHash": "sha256:ad413ba1046cd7a26af30482f3f89e70",
-        "generatedAt": "2026-12-22T11:17:07.204Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:7981f30b44a3b526f10f93ddec6e697b",
+        "generatedAt": "2026-12-23T12:30:05.395Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -112,9 +112,9 @@
       "sourceSlug": "/fr/domaines/climate",
       "sourceTitle": "Climat : LEZ maintenue, Renolution remplacé, objectifs en suspens",
       "provenance": {
-        "sourceLastModified": "2026-12-21",
-        "sourceContentHash": "sha256:cec58f591f7732390dffba83405a12ac",
-        "generatedAt": "2026-12-22T11:17:07.204Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:da72ec79208b1623b4cd26390665c5aa",
+        "generatedAt": "2026-12-23T12:30:05.395Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -123,21 +123,21 @@
       "id": "domain-climate-1",
       "source": "domain",
       "domain": "Climat",
-      "question": "De combien les émissions de gaz à effet de serre de la Région bruxelloise ont-elles baissé entre 2005 et 2024, selon Bruxelles Environnement ?",
+      "question": "Le subside régional aux agents communaux chargés de la performance énergétique des bâtiments (PEB) n'est pas reconduit en 2027, selon La DH du 23 décembre 2026. À Bruxelles, qui reste légalement responsable du contrôle de la PEB ?",
       "options": [
-        "De 12 %",
-        "De 30 %",
-        "De 47 %",
-        "De 67 %"
+        "Le gouvernement fédéral",
+        "Bruxelles Environnement",
+        "Les notaires",
+        "Les communes"
       ],
-      "correct": 1,
-      "explanation": "Par rapport à 1990, la baisse est de 21 %. L'objectif de réduction pour 2030 est de 47 % selon le plan Air-Climat-Énergie, celui de 2040 de 67 % selon l'ordonnance climat.",
+      "correct": 3,
+      "explanation": "C'est ce que rappelle le cabinet de la secrétaire d'État à l'Énergie, cité par le journal. Le contrôle de la PEB est une obligation imposée par l'Europe, en place à Bruxelles depuis 2008.",
       "sourceSlug": "/fr/domaines/climate",
       "sourceTitle": "Climat : LEZ maintenue, Renolution remplacé, objectifs en suspens",
       "provenance": {
-        "sourceLastModified": "2026-12-21",
-        "sourceContentHash": "sha256:cec58f591f7732390dffba83405a12ac",
-        "generatedAt": "2026-12-22T11:17:07.204Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:da72ec79208b1623b4cd26390665c5aa",
+        "generatedAt": "2026-12-23T12:30:05.395Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -192,21 +192,21 @@
       "id": "domain-economy-0",
       "source": "domain",
       "domain": "Économie",
-      "question": "Depuis quelle année la société Centre de Tri, filiale de Bruxelles-Propreté, ne paie-t-elle plus au Port de Bruxelles la redevance pour l'eau du canal, selon le rapport parlementaire du 9 décembre 2026 ?",
+      "question": "Quel taux d'occupation les hôtels bruxellois ont-ils atteint en juin 2026, selon les chiffres du ministre-président rapportés par L'Avenir du 22 décembre 2026 ?",
       "options": [
-        "Depuis 2018",
-        "Depuis 2022",
-        "Depuis 2024",
-        "Depuis 2026"
+        "52 %",
+        "69 %",
+        "81 %",
+        "94 %"
       ],
-      "correct": 1,
-      "explanation": "Selon le ministre de l'Économie, la société conteste le droit du Port de réclamer cette redevance, et le tribunal de première instance de Bruxelles a donné tort au Port le 24 avril 2026.",
+      "correct": 2,
+      "explanation": "Le taux était de 75 % en juillet et de 69 % en août 2026. Les nuitées ont baissé de 0,4 % par rapport à l'été 2025.",
       "sourceSlug": "/fr/domaines/economy",
       "sourceTitle": "Économie : Zone Franche Urbaine (Port + Audi Forest), capitale de l'IA",
       "provenance": {
-        "sourceLastModified": "2026-12-22",
-        "sourceContentHash": "sha256:02e4871d111e3f07a5635eb06b5608cb",
-        "generatedAt": "2026-12-22T11:17:07.204Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:c7df5f8e748286561a158234d62a760f",
+        "generatedAt": "2026-12-23T12:30:05.395Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -227,9 +227,9 @@
       "sourceSlug": "/fr/domaines/economy",
       "sourceTitle": "Économie : Zone Franche Urbaine (Port + Audi Forest), capitale de l'IA",
       "provenance": {
-        "sourceLastModified": "2026-12-22",
-        "sourceContentHash": "sha256:02e4871d111e3f07a5635eb06b5608cb",
-        "generatedAt": "2026-12-22T11:17:07.204Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:c7df5f8e748286561a158234d62a760f",
+        "generatedAt": "2026-12-23T12:30:05.395Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -422,21 +422,21 @@
       "id": "domain-mobility-0",
       "source": "domain",
       "domain": "Mobilité",
-      "question": "Le boulevard Lambermont, à Schaerbeek, a rouvert à toute la circulation le 18 décembre 2026, selon Vivaqua. Quel événement avait entraîné sa fermeture le 20 novembre 2026 ?",
+      "question": "Quel tunnel bruxellois reçoit 100 millions d'euros de l'avenant Beliris approuvé par le gouvernement fédéral le 22 décembre 2026, selon une dépêche Belga ?",
       "options": [
-        "Une fuite d'eau qui a fait s'effondrer la chaussée",
-        "Un incendie dans un tunnel de tram voisin",
-        "Le chantier de renouvellement des voies du tram",
-        "Un affaissement lié aux travaux du métro 3"
+        "Le tunnel Belliard-Loi",
+        "Le tunnel Montgomery",
+        "Le tunnel Porte de Hal",
+        "Le tunnel Rogier"
       ],
       "correct": 0,
-      "explanation": "La fuite date de la nuit du 19 au 20 novembre 2026. Selon Vivaqua, les inspections ont révélé un autre défaut sur la conduite, qui nécessite une intervention en janvier 2027.",
+      "explanation": "L'avenant répartit 286 millions d'euros pour 2025 et 2026, dont 157 millions pour les tunnels, ponts et viaducs. Beliris est le fonds par lequel l'État fédéral finance des travaux à Bruxelles.",
       "sourceSlug": "/fr/domaines/mobility",
       "sourceTitle": "Mobilité : nouveau plan régional, Métro 3 gelé, LEZ maintenue",
       "provenance": {
-        "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:e15fc9cd9e6e73c5cd55e02f4a33833d",
-        "generatedAt": "2026-12-19T12:26:17.952Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:3d006459a5e64ec99d9f55a8aaa6d897",
+        "generatedAt": "2026-12-23T12:30:05.395Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -445,21 +445,21 @@
       "id": "domain-mobility-1",
       "source": "domain",
       "domain": "Mobilité",
-      "question": "Selon BRUZZ du 19 décembre 2026, quel jour le compteur vélo du quai des Charbonnages, à Molenbeek-Saint-Jean, a-t-il atteint son premier million de passages de l'année 2026 ?",
+      "question": "Combien de places doit offrir le parking de transit de Stalle, à Uccle, après l'extension relancée par le gouvernement bruxellois en décembre 2026, selon BRUZZ ?",
       "options": [
-        "Le 3 mai 2026",
-        "Le 3 juillet 2026",
-        "Le 3 septembre 2026",
-        "Le 3 novembre 2026"
+        "380 places",
+        "560 places",
+        "750 places",
+        "1 134 places"
       ],
-      "correct": 1,
-      "explanation": "Selon BRUZZ, ce compteur a ensuite franchi les deux millions de passages en 2026. En 2019, il n'indiquait un demi-million qu'en novembre.",
+      "correct": 2,
+      "explanation": "Le parking compte 380 places gratuites en décembre 2026. Le projet initial, bloqué par un litige avec l'entrepreneur, en prévoyait 1 134.",
       "sourceSlug": "/fr/domaines/mobility",
       "sourceTitle": "Mobilité : nouveau plan régional, Métro 3 gelé, LEZ maintenue",
       "provenance": {
-        "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:e15fc9cd9e6e73c5cd55e02f4a33833d",
-        "generatedAt": "2026-12-19T12:26:17.952Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:3d006459a5e64ec99d9f55a8aaa6d897",
+        "generatedAt": "2026-12-23T12:30:05.395Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -514,21 +514,21 @@
       "id": "domain-social-0",
       "source": "domain",
       "domain": "Social",
-      "question": "Que finance le Brussels Deal à Bruxelles, selon l'exposé général du budget 2027 de la Commission communautaire commune (Cocom) ?",
+      "question": "En Belgique, quel niveau de pouvoir est responsable de l'accueil des demandeurs d'asile ?",
       "options": [
-        "Des logements sociaux pour familles nombreuses",
-        "Des places de crèche pour parents isolés",
-        "Des places d'accueil pour demandeurs d'asile",
-        "Des lits d'hôpital pour patients sans abri"
+        "L'État fédéral",
+        "La Région bruxelloise",
+        "Les communes",
+        "Les Communautés"
       ],
-      "correct": 2,
-      "explanation": "Ce dispositif, financé par le fédéral, vise à soulager le réseau Fedasil. À partir de 2027, la Cocom reprend une partie de ces dépenses.",
+      "correct": 0,
+      "explanation": "À Bruxelles, l'hébergement d'urgence relève en revanche de la Commission communautaire commune (Cocom). La ministre fédérale de l'Asile a annoncé le 23 décembre 2026 que la liste d'attente pour une place d'accueil était à zéro.",
       "sourceSlug": "/fr/domaines/social",
       "sourceTitle": "Social : dispositif d'accueil réduit, Samusocial saturé, CPAS sous pression",
       "provenance": {
-        "sourceLastModified": "2026-12-22",
-        "sourceContentHash": "sha256:07ff9b14060ddacc370849949fab0bc9",
-        "generatedAt": "2026-12-22T11:17:07.204Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:4942ddef9be84ee079569fe75b04ec00",
+        "generatedAt": "2026-12-23T12:30:05.395Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -549,9 +549,9 @@
       "sourceSlug": "/fr/domaines/social",
       "sourceTitle": "Social : dispositif d'accueil réduit, Samusocial saturé, CPAS sous pression",
       "provenance": {
-        "sourceLastModified": "2026-12-22",
-        "sourceContentHash": "sha256:07ff9b14060ddacc370849949fab0bc9",
-        "generatedAt": "2026-12-22T11:17:07.204Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:4942ddef9be84ee079569fe75b04ec00",
+        "generatedAt": "2026-12-23T12:30:05.395Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -572,9 +572,9 @@
       "sourceSlug": "/fr/domaines/urban-planning",
       "sourceTitle": "Urbanisme : accélération des permis et amnistie urbanistique",
       "provenance": {
-        "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:1816e0d81d56f9ac3613a50f814b016f",
-        "generatedAt": "2026-12-19T10:09:12.713Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:01f2e378ddeda2b5ed7d62e45e3fe107",
+        "generatedAt": "2026-12-23T12:30:05.395Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -583,21 +583,21 @@
       "id": "domain-urban-planning-1",
       "source": "domain",
       "domain": "Urbanisme",
-      "question": "Selon une dépêche Belga publiée par BRUZZ, le Parlement bruxellois a adopté le 18 décembre 2026 une ordonnance sur l'ancien siège de l'OTAN, à Haren, que le SPF Justice utilise à des fins juridictionnelles. Jusqu'à quelle date prolonge-t-elle sa dispense de permis d'urbanisme et de permis d'environnement ?",
+      "question": "Qui porte « Demain Egmont », le projet de réaménagement du boulevard de Waterloo et de l'avenue de la Toison d'Or soumis à enquête publique le 16 décembre 2026, selon la RTBF ?",
       "options": [
-        "Le 8 décembre 2027",
-        "Le 8 décembre 2028",
-        "Le 8 décembre 2030",
-        "Le 8 décembre 2035"
+        "La Région bruxelloise",
+        "La Ville de Bruxelles",
+        "La commune d'Ixelles",
+        "Un groupement de commerçants"
       ],
-      "correct": 2,
-      "explanation": "Selon le document A-359/1 du Parlement bruxellois, c'est la troisième prolongation de ce régime d'exception, entré en vigueur le 8 décembre 2020 ; le délai doit permettre de préparer les demandes de permis.",
+      "correct": 3,
+      "explanation": "Il prévoit trois structures vitrées sur 180 mètres et la suppression d'environ 250 des 370 places de stationnement. La Région a son propre projet pour les mêmes voiries.",
       "sourceSlug": "/fr/domaines/urban-planning",
       "sourceTitle": "Urbanisme : accélération des permis et amnistie urbanistique",
       "provenance": {
-        "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:1816e0d81d56f9ac3613a50f814b016f",
-        "generatedAt": "2026-12-19T10:09:12.713Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:01f2e378ddeda2b5ed7d62e45e3fe107",
+        "generatedAt": "2026-12-23T12:30:05.395Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -802,9 +802,9 @@
       "sourceSlug": "/fr/dossiers/chute-gouvernement-federal",
       "sourceTitle": "Chute du gouvernement fédéral",
       "provenance": {
-        "sourceLastModified": "2026-12-20",
-        "sourceContentHash": "sha256:bb5a09c62e7550b1b842168114ca18ce",
-        "generatedAt": "2026-12-20T08:09:19.731Z",
+        "sourceLastModified": "2026-12-23",
+        "sourceContentHash": "sha256:a3f7b4d8268da5aca751e4ee0267c097",
+        "generatedAt": "2026-12-23T12:30:05.395Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1661,5 +1661,5 @@
       }
     }
   ],
-  "reviewedCount": 72
+  "reviewedCount": 64
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:31:32.866Z",
+  "generatedAt": "2026-12-24T12:16:23.616Z",
   "locale": "nl",
   "poolSize": 72,
   "questionsPerSession": 10,
@@ -434,9 +434,9 @@
       "sourceSlug": "/nl/domeinen/mobility",
       "sourceTitle": "Mobiliteit: nieuw gewestelijk plan, Metro 3 bevroren, LEZ behouden",
       "provenance": {
-        "sourceLastModified": "2026-12-23",
-        "sourceContentHash": "sha256:b6497fa4a8a0c06d7f3f69c8416b9b00",
-        "generatedAt": "2026-12-23T12:31:32.866Z",
+        "sourceLastModified": "2026-12-24",
+        "sourceContentHash": "sha256:89c6d2257acff1f853aedf2c9f63e84b",
+        "generatedAt": "2026-12-24T12:16:23.616Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -445,21 +445,21 @@
       "id": "domain-mobility-1",
       "source": "domain",
       "domain": "Mobiliteit",
-      "question": "Hoeveel plaatsen moet de transitparking Stalle in Ukkel bieden na de uitbreiding die de Brusselse regering in december 2026 nieuw leven inblies, volgens BRUZZ?",
+      "question": "Welke twee punten in Brussel moet tramlijn 15 verbinden, waarvan de stedenbouwkundige vergunning op 23 december 2026 werd bekendgemaakt, volgens BRUZZ en La DH?",
       "options": [
-        "380 plaatsen",
-        "560 plaatsen",
-        "750 plaatsen",
-        "1.134 plaatsen"
+        "De halte Belgica en het Noordstation",
+        "Het Meiserplein en het Zuidstation",
+        "Het Flageyplein en het Centraal Station",
+        "De halte Simonis en het Weststation"
       ],
-      "correct": 2,
-      "explanation": "In december 2026 telt de parking 380 gratis plaatsen. Het oorspronkelijke project, dat vastzit door een geschil met de aannemer, voorzag er 1.134.",
+      "correct": 0,
+      "explanation": "Het traject van bijna twee kilometer loopt via Thurn & Taxis. De kosten worden volgens BRUZZ op 65 miljoen euro geraamd; de startdatum van de werken is niet bekendgemaakt, volgens La DH.",
       "sourceSlug": "/nl/domeinen/mobility",
       "sourceTitle": "Mobiliteit: nieuw gewestelijk plan, Metro 3 bevroren, LEZ behouden",
       "provenance": {
-        "sourceLastModified": "2026-12-23",
-        "sourceContentHash": "sha256:b6497fa4a8a0c06d7f3f69c8416b9b00",
-        "generatedAt": "2026-12-23T12:31:32.866Z",
+        "sourceLastModified": "2026-12-24",
+        "sourceContentHash": "sha256:89c6d2257acff1f853aedf2c9f63e84b",
+        "generatedAt": "2026-12-24T12:16:23.616Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -468,21 +468,21 @@
       "id": "domain-security-0",
       "source": "domain",
       "domain": "Veiligheid",
-      "question": "Welke politiezone is de enige die haar deelname bevestigt aan het federale proefproject met minder dodelijke wapens dat op 21 december 2026 werd aangekondigd, volgens VRT NWS van 22 december 2026?",
+      "question": "Wie leidt als « Gold Commander » alle Brusselse politiezones tijdens de oudejaarsnacht van 2026 op 2027, volgens BRUZZ van 23 december 2026?",
       "options": [
-        "Antwerpen",
-        "Brussel-Hoofdstad/Elsene",
-        "Sint-Niklaas",
-        "Sylle et Dendre"
+        "De minister-president van het Brussels Gewest",
+        "De burgemeester van de Stad Brussel",
+        "De korpschef van de zone Brussel-Hoofdstad/Elsene",
+        "De commissaris-generaal van de Federale Politie"
       ],
-      "correct": 0,
-      "explanation": "De federale minister van Binnenlandse Zaken had deze vier zones genoemd. Brussel-Hoofdstad/Elsene en Sint-Niklaas ontkennen dat ze deelnemen, volgens VRT NWS.",
+      "correct": 2,
+      "explanation": "Voor die nacht wordt opnieuw een gewestelijk crisiscentrum opgericht. Normaal heeft elk van de zes zones een eigen korpschef.",
       "sourceSlug": "/nl/domeinen/security",
       "sourceTitle": "Veiligheid: drugscommissaris, Stationsplan, misdaadcijfers stabiel",
       "provenance": {
-        "sourceLastModified": "2026-12-22",
-        "sourceContentHash": "sha256:2c800bc24db2d899f223943288145893",
-        "generatedAt": "2026-12-22T11:17:08.696Z",
+        "sourceLastModified": "2026-12-24",
+        "sourceContentHash": "sha256:9a675edcf9a753e50369efb8aa5c3c3d",
+        "generatedAt": "2026-12-24T12:16:23.616Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -503,9 +503,9 @@
       "sourceSlug": "/nl/domeinen/security",
       "sourceTitle": "Veiligheid: drugscommissaris, Stationsplan, misdaadcijfers stabiel",
       "provenance": {
-        "sourceLastModified": "2026-12-22",
-        "sourceContentHash": "sha256:2c800bc24db2d899f223943288145893",
-        "generatedAt": "2026-12-22T11:17:08.696Z",
+        "sourceLastModified": "2026-12-24",
+        "sourceContentHash": "sha256:9a675edcf9a753e50369efb8aa5c3c3d",
+        "generatedAt": "2026-12-24T12:16:23.616Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -572,9 +572,9 @@
       "sourceSlug": "/nl/domeinen/urban-planning",
       "sourceTitle": "Stedenbouw: versnelling van vergunningen en stedenbouwkundige amnestie",
       "provenance": {
-        "sourceLastModified": "2026-12-23",
-        "sourceContentHash": "sha256:81423b6848900f1e058dfea2424062c1",
-        "generatedAt": "2026-12-23T12:31:32.866Z",
+        "sourceLastModified": "2026-12-24",
+        "sourceContentHash": "sha256:75cecceb196aa372d4421791e0f7ce1f",
+        "generatedAt": "2026-12-24T12:16:23.616Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -595,9 +595,9 @@
       "sourceSlug": "/nl/domeinen/urban-planning",
       "sourceTitle": "Stedenbouw: versnelling van vergunningen en stedenbouwkundige amnestie",
       "provenance": {
-        "sourceLastModified": "2026-12-23",
-        "sourceContentHash": "sha256:81423b6848900f1e058dfea2424062c1",
-        "generatedAt": "2026-12-23T12:31:32.866Z",
+        "sourceLastModified": "2026-12-24",
+        "sourceContentHash": "sha256:75cecceb196aa372d4421791e0f7ce1f",
+        "generatedAt": "2026-12-24T12:16:23.616Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -859,21 +859,21 @@
       "id": "dossier-data-centers-ia-energie-0",
       "source": "dossier",
       "domain": "Digitaal",
-      "question": "Welk aandeel van het totale waterverbruik van het Gewest zou het datacenter BRU01 in Neder-Over-Heembeek vertegenwoordigen, volgens Leefmilieu Brussel, geciteerd door BX1 op 9 december 2026?",
+      "question": "Wat antwoordt de Brusselse staatssecretaris voor Stedenbouw op de vraag van Ecolo naar een moratorium op nieuwe datacenters, volgens BRUZZ van 23 december 2026?",
       "options": [
-        "Ongeveer 1 %",
-        "Ongeveer 5 %",
-        "Ongeveer 12 %",
-        "Ongeveer 20 %"
+        "Ze wil een moratorium dat beperkt is tot de gemeente Vorst",
+        "Ze coördineert de ontwikkeling liever met de betrokken actoren",
+        "Ze laat de beslissing over aan de federale regering",
+        "Ze legt de vraag voor in een volksraadpleging"
       ],
-      "correct": 0,
-      "explanation": "Dat komt neer op ongeveer 140.000 m³ water per jaar, waarvan 98 % drinkwater, volgens de woordvoerster van Leefmilieu Brussel.",
+      "correct": 1,
+      "explanation": "Ze voert analyses uit met perspective.brussels en moet in de loop van 2027 met bijkomende elementen komen. Er is geen tijdschema voor een wettelijk kader, volgens BRUZZ.",
       "sourceSlug": "/nl/dossiers/data-centers-ia-energie",
       "sourceTitle": "Datacenters & AI",
       "provenance": {
-        "sourceLastModified": "2026-12-22",
-        "sourceContentHash": "sha256:695ee8881cb4c75b52f3434e055dd128",
-        "generatedAt": "2026-12-22T11:17:08.696Z",
+        "sourceLastModified": "2026-12-24",
+        "sourceContentHash": "sha256:b3943136a380a5e1101fcbe0ed319290",
+        "generatedAt": "2026-12-24T12:16:23.616Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -894,9 +894,9 @@
       "sourceSlug": "/nl/dossiers/data-centers-ia-energie",
       "sourceTitle": "Datacenters & AI",
       "provenance": {
-        "sourceLastModified": "2026-12-22",
-        "sourceContentHash": "sha256:695ee8881cb4c75b52f3434e055dd128",
-        "generatedAt": "2026-12-22T11:17:08.696Z",
+        "sourceLastModified": "2026-12-24",
+        "sourceContentHash": "sha256:b3943136a380a5e1101fcbe0ed319290",
+        "generatedAt": "2026-12-24T12:16:23.616Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1055,9 +1055,9 @@
       "sourceSlug": "/nl/dossiers/fusion-polices",
       "sourceTitle": "Fusie politiezones",
       "provenance": {
-        "sourceLastModified": "2026-12-21",
-        "sourceContentHash": "sha256:ab062e55377b1e1c0739c735a6415dce",
-        "generatedAt": "2026-12-22T11:17:08.696Z",
+        "sourceLastModified": "2026-12-24",
+        "sourceContentHash": "sha256:b471fccb1f56f74e742f171f6f55f006",
+        "generatedAt": "2026-12-24T12:16:23.616Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1377,9 +1377,9 @@
       "sourceSlug": "/nl/dossiers/plan-securite",
       "sourceTitle": "Veiligheidsplan",
       "provenance": {
-        "sourceLastModified": "2026-12-13",
-        "sourceContentHash": "sha256:1c6ac2dffe05cafbd3ccbc635fe0cb9d",
-        "generatedAt": "2026-12-15T09:47:30.156Z",
+        "sourceLastModified": "2026-12-24",
+        "sourceContentHash": "sha256:e1fc4e715256e8cf0ffadb7292d48cbb",
+        "generatedAt": "2026-12-24T12:16:23.616Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1661,5 +1661,5 @@
       }
     }
   ],
-  "reviewedCount": 72
+  "reviewedCount": 69
 }

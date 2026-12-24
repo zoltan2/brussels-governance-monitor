@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:32:56.510Z",
+  "generatedAt": "2026-12-24T12:16:26.748Z",
   "locale": "de",
   "poolSize": 72,
   "questionsPerSession": 10,
@@ -434,9 +434,9 @@
       "sourceSlug": "/de/bereiche/mobility",
       "sourceTitle": "Mobilität: neuer Regionalplan, Metro 3 eingefroren, LEZ beibehalten",
       "provenance": {
-        "sourceLastModified": "2026-12-23",
-        "sourceContentHash": "sha256:22aef7edbb4b3d54879cc9d6d24098a5",
-        "generatedAt": "2026-12-23T12:32:56.510Z",
+        "sourceLastModified": "2026-12-24",
+        "sourceContentHash": "sha256:922f4def792dec51de17964d293e309c",
+        "generatedAt": "2026-12-24T12:16:26.748Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -445,21 +445,21 @@
       "id": "domain-mobility-1",
       "source": "domain",
       "domain": "Mobilität",
-      "question": "Wie viele Plätze soll der P+R-Parkplatz Stalle in Uccle nach der Erweiterung bieten, die die Brüsseler Regierung im Dezember 2026 neu belebt hat, laut BRUZZ?",
+      "question": "Welche zwei Punkte in Brüssel soll die Tramlinie 15 verbinden, deren Baugenehmigung am 23.12.2026 bekannt gegeben wurde, laut BRUZZ und La DH?",
       "options": [
-        "380 Plätze",
-        "560 Plätze",
-        "750 Plätze",
-        "1.134 Plätze"
+        "Die Haltestelle Belgica und den Nordbahnhof",
+        "Die Place Meiser und den Südbahnhof",
+        "Die Place Flagey und den Zentralbahnhof",
+        "Die Haltestelle Simonis und den Westbahnhof"
       ],
-      "correct": 2,
-      "explanation": "Im Dezember 2026 hat der Parkplatz 380 kostenlose Plätze. Das ursprüngliche Projekt, das durch einen Streit mit dem Bauunternehmen blockiert ist, sah 1.134 vor.",
+      "correct": 0,
+      "explanation": "Die fast zwei Kilometer lange Strecke führt über Tour & Taxis. Die Kosten werden laut BRUZZ auf 65 Millionen Euro geschätzt; ein Baubeginn ist laut La DH nicht angekündigt.",
       "sourceSlug": "/de/bereiche/mobility",
       "sourceTitle": "Mobilität: neuer Regionalplan, Metro 3 eingefroren, LEZ beibehalten",
       "provenance": {
-        "sourceLastModified": "2026-12-23",
-        "sourceContentHash": "sha256:22aef7edbb4b3d54879cc9d6d24098a5",
-        "generatedAt": "2026-12-23T12:32:56.510Z",
+        "sourceLastModified": "2026-12-24",
+        "sourceContentHash": "sha256:922f4def792dec51de17964d293e309c",
+        "generatedAt": "2026-12-24T12:16:26.748Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -468,21 +468,21 @@
       "id": "domain-security-0",
       "source": "domain",
       "domain": "Sicherheit",
-      "question": "Welche Polizeizone bestätigt als einzige ihre Teilnahme am föderalen Pilotprojekt mit weniger tödlichen Waffen, das am 21.12.2026 angekündigt wurde, laut VRT NWS vom 22.12.2026?",
+      "question": "Wer leitet als « Gold Commander » alle Brüsseler Polizeizonen in der Silvesternacht 2026, laut BRUZZ vom 23.12.2026?",
       "options": [
-        "Antwerpen",
-        "Brüssel-Hauptstadt/Ixelles",
-        "Sint-Niklaas",
-        "Sylle et Dendre"
+        "Der Ministerpräsident der Region Brüssel",
+        "Der Bürgermeister der Stadt Brüssel",
+        "Der Korpschef der Zone Brüssel-Hauptstadt/Ixelles",
+        "Der Generalkommissar der Föderalen Polizei"
       ],
-      "correct": 0,
-      "explanation": "Der föderale Innenminister hatte diese vier Zonen genannt. Brüssel-Hauptstadt/Ixelles und Sint-Niklaas bestreiten ihre Teilnahme, laut VRT NWS.",
+      "correct": 2,
+      "explanation": "Für diese Nacht wird erneut ein regionales Krisenzentrum eingerichtet. Normalerweise hat jede der sechs Zonen einen eigenen Korpschef.",
       "sourceSlug": "/de/bereiche/security",
       "sourceTitle": "Sicherheit: Drogenkommissar, Bahnhofsplan, stabile Kriminalitätsrate",
       "provenance": {
-        "sourceLastModified": "2026-12-22",
-        "sourceContentHash": "sha256:ba06e929b978616f8517142e35febd54",
-        "generatedAt": "2026-12-22T11:17:11.203Z",
+        "sourceLastModified": "2026-12-24",
+        "sourceContentHash": "sha256:3b38f4be46af773de9231267aff6c943",
+        "generatedAt": "2026-12-24T12:16:26.748Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -503,9 +503,9 @@
       "sourceSlug": "/de/bereiche/security",
       "sourceTitle": "Sicherheit: Drogenkommissar, Bahnhofsplan, stabile Kriminalitätsrate",
       "provenance": {
-        "sourceLastModified": "2026-12-22",
-        "sourceContentHash": "sha256:ba06e929b978616f8517142e35febd54",
-        "generatedAt": "2026-12-22T11:17:11.203Z",
+        "sourceLastModified": "2026-12-24",
+        "sourceContentHash": "sha256:3b38f4be46af773de9231267aff6c943",
+        "generatedAt": "2026-12-24T12:16:26.748Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -572,9 +572,9 @@
       "sourceSlug": "/de/bereiche/urban-planning",
       "sourceTitle": "Städtebau: schnellere Genehmigungen und städtebauliche Amnestie",
       "provenance": {
-        "sourceLastModified": "2026-12-23",
-        "sourceContentHash": "sha256:f5bfa09faffba572b0c70997eff5d78e",
-        "generatedAt": "2026-12-23T12:32:56.510Z",
+        "sourceLastModified": "2026-12-24",
+        "sourceContentHash": "sha256:2dd6c54dbac08eb0d5bbab372686d799",
+        "generatedAt": "2026-12-24T12:16:26.748Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -595,9 +595,9 @@
       "sourceSlug": "/de/bereiche/urban-planning",
       "sourceTitle": "Städtebau: schnellere Genehmigungen und städtebauliche Amnestie",
       "provenance": {
-        "sourceLastModified": "2026-12-23",
-        "sourceContentHash": "sha256:f5bfa09faffba572b0c70997eff5d78e",
-        "generatedAt": "2026-12-23T12:32:56.510Z",
+        "sourceLastModified": "2026-12-24",
+        "sourceContentHash": "sha256:2dd6c54dbac08eb0d5bbab372686d799",
+        "generatedAt": "2026-12-24T12:16:26.748Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -859,21 +859,21 @@
       "id": "dossier-data-centers-ia-energie-0",
       "source": "dossier",
       "domain": "Digital",
-      "question": "Welchen Anteil am gesamten Wasserverbrauch der Region soll das Rechenzentrum BRU01 in Neder-Over-Heembeek laut Brüssel Umwelt, zitiert von BX1 am 9. Dezember 2026, ausmachen?",
+      "question": "Wie antwortet die Brüsseler Staatssekretärin für Städtebau auf die Forderung von Ecolo nach einem Moratorium für neue Rechenzentren, laut BRUZZ vom 23.12.2026?",
       "options": [
-        "Rund 1 %",
-        "Rund 5 %",
-        "Rund 12 %",
-        "Rund 20 %"
+        "Sie will ein Moratorium nur für die Gemeinde Forest",
+        "Sie will die Entwicklung lieber mit den Akteuren koordinieren",
+        "Sie überlässt die Entscheidung der Föderalregierung",
+        "Sie legt die Forderung in einer Volksbefragung vor"
       ],
-      "correct": 0,
-      "explanation": "Das entspricht rund 140.000 m³ Wasser pro Jahr, davon 98 % Trinkwasser, laut der Sprecherin von Brüssel Umwelt.",
+      "correct": 1,
+      "explanation": "Sie führt Analysen mit perspective.brussels durch und soll im Lauf des Jahres 2027 weitere Elemente vorlegen. Für einen gesetzlichen Rahmen gibt es laut BRUZZ keinen Zeitplan.",
       "sourceSlug": "/de/dossiers/data-centers-ia-energie",
       "sourceTitle": "Rechenzentren & KI",
       "provenance": {
-        "sourceLastModified": "2026-12-22",
-        "sourceContentHash": "sha256:6f20a1cdf9eb87695412c3edd9178451",
-        "generatedAt": "2026-12-22T11:17:11.203Z",
+        "sourceLastModified": "2026-12-24",
+        "sourceContentHash": "sha256:485676678fcfcbdc01d95d80e3324d29",
+        "generatedAt": "2026-12-24T12:16:26.748Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -894,9 +894,9 @@
       "sourceSlug": "/de/dossiers/data-centers-ia-energie",
       "sourceTitle": "Rechenzentren & KI",
       "provenance": {
-        "sourceLastModified": "2026-12-22",
-        "sourceContentHash": "sha256:6f20a1cdf9eb87695412c3edd9178451",
-        "generatedAt": "2026-12-22T11:17:11.203Z",
+        "sourceLastModified": "2026-12-24",
+        "sourceContentHash": "sha256:485676678fcfcbdc01d95d80e3324d29",
+        "generatedAt": "2026-12-24T12:16:26.748Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1055,9 +1055,9 @@
       "sourceSlug": "/de/dossiers/fusion-polices",
       "sourceTitle": "Polizeizonen-Fusion",
       "provenance": {
-        "sourceLastModified": "2026-12-21",
-        "sourceContentHash": "sha256:d666b372a538fcd286c5056d3dcf8c09",
-        "generatedAt": "2026-12-22T11:17:11.203Z",
+        "sourceLastModified": "2026-12-24",
+        "sourceContentHash": "sha256:7ab33805268f7f712f9f06e5a1935778",
+        "generatedAt": "2026-12-24T12:16:26.748Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1377,9 +1377,9 @@
       "sourceSlug": "/de/dossiers/plan-securite",
       "sourceTitle": "Sicherheitsplan",
       "provenance": {
-        "sourceLastModified": "2026-12-13",
-        "sourceContentHash": "sha256:e8003f8cd0b50b6506d7fea8baaec888",
-        "generatedAt": "2026-12-15T09:47:32.061Z",
+        "sourceLastModified": "2026-12-24",
+        "sourceContentHash": "sha256:4e6a74f0b3d599db86da2e65ad1c16da",
+        "generatedAt": "2026-12-24T12:16:26.748Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1661,5 +1661,5 @@
       }
     }
   ],
-  "reviewedCount": 72
+  "reviewedCount": 69
 }

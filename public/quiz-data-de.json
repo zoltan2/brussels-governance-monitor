@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:16:26.748Z",
+  "generatedAt": "2026-12-25T11:28:27.130Z",
   "locale": "de",
   "poolSize": 72,
   "questionsPerSession": 10,
@@ -192,21 +192,21 @@
       "id": "domain-economy-0",
       "source": "domain",
       "domain": "Wirtschaft",
-      "question": "Welche Auslastung erreichten die Brüsseler Hotels im Juni 2026, laut den in L'Avenir vom 22.12.2026 wiedergegebenen Zahlen des Ministerpräsidenten?",
+      "question": "Welche Ebene ist für das Waffengesetz von 2006 zuständig, das Abgeordnete seit Dezember 2026 ändern wollen, um Messen wie Bedex auf dem Heysel einen Rahmen zu geben, laut BRUZZ?",
       "options": [
-        "52 %",
-        "69 %",
-        "81 %",
-        "94 %"
+        "Die Stadt Brüssel",
+        "Der Föderalstaat",
+        "Die Region Brüssel",
+        "Die Flämische Gemeinschaft"
       ],
-      "correct": 2,
-      "explanation": "Im Juli 2026 waren es 75 %, im August 69 %. Die Übernachtungen sanken gegenüber dem Sommer 2025 um 0,4 %.",
+      "correct": 1,
+      "explanation": "Laut BRUZZ zweifelt die Oppositionspartei Groen an der Rechtmäßigkeit der Bedex-Messe vom März 2026, was der Veranstalter bestreitet. Der Gesetzentwurf ist in der Kammer eingebracht.",
       "sourceSlug": "/de/bereiche/economy",
       "sourceTitle": "Wirtschaft: Städtische Freizone (Hafen + Audi Forest), KI-Hauptstadt",
       "provenance": {
-        "sourceLastModified": "2026-12-23",
-        "sourceContentHash": "sha256:01ab190210e60b7c1cb1b735a098a562",
-        "generatedAt": "2026-12-23T12:32:56.510Z",
+        "sourceLastModified": "2026-12-25",
+        "sourceContentHash": "sha256:3c059425f4c37422bb0d5d068ccea3a6",
+        "generatedAt": "2026-12-25T11:28:27.130Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -215,21 +215,21 @@
       "id": "domain-economy-1",
       "source": "domain",
       "domain": "Wirtschaft",
-      "question": "Wie empfängt visit.brussels Touristen nach der Schließung seiner beiden Empfangsbüros im Jahr 2026, laut L'Avenir vom 22.12.2026?",
+      "question": "Welchen Kontext führte das Kabinett des Brüsseler Ministerpräsidenten am 22.12.2026 an, um sein Fehlen bei der Wirtschaftsmission nach Kinshasa im Januar 2027 zu erklären, laut einer Belga-Meldung?",
       "options": [
-        "In einem einzigen Büro am Flughafen",
-        "In den Gemeindehäusern",
-        "Bei Partnern und über Infosäulen",
-        "Mit Führern in der Metro"
+        "Einen Streik der Fluggesellschaften",
+        "Eine Ablehnung des Brüsseler Parlaments",
+        "Die Aussicht auf vorgezogene Wahlen",
+        "Eine Gesundheitswarnung im Kongo"
       ],
       "correct": 2,
-      "explanation": "Die regionale Tourismusagentur setzt auf einen dezentralen Empfang bei Partnern, Infosäulen und digitale Hilfsmittel, darunter einen Chatbot.",
+      "explanation": "Die regionale Wirtschaftsmission ist vom 23. bis 31.01.2027 geplant. Das Kabinett nennt auch mehrere Brüsseler Dossiers, darunter den Amtsantritt der Drogenbeauftragten.",
       "sourceSlug": "/de/bereiche/economy",
       "sourceTitle": "Wirtschaft: Städtische Freizone (Hafen + Audi Forest), KI-Hauptstadt",
       "provenance": {
-        "sourceLastModified": "2026-12-23",
-        "sourceContentHash": "sha256:01ab190210e60b7c1cb1b735a098a562",
-        "generatedAt": "2026-12-23T12:32:56.510Z",
+        "sourceLastModified": "2026-12-25",
+        "sourceContentHash": "sha256:3c059425f4c37422bb0d5d068ccea3a6",
+        "generatedAt": "2026-12-25T11:28:27.130Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -434,9 +434,9 @@
       "sourceSlug": "/de/bereiche/mobility",
       "sourceTitle": "Mobilität: neuer Regionalplan, Metro 3 eingefroren, LEZ beibehalten",
       "provenance": {
-        "sourceLastModified": "2026-12-24",
-        "sourceContentHash": "sha256:922f4def792dec51de17964d293e309c",
-        "generatedAt": "2026-12-24T12:16:26.748Z",
+        "sourceLastModified": "2026-12-25",
+        "sourceContentHash": "sha256:9f67f5a5f4a26d46af9632cdd79f2fe0",
+        "generatedAt": "2026-12-25T11:28:27.130Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -457,9 +457,9 @@
       "sourceSlug": "/de/bereiche/mobility",
       "sourceTitle": "Mobilität: neuer Regionalplan, Metro 3 eingefroren, LEZ beibehalten",
       "provenance": {
-        "sourceLastModified": "2026-12-24",
-        "sourceContentHash": "sha256:922f4def792dec51de17964d293e309c",
-        "generatedAt": "2026-12-24T12:16:26.748Z",
+        "sourceLastModified": "2026-12-25",
+        "sourceContentHash": "sha256:9f67f5a5f4a26d46af9632cdd79f2fe0",
+        "generatedAt": "2026-12-25T11:28:27.130Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -468,21 +468,21 @@
       "id": "domain-security-0",
       "source": "domain",
       "domain": "Sicherheit",
-      "question": "Wer leitet als « Gold Commander » alle Brüsseler Polizeizonen in der Silvesternacht 2026, laut BRUZZ vom 23.12.2026?",
+      "question": "Bis wie viel Uhr ist am 01.01.2027 das Fahren mit E-Scootern in der Region Brüssel verboten, laut der Pressemitteilung von safe.brussels vom 24.12.2026?",
       "options": [
-        "Der Ministerpräsident der Region Brüssel",
-        "Der Bürgermeister der Stadt Brüssel",
-        "Der Korpschef der Zone Brüssel-Hauptstadt/Ixelles",
-        "Der Generalkommissar der Föderalen Polizei"
+        "5 Uhr",
+        "9 Uhr",
+        "12 Uhr",
+        "18 Uhr"
       ],
-      "correct": 2,
-      "explanation": "Für diese Nacht wird erneut ein regionales Krisenzentrum eingerichtet. Normalerweise hat jede der sechs Zonen einen eigenen Korpschef.",
+      "correct": 1,
+      "explanation": "Das Verbot beginnt am 31.12.2026 um 12 Uhr. Die Geldbuße beträgt 200 bis 20.000 Euro.",
       "sourceSlug": "/de/bereiche/security",
       "sourceTitle": "Sicherheit: Drogenkommissar, Bahnhofsplan, stabile Kriminalitätsrate",
       "provenance": {
-        "sourceLastModified": "2026-12-24",
-        "sourceContentHash": "sha256:3b38f4be46af773de9231267aff6c943",
-        "generatedAt": "2026-12-24T12:16:26.748Z",
+        "sourceLastModified": "2026-12-25",
+        "sourceContentHash": "sha256:c73b8cddf5264a8b41d81d1b3d6c4e77",
+        "generatedAt": "2026-12-25T11:28:27.130Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -503,9 +503,9 @@
       "sourceSlug": "/de/bereiche/security",
       "sourceTitle": "Sicherheit: Drogenkommissar, Bahnhofsplan, stabile Kriminalitätsrate",
       "provenance": {
-        "sourceLastModified": "2026-12-24",
-        "sourceContentHash": "sha256:3b38f4be46af773de9231267aff6c943",
-        "generatedAt": "2026-12-24T12:16:26.748Z",
+        "sourceLastModified": "2026-12-25",
+        "sourceContentHash": "sha256:c73b8cddf5264a8b41d81d1b3d6c4e77",
+        "generatedAt": "2026-12-25T11:28:27.130Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -560,21 +560,21 @@
       "id": "domain-urban-planning-0",
       "source": "domain",
       "domain": "Stadtplanung",
-      "question": "Wie viele Tage nach dem Antrag erteilte urban.brussels die Genehmigung zur Restaurierung der Madeleine-Kirche in Brüssel, die von einem Lastwagen gerammt worden war, laut der Pressemitteilung der Staatssekretärinnen für Denkmalschutz und Städtebau vom 18.12.2026?",
+      "question": "Welche Brüsseler Gemeinde gab laut BRUZZ eine ablehnende Stellungnahme zur Baugenehmigung für die Tram 15 ab, die im Dezember 2026 erteilt wurde?",
       "options": [
-        "Acht Tage",
-        "Zweiunddreißig Tage",
-        "Fünfzehn Tage",
-        "Sechzig Tage"
+        "Schaerbeek",
+        "Die Stadt Brüssel",
+        "Jette",
+        "Molenbeek-Saint-Jean"
       ],
-      "correct": 0,
-      "explanation": "Der Antrag wurde am 09.12.2026 eingereicht und die Genehmigung am 17.12.2026 erteilt, 32 Tage nach dem Unfall. Die Arbeiten unter Leitung der föderalen Gebäuderegie sollen im Januar 2027 beginnen.",
+      "correct": 3,
+      "explanation": "Jette enthielt sich; Schaerbeek und die Stadt Brüssel unterstützten das Projekt. In der öffentlichen Untersuchung, die im Juli 2025 endete, gingen 281 Einwendungen ein.",
       "sourceSlug": "/de/bereiche/urban-planning",
       "sourceTitle": "Städtebau: schnellere Genehmigungen und städtebauliche Amnestie",
       "provenance": {
-        "sourceLastModified": "2026-12-24",
-        "sourceContentHash": "sha256:2dd6c54dbac08eb0d5bbab372686d799",
-        "generatedAt": "2026-12-24T12:16:26.748Z",
+        "sourceLastModified": "2026-12-25",
+        "sourceContentHash": "sha256:48ef998f48fb53fd1358039d3ec0d05b",
+        "generatedAt": "2026-12-25T11:28:27.130Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -583,21 +583,21 @@
       "id": "domain-urban-planning-1",
       "source": "domain",
       "domain": "Stadtplanung",
-      "question": "Wer steht laut der RTBF hinter « Demain Egmont », dem Projekt zur Umgestaltung des Boulevard de Waterloo und der Avenue de la Toison d'Or, zu dem am 16.12.2026 die öffentliche Untersuchung begann?",
+      "question": "Welche kommunalen Kontrollen verlieren in Brüssel zum 01.01.2027 ihren regionalen Zuschuss, laut La DH vom 23.12.2026?",
       "options": [
-        "Die Region Brüssel",
-        "Die Stadt Brüssel",
-        "Die Gemeinde Ixelles",
-        "Eine Händlergruppe"
+        "Die der Energieeffizienz von Gebäuden",
+        "Die des Brandschutzes in Geschäften",
+        "Die der leer stehenden Wohnungen",
+        "Die der Ladenschilder und der Werbung"
       ],
-      "correct": 3,
-      "explanation": "Es sieht drei verglaste Bauten auf 180 Metern und den Wegfall von rund 250 der 370 Parkplätze vor. Die Region hat ein eigenes Projekt für dieselben Straßen.",
+      "correct": 0,
+      "explanation": "Der Zuschuss finanziert 19,5 Vollzeitäquivalente in den Gemeinden. Laut dem Kabinett der Staatssekretärin für Energie bleiben sie gesetzlich für diese Kontrollen verantwortlich.",
       "sourceSlug": "/de/bereiche/urban-planning",
       "sourceTitle": "Städtebau: schnellere Genehmigungen und städtebauliche Amnestie",
       "provenance": {
-        "sourceLastModified": "2026-12-24",
-        "sourceContentHash": "sha256:2dd6c54dbac08eb0d5bbab372686d799",
-        "generatedAt": "2026-12-24T12:16:26.748Z",
+        "sourceLastModified": "2026-12-25",
+        "sourceContentHash": "sha256:48ef998f48fb53fd1358039d3ec0d05b",
+        "generatedAt": "2026-12-25T11:28:27.130Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1661,5 +1661,5 @@
       }
     }
   ],
-  "reviewedCount": 69
+  "reviewedCount": 65
 }

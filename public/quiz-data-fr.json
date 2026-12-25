@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:16:21.744Z",
+  "generatedAt": "2026-12-25T11:28:26.239Z",
   "locale": "fr",
   "poolSize": 72,
   "questionsPerSession": 10,
@@ -192,21 +192,21 @@
       "id": "domain-economy-0",
       "source": "domain",
       "domain": "Économie",
-      "question": "Quel taux d'occupation les hôtels bruxellois ont-ils atteint en juin 2026, selon les chiffres du ministre-président rapportés par L'Avenir du 22 décembre 2026 ?",
+      "question": "Quel niveau de pouvoir est compétent pour la loi sur les armes de 2006, que des députés veulent modifier depuis décembre 2026 pour encadrer des salons comme Bedex, au Heysel, selon BRUZZ ?",
       "options": [
-        "52 %",
-        "69 %",
-        "81 %",
-        "94 %"
+        "La Ville de Bruxelles",
+        "L'État fédéral",
+        "La Région bruxelloise",
+        "La Communauté flamande"
       ],
-      "correct": 2,
-      "explanation": "Le taux était de 75 % en juillet et de 69 % en août 2026. Les nuitées ont baissé de 0,4 % par rapport à l'été 2025.",
+      "correct": 1,
+      "explanation": "Selon BRUZZ, le parti d'opposition Groen met en doute la légalité du salon Bedex de mars 2026, ce que l'organisateur conteste. La proposition de loi est déposée à la Chambre.",
       "sourceSlug": "/fr/domaines/economy",
       "sourceTitle": "Économie : Zone Franche Urbaine (Port + Audi Forest), capitale de l'IA",
       "provenance": {
-        "sourceLastModified": "2026-12-23",
-        "sourceContentHash": "sha256:c7df5f8e748286561a158234d62a760f",
-        "generatedAt": "2026-12-23T12:30:05.395Z",
+        "sourceLastModified": "2026-12-25",
+        "sourceContentHash": "sha256:b3d58a0bbe63b545b2c2c026fd094ccb",
+        "generatedAt": "2026-12-25T11:28:26.239Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -215,21 +215,21 @@
       "id": "domain-economy-1",
       "source": "domain",
       "domain": "Économie",
-      "question": "Après la fermeture de ses deux bureaux d'accueil en 2026, comment visit.brussels accueille-t-elle les touristes, selon L'Avenir du 22 décembre 2026 ?",
+      "question": "Quel contexte le cabinet du ministre-président bruxellois a-t-il invoqué, le 22 décembre 2026, pour expliquer son absence de la mission économique à Kinshasa de janvier 2027, selon une dépêche Belga ?",
       "options": [
-        "Dans un bureau unique à l'aéroport",
-        "Dans les maisons communales",
-        "Chez des partenaires et par des bornes",
-        "Par des guides dans le métro"
+        "Une grève des compagnies aériennes",
+        "Un refus du Parlement bruxellois",
+        "La perspective d'élections anticipées",
+        "Une alerte sanitaire au Congo"
       ],
       "correct": 2,
-      "explanation": "L'agence régionale du tourisme privilégie un accueil décentralisé chez des partenaires, des bornes d'information et des outils numériques, dont un agent conversationnel.",
+      "explanation": "La mission économique régionale est prévue du 23 au 31 janvier 2027. Le cabinet cite aussi plusieurs dossiers bruxellois, dont l'entrée en fonction de la commissaire aux drogues.",
       "sourceSlug": "/fr/domaines/economy",
       "sourceTitle": "Économie : Zone Franche Urbaine (Port + Audi Forest), capitale de l'IA",
       "provenance": {
-        "sourceLastModified": "2026-12-23",
-        "sourceContentHash": "sha256:c7df5f8e748286561a158234d62a760f",
-        "generatedAt": "2026-12-23T12:30:05.395Z",
+        "sourceLastModified": "2026-12-25",
+        "sourceContentHash": "sha256:b3d58a0bbe63b545b2c2c026fd094ccb",
+        "generatedAt": "2026-12-25T11:28:26.239Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -434,9 +434,9 @@
       "sourceSlug": "/fr/domaines/mobility",
       "sourceTitle": "Mobilité : nouveau plan régional, Métro 3 gelé, LEZ maintenue",
       "provenance": {
-        "sourceLastModified": "2026-12-24",
-        "sourceContentHash": "sha256:9e9c06d1cf292d52fa2c01a33825d2d6",
-        "generatedAt": "2026-12-24T12:16:21.744Z",
+        "sourceLastModified": "2026-12-25",
+        "sourceContentHash": "sha256:96177910926ea04f6b39ab3b7ee11511",
+        "generatedAt": "2026-12-25T11:28:26.239Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -457,9 +457,9 @@
       "sourceSlug": "/fr/domaines/mobility",
       "sourceTitle": "Mobilité : nouveau plan régional, Métro 3 gelé, LEZ maintenue",
       "provenance": {
-        "sourceLastModified": "2026-12-24",
-        "sourceContentHash": "sha256:9e9c06d1cf292d52fa2c01a33825d2d6",
-        "generatedAt": "2026-12-24T12:16:21.744Z",
+        "sourceLastModified": "2026-12-25",
+        "sourceContentHash": "sha256:96177910926ea04f6b39ab3b7ee11511",
+        "generatedAt": "2026-12-25T11:28:26.239Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -468,21 +468,21 @@
       "id": "domain-security-0",
       "source": "domain",
       "domain": "Sécurité",
-      "question": "Qui dirige toutes les zones de police bruxelloises, comme « Gold Commander », pendant la nuit du Nouvel An 2026-2027, selon BRUZZ du 23 décembre 2026 ?",
+      "question": "Jusqu'à quelle heure, le 1er janvier 2027, est-il interdit de circuler en trottinette électrique dans la Région bruxelloise, selon le communiqué de safe.brussels du 24 décembre 2026 ?",
       "options": [
-        "Le ministre-président de la Région bruxelloise",
-        "Le bourgmestre de la Ville de Bruxelles",
-        "Le chef de corps de la zone Bruxelles-Capitale/Ixelles",
-        "Le commissaire général de la Police fédérale"
+        "5 heures",
+        "9 heures",
+        "12 heures",
+        "18 heures"
       ],
-      "correct": 2,
-      "explanation": "Un centre de crise régional est de nouveau mis en place pour cette nuit. En temps normal, chacune des six zones a son propre chef de corps.",
+      "correct": 1,
+      "explanation": "L'interdiction commence le 31 décembre 2026 à midi. L'amende va de 200 à 20 000 euros.",
       "sourceSlug": "/fr/domaines/security",
       "sourceTitle": "Sécurité : commissaire anti-drogues, Plan Gares, criminalité stable",
       "provenance": {
-        "sourceLastModified": "2026-12-24",
-        "sourceContentHash": "sha256:44fbff298e47f319ec5ab139f4d49ae2",
-        "generatedAt": "2026-12-24T12:16:21.744Z",
+        "sourceLastModified": "2026-12-25",
+        "sourceContentHash": "sha256:5c7db1c4fdf5981e1c81a755dbd4891d",
+        "generatedAt": "2026-12-25T11:28:26.239Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -503,9 +503,9 @@
       "sourceSlug": "/fr/domaines/security",
       "sourceTitle": "Sécurité : commissaire anti-drogues, Plan Gares, criminalité stable",
       "provenance": {
-        "sourceLastModified": "2026-12-24",
-        "sourceContentHash": "sha256:44fbff298e47f319ec5ab139f4d49ae2",
-        "generatedAt": "2026-12-24T12:16:21.744Z",
+        "sourceLastModified": "2026-12-25",
+        "sourceContentHash": "sha256:5c7db1c4fdf5981e1c81a755dbd4891d",
+        "generatedAt": "2026-12-25T11:28:26.239Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -560,21 +560,21 @@
       "id": "domain-urban-planning-0",
       "source": "domain",
       "domain": "Urbanisme",
-      "question": "Selon le communiqué des secrétaires d'État au Patrimoine et à l'Urbanisme du 18 décembre 2026, combien de jours après la demande urban.brussels a-t-il délivré le permis de restauration de l'église de la Madeleine, à Bruxelles, percutée par un camion ?",
+      "question": "Quelle commune bruxelloise a rendu un avis négatif sur le permis d'urbanisme du tram 15, délivré en décembre 2026, selon BRUZZ ?",
       "options": [
-        "Huit jours",
-        "Trente-deux jours",
-        "Quinze jours",
-        "Soixante jours"
+        "Schaerbeek",
+        "Bruxelles-Ville",
+        "Jette",
+        "Molenbeek-Saint-Jean"
       ],
-      "correct": 0,
-      "explanation": "La demande a été introduite le 9 décembre 2026 et le permis délivré le 17 décembre, 32 jours après l'accident. Les travaux, menés par la Régie des Bâtiments, doivent commencer en janvier 2027.",
+      "correct": 3,
+      "explanation": "Jette s'est abstenue ; Schaerbeek et la Ville de Bruxelles ont soutenu le projet. L'enquête publique, terminée en juillet 2025, a reçu 281 réclamations.",
       "sourceSlug": "/fr/domaines/urban-planning",
       "sourceTitle": "Urbanisme : accélération des permis et amnistie urbanistique",
       "provenance": {
-        "sourceLastModified": "2026-12-24",
-        "sourceContentHash": "sha256:f4949d6e5d0dcf19837189309043cbb9",
-        "generatedAt": "2026-12-24T12:16:21.744Z",
+        "sourceLastModified": "2026-12-25",
+        "sourceContentHash": "sha256:111665f8a49face63d9659c3b6ac71f4",
+        "generatedAt": "2026-12-25T11:28:26.239Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -583,21 +583,21 @@
       "id": "domain-urban-planning-1",
       "source": "domain",
       "domain": "Urbanisme",
-      "question": "Qui porte « Demain Egmont », le projet de réaménagement du boulevard de Waterloo et de l'avenue de la Toison d'Or soumis à enquête publique le 16 décembre 2026, selon la RTBF ?",
+      "question": "Quels contrôles communaux perdent leur subside régional au 1er janvier 2027 à Bruxelles, selon La DH du 23 décembre 2026 ?",
       "options": [
-        "La Région bruxelloise",
-        "La Ville de Bruxelles",
-        "La commune d'Ixelles",
-        "Un groupement de commerçants"
+        "Ceux de la performance énergétique des bâtiments",
+        "Ceux de la sécurité incendie des commerces",
+        "Ceux des logements laissés inoccupés",
+        "Ceux des enseignes et des publicités"
       ],
-      "correct": 3,
-      "explanation": "Il prévoit trois structures vitrées sur 180 mètres et la suppression d'environ 250 des 370 places de stationnement. La Région a son propre projet pour les mêmes voiries.",
+      "correct": 0,
+      "explanation": "Le subside finance 19,5 équivalents temps plein dans les communes. Selon le cabinet de la secrétaire d'État à l'Énergie, elles restent légalement responsables de ces contrôles.",
       "sourceSlug": "/fr/domaines/urban-planning",
       "sourceTitle": "Urbanisme : accélération des permis et amnistie urbanistique",
       "provenance": {
-        "sourceLastModified": "2026-12-24",
-        "sourceContentHash": "sha256:f4949d6e5d0dcf19837189309043cbb9",
-        "generatedAt": "2026-12-24T12:16:21.744Z",
+        "sourceLastModified": "2026-12-25",
+        "sourceContentHash": "sha256:111665f8a49face63d9659c3b6ac71f4",
+        "generatedAt": "2026-12-25T11:28:26.239Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1661,5 +1661,5 @@
       }
     }
   ],
-  "reviewedCount": 69
+  "reviewedCount": 65
 }

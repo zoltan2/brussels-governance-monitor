@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:16:24.985Z",
+  "generatedAt": "2026-12-25T11:28:26.829Z",
   "locale": "en",
   "poolSize": 72,
   "questionsPerSession": 10,
@@ -192,21 +192,21 @@
       "id": "domain-economy-0",
       "source": "domain",
       "domain": "Economy",
-      "question": "What occupancy rate did Brussels hotels reach in June 2026, according to the Minister-President's figures reported by L'Avenir of 22 December 2026?",
+      "question": "Which level of government is responsible for the 2006 arms law, which MPs have wanted to amend since December 2026 to provide a framework for fairs such as Bedex, at Heysel, according to BRUZZ?",
       "options": [
-        "52%",
-        "69%",
-        "81%",
-        "94%"
+        "The City of Brussels",
+        "The federal State",
+        "The Brussels Region",
+        "The Flemish Community"
       ],
-      "correct": 2,
-      "explanation": "The rate was 75% in July and 69% in August 2026. Overnight stays fell by 0.4% compared with summer 2025.",
+      "correct": 1,
+      "explanation": "According to BRUZZ, the opposition party Groen questions the legality of the Bedex fair of March 2026, which the organiser disputes. The bill has been tabled in the Chamber.",
       "sourceSlug": "/en/domains/economy",
       "sourceTitle": "Economy: Urban Free Zone (Port + Audi Forest), AI capital",
       "provenance": {
-        "sourceLastModified": "2026-12-23",
-        "sourceContentHash": "sha256:5f88ebeffa84dc4807a4e8632ac2082f",
-        "generatedAt": "2026-12-23T12:32:39.212Z",
+        "sourceLastModified": "2026-12-25",
+        "sourceContentHash": "sha256:16e831bf51b8e24cc5fc6b787ed50a60",
+        "generatedAt": "2026-12-25T11:28:26.829Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -215,21 +215,21 @@
       "id": "domain-economy-1",
       "source": "domain",
       "domain": "Economy",
-      "question": "After closing its two visitor offices in 2026, how does visit.brussels welcome tourists, according to L'Avenir of 22 December 2026?",
+      "question": "What context did the Brussels Minister-President's office cite on 22 December 2026 to explain his absence from the economic mission to Kinshasa in January 2027, according to a Belga dispatch?",
       "options": [
-        "In a single office at the airport",
-        "In the municipal halls",
-        "At partners and through kiosks",
-        "With guides in the metro"
+        "A strike by the airlines",
+        "A refusal by the Brussels Parliament",
+        "The prospect of early elections",
+        "A health alert in the Congo"
       ],
       "correct": 2,
-      "explanation": "The regional tourism agency favours a decentralised welcome at partners, information kiosks and digital tools, including a chatbot.",
+      "explanation": "The regional economic mission is planned from 23 to 31 January 2027. The office also cites several Brussels files, including the start in office of the drugs commissioner.",
       "sourceSlug": "/en/domains/economy",
       "sourceTitle": "Economy: Urban Free Zone (Port + Audi Forest), AI capital",
       "provenance": {
-        "sourceLastModified": "2026-12-23",
-        "sourceContentHash": "sha256:5f88ebeffa84dc4807a4e8632ac2082f",
-        "generatedAt": "2026-12-23T12:32:39.212Z",
+        "sourceLastModified": "2026-12-25",
+        "sourceContentHash": "sha256:16e831bf51b8e24cc5fc6b787ed50a60",
+        "generatedAt": "2026-12-25T11:28:26.829Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -434,9 +434,9 @@
       "sourceSlug": "/en/domains/mobility",
       "sourceTitle": "Mobility: new regional plan, Metro 3 frozen, LEZ maintained",
       "provenance": {
-        "sourceLastModified": "2026-12-24",
-        "sourceContentHash": "sha256:82e7dfce2644ebea7a2a89badaff287c",
-        "generatedAt": "2026-12-24T12:16:24.985Z",
+        "sourceLastModified": "2026-12-25",
+        "sourceContentHash": "sha256:273467b2ff9c22bdca69b72777c6701a",
+        "generatedAt": "2026-12-25T11:28:26.829Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -457,9 +457,9 @@
       "sourceSlug": "/en/domains/mobility",
       "sourceTitle": "Mobility: new regional plan, Metro 3 frozen, LEZ maintained",
       "provenance": {
-        "sourceLastModified": "2026-12-24",
-        "sourceContentHash": "sha256:82e7dfce2644ebea7a2a89badaff287c",
-        "generatedAt": "2026-12-24T12:16:24.985Z",
+        "sourceLastModified": "2026-12-25",
+        "sourceContentHash": "sha256:273467b2ff9c22bdca69b72777c6701a",
+        "generatedAt": "2026-12-25T11:28:26.829Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -468,21 +468,21 @@
       "id": "domain-security-0",
       "source": "domain",
       "domain": "Security",
-      "question": "Who heads all the Brussels police zones, as « Gold Commander », on New Year's Eve 2026, according to BRUZZ of 23 December 2026?",
+      "question": "Until what time on 1 January 2027 is riding an electric scooter banned in the Brussels Region, according to the safe.brussels press release of 24 December 2026?",
       "options": [
-        "The Minister-President of the Brussels Region",
-        "The mayor of the City of Brussels",
-        "The chief of the Brussels-Capital/Ixelles zone",
-        "The Commissioner General of the Federal Police"
+        "5 a.m.",
+        "9 a.m.",
+        "12 noon",
+        "6 p.m."
       ],
-      "correct": 2,
-      "explanation": "A regional crisis centre is again being set up for that night. Normally, each of the six zones has its own chief.",
+      "correct": 1,
+      "explanation": "The ban starts at noon on 31 December 2026. The fine ranges from 200 to 20,000 euros.",
       "sourceSlug": "/en/domains/security",
       "sourceTitle": "Security: anti-drug commissioner, Stations Plan, stable crime rate",
       "provenance": {
-        "sourceLastModified": "2026-12-24",
-        "sourceContentHash": "sha256:c97fe98dca7d81c817135f7dda4ddc33",
-        "generatedAt": "2026-12-24T12:16:24.985Z",
+        "sourceLastModified": "2026-12-25",
+        "sourceContentHash": "sha256:1509279be6a8b1ef34776c2e08f58d6e",
+        "generatedAt": "2026-12-25T11:28:26.829Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -503,9 +503,9 @@
       "sourceSlug": "/en/domains/security",
       "sourceTitle": "Security: anti-drug commissioner, Stations Plan, stable crime rate",
       "provenance": {
-        "sourceLastModified": "2026-12-24",
-        "sourceContentHash": "sha256:c97fe98dca7d81c817135f7dda4ddc33",
-        "generatedAt": "2026-12-24T12:16:24.985Z",
+        "sourceLastModified": "2026-12-25",
+        "sourceContentHash": "sha256:1509279be6a8b1ef34776c2e08f58d6e",
+        "generatedAt": "2026-12-25T11:28:26.829Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -560,21 +560,21 @@
       "id": "domain-urban-planning-0",
       "source": "domain",
       "domain": "Urban Planning",
-      "question": "According to the press release of the Secretaries of State for Heritage and Urban Planning of 18 December 2026, how many days after the application did urban.brussels issue the permit to restore the Church of the Madeleine in Brussels, which had been hit by a lorry?",
+      "question": "Which Brussels municipality gave a negative opinion on the planning permit for tram 15, issued in December 2026, according to BRUZZ?",
       "options": [
-        "Eight days",
-        "Thirty-two days",
-        "Fifteen days",
-        "Sixty days"
+        "Schaerbeek",
+        "The City of Brussels",
+        "Jette",
+        "Molenbeek-Saint-Jean"
       ],
-      "correct": 0,
-      "explanation": "The application was submitted on 9 December 2026 and the permit issued on 17 December, 32 days after the accident. The works, led by the federal Buildings Agency, are due to start in January 2027.",
+      "correct": 3,
+      "explanation": "Jette abstained; Schaerbeek and the City of Brussels supported the project. The public inquiry, which ended in July 2025, drew 281 objections.",
       "sourceSlug": "/en/domains/urban-planning",
       "sourceTitle": "Urban Planning: faster permits and planning amnesty",
       "provenance": {
-        "sourceLastModified": "2026-12-24",
-        "sourceContentHash": "sha256:a976381a6cc25d8de3b9b60ef631e55c",
-        "generatedAt": "2026-12-24T12:16:24.985Z",
+        "sourceLastModified": "2026-12-25",
+        "sourceContentHash": "sha256:56c8c2a4b673dcb3013ec96515182da3",
+        "generatedAt": "2026-12-25T11:28:26.829Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -583,21 +583,21 @@
       "id": "domain-urban-planning-1",
       "source": "domain",
       "domain": "Urban Planning",
-      "question": "Who is behind « Demain Egmont », the project to redesign boulevard de Waterloo and avenue de la Toison d'Or that went to public inquiry on 16 December 2026, according to the RTBF?",
+      "question": "Which municipal checks lose their regional subsidy on 1 January 2027 in Brussels, according to La DH of 23 December 2026?",
       "options": [
-        "The Brussels Region",
-        "The City of Brussels",
-        "The municipality of Ixelles",
-        "A group of traders"
+        "Those on the energy performance of buildings",
+        "Those on the fire safety of shops",
+        "Those on homes left unoccupied",
+        "Those on shop signs and advertising"
       ],
-      "correct": 3,
-      "explanation": "It provides for three glazed structures over 180 metres and the removal of about 250 of the 370 parking spaces. The Region has its own project for the same streets.",
+      "correct": 0,
+      "explanation": "The subsidy funds 19.5 full-time equivalents in the municipalities. According to the office of the Secretary of State for Energy, they remain legally responsible for these checks.",
       "sourceSlug": "/en/domains/urban-planning",
       "sourceTitle": "Urban Planning: faster permits and planning amnesty",
       "provenance": {
-        "sourceLastModified": "2026-12-24",
-        "sourceContentHash": "sha256:a976381a6cc25d8de3b9b60ef631e55c",
-        "generatedAt": "2026-12-24T12:16:24.985Z",
+        "sourceLastModified": "2026-12-25",
+        "sourceContentHash": "sha256:56c8c2a4b673dcb3013ec96515182da3",
+        "generatedAt": "2026-12-25T11:28:26.829Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1661,5 +1661,5 @@
       }
     }
   ],
-  "reviewedCount": 69
+  "reviewedCount": 65
 }

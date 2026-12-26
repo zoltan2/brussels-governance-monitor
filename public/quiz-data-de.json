@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:28:27.130Z",
+  "generatedAt": "2026-12-26T11:45:46.245Z",
   "locale": "de",
   "poolSize": 72,
   "questionsPerSession": 10,
@@ -20,9 +20,9 @@
       "sourceSlug": "/de/bereiche/budget",
       "sourceTitle": "Regionalhaushalt: Kurs auf Haushaltsgleichgewicht bis 2029",
       "provenance": {
-        "sourceLastModified": "2026-12-23",
-        "sourceContentHash": "sha256:56d64c7a8fdf8cbdb031587f96ca5280",
-        "generatedAt": "2026-12-23T12:32:56.510Z",
+        "sourceLastModified": "2026-12-26",
+        "sourceContentHash": "sha256:8ed7762eb14a3443c6c604df9df5c84c",
+        "generatedAt": "2026-12-26T11:45:46.245Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -43,9 +43,9 @@
       "sourceSlug": "/de/bereiche/budget",
       "sourceTitle": "Regionalhaushalt: Kurs auf Haushaltsgleichgewicht bis 2029",
       "provenance": {
-        "sourceLastModified": "2026-12-23",
-        "sourceContentHash": "sha256:56d64c7a8fdf8cbdb031587f96ca5280",
-        "generatedAt": "2026-12-23T12:32:56.510Z",
+        "sourceLastModified": "2026-12-26",
+        "sourceContentHash": "sha256:8ed7762eb14a3443c6c604df9df5c84c",
+        "generatedAt": "2026-12-26T11:45:46.245Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -342,9 +342,9 @@
       "sourceSlug": "/de/bereiche/housing",
       "sourceTitle": "Wohnungswesen: 62.234 Haushalte auf der Warteliste, die SLRB erwartet ihre 131 Millionen",
       "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:a77198edac0721291d9940121a73dfc4",
-        "generatedAt": "2026-12-18T11:11:24.035Z",
+        "sourceLastModified": "2026-12-26",
+        "sourceContentHash": "sha256:3b41d347ad4c45864807c9612716b3a1",
+        "generatedAt": "2026-12-26T11:45:46.245Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -365,9 +365,9 @@
       "sourceSlug": "/de/bereiche/housing",
       "sourceTitle": "Wohnungswesen: 62.234 Haushalte auf der Warteliste, die SLRB erwartet ihre 131 Millionen",
       "provenance": {
-        "sourceLastModified": "2026-12-18",
-        "sourceContentHash": "sha256:a77198edac0721291d9940121a73dfc4",
-        "generatedAt": "2026-12-18T11:11:24.035Z",
+        "sourceLastModified": "2026-12-26",
+        "sourceContentHash": "sha256:3b41d347ad4c45864807c9612716b3a1",
+        "generatedAt": "2026-12-26T11:45:46.245Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -560,21 +560,21 @@
       "id": "domain-urban-planning-0",
       "source": "domain",
       "domain": "Stadtplanung",
-      "question": "Welche Brüsseler Gemeinde gab laut BRUZZ eine ablehnende Stellungnahme zur Baugenehmigung für die Tram 15 ab, die im Dezember 2026 erteilt wurde?",
+      "question": "Wofür sind laut BRUZZ und La DH die Zuschüsse des Projektaufrufs Proxi 2026 der Region Brüssel bestimmt, dessen 24 ausgewählte Projekte am 21.12.2026 bekannt gegeben wurden?",
       "options": [
-        "Schaerbeek",
-        "Die Stadt Brüssel",
-        "Jette",
-        "Molenbeek-Saint-Jean"
+        "Für die Renovierung von Ladenfassaden",
+        "Für Sportanlagen in den Wohnvierteln",
+        "Für neue Bäume entlang der Straßen",
+        "Für die Installation von Ladesäulen"
       ],
-      "correct": 3,
-      "explanation": "Jette enthielt sich; Schaerbeek und die Stadt Brüssel unterstützten das Projekt. In der öffentlichen Untersuchung, die im Juli 2025 endete, gingen 281 Einwendungen ein.",
+      "correct": 1,
+      "explanation": "Die Region fördert 24 von 43 eingereichten Projekten in 16 Gemeinden. Die Anlagen müssen kostenlos zugänglich sein, und der Zuschuss beträgt höchstens 150.000 Euro je Projekt.",
       "sourceSlug": "/de/bereiche/urban-planning",
       "sourceTitle": "Städtebau: schnellere Genehmigungen und städtebauliche Amnestie",
       "provenance": {
-        "sourceLastModified": "2026-12-25",
-        "sourceContentHash": "sha256:48ef998f48fb53fd1358039d3ec0d05b",
-        "generatedAt": "2026-12-25T11:28:27.130Z",
+        "sourceLastModified": "2026-12-26",
+        "sourceContentHash": "sha256:ca93371209f147483647696cd881a984",
+        "generatedAt": "2026-12-26T11:45:46.245Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -595,9 +595,9 @@
       "sourceSlug": "/de/bereiche/urban-planning",
       "sourceTitle": "Städtebau: schnellere Genehmigungen und städtebauliche Amnestie",
       "provenance": {
-        "sourceLastModified": "2026-12-25",
-        "sourceContentHash": "sha256:48ef998f48fb53fd1358039d3ec0d05b",
-        "generatedAt": "2026-12-25T11:28:27.130Z",
+        "sourceLastModified": "2026-12-26",
+        "sourceContentHash": "sha256:ca93371209f147483647696cd881a984",
+        "generatedAt": "2026-12-26T11:45:46.245Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -974,21 +974,21 @@
       "id": "dossier-faillites-a-bruxelles-0",
       "source": "dossier",
       "domain": "Wirtschaft",
-      "question": "Wie viele Unternehmen wurden laut Statbel von Januar bis August 2026 in der Region Brüssel für insolvent erklärt?",
+      "question": "Wie viele Unternehmen wurden laut Statbel im November 2026 in der Region Brüssel für insolvent erklärt?",
       "options": [
-        "1 299 Unternehmen",
-        "1 098 Unternehmen",
-        "1 966 Unternehmen",
-        "2 190 Unternehmen"
+        "252 Unternehmen",
+        "607 Unternehmen",
+        "186 Unternehmen",
+        "247 Unternehmen"
       ],
-      "correct": 0,
-      "explanation": "Statbel zählt 1 299 Insolvenzen von Januar bis August 2026, gegenüber 1 306 im selben Zeitraum 2025, also nahezu stabil (-0,5 %). Diese Summe bleibt unter den Niveaus von 2018 und 2019: Es ist kein Brüsseler Rekord, anders als auf nationaler Ebene.",
+      "correct": 2,
+      "explanation": "Das ist der höchste Wert für einen November seit 2018, als Brüssel 247 zählte. Im November 2026 zählt Statbel 607 Insolvenzen in Flandern und 252 in der Wallonie.",
       "sourceSlug": "/de/dossiers/faillites-a-bruxelles",
       "sourceTitle": "Insolvenzen",
       "provenance": {
-        "sourceLastModified": "2026-09-24",
-        "sourceContentHash": "sha256:162955f662aa6462d40f91882e42bf21",
-        "generatedAt": "2026-10-02T08:18:22.850Z",
+        "sourceLastModified": "2026-12-26",
+        "sourceContentHash": "sha256:37b1b85e69052be58af5131b00c95925",
+        "generatedAt": "2026-12-26T11:45:46.245Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1492,9 +1492,9 @@
       "sourceSlug": "/de/dossiers/slrb",
       "sourceTitle": "SLRB",
       "provenance": {
-        "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:83a059a092e549bc84874263f42f7e38",
-        "generatedAt": "2026-12-19T10:10:51.785Z",
+        "sourceLastModified": "2026-12-26",
+        "sourceContentHash": "sha256:97ffabd32c21f1c83ae6b87f070f4ee9",
+        "generatedAt": "2026-12-26T11:45:46.245Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1515,9 +1515,9 @@
       "sourceSlug": "/de/dossiers/slrb",
       "sourceTitle": "SLRB",
       "provenance": {
-        "sourceLastModified": "2026-12-19",
-        "sourceContentHash": "sha256:83a059a092e549bc84874263f42f7e38",
-        "generatedAt": "2026-12-19T10:10:51.785Z",
+        "sourceLastModified": "2026-12-26",
+        "sourceContentHash": "sha256:97ffabd32c21f1c83ae6b87f070f4ee9",
+        "generatedAt": "2026-12-26T11:45:46.245Z",
         "model": "claude-opus-5 (session Claude Code, sans appel API)",
         "promptVersion": "v3"
       }
@@ -1661,5 +1661,5 @@
       }
     }
   ],
-  "reviewedCount": 65
+  "reviewedCount": 64
 }

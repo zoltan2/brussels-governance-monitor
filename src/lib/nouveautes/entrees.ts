@@ -90,6 +90,62 @@ export const ENTREES: readonly EntreeNouveaute[] = [
     },
   },
   {
+    id: 'film-2026-textes-et-boutons-revus',
+    date: '2026-12-22',
+    type: 'ameliore',
+    etiquettes: ['digest-magazine'],
+    textes: {
+      fr: {
+        titre: "Le film 2026 est plus clair, de la question aux boutons",
+        texte:
+          "Le premier carton, la fin du film et les boutons sont revus, et la question sur 2027 est mieux formulée. Un seul bouton d'envoi sert avec ou sans message, et la page signale si le sujet n'a pas pu être enregistré.",
+      },
+      nl: {
+        titre: "De film van 2026 is duidelijker, van de vraag tot de knoppen",
+        texte:
+          "De eerste tekstkaart, het einde van de film en de knoppen zijn herzien, en de vraag over 2027 is beter geformuleerd. Eén enkele verzendknop volstaat, met of zonder bericht, en de pagina meldt het wanneer het onderwerp niet kon worden opgeslagen.",
+      },
+      en: {
+        titre: "The 2026 film is clearer, from the question to the buttons",
+        texte:
+          "The first caption, the ending and the buttons have been revised, and the question about 2027 is better worded. A single send button works with or without a message, and the page tells you if your topic could not be saved.",
+      },
+      de: {
+        titre: "Der Film 2026 ist klarer, von der Frage bis zu den Schaltflächen",
+        texte:
+          "Die erste Texttafel, das Ende des Films und die Schaltflächen wurden überarbeitet, und die Frage zu 2027 ist besser formuliert. Eine einzige Schaltfläche zum Absenden genügt, mit oder ohne Nachricht, und die Seite meldet es, wenn das Thema nicht gespeichert werden konnte.",
+      },
+    },
+  },
+  {
+    id: 'film-2026-accueil-plus-visible-avant-le-film',
+    date: '2026-12-22',
+    type: 'corrige',
+    etiquettes: ['digest-magazine'],
+    textes: {
+      fr: {
+        titre: "L'accueil n'apparaît plus un instant avant le film",
+        texte:
+          "À la première visite, un écran de nuit remplace l'accueil jusqu'à l'ouverture du film. Si le film n'est pas prêt à temps, la page s'affiche normalement.",
+      },
+      nl: {
+        titre: "De startpagina verschijnt niet meer even vóór de film",
+        texte:
+          "Bij het eerste bezoek vervangt een nachtscherm de startpagina tot de film opent. Is de film niet op tijd klaar, dan verschijnt de pagina gewoon.",
+      },
+      en: {
+        titre: "The home page no longer flashes up before the film",
+        texte:
+          "On your first visit, a night screen now covers the home page until the film opens. If the film is not ready in time, the page simply displays as usual.",
+      },
+      de: {
+        titre: "Die Startseite erscheint nicht mehr kurz vor dem Film",
+        texte:
+          "Beim ersten Besuch deckt ein Nachtbildschirm die Startseite ab, bis sich der Film öffnet. Ist der Film nicht rechtzeitig bereit, wird die Seite ganz normal angezeigt.",
+      },
+    },
+  },
+  {
     id: 'podcast-bruxelles-espresso',
     date: '2026-12-17',
     type: 'nouveau',

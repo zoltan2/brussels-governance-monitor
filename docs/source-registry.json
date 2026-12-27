@@ -478,15 +478,18 @@
       "category": "climate",
       "cardsAffected": [
         "climate",
-        "budget"
+        "budget",
+        "social",
+        "vivaqua"
       ],
-      "frequency": "weekly",
+      "frequency": "daily",
       "enabled": true,
       "notes": "Tarifs énergie + eau, rapports annuels, indicateurs sociaux énergie",
       "tier": "editorial",
       "domaines": [
         "budget",
-        "climate"
+        "climate",
+        "social"
       ],
       "document_trust_tier": "P0"
     },

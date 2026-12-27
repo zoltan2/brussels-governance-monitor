@@ -19,6 +19,22 @@ function pad2(n: number): string {
   return String(n).padStart(2, '0');
 }
 
+/**
+ * Espaces insécables là où une coupure de ligne laisserait un signe seul :
+ * devant % € ; : ! ? », après «, et entre les tranches de milliers. À
+ * l'affichage seulement : le texte des digests garde ses espaces ordinaires.
+ */
+export function keepTogether(text: string): string {
+  return text
+    .replace(/ (?=(?:%|M?€|[;:!?»]))/g, '\u00a0')
+    .replace(/« /g, '«\u00a0')
+    .replace(/(?<=\d) (?=\d{3}(?!\d))/g, '\u00a0');
+}
+
+function display(text: string): string {
+  return escapeHtml(keepTogether(text));
+}
+
 function siteUrl(path: string | undefined): string | null {
   if (!path) return null;
   if (/^https?:\/\//.test(path)) return path;
@@ -87,27 +103,27 @@ function renderStory(item: MagazineItem, rank: number, total: number, weekNumber
   const id = slug(item, rank);
   const url = siteUrl(item.path);
   const confidence = item.confidence ? s.confidence[item.confidence] : '';
-  const facts = (item.facts ?? []).map((f) => `<li>${escapeHtml(f)}</li>`).join('');
+  const facts = (item.facts ?? []).map((f) => `<li>${display(f)}</li>`).join('');
   return `<section class="sheet story ${theme}" id="${id}" aria-labelledby="${id}-titre">
 <div class="inner">
 <span class="rank-mark" aria-hidden="true">${pad2(rank)}</span>
 <div class="copy">
 <p class="eyebrow">${escapeHtml(item.category ?? '')} · ${pad2(rank)} / ${pad2(total)}</p>
-<h2 id="${id}-titre">${escapeHtml(item.headline)}</h2>
-${item.lead ? `<p class="lead">${escapeHtml(item.lead)}</p>` : ''}
-<p class="body-text">${escapeHtml(item.description)}</p>
+<h2 id="${id}-titre">${display(item.headline)}</h2>
+${item.lead ? `<p class="lead">${display(item.lead)}</p>` : ''}
+<p class="body-text">${display(item.description)}</p>
 ${url ? `<p class="actions"><a class="button secondary" href="${escapeHtml(url)}">${escapeHtml(ctaLabel(item.path, s))}${s.ctaSuffix}</a></p>` : ''}
 <p class="site-note muted">${s.siteNote}</p>
 </div>
 <aside class="${theme === 'light' ? 'stat-panel inverse' : 'stat-panel'}" aria-label="${s.statPanelLabel}">
 ${confidence ? `<p class="status"><span class="badge">${escapeHtml(confidence)}</span></p>` : ''}
-<p class="stat">${escapeHtml(item.stat)}</p>
-<p class="stat-label">${escapeHtml(item.stat_label)}</p>
+<p class="stat">${display(item.stat)}</p>
+<p class="stat-label">${display(item.stat_label)}</p>
 ${facts ? `<ul class="facts">${facts}</ul>` : ''}
 <div class="nuance">
 <p class="eyebrow">${s.nuanceEyebrow}</p>
-<h3 class="nuance-title">${escapeHtml(item.nuance_title ?? '')}</h3>
-<p>${escapeHtml(item.howto)}</p>
+<h3 class="nuance-title">${display(item.nuance_title ?? '')}</h3>
+<p>${display(item.howto)}</p>
 </div>
 </aside>
 <div class="story-foot"><span>BGM · ${s.week(escapeHtml(weekNumber))}</span><a href="#sommaire">${s.backToToc}</a></div>
@@ -156,7 +172,7 @@ export function renderMagazineV2(draft: MagazineDraft, opts: RenderOptions = {})
     ? `<ul class="cover-numbers">
 ${covers
   .map(
-    ({ item, rank }) => `<li class="cover-number"><span class="eyebrow">${pad2(rank)} / ${escapeHtml(item.short ?? '')}</span><span class="n">${escapeHtml(item.stat)}</span><small>${escapeHtml(item.stat_label)}</small></li>`,
+    ({ item, rank }) => `<li class="cover-number"><span class="eyebrow">${pad2(rank)} / ${escapeHtml(item.short ?? '')}</span><span class="n">${display(item.stat)}</span><small>${display(item.stat_label)}</small></li>`,
   )
   .join('\n')}
 </ul>`
@@ -164,7 +180,7 @@ ${covers
 
   const toc = magazine.items
     .map(
-      (item, i) => `<li><a class="toc-link" href="#${slug(item, i + 1)}"><span class="toc-rank">${pad2(i + 1)}</span><span><span class="toc-short">${escapeHtml(item.short ?? item.category ?? '')}</span><span class="toc-title">${escapeHtml(item.headline)}</span></span><span class="toc-stat">${escapeHtml(item.stat)}<small> ${escapeHtml(item.stat_label)}</small></span></a></li>`,
+      (item, i) => `<li><a class="toc-link" href="#${slug(item, i + 1)}"><span class="toc-rank">${pad2(i + 1)}</span><span><span class="toc-short">${escapeHtml(item.short ?? item.category ?? '')}</span><span class="toc-title">${display(item.headline)}</span></span><span class="toc-stat">${display(item.stat)}<small> ${display(item.stat_label)}</small></span></a></li>`,
     )
     .join('\n');
 
@@ -221,8 +237,8 @@ ${switcher}</ul></nav>
 <div class="cover-copy">
 <p class="cover-issue"><span class="dot" aria-hidden="true"></span>${s.coverIssue(escapeHtml(weekNumber))}</p>
 <h1 id="titre">${s.coverTitle}</h1>
-<p class="intro">${escapeHtml(intro)}</p>
-<p class="cover-tagline">${escapeHtml(magazine.tagline)}</p>
+<p class="intro">${display(intro)}</p>
+<p class="cover-tagline">${display(magazine.tagline)}</p>
 <p class="cover-meta"><span>${escapeHtml(magazine.period ?? '')}</span><span>${s.countLabel(total)} · ${s.place}</span></p>
 <p class="actions"><a class="button" href="#sommaire">${s.explore}</a></p>
 </div>
@@ -267,7 +283,7 @@ ${s.howtoSteps.map((step) => `<li>${step}</li>`).join('\n')}
 <div class="inner closing-grid">
 <div>
 <p class="eyebrow">${s.closingEyebrow}</p>
-<h2 id="cloture-titre">${escapeHtml(magazine.closing_line)}</h2>
+<h2 id="cloture-titre">${display(magazine.closing_line)}</h2>
 ${farewell}<p class="actions"><a class="button" href="${site}">${s.goToSite}</a> <a class="button secondary" href="${site}/subscribe">${s.subscribe}</a></p>
 </div>
 <div>

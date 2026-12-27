@@ -1,6 +1,7 @@
 import { describe, it, expect, afterEach } from 'vitest';
 import { renderMagazine } from '../render';
-import { renderMagazineV2, repeats } from '../render-v2';
+import { keepTogether, renderMagazineV2, repeats } from '../render-v2';
+import { MAGAZINE_V2_CSS } from '../template-v2';
 import type { MagazineDraft, MagazineItem } from '../types';
 
 // Gabarit v2 (maquette du 27/09/2026) avec les corrections actées : palette du
@@ -102,9 +103,9 @@ describe('renderMagazineV2', () => {
 
   it('met en couverture les trois sujets marqués, pas les autres', () => {
     const cover = html.slice(html.indexOf('class="cover-numbers"'), html.indexOf('id="sommaire"'));
-    expect(cover).toContain('10 %');
-    expect(cover).toContain('30 %');
-    expect(cover).not.toContain('40 %');
+    expect(cover).toContain('10\u00a0%');
+    expect(cover).toContain('30\u00a0%');
+    expect(cover).not.toContain('40\u00a0%');
   });
 
   // Revue du s46 sur téléphone (15/11/2026) : en-tête sur deux lignes, libellé
@@ -274,3 +275,21 @@ describe('clôture sans répétition', () => {
   });
 });
 
+
+describe('affichage des chiffres', () => {
+  it('retient le signe avec le nombre et les tranches de milliers', () => {
+    expect(keepTogether('Flandre +5 % ; 10 719 faillites, 60 000 €, 286 M€')).toBe(
+      'Flandre +5\u00a0%\u00a0; 10\u00a0719 faillites, 60\u00a0000\u00a0€, 286\u00a0M€',
+    );
+    expect(keepTogether('« astuces »')).toBe('«\u00a0astuces\u00a0»');
+  });
+
+  it('ne lie pas une date à une année ni un mot ordinaire', () => {
+    expect(keepTogether('le 31 décembre 2026 à 9 heures')).toBe('le 31 décembre 2026 à 9 heures');
+    expect(keepTogether('en 2025 2026')).toBe('en 2025 2026');
+  });
+
+  it('demande des chiffres de même hauteur', () => {
+    expect(MAGAZINE_V2_CSS).toContain('font-variant-numeric:lining-nums');
+  });
+});

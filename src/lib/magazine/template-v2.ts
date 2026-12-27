@@ -16,7 +16,7 @@ export const MAGAZINE_V2_CSS = `
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--paper-2);color:var(--ink);font-family:var(--serif);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--paper-2);color:var(--ink);font-family:var(--serif);font-size:1.0625rem;line-height:1.6;font-variant-numeric:lining-nums;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 .skip{position:absolute;left:-999px;top:0;background:var(--accent);color:#fff;padding:.5rem 1rem;font-family:var(--sans)}
 .skip:focus{left:1rem;top:1rem;z-index:10}

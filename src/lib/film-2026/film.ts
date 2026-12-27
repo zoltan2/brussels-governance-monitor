@@ -45,8 +45,9 @@ export function filmEnCours(
   return r.actif && jour >= r.debut && jour <= r.fin;
 }
 
-export const cheminVideo = (l: LangueFilm) => `/film/bilan-2026-${l}.mp4`;
-export const cheminAffiche = (l: LangueFilm) => `/film/bilan-2026-${l}.webp`;
+// Nouveau film, nouveau nom : l'ancien reste un jour en cache chez les visiteurs.
+export const cheminVideo = (l: LangueFilm) => `/film/bilan-2026-v2-${l}.mp4`;
+export const cheminAffiche = (l: LangueFilm) => `/film/bilan-2026-v2-${l}.webp`;
 
 /** Durée de conservation des adresses laissées avec un mot, annoncée dans /privacy. */
 export const CONSERVATION_EMAIL_JOURS = 180;

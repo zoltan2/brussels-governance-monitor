@@ -22,12 +22,12 @@ describe('filmEnCours : du 22 décembre au 10 janvier inclus, heure de Bruxelles
 });
 
 describe('fichiers et textes des quatre langues', () => {
-  it.each(LANGUES_FILM)('%s : vidéo, affiche, tous les thèmes, quinze écrans, aucun tiret long', (l) => {
+  it.each(LANGUES_FILM)('%s : vidéo, affiche, tous les thèmes, seize écrans, aucun tiret long', (l) => {
     for (const c of [cheminVideo(l), cheminAffiche(l)]) expect(existsSync(resolve('public', `.${c}`)), c).toBe(true);
     const t = TEXTES_FILM[l];
     expect(Object.keys(t).sort()).toEqual(Object.keys(TEXTES_FILM.fr).sort());
     expect(Object.keys(t.themes)).toEqual([...THEMES_FLEUR]);
-    expect(t.transcription).toHaveLength(15);
+    expect(t.transcription).toHaveLength(16);
     expect(JSON.stringify(t)).not.toMatch(/—|""/);
   });
 });

@@ -22,6 +22,8 @@ vi.mock('next/dynamic', async () => {
 });
 
 import { WidgetsFlottants } from '@/components/widgets-flottants';
+import { routing } from '@/i18n/routing';
+import { ATTENTE_MAX_MS, PAGES_CALMES, scriptAvantAffichage } from '@/lib/film-2026/avant-affichage';
 import { estPageCalme, Film2026 } from './film-2026';
 
 vi.mock('@/components/games-panel', () => ({ GamesPanel: () => null }));
@@ -39,6 +41,7 @@ const attendre = (ms: number) => act(async () => void (await vi.advanceTimersByT
 
 beforeEach(() => {
   localStorage.clear();
+  delete document.documentElement.dataset.film;
   track.mockClear();
   nav.chemin = '/';
   nav.push.mockClear();
@@ -63,8 +66,8 @@ describe('ouverture automatique', () => {
     await attendre(700);
     expect(screen.getByRole('dialog', { name: '2026 en une minute' })).toBeTruthy();
     expect(document.querySelector('video')!.muted).toBe(true);
-    expect(document.querySelector('video')!.getAttribute('src')).toBe('/film/bilan-2026-fr.mp4');
-    fireEvent.click(screen.getByRole('button', { name: /Fermer/ }));
+    expect(document.querySelector('video')!.getAttribute('src')).toBe('/film/bilan-2026-v2-fr.mp4');
+    fireEvent.click(screen.getByRole('button', { name: /Retour au site/ }));
     await attendre(500);
     expect(screen.queryByRole('dialog')).toBeNull();
     expect(screen.getByRole('button', { name: 'Revoir 2026' })).toBeTruthy();
@@ -115,15 +118,88 @@ describe('ouverture automatique', () => {
   });
 });
 
+describe('écran de nuit avant le premier affichage', () => {
+  const poser = (locale = 'fr') => {
+    (0, eval)(scriptAvantAffichage(locale));
+    return document.documentElement.dataset.film;
+  };
+  it('couvre la page, ouvre sans délai, puis se lève après l’éclosion', async () => {
+    expect(poser()).toBe('attendu');
+    monter();
+    await attendre(100);
+    expect(screen.getByRole('dialog')).toBeTruthy();
+    expect(document.documentElement.dataset.film).toBe('ouvre');
+    await attendre(800);
+    expect(document.documentElement.dataset.film).toBeUndefined();
+  });
+  it('le minuteur ne lève pas l’écran pendant que le film s’ouvre', async () => {
+    poser();
+    await attendre(ATTENTE_MAX_MS - 200);
+    monter();
+    await attendre(100);
+    expect(screen.getByRole('dialog')).toBeTruthy();
+    await attendre(300);
+    expect(document.documentElement.dataset.film).toBe('ouvre');
+    await attendre(600);
+    expect(document.documentElement.dataset.film).toBeUndefined();
+  });
+  it('fermer tout de suite rend la page', async () => {
+    poser();
+    monter();
+    await attendre(100);
+    fireEvent.click(screen.getByRole('button', { name: /Retour au site/ }));
+    expect(document.documentElement.dataset.film).toBeUndefined();
+  });
+  it('code du film en retard : la page n’est plus recouverte, la fleur propose', async () => {
+    poser();
+    await attendre(ATTENTE_MAX_MS + 10);
+    expect(document.documentElement.dataset.film).toBe('tard');
+    monter();
+    await attendre(5000);
+    expect(screen.queryByRole('dialog')).toBeNull();
+    expect(screen.getByRole('button', { name: 'Revoir 2026' })).toBeTruthy();
+  });
+  it('en retard mais demandé par ?film=1 : le film s’ouvre', async () => {
+    window.history.replaceState(null, '', '/fr?film=1');
+    poser();
+    await attendre(ATTENTE_MAX_MS + 10);
+    monter();
+    await attendre(100);
+    expect(screen.getByRole('dialog')).toBeTruthy();
+  });
+  it('pas d’écran si le film est déjà vu, hors dates, ou onglet caché', () => {
+    localStorage.setItem(CLE, '{"vu":true}');
+    expect(poser()).toBeUndefined();
+    localStorage.clear();
+    vi.setSystemTime(new Date('2027-01-11T10:00:00Z'));
+    expect(poser()).toBeUndefined();
+    vi.setSystemTime(new Date('2026-12-23T10:00:00Z'));
+    const cache = vi.spyOn(document, 'visibilityState', 'get').mockReturnValue('hidden');
+    expect(poser()).toBeUndefined();
+    cache.mockRestore();
+    expect(poser()).toBe('attendu');
+  });
+  it.each(routing.locales)('pages calmes, adresses traduites : %s', (l) => {
+    const chemins = routing.pathnames as Record<string, string | Record<string, string>>;
+    for (const p of PAGES_CALMES) {
+      const v = chemins[p] ?? p;
+      window.history.replaceState(null, '', `/${l}${typeof v === 'string' ? v : v[l]}`);
+      expect(poser(l), window.location.pathname).toBeUndefined();
+    }
+    window.history.replaceState(null, '', `/${l}`);
+    expect(poser(l)).toBe('attendu');
+  });
+});
+
 describe('de la fin du film au soutien', () => {
   it('pétale, mot, merci ; Umami ne reçoit ni le mot ni l’adresse', async () => {
     monter();
     await attendre(1200);
     fireEvent.ended(document.querySelector('video')!);
     fireEvent.click(screen.getByRole('radio', { name: 'Climat' }));
-    fireEvent.change(screen.getByLabelText('Un mot à ajouter ?'), { target: { value: 'secret-mot' } });
+    fireEvent.change(screen.getByLabelText('Un message à ajouter ?'), { target: { value: 'secret-mot' } });
     fireEvent.change(screen.getByLabelText('Votre e-mail (facultatif)'), { target: { value: 'moi@exemple.be' } });
-    fireEvent.click(screen.getByRole('button', { name: 'Envoyer' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Envoyer ma réponse' }));
     await waitFor(() => expect(screen.getByText('Merci. C’est noté.')).toBeTruthy());
     const corps = vi.mocked(fetch).mock.calls.map((c) => JSON.parse(String(c[1]!.body)));
     expect(corps).toHaveLength(2);
@@ -131,19 +207,51 @@ describe('de la fin du film au soutien', () => {
     expect(JSON.stringify(track.mock.calls)).not.toMatch(/secret-mot|exemple/);
     expect(evenements()).toEqual(expect.arrayContaining(['film2026-fin', 'fleur2027-petale', 'fleur2027-message']));
     expect(memoire()).toMatchObject({ vu: true, fini: true, theme: 'climat', id: 'abc', mot: true });
+    expect(screen.getByRole('link', { name: 'Explorer les dossiers' }).getAttribute('href')).toBe('/dossiers');
     expect(screen.getByRole('link', { name: /Soutenir une fois/ }).getAttribute('href')).toContain('client_reference_id=film2026');
+  });
+  it('« Choisir un sujet » mène à la question, « Retour au site » ferme', async () => {
+    monter();
+    await attendre(1200);
+    fireEvent.click(screen.getByRole('button', { name: 'Choisir un sujet pour 2027' }));
+    expect(screen.getAllByRole('radio')).toHaveLength(7);
+    fireEvent.click(screen.getByRole('button', { name: /Retour au site/ }));
+    await attendre(500);
+    expect(screen.queryByRole('dialog')).toBeNull();
+  });
+  it('un seul bouton : sans message, le sujet choisi suffit', async () => {
+    localStorage.setItem(CLE, '{"vu":true,"fini":true}');
+    monter();
+    await attendre(50);
+    fireEvent.click(screen.getByRole('button', { name: 'Choisir un sujet pour 2027' }));
+    fireEvent.click(screen.getByRole('radio', { name: 'Budget' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Envoyer ma réponse' }));
+    await waitFor(() => expect(screen.getByText('Merci. C’est noté.')).toBeTruthy());
+    expect(fetch).toHaveBeenCalledTimes(1);
+    expect(evenements()).not.toContain('fleur2027-message');
+  });
+  it('sans message, un sujet non enregistré ne donne pas un faux merci', async () => {
+    vi.stubGlobal('fetch', vi.fn(async () => new Response('', { status: 503 })));
+    localStorage.setItem(CLE, '{"vu":true,"fini":true}');
+    monter();
+    await attendre(50);
+    fireEvent.click(screen.getByRole('button', { name: 'Choisir un sujet pour 2027' }));
+    fireEvent.click(screen.getByRole('radio', { name: 'Budget' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Envoyer ma réponse' }));
+    await waitFor(() => expect(screen.getByText(/n’a pas abouti/)).toBeTruthy());
+    expect(fetch).toHaveBeenCalledTimes(2);
   });
   it('un envoi en échec garde le texte et le dit', async () => {
     vi.stubGlobal('fetch', vi.fn(async () => new Response('', { status: 503 })));
     localStorage.setItem(CLE, '{"vu":true,"fini":true}');
     monter();
     await attendre(50);
-    fireEvent.click(screen.getByRole('button', { name: 'Que suivre en 2027 ?' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Choisir un sujet pour 2027' }));
     fireEvent.click(screen.getByRole('radio', { name: 'Autre' }));
-    fireEvent.change(screen.getByLabelText('Un mot à ajouter ?'), { target: { value: 'mot' } });
-    fireEvent.click(screen.getByRole('button', { name: 'Envoyer' }));
+    fireEvent.change(screen.getByLabelText('Un message à ajouter ?'), { target: { value: 'mot' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Envoyer ma réponse' }));
     await waitFor(() => expect(screen.getByText(/n’a pas abouti/)).toBeTruthy());
-    expect((screen.getByLabelText('Un mot à ajouter ?') as HTMLTextAreaElement).value).toBe('mot');
+    expect((screen.getByLabelText('Un message à ajouter ?') as HTMLTextAreaElement).value).toBe('mot');
   });
 });
 

@@ -7,6 +7,7 @@ import { useEffect, useId, useRef, useState, type FormEvent } from 'react';
 import { Link } from '@/i18n/navigation';
 import { track } from '@/lib/analytics';
 import { MESSAGE_MAX, cheminAffiche, cheminVideo, type LangueFilm, type ThemeFleur } from '@/lib/film-2026/film';
+import { leverEcran } from '@/lib/film-2026/avant-affichage';
 import { cn } from '@/lib/utils';
 import { PETALES } from './fleur';
 import { lireMemoire, noter } from './memoire';
@@ -51,6 +52,7 @@ export function Cinema({
   const ferme = useRef(false);
   const [phase, setPhase] = useState<Phase>(phaseInitiale);
   const [surDemande] = useState(lectureSurDemande);
+  const [dejaRepondu] = useState(() => Boolean(lireMemoire().theme));
   const [enLecture, setEnLecture] = useState(false);
   const [muet, setMuet] = useState(true);
   const [progres, setProgres] = useState(0);
@@ -63,7 +65,11 @@ export function Cinema({
     const racine = document.documentElement;
     const avant = racine.style.overflow;
     racine.style.overflow = 'hidden';
+    // L'écran de nuit reste le temps de l'éclosion (700 ms), sinon la page se voit autour du cercle.
+    const ecran = window.setTimeout(leverEcran, 800);
     return () => {
+      window.clearTimeout(ecran);
+      leverEcran();
       racine.style.overflow = avant;
     };
   }, []);
@@ -86,6 +92,7 @@ export function Cinema({
   function fermer() {
     if (ferme.current) return;
     ferme.current = true;
+    leverEcran();
     const s = videoRef.current?.currentTime ?? 0;
     if (phase === 'film') noter({ t: s });
     track('film2026-ferme', { etape: phase, seconde: Math.round(s) });
@@ -205,7 +212,7 @@ export function Cinema({
                 setPhase(lireMemoire().theme ? 'merci' : 'question');
               }}
             >
-              {t.passer}
+              {dejaRepondu ? t.continuer : t.passer}
             </button>
           </div>
         </div>
@@ -282,8 +289,13 @@ function Question({
     e.preventDefault();
     const f = new FormData(e.currentTarget);
     const message = String(f.get('message') ?? '').trim();
-    if (!message) return surSuite();
     setEtat('envoi');
+    if (!message) {
+      // Le sujet est parti au clic : on attend sa réponse, et on réessaie s'il s'est perdu.
+      await file.current;
+      if (!idReponse.current && !(await envoyer({ theme }))) return setEtat('erreur');
+      return surSuite();
+    }
     const ok = await envoyer({
       theme,
       message,
@@ -347,16 +359,6 @@ function Question({
             <button type="submit" disabled={etat === 'envoi'} className={cn(styles.pilule, styles.pleine)}>
               {etat === 'envoi' ? t.envoi : t.envoyer}
             </button>
-            <button
-              type="button"
-              className={styles.pilule}
-              onClick={() => {
-                // Le pétale n'a pas pu être enregistré : dernier essai, sans faire attendre.
-                if (!idReponse.current) void envoyer({ theme });
-                surSuite();
-              }}
-            >
-              {t.sansMot}</button>
           </div>
         </form>
       )}
@@ -435,6 +437,7 @@ function Merci({ locale, titreRef, surDepart }: { locale: LangueFilm; titreRef: 
       <hr />
       <div className={styles.commandes}>
         <Link href="/bilan/2026" onClick={suite('bilan')} className={cn(styles.pilule, styles.claire)}>{t.bilan}</Link>
+        <Link href="/dossiers" onClick={suite('dossiers')} className={styles.pilule}>{t.dossiers}</Link>
         <Link href="/subscribe" onClick={suite('digest')} className={styles.pilule}>{t.digest}</Link>
         <button type="button" onClick={partager} className={styles.pilule}>{t.partager}</button>
       </div>

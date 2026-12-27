@@ -2,9 +2,8 @@
 // Copyright (c) 2024-2026 Advice That SRL. All rights reserved.
 
 /** Mémoire du film dans le navigateur de la personne : rien ne part au serveur. */
+import { CLE_FILM as CLE } from '@/lib/film-2026/avant-affichage';
 import type { ThemeFleur } from '@/lib/film-2026/film';
-
-const CLE = 'bgm-film-2026';
 
 export interface MemoireFilm {
   /** Le film s'est déjà ouvert : plus d'ouverture automatique. */

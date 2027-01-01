@@ -11,7 +11,7 @@ import fr from '../../../messages/fr.json';
 import nl from '../../../messages/nl.json';
 import en from '../../../messages/en.json';
 import de from '../../../messages/de.json';
-import { bandeauVisible } from '@/lib/bilan-2026';
+import { bandeauVisible, voeuxVisibles } from '@/lib/bilan-2026';
 import { BandeauBilanContenu, choixBandeauDuHaut } from './bandeau-haut';
 
 // Le bandeau importe aussi l'alerte, dont le lien passe par la navigation de
@@ -49,6 +49,38 @@ describe('BandeauBilanContenu', () => {
     );
     const lien = getByRole('link', { name: nom });
     expect(lien.getAttribute('href')).toBe(href);
+  });
+});
+
+describe('voeuxVisibles : du 1er au 15 janvier 2027 inclus', () => {
+  it.each([
+    ['2026-12-31', false],
+    ['2027-01-01', true],
+    ['2027-01-15', true],
+    ['2027-01-16', false],
+  ] as const)('%s → %s', (jour, attendu) => {
+    expect(voeuxVisibles(jour)).toBe(attendu);
+  });
+});
+
+describe('BandeauBilanContenu : le vœu ouvre le bandeau, le texte du bilan revient ensuite', () => {
+  it.each([
+    ['fr', 'Bonne année 2027 !', 'Voir le bilan 2026'],
+    ['nl', 'Gelukkig Nieuwjaar 2027!', 'Bekijk het jaaroverzicht 2026'],
+    ['en', 'Happy New Year 2027!', 'See the 2026 year in review'],
+    ['de', 'Frohes neues Jahr 2027!', 'Den Jahresrückblick 2026 ansehen'],
+  ] as const)('%s', (locale, voeu, lien) => {
+    const rendre = (voeux: boolean) => (
+      <NextIntlClientProvider locale={locale} messages={MESSAGES[locale]} timeZone="Europe/Brussels">
+        <BandeauBilanContenu locale={locale} voeux={voeux} />
+      </NextIntlClientProvider>
+    );
+    const { container, getByRole, rerender } = render(rendre(true));
+    expect(container.textContent!.startsWith(voeu)).toBe(true);
+    expect(getByRole('link', { name: lien })).toBeTruthy();
+    rerender(rendre(false));
+    expect(container.textContent).not.toContain(voeu);
+    expect(container.textContent).toContain(MESSAGES[locale].bilan2026.bandeauTexte);
   });
 });
 

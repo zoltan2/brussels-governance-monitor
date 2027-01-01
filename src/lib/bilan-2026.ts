@@ -82,6 +82,15 @@ export function bandeauVisible(aujourdhui: string, provisoires: string[]): boole
   return provisoires.length === 0 && aujourdhui >= BILAN_2026_PUBLICATION && aujourdhui <= BILAN_2026_FIN_BANDEAU;
 }
 
+/** Période du vœu de nouvel an dans le bandeau (bornes incluses). */
+export const VOEUX_2027_DEBUT = '2027-01-01';
+export const VOEUX_2027_FIN = '2027-01-15';
+
+/** Le bandeau s'ouvre sur « Bonne année 2027 ! » pendant la première quinzaine de janvier. */
+export function voeuxVisibles(aujourdhui: string): boolean {
+  return aujourdhui >= VOEUX_2027_DEBUT && aujourdhui <= VOEUX_2027_FIN;
+}
+
 /** Date du jour à Bruxelles, en AAAA-MM-JJ. */
 export function jourABruxelles(maintenant: Date = new Date()): string {
   return new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Brussels' }).format(maintenant);

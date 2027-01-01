@@ -13,6 +13,7 @@ import {
   getBilan,
   jourABruxelles,
   lienLocalise,
+  voeuxVisibles,
   type Langue,
 } from '@/lib/bilan-2026';
 
@@ -22,8 +23,9 @@ import {
  * du bilan, dont le contraste est vérifié par globals.contrast.test.ts.
  * Masqué à l'impression et sur la page du bilan elle-même, qui pose un repère
  * `data-masque-bandeau-bilan` (règle `:has()` de globals.css).
+ * `voeux` : le texte s'ouvre sur le vœu de nouvel an.
  */
-export function BandeauBilanContenu({ locale }: { locale: Langue }) {
+export function BandeauBilanContenu({ locale, voeux = false }: { locale: Langue; voeux?: boolean }) {
   const t = useTranslations('bilan2026');
   return (
     <aside
@@ -32,7 +34,7 @@ export function BandeauBilanContenu({ locale }: { locale: Langue }) {
       className="border-b border-bilan-trait bg-bilan-fond text-bilan-texte print:hidden"
     >
       <p className="mx-auto flex max-w-5xl flex-wrap items-center gap-x-4 gap-y-1 px-4 py-2 text-sm leading-snug">
-        <span>{t('bandeauTexte')}</span>
+        <span>{t(voeux ? 'bandeauTexteVoeux' : 'bandeauTexte')}</span>
         <TrackedAnchor
           event="bilan2026-bandeau"
           href={lienLocalise('/bilan/2026', locale)}
@@ -59,8 +61,9 @@ export function choixBandeauDuHaut(aujourdhui: string, provisoires: string[]): '
  * de son dernier rendu, jusqu'à sa régénération ou au déploiement suivant.
  */
 export function BandeauDuHaut({ locale }: { locale: string }) {
-  if (estLangue(locale) && choixBandeauDuHaut(jourABruxelles(), donneesProvisoires(getBilan())) === 'bilan') {
-    return <BandeauBilanContenu locale={locale} />;
+  const aujourdhui = jourABruxelles();
+  if (estLangue(locale) && choixBandeauDuHaut(aujourdhui, donneesProvisoires(getBilan())) === 'bilan') {
+    return <BandeauBilanContenu locale={locale} voeux={voeuxVisibles(aujourdhui)} />;
   }
   return <AlerteSpeciale alerte={getAlerteSpeciale(locale as Locale)} locale={locale} />;
 }
